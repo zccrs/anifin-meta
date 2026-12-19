@@ -17,6 +17,12 @@ SPDX-FileCopyrightText = "2026 zccrs"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
 
 [[annotations]]
+path = [".github/workflows/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 zccrs"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
+[[annotations]]
 path = ["catalog.json.gz"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 zccrs; TMDB, Bangumi, AniList, Bilibili and other rightsholders"
