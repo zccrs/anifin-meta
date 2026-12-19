@@ -1,0 +1,34 @@
+# NOTICE / 来源与授权说明
+
+本仓库（`zccrs/anifin-meta`）是 Anifin 应用的**内置元数据**仓库，与代码仓库
+`zccrs/anifin` 分开管理。仓库采用 REUSE 方式按文件/文件组声明许可（见
+`REUSE.toml` 与 `LICENSES/`）。
+
+## 本仓库原创部分
+
+- `catalog.json.gz` 的目录结构、清洗整理与原创中文翻译；
+- `translation_cache.json` 等整理/缓存脚本产物；
+- 本说明与 README 等文档。
+
+这些原创贡献按 **CC BY-NC-SA 4.0**（署名—非商业性使用—相同方式共享）提供，
+除非具体文件另有标注。注意：本仓库不因此对任何第三方素材授予额外许可。
+
+## 第三方来源及其授权（已核对公开条款）
+
+| 来源 | 用途 | 授权/条款要点 |
+|---|---|---|
+| **TMDB / TMDb**（The Movie Database） | `*-tmdb.webp`、`tmdb_ids.json`、`tmdb_pages.jsonl`、`catalog.json.gz` 中的 TMDB 字段/图片 | 适用 TMDB API Terms of Use（https://www.themoviedb.org/terms-of-use）。必须展示「This product uses the TMDB API but is not endorsed or certified by TMDB.」商业用途需 TMDB 书面协议；内容/图片版权归 TMDB 及其许可方，**不由本仓库再许可**。详见 `LICENSES/LicenseRef-TMDB-API-Terms.txt`。 |
+| **Bangumi 番组计划** | `catalog.json.gz` 中部分条目/评分/简介（用户贡献内容） | 条目信息（含封面、内容介绍、章节信息等）由用户提供，遵循 **CC BY-SA 3.0**（https://bgm.tv/about/copyright）；已有版权作品按 fair use 标注。开发商使用还须遵守 Bangumi 开发者平台协议；图片/第三方作品不当然属于 CC 内容。 |
+| **AniList** | `catalog.json.gz` 中部分条目/评分/简介 | 适用 AniList API Terms of Use（https://docs.anilist.co/guide/terms-of-use）：非商业免费（商业月收入超 150 美元需授权）；禁止把 API 当备份/数据存储或批量囤积数据；使用 AniList/AniChart 名称需标 UNOFFICIAL。**不再许可**。详见 `LICENSES/LicenseRef-AniList-API-Terms.txt`。 |
+| **哔哩哔哩 Bilibili** | `*-bili.webp`、`bili_matches.json` 中的封面/标题数据 | 哔哩哔哩弹幕网用户使用协议（https://www.bilibili.com/protocal/licence.html）：服务/内容仅供非商业性使用，商业用途需书面同意；内容及知识产权归哔哩哔哩及/或权利方所有；未经许可不得抓取/复制/传播。详见 `LICENSES/LicenseRef-Bilibili-User-Agreement.txt`。 |
+| **小雅 Emby / 本地媒体库** | `*-xy.webp`、其他本地来源海报/剧照/NFO | 截至 2026-12-19 未找到公开发布的开源授权；内容来自第三方媒体元数据，版权归原权利方。仅作个人非商业媒体库缓存，不授予再分发/商业使用权。详见 `LICENSES/LicenseRef-Xiaoya-Emby-Content.txt`。 |
+| **其他第三方素材** | 其他未标明来源的海报、剧照、NFO 文本 | 版权归各自权利方所有，**All rights reserved**；本仓库不授予开源许可，仅用于个人非商业媒体库展示。详见 `LICENSES/LicenseRef-ThirdParty-Content-AllRightsReserved.txt`。 |
+
+## 重要说明
+
+- 本仓库**没有**把第三方图片/简介/元数据 relicensed 成 CC0、MIT 或 CC BY-NC-SA；
+  REUSE 标注中对混合文件使用 SPDX `AND` 表达（例如
+  `CC-BY-NC-SA-4.0 AND LicenseRef-TMDB-API-Terms`），表示这些条款/限制同时适用。
+- 若你是权利人或认为某文件侵犯了你的权利，请通过仓库 issue/联系作者，我们会移除相关文件。
+- 本说明不是法律意见；使用前请以各来源最新官方条款为准。
+- 本仓库为个人、非商业的媒体库工具数据缓存，与 TMDB、Bangumi、AniList、Bilibili、Xiaoya Emby 无隶属或背书关系。

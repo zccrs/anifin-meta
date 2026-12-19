@@ -2,10 +2,25 @@
 
 Anifin（追番盒）内置媒体元数据仓库，与代码仓库 `zccrs/anifin` 分开存放。
 
-本目录内容应放到代码仓库的 `builtin_meta/`（已加入代码仓库 `.gitignore`）：
+代码仓库以 git submodule 引用本仓库到 `builtin_meta/`：
 
 ```bash
-git clone https://github.com/zccrs/anifin-meta.git builtin_meta
+git clone --recurse-submodules https://github.com/zccrs/anifin.git
+# 或已克隆代码仓库后：
+git -C anifin submodule update --init --depth 1 builtin_meta
 ```
 
 包含：`catalog.json.gz`、`动漫/`、`电视剧/`、`电影/` 的 NFO、海报 WebP、分集剧照 WebP 及辅助索引。
+
+## 许可
+
+本仓库采用 REUSE 规范按文件/文件组声明许可，详见 `REUSE.toml`、`LICENSES/` 和 `NOTICE.md`：
+
+- 原创整理/结构/翻译：CC-BY-NC-SA-4.0
+- Bangumi 用户贡献内容：CC-BY-SA-3.0（https://bgm.tv/about/copyright）
+- TMDB：TMDB API Terms of Use（非官方，不获 TMDB 背书；需展示归属声明）
+- AniList：AniList API Terms of Use（非商业；不得批量存储/囤积）
+- Bilibili：哔哩哔哩用户使用协议（非商业；知识产权归 Bilibili/权利方）
+- 小雅 Emby / 本地媒体库及其他第三方图片/文本：未发布开源许可，所有权利归原权利方（personal use only）
+
+第三方内容**不会**因为本仓库的 CC 声明而被再许可；具体以 `NOTICE.md` 与 `LICENSES/LicenseRef-*.txt` 为准。

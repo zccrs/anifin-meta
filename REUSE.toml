@@ -1,0 +1,47 @@
+version = 1
+SPDX-PackageName = "anifin-meta"
+SPDX-PackageSupplier = "zccrs <zccrs@uniontech.com>"
+SPDX-PackageDownloadLocation = "https://github.com/zccrs/anifin-meta"
+SPDX-PackageComment = "Anifin built-in media metadata (catalog, posters, episode stills, NFO); third-party sources remain under their own terms — see NOTICE.md"
+
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 zccrs and third-party rightsholders"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["README.md", "NOTICE.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 zccrs"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"
+
+[[annotations]]
+path = ["catalog.json.gz"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 zccrs; TMDB, Bangumi, AniList, Bilibili and other rightsholders"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND CC-BY-SA-3.0 AND LicenseRef-TMDB-API-Terms AND LicenseRef-AniList-API-Terms AND LicenseRef-Bilibili-User-Agreement AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["tmdb_ids.json", "tmdb_pages.jsonl", "**/*-tmdb.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "TMDB and respective rightsholders; compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "LicenseRef-TMDB-API-Terms AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["xiaoya_matches.json", "**/*-xy.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Third-party rightsholders (Xiaoya Emby / upstream); compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "LicenseRef-Xiaoya-Emby-Content AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["bili_matches.json", "**/*-bili.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Bilibili and respective rightsholders; compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "LicenseRef-Bilibili-User-Agreement AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["**/poster.webp", "**/*-thumb.webp", "**/*.nfo", "translation_cache.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "Third-party rightsholders; compilation/translations copyright 2026 zccrs"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"

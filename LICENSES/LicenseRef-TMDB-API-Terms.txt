@@ -1,0 +1,19 @@
+TMDB API Terms of Use — third-party content notice
+
+Applies to TMDB-sourced metadata and images in this repository (for example
+files whose names end in `-tmdb.webp`, and TMDB-derived fields in
+`catalog.json.gz`, `tmdb_ids.json` and `tmdb_pages.jsonl`).
+Source terms:
+- https://www.themoviedb.org/terms-of-use
+- https://developer.themoviedb.org/docs/faq
+
+Key points:
+- Attribution notice required: "This product uses the TMDB API but is not
+  endorsed or certified by TMDB."
+- TMDB content and images remain the property of TMDB and/or its licensors and
+  are not relicensed under any open license by this repository.
+- Use is subject to TMDB's Terms of Use; commercial use requires TMDB's prior
+  written agreement. Caching, attribution, and usage limits in the current
+  terms apply. No use to train AI models or for competing services is allowed.
+- This repository is an unofficial personal media-library cache and is not
+  endorsed or certified by TMDB.
