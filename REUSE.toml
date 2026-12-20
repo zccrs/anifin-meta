@@ -35,6 +35,12 @@ SPDX-FileCopyrightText = "TMDB and respective rightsholders; compilation copyrig
 SPDX-License-Identifier = "LicenseRef-TMDB-API-Terms AND LicenseRef-ThirdParty-Content-AllRightsReserved"
 
 [[annotations]]
+path = ["cast/*.webp", "**/cast.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "Bangumi and respective rightsholders; compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND CC-BY-SA-3.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
 path = ["xiaoya_matches.json", "**/*-xy.webp"]
 precedence = "override"
 SPDX-FileCopyrightText = "Third-party rightsholders (Xiaoya Emby / upstream); compilation copyright 2026 zccrs"
