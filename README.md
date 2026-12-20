@@ -12,6 +12,10 @@ git -C anifin submodule update --init --depth 1 builtin_meta
 
 包含：`catalog.json.gz`、`动漫/`、`电视剧/`、`电影/` 的 NFO、海报 WebP、分集剧照 WebP 及辅助索引。
 
+## 自动元数据同步
+
+定时任务每两小时从 Bangumi 增量同步季度作品和分集。配置 AI 翻译及手动运行方法见 [Metadata collaboration](automation/README.md)。
+
 ## 许可
 
 本仓库采用 REUSE 规范按文件/文件组声明许可，详见 `REUSE.toml`、`LICENSES/` 和 `NOTICE.md`：

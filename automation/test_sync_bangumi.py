@@ -1,0 +1,115 @@
+import datetime as dt
+import gzip
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import sync_bangumi as S
+
+
+class FakeAPI:
+    def subjects(self, year, index):
+        return [{"id": 12, "name": "Test", "name_cn": "测试番剧", "platform": "TV",
+                 "date": "2026-10-01", "summary": "简介", "tags": [], "rating": {},
+                 "images": {}, "nsfw": False}]
+
+    def episodes(self, subject):
+        return [{"id": 1, "ep": 1, "airdate": "2026-10-01", "name": "第一集", "desc": "内容"},
+                {"id": 2, "ep": 2, "airdate": "2026-10-20", "name": "第二集", "desc": ""},
+                {"id": 3, "ep": 3, "airdate": "2027-01-01", "name": "未来", "desc": ""}]
+
+    def translate(self, value):
+        return value
+
+    def poster(self, url):
+        raise AssertionError("unexpected poster")
+
+
+class SyncTest(unittest.TestCase):
+    def test_quarter_boundary(self):
+        self.assertEqual(S.quarter_dates(2026, 3), ("2026-10-01", "2027-01-01"))
+        self.assertEqual(S.quarters(dt.date(2027, 1, 1)), [(2026, 3), (2027, 0), (2027, 1)])
+
+    def test_new_work_and_idempotence(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            opts = dict(tracked=set(), periods=[(2026, 3)])
+            writes, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1), **opts)
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            self.assertEqual(len(cat["works"]), 1)
+            self.assertEqual(len(cat["works"][0]["seasons"][0]["episodes"]), 2)
+            self.assertEqual(sum(x.endswith(".strm") for x in writes), 2)
+            self.assertEqual(sum(x.endswith(".nfo") for x in writes), 3)
+            for name, data in writes.items():
+                dest = root / name
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(data)
+            opts["tracked"] = set(writes)
+            again, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1), **opts)
+            self.assertEqual(again, {})
+
+    def test_preserves_curated_episodes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            work = {"id": "abc123", "title": "测试番剧", "year": "2026", "episodes": 1,
+                    "path": "动漫/2026年-秋季番/测试番剧 (2026)",
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1, "name": "人工修正"}]}]}
+            (root / S.CAT).write_bytes(gzip.compress(json.dumps({"count": 1, "works": [work]}).encode()))
+            writes, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1), tracked=set(), periods=[(2026, 3)])
+            new = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]
+            self.assertEqual(new["seasons"][0]["episodes"][0]["name"], "人工修正")
+            self.assertEqual(new["seasons"][0]["episodes"][1]["name"], "第二集")
+
+    def test_pagination_rejects_missing_and_duplicate_data(self):
+        api = S.API()
+        with patch.object(api, "request", side_effect=[b'{"total":2,"data":[{"id":1}]}',
+                                                       b'{"total":2,"data":[]}']):
+            with self.assertRaises(ValueError):
+                api.pages("https://example.test")
+        with patch.object(api, "request", side_effect=[b'{"total":2,"data":[{"id":1}]}',
+                                                       b'{"total":2,"data":[{"id":1}]}']):
+            with self.assertRaises(ValueError):
+                api.pages("https://example.test")
+
+    def test_source_id_prevents_duplicate_alias_mapping(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2026年-秋季番/旧译名 (2026)"
+            work = {"id": "abc123", "title": "旧译名", "year": "2026", "episodes": 0,
+                    "path": path, "seasons": [{"season": 1, "episodes": []}]}
+            (root / S.CAT).write_bytes(gzip.compress(json.dumps({"count": 1, "works": [work]}).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>12</bangumiid></tv>")
+            writes, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1),
+                               tracked=set(), periods=[(2026, 3)])
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            self.assertEqual(len(cat["works"]), 1)
+            self.assertEqual(cat["works"][0]["title"], "旧译名")
+
+    def test_timeout_retries(self):
+        api = S.API()
+        with patch("urllib.request.urlopen", side_effect=TimeoutError()), patch("time.sleep"):
+            with self.assertRaisesRegex(RuntimeError, "network failure"):
+                api.request("https://example.test")
+
+    def test_translation_requires_configuration(self):
+        with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": ""}):
+            with self.assertRaises(ValueError):
+                S.API()
+
+    def test_translation_uses_configured_endpoint(self):
+        with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model", "AI_API_BASE": "https://ai.example/v1"}):
+            api = S.API()
+            with patch.object(api, "request", return_value=b'{"choices":[{"message":{"content":"\\u4f60\\u597d"}}]}') as req:
+                self.assertEqual(api.translate("Hello"), "你好")
+                self.assertEqual(api.translate("Hello"), "你好")
+                req.assert_called_once()
+                self.assertEqual(req.call_args.args[0], "https://ai.example/v1/chat/completions")
+
+
+if __name__ == "__main__":
+    unittest.main()

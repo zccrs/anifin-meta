@@ -1,0 +1,78 @@
+name: Metadata collaboration
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅演练，不提交元数据'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metadata-collaboration-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      AI_API_BASE: ${{ vars.AI_API_BASE }}
+      AI_API_KEY: ${{ secrets.AI_API_KEY }}
+      AI_MODEL: ${{ vars.AI_MODEL }}
+      APPLY: ${{ github.event_name == 'schedule' || inputs.dry_run == false }}
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            /.github/
+            /automation/
+            /catalog.json.gz
+            /动漫/**/tvshow.nfo
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test synchronizer
+        run: python -m unittest discover -s automation -p 'test_*.py' -v
+      - name: Fetch and validate metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$APPLY" == "true" ]]; then
+            python automation/sync_bangumi.py --apply --paths-file "$RUNNER_TEMP/metadata-paths"
+            if [[ -s "$RUNNER_TEMP/metadata-paths" ]]; then
+              GIT_LITERAL_PATHSPECS=1 git add --sparse --pathspec-from-file="$RUNNER_TEMP/metadata-paths" --pathspec-file-nul
+            fi
+            python automation/verify_sync.py --paths-file "$RUNNER_TEMP/metadata-paths"
+            git diff --cached --check
+          else
+            python automation/sync_bangumi.py
+          fi
+      - name: Commit and push
+        if: env.APPLY == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --cached --quiet; then
+            echo "No metadata changes"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: sync Bangumi metadata'
+          commit=$(git rev-parse HEAD)
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          remote=$(git ls-remote origin "refs/heads/${GITHUB_REF_NAME}" | cut -f1)
+          if [[ "$remote" != "$commit" ]]; then
+            echo "::error::Remote branch changed after push; verify commit $commit"
+            exit 1
+          fi
+          echo "Verified remote commit $commit"

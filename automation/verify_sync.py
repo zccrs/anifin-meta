@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Verify the exact staged files and that existing catalog data was preserved."""
+import argparse
+import gzip
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import xml.etree.ElementTree as ET
+
+from sync_bangumi import BASE, CAT
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args])
+
+
+def catalog(data):
+    obj = json.loads(gzip.decompress(data))
+    works = obj["works"]
+    if obj.get("count") != len(works):
+        raise ValueError("catalog count mismatch")
+    result, paths = {}, set()
+    for w in works:
+        if w["id"] in result or w["path"] in paths:
+            raise ValueError("duplicate work ID or path")
+        result[w["id"]] = w
+        paths.add(w["path"])
+        for season in w.get("seasons") or []:
+            nums = [e["ep"] for e in season.get("episodes") or []]
+            if len(nums) != len(set(nums)):
+                raise ValueError("duplicate episode: " + w["path"])
+    return result
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--paths-file", required=True)
+    args = p.parse_args()
+    expected = set(Path(args.paths_file).read_bytes().decode().split("\0")) - {""}
+    changed = set(git("diff", "--cached", "--name-only", "--no-renames", "-z").decode().split("\0")) - {""}
+    if changed != expected:
+        raise ValueError(f"staged path mismatch: missing={len(expected-changed)} extra={len(changed-expected)}")
+    if git("diff", "--cached", "--diff-filter=D", "--name-only", "-z"):
+        raise ValueError("automatic deletion is forbidden")
+    index = {}
+    for entry in git("ls-files", "-s", "-z").decode().split("\0"):
+        if entry:
+            meta, name = entry.split("\t", 1)
+            mode, sha, stage = meta.split()
+            if stage != "0":
+                raise ValueError("unmerged index")
+            index[name] = (mode, sha)
+    streams_by_episode = {}
+    for name in index:
+        match = re.fullmatch(r"(.*)/Season (\d+)/.+ - S(\d+)E(\d+)\.strm", name)
+        if match and int(match.group(2)) == int(match.group(3)):
+            streams_by_episode.setdefault((match.group(1), int(match.group(3)), int(match.group(4))), []).append(name)
+    for name in expected:
+        data = Path(name).read_bytes()
+        blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        if index.get(name) != ("100644", blob):
+            raise ValueError("staged content mismatch: " + name)
+        if name.endswith(".nfo"):
+            ET.fromstring(data)
+        if name.endswith(".strm") and not data.decode().strip().startswith(BASE + "/v/placeholder/"):
+            raise ValueError("invalid stream: " + name)
+    if CAT in expected:
+        before = catalog(git("show", "HEAD:" + CAT))
+        after = catalog(Path(CAT).read_bytes())
+        for wid, old in before.items():
+            if wid not in after:
+                raise ValueError("removed work: " + wid)
+            new = after[wid]
+            for key, value in old.items():
+                if key not in ("seasons", "episodes") and new.get(key) != value:
+                    raise ValueError("changed curated work field: " + wid + "/" + key)
+            for season in old.get("seasons") or []:
+                target = next((s for s in new.get("seasons") or [] if s["season"] == season["season"]), {})
+                new_eps = {e["ep"]: e for e in target.get("episodes") or []}
+                if any(new_eps.get(e["ep"]) != e for e in season.get("episodes") or []):
+                    raise ValueError("changed curated episode: " + wid)
+        for wid, w in after.items():
+            previous = before.get(wid, {})
+            old_eps = {(s["season"], e["ep"]) for s in previous.get("seasons") or []
+                       for e in s.get("episodes") or []}
+            if wid not in before and w["path"] + "/tvshow.nfo" not in index:
+                raise ValueError("missing show NFO: " + w["path"])
+            for season in w.get("seasons") or []:
+                for ep in season.get("episodes") or []:
+                    n = ep["ep"]
+                    if (season["season"], n) in old_eps:
+                        continue
+                    streams = streams_by_episode.get((w["path"], season["season"], n), [])
+                    if len(streams) != 1 or streams[0][:-5] + ".nfo" not in index:
+                        raise ValueError(f"missing or ambiguous episode files: {w['path']} S{season['season']}E{n}")
+    print(f"Verified {len(expected)} staged files; catalog preservation checks passed")
+
+
+if __name__ == "__main__":
+    main()
