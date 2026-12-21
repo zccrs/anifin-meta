@@ -66,6 +66,42 @@ class DanmakuTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             dm.validate_feed(self.feed, "123")
 
+    def test_bilibili_auto_matching_and_sidecar(self):
+        rows = [{"season_id": 111, "title": "冰之城墙"},
+                {"season_id": 222, "title": "冰之城墙 第二季"}]
+        work = {"title": "冰之城墙"}
+        seasons = [{"season": 1, "episodes": [{"ep": 1}]},
+                   {"season": 2, "episodes": [{"ep": 1}]}]
+        self.assertEqual(dm._match_bili_season(work, seasons, rows), {1: 111, 2: 222})
+        self.assertEqual(dm._bili_ep_no({"title": "第 3 话"}, 9), 3)
+
+    def test_bilibili_auto_plan_writes_xml_sidecar(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            subprocess.run(["git", "init", "-q", td], check=True)
+            path = "动漫/Example"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (folder / "Example - S01E01.strm").write_text("stream")
+            (root / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({"works": [
+                {"id": "work", "title": "Example", "path": path,
+                 "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}]}).encode()))
+            (root / "automation").mkdir()
+            (root / "automation" / "bangumi-state.json").write_text('{"subjects":{}}')
+            subprocess.run(["git", "-C", td, "add", "."], check=True)
+            writes = dm.plan_bilibili(
+                root, [], 1000, limit=5,
+                index_fn=lambda: [{"season_id": 9, "title": "Example"}],
+                season_fn=lambda sid: {"episodes": [{"cid": 77, "title": "第1话"}]},
+                xml_fn=lambda cid: '<i><d p="1,1,25,1,0,0,0,0">hi</d></i>')
+            out = [v for k, v in writes.items() if k.endswith(".danmaku.json")]
+            self.assertEqual(len(out), 1)
+            obj = json.loads(out[0])
+            self.assertEqual(obj["season"], 1)
+            self.assertEqual(obj["episode"], 1)
+            self.assertEqual(obj["source"]["name"], "哔哩哔哩")
+            self.assertIn("<i>", obj["data"])
+
 
 if __name__ == "__main__":
     unittest.main()

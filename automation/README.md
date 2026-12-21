@@ -18,11 +18,12 @@ Progress and retry times are stored in `video-source-state.json`. Site blocking,
 changed RSS formats and unavailable releases can leave episodes without sources.
 ## Danmaku
 
-The workflow can import complete episode payloads from an operator-configured
-feed whose data is licensed for redistribution in this repository. No feed is
-enabled by default. Existing repository data contains no danmaku files to use as
-a format reference. The importer preserves the full JSON or XML payload and
-episode/source metadata in a per-episode `.danmaku.json` sidecar.
+By default the workflow automatically matches works against the Bilibili
+bangumi season index, resolves per-episode CIDs, downloads the public Bilibili
+danmaku XML, and stores a per-episode `.danmaku.json` sidecar (no extra secret
+configuration required). It handles up to 10 works per run with retry tracking.
+Optionally, `DANMAKU_FEED_URL` can point to an authorized licensed feed instead;
+the feed format is described below.
 
 Set the Actions secret `DANMAKU_FEED_URL` to an HTTPS URL template containing
 `{bangumi_id}`, for example `https://your-feed.example/works/{bangumi_id}`.
