@@ -1,0 +1,71 @@
+import gzip
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+
+import video_sources as vs
+
+
+class SourcesTests(unittest.TestCase):
+    def test_rss_and_selection(self):
+        rss = b'<rss><channel><item><title>Example Show - 01 [1080p]</title><enclosure url="magnet:?xt=urn:btih:0123456789012345678901234567890123456789" length="123"/></item></channel></rss>'
+        item = vs.rss_items(rss)[0]
+        self.assertEqual(vs.episode_number(item["title"]), 1)
+        self.assertEqual(item["size"], 123)
+        with self.assertRaises(ValueError):
+            vs.rss_items(b"<html/>")
+
+    def test_missing_only_and_retry(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/2026年-冬季番/Example Show"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            for n in (1, 2):
+                (folder / f"Example Show - S01E{n:02}.strm").write_text("placeholder")
+            curated = folder / "Example Show - S01E01.sources.json"
+            curated.write_text('{"manual":true}')
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            work = {"id": "abc", "title": "Example Show", "path": path, "year": "2026",
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1}, {"ep": 2}]}]}
+            (root / vs.CATALOG).write_bytes(gzip.compress(json.dumps({"works": [work]}).encode()))
+            item = {"title": "Example Show - 02 [1080p]", "torrent": "magnet:?xt=urn:btih:1234"}
+            writes = vs.plan(root, [], 100, 10, lambda site, title: [item])
+            sources = [p for p in writes if p.endswith(".sources.json")]
+            self.assertEqual(len(sources), 1)
+            self.assertTrue(sources[0].endswith("S01E02.sources.json"))
+            self.assertEqual(json.loads(writes[sources[0]])["episode"], 2)
+            self.assertEqual(curated.read_text(), '{"manual":true}')
+            def fail(site, title):
+                raise TimeoutError()
+            failed = vs.plan(root, [], 100, 10, fail)
+            state = root / vs.STATE
+            state.parent.mkdir(exist_ok=True)
+            state.write_bytes(failed[vs.STATE])
+            self.assertEqual(vs.plan(root, [], 101, 10, fail), {})
+            self.assertIn(vs.STATE, vs.plan(root, [], 100 + 6 * 3600, 10, fail))
+
+    def test_new_episode_bypasses_retry(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/Example Show"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            stream = folder / "Example Show - S01E02.strm"
+            stream.write_text("placeholder")
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            work = {"id": "abc", "title": "Example Show", "path": path,
+                    "seasons": [{"season": 1, "episodes": [{"ep": 2}]}]}
+            (root / vs.CATALOG).write_bytes(gzip.compress(json.dumps({"works": [work]}).encode()))
+            state = root / vs.STATE
+            state.parent.mkdir()
+            state.write_text(json.dumps({"works": {"abc": {"missing": [[1, 1]], "retry_after": 9999}}}))
+            self.assertIn(vs.STATE, vs.plan(root, [], 100, 10, lambda *_: []))
+
+
+if __name__ == "__main__":
+    unittest.main()

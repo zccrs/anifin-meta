@@ -44,6 +44,9 @@ def main():
         raise ValueError(f"staged path mismatch: missing={len(expected-changed)} extra={len(changed-expected)}")
     if git("diff", "--cached", "--diff-filter=D", "--name-only", "-z"):
         raise ValueError("automatic deletion is forbidden")
+    modified = git("diff", "--cached", "--diff-filter=M", "--name-only", "-z").decode().split("\0")
+    if any(name.endswith(".sources.json") for name in modified):
+        raise ValueError("automatic replacement of curated sources is forbidden")
     index = {}
     for entry in git("ls-files", "-s", "-z").decode().split("\0"):
         if entry:
@@ -66,6 +69,28 @@ def main():
             ET.fromstring(data)
         if name.endswith(".strm") and not data.decode().strip().startswith(BASE + "/v/placeholder/"):
             raise ValueError("invalid stream: " + name)
+        if name.endswith(".sources.json"):
+            obj = json.loads(data)
+            match = re.search(r"/Season (\d+)/.+ - S(\d+)E(\d+)\.sources\.json$", name)
+            if (not match or obj.get("schema") != 1 or obj.get("season") != int(match[1])
+                    or int(match[1]) != int(match[2]) or obj.get("episode") != int(match[3])
+                    or obj.get("default_index") != 0 or not 1 <= len(obj.get("sources") or []) <= 3):
+                raise ValueError("invalid episode sources: " + name)
+            for source in obj["sources"]:
+                url = source.get("magnet") or source.get("torrent_url") or ""
+                if not url.startswith(("magnet:?", "https://", "http://")):
+                    raise ValueError("invalid source URL: " + name)
+        if name.endswith(".danmaku.json"):
+            from sync_danmaku import validate_feed
+            obj = json.loads(data)
+            match = re.search(r"/Season (\d+)/.+ - S(\d+)E(\d+)\.danmaku\.json$", name)
+            ep = obj.get("episode") or {}
+            if (not match or obj.get("schema") != 1 or not obj.get("work_id")
+                    or int(match[1]) != int(match[2]) or ep.get("season") != int(match[1])
+                    or ep.get("episode") != int(match[3])):
+                raise ValueError("invalid danmaku sidecar: " + name)
+            validate_feed({"bangumi_id": obj.get("bangumi_id"), "source": obj.get("source"),
+                           "episodes": [ep]}, str(obj.get("bangumi_id") or ""))
     if CAT in expected:
         before = catalog(git("show", "HEAD:" + CAT))
         after = catalog(Path(CAT).read_bytes())

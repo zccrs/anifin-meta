@@ -1,0 +1,71 @@
+import gzip
+import json
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+
+import sync_danmaku as dm
+
+
+class DanmakuTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.root = Path(self.temp.name)
+        subprocess.run(["git", "init", "-q", self.temp.name], check=True)
+        self.path = "动漫/Example"
+        folder = self.root / self.path / "Season 01"
+        folder.mkdir(parents=True)
+        (folder / "Example - S01E01.strm").write_text("stream")
+        self.output = f"{self.path}/Season 01/Example - S01E01.danmaku.json"
+        (self.root / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({"works": [
+            {"id": "work", "path": self.path, "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}
+        ]}).encode()))
+        state = self.root / "automation"
+        state.mkdir()
+        (state / "bangumi-state.json").write_text('{"subjects":{"123":{"work_id":"work"}}}')
+        subprocess.run(["git", "-C", self.temp.name, "add", "."], check=True)
+        self.feed = {"bangumi_id": 123, "source": {"name": "Test", "url": "https://example.org",
+                     "license": "test permission"}, "episodes": [{"season": 1, "episode": 1,
+                     "format": "json", "data": {"comments": [{"p": "1.2,1,16777215,42",
+                     "m": "hello", "extra": {"weight": 5}}]}, "revision": "1"}]}
+
+    def tearDown(self):
+        self.temp.cleanup()
+
+    def plan(self, now=100):
+        return dm.plan(self.root, [], "https://example.org/{bangumi_id}", "", now,
+                       fetch_fn=lambda *_: self.feed)
+
+    def test_full_payload_and_manual_preservation(self):
+        writes = self.plan()
+        obj = json.loads(writes[self.output])
+        self.assertEqual(obj["episode"], self.feed["episodes"][0])
+        self.assertEqual(obj["source"], self.feed["source"])
+        output = self.root / self.output
+        output.write_text("manual")
+        subprocess.run(["git", "-C", self.temp.name, "add", "."], check=True)
+        self.assertNotIn(self.output, self.plan())
+
+    def test_managed_update_and_retry(self):
+        writes = self.plan()
+        output = self.root / self.output
+        output.write_bytes(writes[self.output])
+        (self.root / dm.STATE).write_bytes(writes[dm.STATE])
+        subprocess.run(["git", "-C", self.temp.name, "add", "."], check=True)
+        self.assertEqual(self.plan(now=101), {})
+        self.feed["episodes"][0]["revision"] = "2"
+        self.assertEqual(json.loads(self.plan(now=100 + 7 * 86400)[self.output])["episode"]["revision"], "2")
+
+    def test_invalid_feed_and_disabled(self):
+        self.assertEqual(dm.plan(self.root, [], "", "", 100), {})
+        self.feed["bangumi_id"] = 999
+        self.assertNotIn(self.output, self.plan())
+        self.feed["bangumi_id"] = 123
+        self.feed["episodes"][0]["format"] = "xml"
+        with self.assertRaises(ValueError):
+            dm.validate_feed(self.feed, "123")
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -5,8 +5,62 @@ branch. It queries Bangumi for the previous, current and next anime quarters,
 updates missing aired episodes for matched works, and discovers new TV/WEB
 works in the current and next quarters. Existing curated metadata is preserved.
 Ambiguous matches and multi-season/cross-quarter matches are skipped and logged.
-Only Bangumi metadata is imported. Download sources and video files are never
-invented or downloaded.
+The source collector scans the entire catalog for missing per-episode
+`.sources.json` files. It searches Mikan, DMHY, ACG.RIP and Nyaa RSS, retains up
+to three ranked candidates, and never replaces existing source files. It does
+not download video files. Ambiguous titles and releases without a clear episode
+number are skipped. Whole-season releases are excluded.
+
+Each run processes at most 30 works with missing sources, using three workers.
+New missing episodes are eligible immediately. Unsuccessful searches are retried
+after six hours when a site failed, or seven days when no candidates were found.
+Progress and retry times are stored in `video-source-state.json`. Site blocking,
+changed RSS formats and unavailable releases can leave episodes without sources.
+## Danmaku
+
+The workflow can import complete episode payloads from an operator-configured
+feed whose data is licensed for redistribution in this repository. No feed is
+enabled by default. Existing repository data contains no danmaku files to use as
+a format reference. The importer preserves the full JSON or XML payload and
+episode/source metadata in a per-episode `.danmaku.json` sidecar.
+
+Set the Actions secret `DANMAKU_FEED_URL` to an HTTPS URL template containing
+`{bangumi_id}`, for example `https://your-feed.example/works/{bangumi_id}`.
+Optionally set `DANMAKU_FEED_TOKEN` for a bearer credential. The endpoint must
+return JSON in this format (the values below are illustrative):
+
+```json
+{
+  "bangumi_id": 123,
+  "source": {
+    "name": "Authorized feed",
+    "url": "https://your-feed.example/",
+    "license": "License permitting public redistribution"
+  },
+  "episodes": [{
+    "season": 1,
+    "episode": 1,
+    "format": "json",
+    "revision": "1",
+    "data": {"comments": [{"p": "1.20,1,16777215,42", "m": "Example"}]}
+  }]
+}
+```
+
+Use `format: "xml"` with the complete XML document as a string to preserve XML
+attributes and structure. Additional episode, source and payload fields are
+retained. Map seasons and episode numbers to the catalog. Responses exceeding
+32 MiB are rejected without truncation. The job checks up to 10 mapped works per
+run, retries failures after six hours and rechecks successful works after seven
+days. It only updates its own unchanged files and preserves manual edits.
+Works without an unambiguous Bangumi ID are skipped. This imports data only;
+Anifin playback integration for the new sidecar format is separate.
+
+The [Dandanplay usage terms](https://doc.dandanplay.com/open) prohibit bulk
+danmaku downloads and database harvesting. Do not point this scheduled importer
+at that API without explicit permission for the intended bulk use and public
+redistribution. Its recommended `withRelated=true` option does not grant those
+rights. See the provider's terms and each payload's license before publishing.
 
 ## Configuration
 
@@ -25,7 +79,8 @@ because source text is sent to it. No API key is written to the repository.
 
 Use **Actions → Metadata collaboration → Run workflow** for a manual run.
 Dry-run is enabled by default. Disable it to write and push changes.
-Dry-runs still contact Bangumi and the configured AI endpoint, which may incur API charges.
+Dry-runs still contact Bangumi, source sites and the configured AI endpoint,
+which may incur API charges.
 The workflow requires `contents: write` permission on the branch. A fork uses
 its own repository and token; enable Actions in the fork if needed. Protected
 branches may require a different publishing policy.

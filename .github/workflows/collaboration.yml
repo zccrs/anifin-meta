@@ -25,6 +25,8 @@ jobs:
       AI_API_BASE: ${{ vars.AI_API_BASE }}
       AI_API_KEY: ${{ secrets.AI_API_KEY }}
       AI_MODEL: ${{ vars.AI_MODEL }}
+      DANMAKU_FEED_URL: ${{ secrets.DANMAKU_FEED_URL }}
+      DANMAKU_FEED_TOKEN: ${{ secrets.DANMAKU_FEED_TOKEN }}
       APPLY: ${{ github.event_name == 'schedule' || inputs.dry_run == false }}
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
@@ -48,6 +50,10 @@ jobs:
           set -euo pipefail
           if [[ "$APPLY" == "true" ]]; then
             python automation/sync_bangumi.py --apply --paths-file "$RUNNER_TEMP/metadata-paths"
+            python automation/video_sources.py --apply --input-paths "$RUNNER_TEMP/metadata-paths" --paths-file "$RUNNER_TEMP/source-paths"
+            cat "$RUNNER_TEMP/source-paths" >> "$RUNNER_TEMP/metadata-paths"
+            python automation/sync_danmaku.py --apply --input-paths "$RUNNER_TEMP/metadata-paths" --paths-file "$RUNNER_TEMP/danmaku-paths"
+            cat "$RUNNER_TEMP/danmaku-paths" >> "$RUNNER_TEMP/metadata-paths"
             if [[ -s "$RUNNER_TEMP/metadata-paths" ]]; then
               GIT_LITERAL_PATHSPECS=1 git add --sparse --pathspec-from-file="$RUNNER_TEMP/metadata-paths" --pathspec-file-nul
             fi
@@ -55,6 +61,8 @@ jobs:
             git diff --cached --check
           else
             python automation/sync_bangumi.py
+            python automation/video_sources.py
+            python automation/sync_danmaku.py
           fi
       - name: Commit and push
         if: env.APPLY == 'true'

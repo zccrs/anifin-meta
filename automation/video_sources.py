@@ -1,0 +1,384 @@
+#!/usr/bin/env python3
+"""Collect per-episode download sources without replacing curated files.
+
+Quality scoring adapted from Anifin tools/collect_download_sources.py.
+"""
+import argparse
+import concurrent.futures
+import datetime as dt
+import gzip
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+TRUSTED_GROUPS = (
+    "lolihouse", "喵萌", "豌豆", "桜都", "樱都", "nekomoe", "ani", "千夏", "幻樱",
+    "极影", "dmg", "cass", "caso", "vcb", "dbd", "ai-raws", "shr", "诸神",
+    "天月", "雪飘", "白月", "星空", "花语", "轻之国度", "漫猫", "爱恋", "kita",
+    "北宇治", "sweetsub", "霜庭", "动漫国", "天使动漫", "haruhana", "mce",
+    "记录", "loli", "7³acg", "xy-sub", "comicat", "sakurato", "subsplease",
+)
+
+BAD_TOKENS = (
+    "预告", "pv", "cm ", "ncop", "nced", "menu", "ost", "ova", "oad",
+    "特典", "sp", "总集篇", "總集篇", "剧场版", "劇場版", "广告", "广告片段",
+)
+
+REJECT_QUALITY = ("cam", "ts版", "枪版", "槍版", "广告", "watermark", "水印")
+
+def reject_release(title):
+    low = str(title or "").lower()
+    t = str(title or "")
+    if any(x in low for x in REJECT_QUALITY):
+        return True
+    for b in BAD_TOKENS:
+        if b == "sp":
+            if re.search(r"(?<![a-z])sp(?![a-z])", low):
+                return True
+        elif b in low:
+            return True
+    if "vostfr" in low and not any(x in t for x in ("简", "繁", "中字", "中文字幕", "内嵌", "内封", "双语")):
+        return True
+    return False
+
+def quality_info(title):
+    t = str(title or "")
+    low = t.lower()
+    sc = 0
+    q = {}
+    reasons = []
+    if "2160p" in low or "4k" in low:
+        sc += 1000
+        q["resolution"] = "2160p"
+        reasons.append("4K/2160p")
+    elif "1080p" in low or "1080" in low:
+        sc += 500
+        q["resolution"] = "1080p"
+        reasons.append("1080p")
+    elif "720p" in low:
+        sc += 150
+        q["resolution"] = "720p"
+        reasons.append("720p")
+    elif "480p" in low:
+        sc += 30
+        q["resolution"] = "480p"
+        reasons.append("480p")
+    if any(x in low for x in ("10bit", "hi10", "ma10")):
+        sc += 160
+        q["bit_depth"] = 10
+        reasons.append("10bit")
+    elif "8bit" in low:
+        q["bit_depth"] = 8
+    if "hevc" in low or "x265" in low or "h.265" in low:
+        sc += 25
+        q["video_codec"] = "HEVC"
+        reasons.append("HEVC")
+    elif "avc" in low or "x264" in low or "h.264" in low:
+        q["video_codec"] = "AVC"
+    if "bdrip" in low or "bd-rip" in low or re.search(r"\bbd\b", low):
+        sc += 80
+        q["media"] = "BDRip"
+        reasons.append("BDRip")
+    elif "webrip" in low or "web-dl" in low or "webdl" in low or "web dl" in low:
+        sc += 50
+        q["media"] = "WEB-DL"
+        reasons.append("WEB-DL")
+    if any(x in t for x in ("简", "繁", "中字", "中文字幕", "简体", "繁体", "内嵌", "内封")):
+        sc += 70
+        q["subtitles"] = "中文"
+        reasons.append("中文字幕")
+    if any(x in t for x in ("双语", "双語", "简日", "繁日", "简繁", "繁简")):
+        sc += 20
+        reasons.append("双语/多语")
+    if "4k" in low and any(x in t for x in ("修复", "修復", "重制", "重製", "remaster")):
+        sc += 300
+        reasons.append("4K修复/重制")
+    grp = ""
+    m = re.match(r"\s*[\[【]([^\]】]{1,32})[\]】]", t)
+    if m:
+        grp = m.group(1)
+        q["group"] = grp
+        if any(g in grp.lower() for g in TRUSTED_GROUPS):
+            sc += 50
+            reasons.append("可信字幕组")
+    return sc, q, reasons
+
+def candidate_from_item(source, item, ep, batch=False, ep_range=None, season=1):
+    title = str(item.get("title") or "").strip()
+    if not title or reject_release(title):
+        return None
+    torrent = str(item.get("torrent") or "").strip()
+    infohash = str(item.get("infohash") or "").strip()
+    magnet = torrent if torrent.startswith("magnet:") else ""
+    if not magnet and infohash:
+        dn = urllib.parse.quote(title[:80])
+        magnet = f"magnet:?xt=urn:btih:{infohash}&dn={dn}"
+    if not magnet and torrent and not torrent.startswith("http"):
+        return None
+    if not magnet and not (torrent.startswith("http://") or torrent.startswith("https://")):
+        return None
+    sc, q, reasons = quality_info(title)
+    size = item.get("size")
+    try:
+        size = int(size) if size else None
+    except Exception:
+        size = None
+    out = {
+        "source": source["id"],
+        "season": int(season or 1),
+        "release_title": title,
+        "magnet": magnet,
+        "infohash": infohash,
+        "torrent_url": "" if magnet else torrent,
+        "size": size or 0,
+        "pub": str(item.get("pub") or ""),
+        "score": sc,
+        "quality": q,
+    }
+    if batch:
+        out["batch"] = True
+        out["episode_range"] = list(ep_range) if ep_range else None
+    else:
+        out["episode"] = ep
+    return out
+
+SITES = {
+    "mikan_cn": "https://mikanime.tv/RSS/Search?searchstr={query}",
+    "dmhy": "https://www.dmhy.org/topics/rss/rss.xml?keyword={query}",
+    "acg_rip": "https://acg.rip/.xml?term={query}",
+    "nyaa": "https://nyaa.si/?page=rss&q={query}&c=1_2",
+}
+STATE = "automation/video-source-state.json"
+CATALOG = "catalog.json.gz"
+UA = "AnifinMetadata/1.0 (+https://github.com/zccrs/anifin-meta)"
+
+
+def rss_items(data):
+    root = ET.fromstring(data)
+    if root.tag.rsplit("}", 1)[-1] not in ("rss", "RDF", "feed"):
+        raise ValueError("not an RSS or Atom feed")
+    out = []
+    for item in root.iter():
+        if item.tag.rsplit("}", 1)[-1] not in ("item", "entry"):
+            continue
+        fields = {e.tag.rsplit("}", 1)[-1]: (e.text or "").strip() for e in item}
+        torrent = ""
+        size = 0
+        for e in item:
+            tag = e.tag.rsplit("}", 1)[-1]
+            if tag == "enclosure" or (tag == "link" and e.get("rel") == "enclosure"):
+                torrent = e.get("url") or e.get("href") or ""
+                try:
+                    size = int(e.get("length") or 0)
+                except ValueError:
+                    pass
+                break
+        if not torrent:
+            link = fields.get("link", "")
+            if link.startswith("magnet:") or link.endswith(".torrent"):
+                torrent = link
+        ih = fields.get("infoHash") or fields.get("infohash") or ""
+        if not ih and torrent.startswith("magnet:"):
+            match = re.search(r"urn:btih:([0-9a-fA-F]{40})", torrent)
+            ih = match.group(1) if match else ""
+        out.append({"title": fields.get("title", ""), "torrent": torrent,
+                    "infohash": ih, "size": size,
+                    "pub": fields.get("pubDate") or fields.get("published") or fields.get("updated") or ""})
+    return out
+
+
+def search(site, title):
+    url = SITES[site].format(query=urllib.parse.quote(title, safe=""))
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+    with urllib.request.urlopen(req, timeout=20) as response:
+        data = response.read(8_000_001)
+    if len(data) > 8_000_000:
+        raise ValueError("RSS response too large")
+    return rss_items(data)
+
+
+def normalized(text):
+    return re.sub(r"[\W_]+", "", str(text or "").casefold())
+
+
+def episode_number(title):
+    for pattern in (r"\bS\d{1,2}E(\d{1,4})\b", r"第\s*(\d{1,4})\s*[话話集]",
+                    r"[-–—]\s*(\d{1,4})\s*(?:[\[\(（【]|$)",
+                    r"[\[\(（【](\d{1,3})[\]\)）】]"):
+        match = re.search(pattern, title, re.I)
+        if match:
+            n = int(match.group(1))
+            return n if 1 <= n <= 300 else None
+    return None
+
+
+def release_season(title):
+    match = re.search(r"\bS(\d{1,2})E\d+", title, re.I)
+    if not match:
+        match = re.search(r"\b(?:season|s)\s*(\d{1,2})\b", title, re.I)
+    if not match:
+        match = re.search(r"第\s*(\d{1,2})\s*季", title)
+    return int(match.group(1)) if match else None
+
+
+def matches_title(title, aliases):
+    release = normalized(title)
+    return any((len(a) >= 4 or (len(a) >= 3 and re.search(r"[\u3400-\u9fff]", a)))
+               and a in release for a in (normalized(x) for x in aliases))
+
+
+def episode_files(root, extra_paths=()):
+    # The index includes paths omitted by sparse checkout.
+    raw = subprocess.check_output(["git", "-C", str(root), "ls-files", "-z"]).decode().split("\0")
+    paths = set(raw) | set(extra_paths)
+    result = {}
+    for path in paths:
+        match = re.fullmatch(r"(.*)/Season (\d+)/.+ - S(\d+)E(\d+)\.strm", path)
+        if not match or int(match[2]) != int(match[3]):
+            continue
+        key = (match[1], int(match[3]), int(match[4]))
+        result.setdefault(key, []).append(path[:-5] + ".sources.json")
+    # Existing curated source files must never be overwritten.
+    return result, {p for p in paths if p.endswith(".sources.json")}
+
+
+def aliases_for(root, work):
+    aliases = [work.get("title") or ""]
+    try:
+        node = ET.parse(root / work["path"] / "tvshow.nfo").getroot()
+        aliases += [node.findtext("originaltitle") or "", node.findtext("title") or ""]
+    except (OSError, ET.ParseError):
+        pass
+    return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
+
+
+def collect_work(root, work, missing, search_fn=search):
+    aliases = aliases_for(root, work)
+    found = {}
+    errors = []
+    seasons = {s for s, n in missing}
+    for site in SITES:
+        items = []
+        for alias in aliases[:2]:
+            try:
+                items.extend(search_fn(site, alias))
+            except Exception as exc:
+                errors.append(f"{site}: {type(exc).__name__}")
+            if any(matches_title(str(item.get("title") or ""), aliases) for item in items):
+                break
+        for item in items:
+            title = str(item.get("title") or "")
+            if not matches_title(title, aliases):
+                continue
+            if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", title, re.I):
+                continue
+            ep = episode_number(title)
+            season = release_season(title)
+            if season is None:
+                if len(seasons) != 1:
+                    continue
+                season = next(iter(seasons))
+            if (season, ep) not in missing:
+                continue
+            candidate = candidate_from_item({"id": site}, item, ep, season=season)
+            if candidate:
+                found.setdefault((season, ep), []).append(candidate)
+    for key, candidates in found.items():
+        unique, seen = [], set()
+        for c in sorted(candidates, key=lambda c: (c["score"], c["size"]), reverse=True):
+            identity = c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+            if identity in seen:
+                continue
+            seen.add(identity)
+            unique.append(c)
+            if len(unique) == 3:
+                break
+        found[key] = unique
+    return found, sorted(set(errors))
+
+
+def plan(root, extra_paths, now, limit, search_fn=search):
+    extra_paths = set(extra_paths)
+    new_sources = {p[:-5] + ".sources.json" for p in extra_paths if p.endswith(".strm")}
+    catalog = json.loads(gzip.decompress((root / CATALOG).read_bytes()))
+    state_path = root / STATE
+    state = json.loads(state_path.read_text()) if state_path.exists() else {}
+    entries = state.setdefault("works", {})
+    files, existing = episode_files(root, extra_paths)
+    tasks = []
+    for work in catalog["works"]:
+        missing = {}
+        for season in work.get("seasons") or []:
+            sn = int(season["season"])
+            for ep in season.get("episodes") or []:
+                key = (work["path"], sn, int(ep["ep"]))
+                paths = files.get(key, [])
+                if len(paths) == 1 and paths[0] not in existing and not (root / paths[0]).exists():
+                    missing[(sn, int(ep["ep"]))] = paths[0]
+        if not missing:
+            continue
+        prev = entries.get(work["id"], {})
+        old_missing = {tuple(x) for x in prev.get("missing", [])}
+        new = set(missing) - old_missing
+        if prev and not new and now < int(prev.get("retry_after", 0)):
+            continue
+        priority = 0 if new_sources.intersection(missing.values()) else 1 if prev and new else 2
+        tasks.append((priority, int(prev.get("last_attempt", 0)), work["id"], work, missing))
+    tasks.sort(key=lambda t: t[:3])
+    writes = {}
+    selected = tasks[:limit]
+    def run_task(task):
+        return collect_work(root, task[3], task[4], search_fn)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        results = list(pool.map(run_task, selected))
+    for (_, _, wid, work, missing), (found, errors) in zip(selected, results):
+        for (sn, ep), sources in found.items():
+            path = missing[(sn, ep)]
+            obj = {"schema": 1, "work_id": wid, "title": work["title"],
+                   "year": str(work.get("year") or ""), "tmdb": str(work.get("tmdb") or ""),
+                   "path": work["path"], "season": sn, "episode": ep,
+                   "default_index": 0, "sources": sources}
+            writes[path] = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
+        remaining = set(missing) - set(found)
+        delay = 6 * 3600 if errors else 7 * 86400
+        entries[wid] = {"last_attempt": now, "retry_after": now + delay,
+                        "missing": sorted([list(x) for x in remaining]), "errors": errors}
+        print(f"{wid}: found {len(found)}/{len(missing)}, errors={','.join(errors) or 'none'}", flush=True)
+    if tasks:
+        writes[STATE] = (json.dumps(state, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
+    print(f"Source scan: eligible={len(tasks)}, attempted={min(limit, len(tasks))}, files={len(writes)}", flush=True)
+    return writes
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--root", default=".")
+    parser.add_argument("--input-paths")
+    parser.add_argument("--paths-file")
+    parser.add_argument("--limit", type=int, default=30)
+    parser.add_argument("--apply", action="store_true")
+    args = parser.parse_args()
+    root = Path(args.root).resolve()
+    extra = Path(args.input_paths).read_bytes().decode().split("\0") if args.input_paths else []
+    writes = plan(root, extra, int(time.time()), max(0, args.limit))
+    if args.apply:
+        for name, data in writes.items():
+            dest = root / name
+            if not dest.resolve().is_relative_to(root) or dest.is_symlink():
+                raise ValueError("unsafe destination: " + name)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            temp = dest.with_name(dest.name + ".anifin-tmp")
+            temp.write_bytes(data)
+            os.replace(temp, dest)
+        if args.paths_file:
+            Path(args.paths_file).write_bytes(b"".join(p.encode() + b"\0" for p in writes))
+
+
+if __name__ == "__main__":
+    main()
