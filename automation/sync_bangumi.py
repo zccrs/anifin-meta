@@ -68,6 +68,9 @@ def season_num(value):
     return {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7,
             "八": 8, "九": 9, "十": 10}.get(v, 0)
 
+def base_title(value):
+    return re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十]+\s*[季部期]|Season\s*\d+).*$", "", str(value or ""), flags=re.I).strip()
+
 
 def safe_title(value):
     return re.sub(r'[\\/:*?"<>|\x00-\x1f]', "_", str(value or "")).strip(" .")[:80]
@@ -341,7 +344,27 @@ def sync(root, api, today, tracked=None, periods=None):
                 else:
                     if (year, index) not in quarters(today)[1:]:
                         continue
-                    title = safe_title(api.translate(subject.get("name_cn") or subject.get("name") or ""))
+                    _subj_title = str(subject.get("name_cn") or subject.get("name") or "")
+                    _target_sn = season_num(_subj_title)
+                    _base_norm = norm(base_title(_subj_title))
+                    if _target_sn and _base_norm:
+                        _dup_season = False
+                        for _w in works:
+                            if norm(base_title(_w.get("title") or "")) != _base_norm:
+                                continue
+                            _sns = set()
+                            for _se in _w.get("seasons") or []:
+                                try:
+                                    _sns.add(int(_se.get("season") or 1))
+                                except (TypeError, ValueError, AttributeError):
+                                    pass
+                            if len(_sns) > 1 and _target_sn in _sns:
+                                notes.append(f"skip duplicate season work: {sid}")
+                                _dup_season = True
+                                break
+                        if _dup_season:
+                            continue
+                    title = safe_title(api.translate(_subj_title))
                     if not title:
                         continue
                     if norm(title) in names:
