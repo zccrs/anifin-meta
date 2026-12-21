@@ -274,52 +274,40 @@ def _bili_ep_no(ep, idx):
 
 def _match_bili_season(work, seasons, index_rows):
     aliases = []
-    try:
-        root_title = str(work.get("title") or "")
-        aliases.append(root_title)
-        # originaltitle from nfo is available to aliases_for elsewhere; cheaply add work fields
-        for k in ("original_title", "originaltitle"):
-            if work.get(k):
-                aliases.append(str(work.get(k)))
-    except Exception:
-        pass
+    title0 = str(work.get("title") or "")
+    if title0:
+        aliases.append(title0)
+    for k in ("original_title", "originaltitle"):
+        if work.get(k):
+            aliases.append(str(work.get(k)))
     if not aliases:
         return {}
-    base_set = {_norm_title(a) for a in aliases if _norm_title(a)}
-    sn_map = {}
-    for s in seasons:
-        sn = int(s.get("season") or 1)
-        sn_map[sn] = None
-    # exact / base match with season number
+    sn_map = {int(s.get("season") or 1): None for s in seasons}
+    multi = len(seasons) > 1
     for item in index_rows:
         it_title = str(item.get("title") or "")
-        it_norm = _norm_title(it_title)
-        if not it_norm:
+        it_base = _norm_title(it_title)
+        it_sn = _season_no(it_title)
+        if not it_base or not item.get("season_id"):
             continue
         for alias in aliases:
-            a_norm = _norm_title(alias)
-            if not a_norm:
+            a_base = _norm_title(alias)
+            if not a_base or a_base != it_base:
                 continue
-            if it_norm == a_norm or it_norm == _norm_title(alias + " " + ("第%d季" % _season_no(alias))):
-                # exact title: season from item title if work has one season, else map by title
-                if len(seasons) == 1:
-                    sn_map[int(seasons[0].get("season") or 1)] = int(item.get("season_id"))
+            a_sn = _season_no(alias)
+            for sn in list(sn_map):
+                if sn_map[sn] is not None:
+                    continue
+                # 单季作品按作品标题里的季号匹配（例如「转生就是剑 第二季」seasons=[2]）；
+                # 多季作品必须严格匹配内部季号；索引标题无季号视为第1季。
+                if multi:
+                    if it_sn != sn:
+                        continue
                 else:
-                    sn = _season_no(it_title)
-                    if sn in sn_map:
-                        sn_map[sn] = int(item.get("season_id"))
-                break
-        # base title matches for multi-season: item title contains alias and season marker
-        for sn in list(sn_map):
-            if sn_map[sn] is not None:
-                continue
-            for alias in aliases:
-                a_norm = _norm_title(alias)
-                if a_norm and a_norm in it_norm:
-                    it_sn = _season_no(it_title)
-                    if (len(seasons) > 1 and it_sn == sn) or (len(seasons) == 1 and it_sn in (0, 1, sn)):
-                        sn_map[sn] = int(item.get("season_id"))
-                        break
+                    want = a_sn or sn
+                    if it_sn != want:
+                        continue
+                sn_map[sn] = int(item.get("season_id"))
         if all(v is not None for v in sn_map.values()):
             break
     return {sn: sid for sn, sid in sn_map.items() if sid}

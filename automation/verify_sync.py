@@ -71,7 +71,7 @@ def main():
             raise ValueError("invalid stream: " + name)
         if name.endswith(".sources.json"):
             obj = json.loads(data)
-            match = re.search(r"/Season (\d+)/.+ - S(\d+)E(\d+)\.sources\.json$", name)
+            match = re.search(r"/Season (\d+)/.+?S(\d+)E(\d+)(?:[^/]*)\.sources\.json$", name)
             if (not match or obj.get("schema") != 1 or obj.get("season") != int(match[1])
                     or int(match[1]) != int(match[2]) or obj.get("episode") != int(match[3])
                     or obj.get("default_index") != 0 or not 1 <= len(obj.get("sources") or []) <= 3):
@@ -83,7 +83,7 @@ def main():
         if name.endswith(".danmaku.json"):
             from sync_danmaku import validate_feed
             obj = json.loads(data)
-            match = re.search(r"/Season (\d+)/.+ - S(\d+)E(\d+)\.danmaku\.json$", name)
+            match = re.search(r"/Season (\d+)/.+?S(\d+)E(\d+)(?:[^/]*)\.danmaku\.json$", name)
             # 两种合法格式：旧 feed sidecar 的 episode 为对象；默认B站自动采集为顶层字段。
             if isinstance(obj.get("episode"), dict):
                 ep = obj["episode"]

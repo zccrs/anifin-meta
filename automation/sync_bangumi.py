@@ -358,7 +358,8 @@ def sync(root, api, today, tracked=None, periods=None):
                                     _sns.add(int(_se.get("season") or 1))
                                 except (TypeError, ValueError, AttributeError):
                                     pass
-                            if len(_sns) > 1 and _target_sn in _sns:
+                            if (_target_sn in _sns
+                                    or (len(_sns) == 1 and _target_sn > max(_sns))):
                                 notes.append(f"skip duplicate season work: {sid}")
                                 _dup_season = True
                                 break

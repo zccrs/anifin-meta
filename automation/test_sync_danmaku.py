@@ -74,6 +74,19 @@ class DanmakuTests(unittest.TestCase):
                    {"season": 2, "episodes": [{"ep": 1}]}]
         self.assertEqual(dm._match_bili_season(work, seasons, rows), {1: 111, 2: 222})
         self.assertEqual(dm._bili_ep_no({"title": "第 3 话"}, 9), 3)
+        # 单季但标题带季号：必须匹配第二季，不能拿到第一季
+        rows2 = [{"season_id": 1, "title": "转生就是剑"}, {"season_id": 2, "title": "转生就是剑 第二季"}]
+        self.assertEqual(dm._match_bili_season({"title": "转生就是剑 第二季"},
+                                               [{"season": 2}], rows2), {2: 2})
+        self.assertEqual(dm._match_bili_season({"title": "转生就是剑 第二季"},
+                                               [{"season": 2}], list(reversed(rows2))), {2: 2})
+        # 不能靠子串把外传当成正作
+        self.assertEqual(dm._match_bili_season({"title": "冰之城墙"},
+                                               [{"season": 1}],
+                                               [{"season_id": 9, "title": "某冰之城墙外传"}]), {})
+        self.assertEqual(dm._match_bili_season({"title": "冰之城墙"},
+                                               [{"season": 1}],
+                                               [{"season_id": 222, "title": "冰之城墙 第二季"}]), {})
 
     def test_bilibili_auto_plan_writes_xml_sidecar(self):
         with tempfile.TemporaryDirectory() as td:

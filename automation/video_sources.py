@@ -239,7 +239,7 @@ def episode_files(root, extra_paths=()):
     paths = set(raw) | set(extra_paths)
     result = {}
     for path in paths:
-        match = re.fullmatch(r"(.*)/Season (\d+)/.+ - S(\d+)E(\d+)\.strm", path)
+        match = re.fullmatch(r"(.*)/Season (\d+)/.+?S(\d+)E(\d+)(?:.*)?\.strm", path)
         if not match or int(match[2]) != int(match[3]):
             continue
         key = (match[1], int(match[3]), int(match[4]))
