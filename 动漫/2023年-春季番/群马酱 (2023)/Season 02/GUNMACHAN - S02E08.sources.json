@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "work_id": "4869019c29da",
+  "title": "群马酱",
+  "year": "2023",
+  "tmdb": "",
+  "path": "动漫/2023年-春季番/群马酱 (2023)",
+  "season": 2,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "【推しの子】 群马酱 / Gunma-chan - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230411/55daae91a12fbf1fb91b17e4d62e407e386ca285.torrent",
+      "size": 1503238528,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "推しの子"
+      },
+      "episode": 8
+    },
+    {
+      "source": "acg_rip",
+      "season": 2,
+      "release_title": "【推しの子】 群马酱 / Gunma-chan - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/277227.torrent",
+      "size": 0,
+      "pub": "Mon, 10 Apr 2023 09:39:25 -0700",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "推しの子"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "群马酱 / Gunma-chan - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:55daae91a12fbf1fb91b17e4d62e407e386ca285&dn=%E7%BE%A4%E9%A9%AC%E9%85%B1%20/%20Gunma-chan%20-%2008%20%28CR%201920x1080%20AVC%20AAC%20MKV%29",
+      "infohash": "55daae91a12fbf1fb91b17e4d62e407e386ca285",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 10 Apr 2023 16:39:22 -0000",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 8
+    }
+  ]
+}
