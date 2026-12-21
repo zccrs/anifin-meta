@@ -19,7 +19,7 @@ UA = "AnifinMetaSync/1.0 (https://github.com/zccrs/anifin-meta)"
 STATE = "automation/bangumi-state.json"
 CAT = "catalog.json.gz"
 SEASONS = ("冬季番", "春季番", "夏季番", "秋季番")
-BASE = "http://anifin.cloud.lazycat.app.anifin.lzcapp:8787"
+BASE = "http://anifin-placeholder.invalid:8787"
 
 
 def encode_json(value):
