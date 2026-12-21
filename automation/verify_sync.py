@@ -84,13 +84,30 @@ def main():
             from sync_danmaku import validate_feed
             obj = json.loads(data)
             match = re.search(r"/Season (\d+)/.+ - S(\d+)E(\d+)\.danmaku\.json$", name)
-            ep = obj.get("episode") or {}
+            # 两种合法格式：旧 feed sidecar 的 episode 为对象；默认B站自动采集为顶层字段。
+            if isinstance(obj.get("episode"), dict):
+                ep = obj["episode"]
+            else:
+                ep = {"season": obj.get("season"), "episode": obj.get("episode"),
+                      "format": obj.get("format"), "data": obj.get("data")}
             if (not match or obj.get("schema") != 1 or not obj.get("work_id")
                     or int(match[1]) != int(match[2]) or ep.get("season") != int(match[1])
                     or ep.get("episode") != int(match[3])):
                 raise ValueError("invalid danmaku sidecar: " + name)
-            validate_feed({"bangumi_id": obj.get("bangumi_id"), "source": obj.get("source"),
-                           "episodes": [ep]}, str(obj.get("bangumi_id") or ""))
+            fmt, payload = ep.get("format"), ep.get("data")
+            if fmt == "xml":
+                if not isinstance(payload, str):
+                    raise ValueError("invalid danmaku xml: " + name)
+                ET.fromstring(payload)
+            elif fmt == "json":
+                if not isinstance(payload, (list, dict)):
+                    raise ValueError("invalid danmaku json: " + name)
+            else:
+                raise ValueError("invalid danmaku format: " + name)
+            src = obj.get("source") or {}
+            if not isinstance(src, dict) or not all(isinstance(src.get(k), str) and src[k].strip()
+                                                     for k in ("name", "url", "license")):
+                raise ValueError("missing danmaku source attribution: " + name)
     if CAT in expected:
         before = catalog(git("show", "HEAD:" + CAT))
         after = catalog(Path(CAT).read_bytes())

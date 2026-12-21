@@ -37,11 +37,15 @@ jobs:
             /.github/
             /automation/
             /catalog.json.gz
+            /cast/
             /动漫/**/tvshow.nfo
+            /动漫/**/cast.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install image dependency
+        run: python -m pip install --disable-pip-version-check pillow==11.3.0
       - name: Test synchronizer
         run: python -m unittest discover -s automation -p 'test_*.py' -v
       - name: Fetch and validate metadata
@@ -54,6 +58,8 @@ jobs:
             cat "$RUNNER_TEMP/source-paths" >> "$RUNNER_TEMP/metadata-paths"
             python automation/sync_danmaku.py --apply --input-paths "$RUNNER_TEMP/metadata-paths" --paths-file "$RUNNER_TEMP/danmaku-paths"
             cat "$RUNNER_TEMP/danmaku-paths" >> "$RUNNER_TEMP/metadata-paths"
+            python automation/sync_cast.py --apply --paths-file "$RUNNER_TEMP/cast-paths"
+            cat "$RUNNER_TEMP/cast-paths" >> "$RUNNER_TEMP/metadata-paths"
             if [[ -s "$RUNNER_TEMP/metadata-paths" ]]; then
               GIT_LITERAL_PATHSPECS=1 git add --sparse --pathspec-from-file="$RUNNER_TEMP/metadata-paths" --pathspec-file-nul
             fi
@@ -63,6 +69,7 @@ jobs:
             python automation/sync_bangumi.py
             python automation/video_sources.py
             python automation/sync_danmaku.py
+            python automation/sync_cast.py
           fi
       - name: Commit and push
         if: env.APPLY == 'true'

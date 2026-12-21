@@ -30,17 +30,17 @@ def _image_url(actor):
     return imgs.get("small") or imgs.get("medium") or imgs.get("grid") or ""
 
 
-def _save_webp(root, aid, url, fetch_bytes):
+def _fetch_webp(root, aid, url, fetch_bytes):
     if not url:
-        return ""
+        return "", b""
     rel = f"cast/{aid}.webp"
     dest = root / rel
     if dest.exists() and dest.stat().st_size > 100:
-        return "/api/img?path=" + urllib.parse.quote("cast/" + str(aid) + ".webp", safe="")
+        return "/api/img?path=" + urllib.parse.quote("cast/" + str(aid) + ".webp", safe=""), b""
     try:
         raw = fetch_bytes(url)
         if len(raw) < 100:
-            return ""
+            return "", b""
         try:
             from PIL import Image  # type: ignore
             import io
@@ -52,11 +52,9 @@ def _save_webp(root, aid, url, fetch_bytes):
             raw = buf.getvalue()
         except Exception:
             pass
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_bytes(raw)
-        return "/api/img?path=" + urllib.parse.quote("cast/" + str(aid) + ".webp", safe="")
+        return "/api/img?path=" + urllib.parse.quote("cast/" + str(aid) + ".webp", safe=""), raw
     except Exception:
-        return ""
+        return "", b""
 
 
 def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
@@ -80,6 +78,7 @@ def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
         tasks.append((int(prev.get("last_attempt", 0)), wid, work, ids[wid]))
     tasks.sort(key=lambda x: (x[0], x[1]))
     writes = {}
+    pending_imgs = {}
     if chars_fn is None:
         chars_fn = lambda sid: _get(f"{API}/v0/subjects/{sid}/characters")
     if img_fn is None:
@@ -102,13 +101,17 @@ def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
                     if not aid:
                         import hashlib
                         aid = "h" + hashlib.sha1(name.encode()).hexdigest()[:12]
-                    image = _save_webp(root, aid, _image_url(actor), img_fn)
+                    image, img_data = _fetch_webp(root, aid, _image_url(actor), img_fn)
+                    if img_data:
+                        pending_imgs[f"cast/{aid}.webp"] = img_data
                     actors.append({"name": name, "role": role, "image": image})
                     if len(actors) >= 30:
                         break
                 if len(actors) >= 30:
                     break
             if actors:
+                writes.update(pending_imgs)
+                pending_imgs.clear()
                 obj = {"source": "bangumi", "subject_id": int(sid), "actors": actors}
                 writes[work["path"] + "/cast.json"] = (
                     json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
