@@ -53,6 +53,22 @@ def norm(value):
     return re.sub(r"[\W_]+", "", str(value or "").casefold())
 
 
+def season_num(value):
+    t = str(value or "")
+    m = re.search(r"第\s*([0-9一二三四五六七八九十]+)\s*[季部期]", t)
+    if not m:
+        m = re.search(r"Season\s*(\d+)", t, re.I)
+    if not m:
+        m = re.search(r"\bS(\d{1,2})E\d{1,3}\b", t, re.I)
+    if not m:
+        return 0
+    v = m.group(1)
+    if v.isdigit():
+        return int(v)
+    return {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7,
+            "八": 8, "九": 9, "十": 10}.get(v, 0)
+
+
 def safe_title(value):
     return re.sub(r'[\\/:*?"<>|\x00-\x1f]', "_", str(value or "")).strip(" .")[:80]
 
@@ -257,9 +273,9 @@ def sync(root, api, today, tracked=None, periods=None):
     writes, notes = {}, []
     episode_files = {}
     for filename in sorted(tracked):
-        match = re.fullmatch(r"(.*)/Season 01/(.+) - S01E(\d+)\.strm", filename)
-        if match:
-            episode_files.setdefault(match.group(1), {})[int(match.group(3))] = match.group(2)
+        match = re.fullmatch(r"(.*)/Season (\d+)/(.+) - S(\d+)E(\d+)\.strm", filename)
+        if match and int(match.group(2)) == int(match.group(4)):
+            episode_files.setdefault(match.group(1), {}).setdefault(int(match.group(2)), {})[int(match.group(5))] = match.group(3)
     changed_catalog = False
 
     def put(path, data):
@@ -305,9 +321,22 @@ def sync(root, api, today, tracked=None, periods=None):
                     continue
                 if matches:
                     work = by_id[next(iter(matches))]
-                    # Avoid assigning a later cour to the wrong season.
-                    if not work.get("path", "").startswith("动漫/" + q + "/") or len(work.get("seasons") or []) > 1:
-                        notes.append(f"skip multi-season/cross-quarter: {sid}")
+                    # Avoid assigning a later cour to the wrong season: multi-season works are
+                    # allowed only when the subject title identifies an existing season number.
+                    _ws = work.get("seasons") or []
+                    _sns = set()
+                    for _x in _ws:
+                        try:
+                            _sns.add(int(_x.get("season") or 1))
+                        except (TypeError, ValueError, AttributeError):
+                            pass
+                    _tongue = season_num(subject.get("name_cn") or subject.get("name") or "")
+                    if len(_ws) > 1:
+                        if not _tongue or _tongue not in _sns:
+                            notes.append(f"skip multi-season ambiguous: {sid}")
+                            continue
+                    elif not work.get("path", "").startswith("动漫/" + q + "/"):
+                        notes.append(f"skip cross-quarter: {sid}")
                         continue
                 else:
                     if (year, index) not in quarters(today)[1:]:
@@ -351,29 +380,54 @@ def sync(root, api, today, tracked=None, periods=None):
                 state["subjects"][sid] = {"work_id": work["id"]}
                 assigned[work["id"]] = sid
             seasons = work.get("seasons") or []
-            if len(seasons) > 1 or (seasons and seasons[0].get("season") != 1):
-                notes.append(f"skip multi-season: {sid}")
-                continue
             if not seasons:
                 seasons = [{"season": 1, "episodes": []}]
                 work["seasons"] = seasons
-            eps = seasons[0].setdefault("episodes", [])
-            existing = {int(e["ep"]) for e in eps if isinstance(e, dict) and str(e.get("ep", "")).isdigit()}
-            path = work["path"]
-            # Preserve the existing filename prefix, including curated punctuation.
-            known_files = episode_files.get(path, {})
-            prefix = next(iter(known_files.values()), work["title"])
-            # Repair missing episode sidecars for catalog entries in the active work.
-            for ep in eps:
-                if not isinstance(ep, dict) or not str(ep.get("ep", "")).isdigit():
+            season_nums = []
+            for se in seasons:
+                try:
+                    season_nums.append(int(se.get("season") or 1))
+                except (TypeError, ValueError, AttributeError):
+                    pass
+            subject_title = str(subject.get("name_cn") or subject.get("name") or "")
+            want_sn = season_num(subject_title)
+            if len(seasons) > 1:
+                if not want_sn or want_sn not in season_nums:
+                    notes.append(f"skip multi-season ambiguous: {sid}")
                     continue
-                n = int(ep["ep"])
-                stem = f"{path}/Season 01/{known_files.get(n, prefix)} - S01E{n:02d}"
-                normalized = {"ep": n, "name": ep.get("name") or f"第 {n} 集",
-                              "plot": ep.get("plot") or "", "rating": ep.get("rating") or "",
-                              "aired": ep.get("aired") or ""}
-                put(stem + ".nfo", episode_nfo(work, normalized, 1))
-                put(stem + ".strm", f"{BASE}/v/placeholder/{work['id']}/S01E{n:02d}\n".encode())
+                target_sn = want_sn
+            else:
+                target_sn = season_nums[0] if season_nums else 1
+                if want_sn and want_sn != target_sn:
+                    notes.append(f"skip season-number mismatch: {sid}")
+                    continue
+            target_season = next(se for se in seasons if int(se.get("season") or 1) == target_sn)
+            path = work["path"]
+            # Repair missing episode sidecars for every season of this work.
+            for _se in seasons:
+                try:
+                    _sn = int(_se.get("season") or 1)
+                except (TypeError, ValueError):
+                    _sn = 1
+                _known_all = episode_files.get(path, {})
+                _known = _known_all.get(_sn, {}) if isinstance(_known_all, dict) and _sn in _known_all else {}
+                _prefix = next(iter(_known.values()), work["title"])
+                for ep in _se.get("episodes") or []:
+                    if not isinstance(ep, dict) or not str(ep.get("ep", "")).isdigit():
+                        continue
+                    n = int(ep["ep"])
+                    stem = f"{path}/Season {_sn:02d}/{_known.get(n, _prefix)} - S{_sn:02d}E{n:02d}"
+                    normalized = {"ep": n, "name": ep.get("name") or f"第 {n} 集",
+                                  "plot": ep.get("plot") or "", "rating": ep.get("rating") or "",
+                                  "aired": ep.get("aired") or ""}
+                    put(stem + ".nfo", episode_nfo(work, normalized, _sn))
+                    put(stem + ".strm", f"{BASE}/v/placeholder/{work['id']}/S{_sn:02d}E{n:02d}\n".encode())
+            eps = target_season.setdefault("episodes", [])
+            existing = {int(e["ep"]) for e in eps if isinstance(e, dict) and str(e.get("ep", "")).isdigit()}
+            # Preserve the existing filename prefix, including curated punctuation.
+            known_all = episode_files.get(path, {})
+            known_files = known_all.get(target_sn, {}) if isinstance(known_all, dict) and target_sn in known_all else {}
+            prefix = next(iter(known_files.values()), work["title"])
             # No aired episodes can precede the announced start date. Completed
             # series with every numbered episode already present need no API call.
             if str(subject.get("date") or "9999") > today.isoformat():
@@ -404,10 +458,10 @@ def sync(root, api, today, tracked=None, periods=None):
                     continue
                 n = ep["ep"]
                 seen.add(n)
-                stem = f"{path}/Season 01/{prefix} - S01E{n:02d}"
+                stem = f"{path}/Season {target_sn:02d}/{prefix} - S{target_sn:02d}E{n:02d}"
                 # Existing files may be absent in a sparse checkout. Never overwrite them.
-                put(stem + ".nfo", episode_nfo(work, ep, 1))
-                put(stem + ".strm", f"{BASE}/v/placeholder/{work['id']}/S01E{n:02d}\n".encode())
+                put(stem + ".nfo", episode_nfo(work, ep, target_sn))
+                put(stem + ".strm", f"{BASE}/v/placeholder/{work['id']}/S{target_sn:02d}E{n:02d}\n".encode())
                 eps.append(ep)
                 existing.add(n)
                 changed_catalog = True

@@ -63,6 +63,36 @@ class SyncTest(unittest.TestCase):
             self.assertEqual(new["seasons"][0]["episodes"][0]["name"], "人工修正")
             self.assertEqual(new["seasons"][0]["episodes"][1]["name"], "第二集")
 
+    def test_updates_second_season_of_multi_season_work(self):
+        class MultiAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 12, "name": "Test S2", "name_cn": "测试番剧 第二季",
+                         "platform": "TV", "date": "2026-10-01", "summary": "简介",
+                         "tags": [], "rating": {}, "images": {}, "nsfw": False}]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2026年-秋季番/测试番剧 (2026)"
+            work = {"id": "abc123", "title": "测试番剧", "year": "2026", "episodes": 1,
+                    "path": path,
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1, "name": "第一季第一集"}]},
+                                {"season": 2, "episodes": []}]}
+            (root / S.CAT).write_bytes(gzip.compress(json.dumps({"count": 1, "works": [work]}).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>12</bangumiid></tv>")
+            tracked = {
+                path + "/Season 01/测试番剧 - S01E01.strm",
+                path + "/Season 02/测试番剧 - S02E01.strm",
+            }
+            writes, notes = S.sync(root, MultiAPI(), dt.date(2026, 12, 1),
+                                   tracked=set(), periods=[(2026, 3)])
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            s2 = next(s for s in cat["works"][0]["seasons"] if s["season"] == 2)
+            self.assertEqual([e["ep"] for e in s2["episodes"]], [1, 2])
+            self.assertIn(path + "/Season 02/测试番剧 - S02E02.strm", writes)
+            self.assertIn(b"/S02E02", writes[path + "/Season 02/测试番剧 - S02E02.strm"])
+            self.assertFalse(any("skip multi-season" in n for n in notes))
+
     def test_pagination_rejects_missing_and_duplicate_data(self):
         api = S.API()
         with patch.object(api, "request", side_effect=[b'{"total":2,"data":[{"id":1}]}',
