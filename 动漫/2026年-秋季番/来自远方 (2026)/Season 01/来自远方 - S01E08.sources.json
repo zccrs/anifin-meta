@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "work_id": "b32e01cafb18",
+  "title": "来自远方",
+  "year": "2026",
+  "tmdb": "329096",
+  "path": "动漫/2026年-秋季番/来自远方 (2026)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 来自远方 / 来自远方 / 彼方から / From Far Away S01E08 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261123/3cce682c36224cb3c35c9ab27d381f8b83eb251e.torrent",
+      "size": 1047422592,
+      "pub": "",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kanata Kara /  来自远方 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261123/1099ba7b835acb10ae449ccceb1a7696b8af8403.torrent",
+      "size": 598422336,
+      "pub": "",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 来自远方 / Kanata kara - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261123/5907c7bd6820e38102b89a2a44d0efa0f813ce61.torrent",
+      "size": 1047317696,
+      "pub": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    }
+  ]
+}
