@@ -50,6 +50,11 @@ class SourcesTests(unittest.TestCase):
             self.assertEqual(vs.plan(root, [], 101, 10, fail), {})
             self.assertIn(vs.STATE, vs.plan(root, [], 100 + 6 * 3600, 10, fail))
 
+    def test_season_title_searches_base_alias(self):
+        work = {"title": "独步万古 第二季", "path": "动漫/x/独步万古 第二季 (2026)"}
+        aliases = vs.aliases_for(Path("/nonexistent"), work)
+        self.assertIn("独步万古", aliases)
+
     def test_new_episode_bypasses_retry(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

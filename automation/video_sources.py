@@ -256,6 +256,12 @@ def aliases_for(root, work):
         aliases += [node.findtext("originaltitle") or "", node.findtext("title") or ""]
     except (OSError, ET.ParseError):
         pass
+    # Some sites (notably Mikan) index a sequel under its base title, e.g.
+    # "独步万古" while the catalog title is "独步万古 第二季".
+    title = str(work.get("title") or "").strip()
+    base = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", title, flags=re.I).strip()
+    if base and base != title:
+        aliases.append(base)
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
 
 
@@ -266,7 +272,7 @@ def collect_work(root, work, missing, search_fn=search):
     seasons = {s for s, n in missing}
     for site in SITES:
         items = []
-        for alias in aliases[:2]:
+        for alias in aliases[:4]:
             try:
                 items.extend(search_fn(site, alias))
             except Exception as exc:
