@@ -75,7 +75,7 @@ In the repository's **Settings → Secrets and variables → Actions**:
 
 When configured, the translator calls `POST /chat/completions` for new text
 that does not appear to be Chinese. Without a key, source text is retained.
-Translation errors fail the run before any commit. Configure a trusted endpoint
+When the translation endpoint is rate limited or unavailable, the run preserves the original text, records the skipped translation, and skips further translation calls for that run so metadata collection can still commit. Malformed translation responses still fail the run before any commit. Configure a trusted endpoint
 because source text is sent to it. No API key is written to the repository.
 
 Use **Actions → Metadata collaboration → Run workflow** for a manual run.

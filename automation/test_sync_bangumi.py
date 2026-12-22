@@ -122,9 +122,28 @@ class SyncTest(unittest.TestCase):
 
     def test_timeout_retries(self):
         api = S.API()
-        with patch("urllib.request.urlopen", side_effect=TimeoutError()), patch("time.sleep"):
+        with patch("urllib.request.urlopen", side_effect=TimeoutError()) as urlopen, patch("time.sleep"):
             with self.assertRaisesRegex(RuntimeError, "network failure"):
                 api.request("https://example.test")
+            self.assertEqual(urlopen.call_count, 5)
+
+    def test_timeout_retries_respect_attempts(self):
+        api = S.API()
+        with patch("urllib.request.urlopen", side_effect=TimeoutError()) as urlopen, patch("time.sleep"):
+            with self.assertRaisesRegex(RuntimeError, "network failure"):
+                api.request("https://example.test", attempts=2)
+            self.assertEqual(urlopen.call_count, 2)
+
+    def test_translation_degrades_when_upstream_unavailable(self):
+        with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model",
+                                       "AI_API_BASE": "https://ai.example/v1"}):
+            api = S.API()
+            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 429")) as req:
+                self.assertEqual(api.translate("Hello"), "Hello")
+                self.assertEqual(api.translate("World"), "World")
+                self.assertEqual(req.call_count, 1)
+            self.assertTrue(api.translation_disabled)
+            self.assertTrue(any("HTTP 429" in n for n in api.notes))
 
     def test_translation_requires_configuration(self):
         with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": ""}):
