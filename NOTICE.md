@@ -23,6 +23,7 @@
 | **AniList** | `catalog.json.gz` 中部分条目/评分/简介 | 适用 AniList API Terms of Use（https://docs.anilist.co/guide/terms-of-use）：非商业免费（商业月收入超 150 美元需授权）；禁止把 API 当备份/数据存储或批量囤积数据；使用 AniList/AniChart 名称需标 UNOFFICIAL。**不再许可**。详见 `LICENSES/LicenseRef-AniList-API-Terms.txt`。 |
 | **哔哩哔哩 Bilibili** | `*-bili.webp`、`bili_matches.json` 中的封面/标题数据 | 哔哩哔哩弹幕网用户使用协议（https://www.bilibili.com/protocal/licence.html）：服务/内容仅供非商业性使用，商业用途需书面同意；内容及知识产权归哔哩哔哩及/或权利方所有；未经许可不得抓取/复制/传播。详见 `LICENSES/LicenseRef-Bilibili-User-Agreement.txt`。 |
 | **小雅 Emby / 本地媒体库** | `*-xy.webp`、其他本地来源海报/剧照/NFO | 截至 2026-12-19 未找到公开发布的开源授权；内容来自第三方媒体元数据，版权归原权利方。仅作个人非商业媒体库缓存，不授予再分发/商业使用权。详见 `LICENSES/LicenseRef-Xiaoya-Emby-Content.txt`。 |
+| **open-ani/bangumi-tmdb** | `bangumi_tmdb.json`（TMDB→Bangumi 条目/分集映射索引，按 `tools/import_bangumi_tmdb.py` 投影）| 数据按 **CC BY 4.0**（https://creativecommons.org/licenses/by/4.0/，见 `LICENSES/CC-BY-4.0.txt`），来源 https://github.com/open-ani/bangumi-tmdb （其中 Bangumi 标识/标题来自 Bangumi Archive，CC BY-SA）；仅保留 ID/季集映射事实，署名见 REUSE 与本节。 |
 | **其他第三方素材** | 其他未标明来源的海报、剧照、NFO 文本 | 版权归各自权利方所有，**All rights reserved**；本仓库不授予开源许可，仅用于个人非商业媒体库展示。详见 `LICENSES/LicenseRef-ThirdParty-Content-AllRightsReserved.txt`。 |
 
 ## 重要说明

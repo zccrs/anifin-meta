@@ -57,3 +57,9 @@ path = ["**/poster.webp", "**/*-thumb.webp", "**/*.nfo", "translation_cache.json
 precedence = "override"
 SPDX-FileCopyrightText = "Third-party rightsholders; compilation/translations copyright 2026 zccrs"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["bangumi_tmdb.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "open-ani/bangumi-tmdb contributors; compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "CC-BY-4.0"
