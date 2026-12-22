@@ -41,17 +41,14 @@ def _fetch_webp(root, aid, url, fetch_bytes):
         raw = fetch_bytes(url)
         if len(raw) < 100:
             return "", b""
-        try:
-            from PIL import Image  # type: ignore
-            import io
-            im = Image.open(io.BytesIO(raw)).convert("RGB")
-            if max(im.size) > 240:
-                im.thumbnail((240, 240))
-            buf = io.BytesIO()
-            im.save(buf, "WEBP", quality=86)
-            raw = buf.getvalue()
-        except Exception:
-            pass
+        from PIL import Image  # type: ignore
+        import io
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        if max(im.size) > 240:
+            im.thumbnail((240, 240))
+        buf = io.BytesIO()
+        im.save(buf, "WEBP", quality=86)
+        raw = buf.getvalue()
         return "/api/img?path=" + urllib.parse.quote("cast/" + str(aid) + ".webp", safe=""), raw
     except Exception:
         return "", b""

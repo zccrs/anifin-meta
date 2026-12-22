@@ -115,6 +115,38 @@ class DanmakuTests(unittest.TestCase):
             self.assertEqual(obj["source"]["name"], "哔哩哔哩")
             self.assertIn("<i>", obj["data"])
 
+class ConservativeMatchingTest(unittest.TestCase):
+    def test_ambiguous_and_unnumbered(self):
+        rows = [{"season_id": 1, "title": "Example"}, {"season_id": 2, "title": "Example"}]
+        self.assertEqual(dm._match_bili_season({"title": "Example"}, [{"season": 1}], rows), {})
+        self.assertIsNone(dm._bili_ep_no({"title": "A story from 2024"}, 1))
+        self.assertEqual(dm._bili_ep_no({"title": "第 12 话"}), 12)
+
 
 if __name__ == "__main__":
     unittest.main()
+
+class BilibiliXMLTests(unittest.TestCase):
+    def test_complete_compressed_xml_only(self):
+        import gzip
+        from unittest.mock import patch
+        import sync_danmaku as sd
+        raw = gzip.compress(b"<i><d p='1'>hello</d></i>")
+        with patch.object(sd, "_http", return_value=raw):
+            self.assertIn("hello", sd._bili_xml(1))
+        with patch.object(sd, "_http", return_value=raw[:-3]):
+            with self.assertRaises(ValueError):
+                sd._bili_xml(1)
+        with patch.object(sd, "_http", return_value=raw), patch.object(sd, "MAX_RESPONSE", 12):
+            with self.assertRaises(ValueError):
+                sd._bili_xml(1)
+
+    def test_index_can_exceed_old_page_limit(self):
+        from unittest.mock import patch
+        import sync_danmaku as sd
+        def page(url):
+            import re
+            n = int(re.search(r"page=(\d+)", url)[1])
+            return {"code": 0, "data": {"list": [{"season_id": n}], "has_next": n < 86}}
+        with patch.object(sd, "_json", side_effect=page), patch.object(sd.time, "sleep"):
+            self.assertEqual(len(sd._bili_index()), 86)

@@ -18,10 +18,10 @@ Progress and retry times are stored in `video-source-state.json`. Site blocking,
 changed RSS formats and unavailable releases can leave episodes without sources.
 ## Danmaku
 
-By default the workflow automatically matches works against the Bilibili
-bangumi season index, resolves per-episode CIDs, downloads the public Bilibili
-danmaku XML, and stores a per-episode `.danmaku.json` sidecar (no extra secret
-configuration required). It handles up to 10 works per run with retry tracking.
+The workflow matches works against the Bilibili season index and stores
+per-episode XML sidecars by default. It handles up to 10 works per run with
+retry tracking. Review the provider's terms and redistribution rights before
+publishing collected data.
 Optionally, `DANMAKU_FEED_URL` can point to an authorized licensed feed instead;
 the feed format is described below.
 
@@ -54,8 +54,8 @@ retained. Map seasons and episode numbers to the catalog. Responses exceeding
 32 MiB are rejected without truncation. The job checks up to 10 mapped works per
 run, retries failures after six hours and rechecks successful works after seven
 days. It only updates its own unchanged files and preserves manual edits.
-Works without an unambiguous Bangumi ID are skipped. This imports data only;
-Anifin playback integration for the new sidecar format is separate.
+Works without an unambiguous Bangumi ID are skipped. Anifin exposes supported
+sidecars through the episode detail download endpoint.
 
 The [Dandanplay usage terms](https://doc.dandanplay.com/open) prohibit bulk
 danmaku downloads and database harvesting. Do not point this scheduled importer
@@ -96,3 +96,10 @@ The importer only adds missing entries and repairs missing sidecars. Existing
 manual descriptions, ratings and artwork are not replaced automatically.
 Source omissions and ambiguous matches require manual review. Bangumi and
 third-party content remain subject to the terms described in `NOTICE.md`.
+
+## Official streaming platforms
+
+The collaboration workflow refreshes `platforms.json` from
+[bangumi-data](https://github.com/bangumi-data/bangumi-data) (CC BY 4.0).
+It matches typed TMDB IDs or unique normalized titles, preserves attributed
+links for unmatched existing works, and rejects invalid URLs.

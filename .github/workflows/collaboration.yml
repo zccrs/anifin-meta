@@ -37,6 +37,7 @@ jobs:
             /.github/
             /automation/
             /catalog.json.gz
+            /platforms.json
             /cast/
             /动漫/**/tvshow.nfo
             /动漫/**/cast.json
@@ -58,6 +59,8 @@ jobs:
             cat "$RUNNER_TEMP/source-paths" >> "$RUNNER_TEMP/metadata-paths"
             python automation/sync_danmaku.py --apply --input-paths "$RUNNER_TEMP/metadata-paths" --paths-file "$RUNNER_TEMP/danmaku-paths"
             cat "$RUNNER_TEMP/danmaku-paths" >> "$RUNNER_TEMP/metadata-paths"
+            python automation/sync_platforms.py --meta-root . --apply --paths-file "$RUNNER_TEMP/platform-paths"
+            cat "$RUNNER_TEMP/platform-paths" >> "$RUNNER_TEMP/metadata-paths"
             python automation/sync_cast.py --apply --paths-file "$RUNNER_TEMP/cast-paths"
             cat "$RUNNER_TEMP/cast-paths" >> "$RUNNER_TEMP/metadata-paths"
             if [[ -s "$RUNNER_TEMP/metadata-paths" ]]; then
@@ -69,6 +72,7 @@ jobs:
             python automation/sync_bangumi.py
             python automation/video_sources.py
             python automation/sync_danmaku.py
+            python automation/sync_platforms.py --meta-root .
             python automation/sync_cast.py
           fi
       - name: Commit and push

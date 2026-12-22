@@ -179,7 +179,7 @@ def plan(root, extra_paths, template, token, now, limit=10, fetch_fn=fetch):
                 obj = {"schema": 1, "work_id": wid, "bangumi_id": sid,
                        "source": feed["source"], "episode": ep}
                 data = encode(obj)
-                if len(data) >= 95 * 1024 * 1024:
+                if len(data) > MAX_RESPONSE:
                     raise ValueError("episode exceeds GitHub file size limit")
                 sha = blob_hash(data)
                 if current != ("100644", sha):
@@ -229,47 +229,70 @@ def _json(url):
 
 
 def _bili_index():
-    rows = []
-    for page in range(1, 80):
+    rows, seen = [], set()
+    for page in range(1, 501):
         url = ("https://api.bilibili.com/pgc/season/index/result?season_type=1&page=%d&pagesize=50"
                "&sort=0&type=1&area=-1&style_id=-1&season_version=-1&spoken_language_type=-1" % page)
         d = _json(url)
+        if d.get("code", 0) != 0 or not isinstance(d.get("data"), dict):
+            raise ValueError("Bilibili index request failed")
         data = d.get("data") or {}
         items = data.get("list") or []
-        rows.extend(items)
+        fresh = [item for item in items if item.get("season_id") not in seen]
+        if items and not fresh:
+            raise ValueError("Bilibili index repeated a page")
+        for item in fresh:
+            sid = item.get("season_id")
+            if sid not in seen:
+                seen.add(sid)
+                rows.append(item)
         if not items or not data.get("has_next"):
             break
         time.sleep(0.15)
+    else:
+        raise ValueError("Bilibili index pagination incomplete")
     return rows
 
 
 def _bili_season(sid):
-    return _json("https://api.bilibili.com/pgc/view/web/season?season_id=%d" % int(sid)).get("result") or {}
+    data = _json("https://api.bilibili.com/pgc/view/web/season?season_id=%d" % int(sid))
+    if data.get("code", 0) != 0 or not isinstance(data.get("result"), dict):
+        raise ValueError("Bilibili season request failed")
+    return data["result"]
 
 
 def _bili_xml(cid):
     raw = _http("https://comment.bilibili.com/%s.xml" % cid, timeout=30)
     if not raw:
         return ""
-    try:
-        if raw[:2] == b"\x1f\x8b":
-            import gzip as _gz
-            xml = _gz.decompress(raw).decode("utf-8", "ignore")
-        else:
-            xml = zlib.decompress(raw, -15).decode("utf-8", "ignore")
-    except Exception:
-        xml = raw.decode("utf-8", "ignore")
-    return xml if "<i" in xml else ""
+    if len(raw) > MAX_RESPONSE:
+        raise ValueError("compressed danmaku exceeds size limit")
+    if raw.lstrip().startswith(b"<"):
+        decoded = raw
+    else:
+        wrapped = len(raw) >= 2 and raw[0] & 15 == 8 and (raw[0] * 256 + raw[1]) % 31 == 0
+        decoder = zlib.decompressobj(31 if raw[:2] == b"\x1f\x8b" else 15 if wrapped else -15)
+        decoded = decoder.decompress(raw, MAX_RESPONSE + 1)
+        if len(decoded) > MAX_RESPONSE or not decoder.eof or decoder.unused_data:
+            raise ValueError("incomplete or oversized danmaku")
+    if len(decoded) > MAX_RESPONSE:
+        raise ValueError("danmaku exceeds size limit")
+    xml = decoded.decode("utf-8")
+    if ET.fromstring(xml).tag != "i":
+        raise ValueError("invalid danmaku XML")
+    return xml
 
 
-def _bili_ep_no(ep, idx):
+def _bili_ep_no(ep, idx=None):
     for key in ("title", "long_title", "share_copy"):
-        m = re.search(r"(\d{1,4})", str(ep.get(key) or ""))
+        value = str(ep.get(key) or "").strip()
+        m = re.fullmatch(r"(\d{1,4})", value) or re.search(
+            r"(?:第\s*|\b(?:EP|E)\s*)(\d{1,4})(?:\s*[话話集]|\b)", value, re.I)
         if m:
             n = int(m.group(1))
             if 0 < n <= 999:
                 return n
-    return idx
+    return None
 
 
 def _match_bili_season(work, seasons, index_rows):
@@ -282,7 +305,7 @@ def _match_bili_season(work, seasons, index_rows):
             aliases.append(str(work.get(k)))
     if not aliases:
         return {}
-    sn_map = {int(s.get("season") or 1): None for s in seasons}
+    sn_map = {int(s.get("season") or 1): set() for s in seasons}
     multi = len(seasons) > 1
     for item in index_rows:
         it_title = str(item.get("title") or "")
@@ -296,8 +319,6 @@ def _match_bili_season(work, seasons, index_rows):
                 continue
             a_sn = _season_no(alias)
             for sn in list(sn_map):
-                if sn_map[sn] is not None:
-                    continue
                 # 单季作品按作品标题里的季号匹配（例如「转生就是剑 第二季」seasons=[2]）；
                 # 多季作品必须严格匹配内部季号；索引标题无季号视为第1季。
                 if multi:
@@ -307,10 +328,8 @@ def _match_bili_season(work, seasons, index_rows):
                     want = a_sn or sn
                     if it_sn != want:
                         continue
-                sn_map[sn] = int(item.get("season_id"))
-        if all(v is not None for v in sn_map.values()):
-            break
-    return {sn: sid for sn, sid in sn_map.items() if sid}
+                sn_map[sn].add(int(item.get("season_id")))
+    return {sn: next(iter(ids)) for sn, ids in sn_map.items() if len(ids) == 1}
 
 
 def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season_fn=_bili_season, xml_fn=_bili_xml):
@@ -371,10 +390,12 @@ def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season
                 eps = season.get("episodes") or []
                 ep_map = {}
                 for idx, ep in enumerate(eps, 1):
-                    cid = ep.get("cid") or ep.get("id")
-                    if not cid:
+                    cid = ep.get("cid")
+                    number = _bili_ep_no(ep)
+                    if not cid or number is None:
                         continue
-                    ep_map[_bili_ep_no(ep, idx)] = cid
+                    # Duplicate episode numbers are ambiguous, including specials.
+                    ep_map[number] = cid if number not in ep_map else None
                 for (psn, pn), path in list(pending.items()):
                     if psn != sn:
                         continue
@@ -390,7 +411,7 @@ def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season
                                       "cid": int(cid), "license": "哔哩哔哩弹幕网用户使用协议"},
                            "format": "xml", "revision": str(int(time.time())), "data": xml}
                     data = encode(obj)
-                    if len(data) >= 95 * 1024 * 1024:
+                    if len(data) > MAX_RESPONSE:
                         raise ValueError("episode too large")
                     sha = blob_hash(data)
                     cur = index.get(path)

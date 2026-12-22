@@ -65,6 +65,18 @@ def main():
         blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
         if index.get(name) != ("100644", blob):
             raise ValueError("staged content mismatch: " + name)
+        if name == "platforms.json":
+            obj = json.loads(data)
+            if not isinstance(obj, dict) or not obj:
+                raise ValueError("empty platforms")
+            from urllib.parse import urlsplit
+            for wid, record in obj.items():
+                if not wid or record.get("source") != "bangumi-data" or record.get("license") != "CC BY 4.0":
+                    raise ValueError("invalid platform attribution")
+                for platform in record.get("platforms") or []:
+                    url = urlsplit(platform.get("url") or "")
+                    if url.scheme not in ("http", "https") or not url.hostname or url.username or url.password:
+                        raise ValueError("invalid platform URL")
         if name.endswith(".nfo"):
             ET.fromstring(data)
         if name.endswith(".strm") and not data.decode().strip().startswith(BASE + "/v/placeholder/"):
