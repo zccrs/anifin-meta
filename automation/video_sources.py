@@ -208,7 +208,8 @@ def normalized(text):
 
 
 def episode_number(title):
-    for pattern in (r"\bS\d{1,2}E(\d{1,4})\b", r"第\s*(\d{1,4})\s*[话話集]",
+    for pattern in (r"\bS\d{1,2}E(\d{1,4})\b", r"\bEP?\s*(\d{1,4})\b",
+                    r"第\s*(\d{1,4})\s*[话話集]",
                     r"[-–—]\s*(\d{1,4})\s*(?:[\[\(（【]|$)",
                     r"[\[\(（【](\d{1,3})[\]\)）】]"):
         match = re.search(pattern, title, re.I)

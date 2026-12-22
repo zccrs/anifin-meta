@@ -13,6 +13,8 @@ class SourcesTests(unittest.TestCase):
         rss = b'<rss><channel><item><title>Example Show - 01 [1080p]</title><enclosure url="magnet:?xt=urn:btih:0123456789012345678901234567890123456789" length="123"/></item></channel></rss>'
         item = vs.rss_items(rss)[0]
         self.assertEqual(vs.episode_number(item["title"]), 1)
+        self.assertEqual(vs.episode_number("Show - EP02 [1080p]"), 2)
+        self.assertEqual(vs.episode_number("Show E12 (WEB-DL)"), 12)
         self.assertEqual(item["size"], 123)
         with self.assertRaises(ValueError):
             vs.rss_items(b"<html/>")
