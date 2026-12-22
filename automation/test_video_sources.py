@@ -74,6 +74,36 @@ class SourcesTests(unittest.TestCase):
             self.assertEqual(len(sources), 1)
             self.assertEqual(json.loads(writes[sources[0]])["season"], 1)
 
+    def test_release_season_parses_chinese_numerals(self):
+        self.assertEqual(vs.release_season("星辰变 第一季 第8话 1080P"), 1)
+        self.assertEqual(vs.release_season("星辰变 第6季 [07][1080p]"), 6)
+        self.assertEqual(vs.release_season("Show S02E03 [1080p]"), 2)
+        self.assertEqual(vs.release_season("[Group][Show][2018][07][1080p]"), None)
+        self.assertEqual(vs.release_year("[Group][Show][2018][07][1080p]"), 2018)
+        self.assertEqual(vs.release_year("Show 1920x1080 2025"), 2025)
+
+    def test_seasonless_older_release_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/2025年-冬季番/Example Show 第六季"
+            folder = root / path / "Season 06"
+            folder.mkdir(parents=True)
+            (folder / "Example Show - S06E07.strm").write_text("placeholder")
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            work = {"id": "abc", "title": "Example Show 第六季", "path": path, "year": "2025",
+                    "seasons": [{"season": 6, "episodes": [{"ep": 7}]}]}
+            (root / vs.CATALOG).write_bytes(gzip.compress(json.dumps({"works": [work]}).encode()))
+            old = {"title": "[Group][Example Show][2018][07][1080p][GB]",
+                   "torrent": "magnet:?xt=urn:btih:old"}
+            new = {"title": "[Group][Example Show 第6季][2025][07][1080p][GB]",
+                   "torrent": "magnet:?xt=urn:btih:new"}
+            writes = vs.plan(root, [], 100, 10, lambda site, title: [old, new])
+            sources = [p for p in writes if p.endswith(".sources.json")]
+            self.assertEqual(len(sources), 1)
+            picked = json.loads(writes[sources[0]])["sources"]
+            self.assertEqual([c["release_title"] for c in picked], [new["title"]])
+
     def test_search_falls_back_to_next_mirror(self):
         urls = vs.search_urls("mikan_cn", "测试")
         self.assertEqual(len(urls), 2)

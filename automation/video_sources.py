@@ -248,9 +248,29 @@ def release_season(title):
     match = re.search(r"\bS(\d{1,2})E\d+", title, re.I)
     if not match:
         match = re.search(r"\b(?:season|s)\s*(\d{1,2})\b", title, re.I)
-    if not match:
-        match = re.search(r"第\s*(\d{1,2})\s*季", title)
+    if match:
+        return int(match.group(1))
+    match = re.search(r"第\s*([0-9一二三四五六七八九十百]+)\s*季", title)
+    if match:
+        return _cn_num(match.group(1))
+    return None
+
+
+def release_year(title):
+    """Extract the release year from a torrent title, ignoring resolutions."""
+    text = re.sub(r"\b\d{3,4}\s*[xX×]\s*\d{3,4}\b", " ", str(title or ""))
+    match = re.search(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)", text)
     return int(match.group(1)) if match else None
+
+
+def older_release(title, work):
+    """True when a season-less release predates the catalog entry's season."""
+    declared = title_season(work)
+    year = str(work.get("year") or "").strip()
+    if not declared or declared <= 1 or not year.isdigit():
+        return False
+    released = release_year(title)
+    return bool(released and released < int(year) - 1)
 
 
 def matches_title(title, aliases):
@@ -355,6 +375,11 @@ def collect_work(root, work, missing, search_fn=search):
             season = release_season(title)
             if season is None:
                 if len(seasons) != 1:
+                    continue
+                # Season-less releases are often an earlier season of a
+                # long-running show (e.g. a 2018 release matched against
+                # "星辰变 第六季" from 2025), so skip ones that predate it.
+                if older_release(title, work):
                     continue
                 season = next(iter(seasons))
             season = season_map.get(season, season)
