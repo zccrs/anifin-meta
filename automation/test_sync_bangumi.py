@@ -159,6 +159,41 @@ class SyncTest(unittest.TestCase):
                 req.assert_called_once()
                 self.assertEqual(req.call_args.args[0], "https://ai.example/v1/chat/completions")
 
+    def test_translate_field_marks_pending_when_upstream_fails(self):
+        with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model",
+                                       "AI_API_BASE": "https://ai.example/v1"}):
+            api = S.API()
+            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 429")):
+                value, pending = api.translate_field("こんにちは世界")
+            self.assertEqual(value, "こんにちは世界")
+            self.assertTrue(pending)
+            self.assertEqual(api.translate_field("中文简介"), ("中文简介", False))
+
+    def test_untranslated_marker_on_new_work_and_episode(self):
+        class FailingTranslateAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 12, "name": "Test", "name_cn": "测试番剧", "platform": "TV",
+                         "date": "2026-10-01", "summary": "日本語のあらすじ", "tags": [], "rating": {},
+                         "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": 1, "ep": 1, "airdate": "2026-10-01",
+                         "name": "第一話タイトル", "desc": "日本語の説明"}]
+
+            def translate_field(self, value):
+                text = str(value or "").strip()
+                return text, bool(text) and not S.chinese(text)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, _ = S.sync(root, FailingTranslateAPI(), dt.date(2026, 12, 1),
+                               tracked=set(), periods=[(2026, 3)])
+            work = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]
+            self.assertEqual(work.get("untranslated"), ["plot"])
+            ep = work["seasons"][0]["episodes"][0]
+            self.assertEqual(ep.get("untranslated"), ["name", "plot"])
+
 
 if __name__ == "__main__":
     unittest.main()

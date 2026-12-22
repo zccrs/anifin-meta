@@ -194,6 +194,26 @@ class API:
         self.translations[key] = result
         return result
 
+    def translate_field(self, text):
+        """Return (value, pending): pending=True when non-Chinese text remains untranslated."""
+        text = str(text or "").strip()
+        if not text:
+            return "", False
+        if chinese(text):
+            return text, False
+        result = self.translate(text)
+        pending = not (result != text and chinese(result))
+        return result, pending
+
+
+def _translate_field(api, text):
+    if hasattr(api, "translate_field"):
+        return api.translate_field(text)
+    raw = str(text or "").strip()
+    result = api.translate(raw)
+    pending = bool(raw) and not chinese(result)
+    return result, pending
+
 
 def xml_bytes(root, fields):
     node = ET.Element(root)
@@ -234,8 +254,20 @@ def source_episode(api, raw, today):
     name = raw.get("name_cn") or raw.get("name") or f"第 {n} 集"
     plot = raw.get("desc") or ""
     rating = (raw.get("rating") or {}).get("score") if isinstance(raw.get("rating"), dict) else ""
-    return {"ep": n, "name": api.translate(name), "plot": api.translate(plot),
-            "aired": aired.isoformat(), "rating": str(rating or ""), "thumb": ""}
+    out = {"ep": n, "name": "", "plot": "", "aired": aired.isoformat(),
+           "rating": str(rating or ""), "thumb": ""}
+    untranslated = []
+    value, pending = _translate_field(api, name)
+    out["name"] = value
+    if pending:
+        untranslated.append("name")
+    value, pending = _translate_field(api, plot)
+    out["plot"] = value
+    if pending:
+        untranslated.append("plot")
+    if untranslated:
+        out["untranslated"] = untranslated
+    return out
 
 
 def tracked_files(root):
@@ -375,7 +407,8 @@ def sync(root, api, today, tracked=None, periods=None):
                                 break
                         if _dup_season:
                             continue
-                    title = safe_title(api.translate(_subj_title))
+                    title, title_pending = _translate_field(api, _subj_title)
+                    title = safe_title(title)
                     if not title:
                         continue
                     if norm(title) in names:
@@ -389,11 +422,19 @@ def sync(root, api, today, tracked=None, periods=None):
                     if wid in by_id:
                         raise ValueError("work ID collision")
                     rating = (subject.get("rating") or {}).get("score") or ""
+                    plot, plot_pending = _translate_field(api, subject.get("summary") or "")
                     work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
-                        "plot": api.translate(subject.get("summary") or ""), "tmdb": "", "imdb": "",
+                        "plot": plot, "tmdb": "", "imdb": "",
                         "episodes": 0, "library": "动漫", "groups": [], "quality": [],
                         "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
                         "seasons": [{"season": 1, "episodes": []}], "path": path, "quarters": [q]}
+                    untranslated = []
+                    if title_pending:
+                        untranslated.append("title")
+                    if plot_pending:
+                        untranslated.append("plot")
+                    if untranslated:
+                        work["untranslated"] = untranslated
                     if not put(path + "/tvshow.nfo", show_nfo(work, subject)):
                         raise ValueError("existing metadata at new work path: " + path)
                     image = (subject.get("images") or {}).get("large") or (subject.get("images") or {}).get("common")
