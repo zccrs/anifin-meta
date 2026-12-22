@@ -351,5 +351,56 @@ class SyncCastTests(unittest.TestCase):
                 self.assertEqual(SC._timeout(), expected, raw)
 
 
+    def test_get_retries_once_after_timeout(self):
+        calls = []
+
+        class _Resp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def read(self, n=-1):
+                return b"[]"
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(timeout)
+            if len(calls) == 1:
+                raise TimeoutError("stalled")
+            return _Resp()
+
+        with patch.object(SC.urllib.request, "urlopen", fake_urlopen), \
+                patch.object(SC.time, "sleep", lambda *_: None):
+            self.assertEqual(SC._get("https://api.bgm.tv/v0/subjects/1/characters"), [])
+        self.assertEqual(len(calls), 2)
+
+    def test_get_gives_up_after_two_timeouts(self):
+        calls = []
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(timeout)
+            raise TimeoutError("stalled")
+
+        with patch.object(SC.urllib.request, "urlopen", fake_urlopen), \
+                patch.object(SC.time, "sleep", lambda *_: None):
+            with self.assertRaises(TimeoutError):
+                SC._get("https://api.bgm.tv/v0/subjects/1/characters")
+        self.assertEqual(len(calls), 2)
+
+    def test_get_does_not_retry_non_timeout_url_error(self):
+        calls = []
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(timeout)
+            raise SC.urllib.error.URLError("name resolution failed")
+
+        with patch.object(SC.urllib.request, "urlopen", fake_urlopen), \
+                patch.object(SC.time, "sleep", lambda *_: None):
+            with self.assertRaises(SC.urllib.error.URLError):
+                SC._get("https://api.bgm.tv/v0/subjects/1/characters")
+        self.assertEqual(len(calls), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

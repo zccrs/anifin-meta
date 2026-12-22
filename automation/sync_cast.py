@@ -4,7 +4,9 @@ import argparse
 import gzip
 import json
 import os
+import socket
 import time
+import urllib.error
 import urllib.request
 import urllib.parse
 from pathlib import Path
@@ -32,10 +34,30 @@ def _timeout():
     return DEFAULT_TIMEOUT
 
 
+RETRIES = 1
+
+
 def _get(url, binary=False):
+    """Fetch a URL, retrying once on timeout/connection errors.
+
+    api.bgm.tv (Cloudflare) intermittently stalls a single request while the
+    same subject answers instantly on a retry, so a transient timeout should
+    not burn the work's six-hour retry window.
+    """
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=_timeout()) as r:
-        data = r.read(16 * 1024 * 1024 + 1)
+    data = None
+    for attempt in range(RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=_timeout()) as r:
+                data = r.read(16 * 1024 * 1024 + 1)
+            break
+        except (TimeoutError, socket.timeout, urllib.error.URLError) as exc:
+            if isinstance(exc, urllib.error.URLError) and not isinstance(
+                    getattr(exc, "reason", None), (TimeoutError, socket.timeout)):
+                raise
+            if attempt >= RETRIES:
+                raise
+            time.sleep(0.5)
     if len(data) > 16 * 1024 * 1024:
         raise ValueError("response too large")
     return data if binary else json.loads(data)
