@@ -304,6 +304,53 @@ def _bili_ep_no(ep, idx=None):
     return None
 
 
+def _platform_bili_refs(root, work_id):
+    path = root / "platforms.json"
+    if not path.exists():
+        return []
+    try:
+        rows = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return []
+    row = rows.get(work_id) if isinstance(rows, dict) else None
+    refs = []
+    for item in (row or {}).get("platforms") or []:
+        if not isinstance(item, dict) or item.get("site") != "bilibili":
+            continue
+        m = re.search(r"/(md|ss)(\d+)", str(item.get("url") or ""))
+        if m:
+            refs.append((m.group(1), int(m.group(2))))
+    return refs
+
+
+def _bili_media_season(media_id):
+    data = _json("https://api.bilibili.com/pgc/review/user?media_id=%d" % int(media_id))
+    if data.get("code", 0) != 0:
+        raise ValueError("Bilibili media request failed")
+    sid = (((data.get("result") or {}).get("media") or {}).get("season_id"))
+    if not sid:
+        raise ValueError("Bilibili media has no season")
+    return int(sid)
+
+
+def _match_platform_season(seasons, refs, season_fn, media_fn):
+    """仅对单季作品、平台链接唯一且集数完全一致时采用平台映射。"""
+    if len(seasons) != 1 or not refs:
+        return {}
+    sids = set()
+    for kind, num in refs:
+        sids.add(num if kind == "ss" else int(media_fn(num)))
+    if len(sids) != 1:
+        return {}
+    sid = sids.pop()
+    season = season_fn(sid)
+    eps = [e for e in (season.get("episodes") or []) if e.get("cid")]
+    want = len(seasons[0].get("episodes") or [])
+    if not want or len(eps) != want:
+        return {}
+    return {int(seasons[0].get("season") or 1): sid}
+
+
 def _match_bili_season(work, seasons, index_rows):
     aliases = []
     title0 = str(work.get("title") or "")
@@ -341,7 +388,8 @@ def _match_bili_season(work, seasons, index_rows):
     return {sn: next(iter(ids)) for sn, ids in sn_map.items() if len(ids) == 1}
 
 
-def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season_fn=_bili_season, xml_fn=_bili_xml):
+def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season_fn=_bili_season,
+                  xml_fn=_bili_xml, media_fn=_bili_media_season):
     """默认弹幕模式：自动从 B站番剧索引匹配作品，按集 cid 下载 B站 XML 弹幕。"""
     catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
     ids = subject_ids(root, catalog)
@@ -392,6 +440,13 @@ def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season
         err = False
         try:
             smap = _match_bili_season(work, seasons, index_rows)
+            if not smap:
+                try:
+                    refs = _platform_bili_refs(root, wid)
+                    smap = _match_platform_season(seasons, refs, season_fn, media_fn)
+                except (OSError, ValueError, TypeError, KeyError) as exc:
+                    print(f"Danmaku {wid} platform: {type(exc).__name__}")
+                    smap = {}
             if not smap:
                 raise ValueError("no bilibili season match")
             for sn, sid in smap.items():

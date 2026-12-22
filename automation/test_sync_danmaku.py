@@ -115,6 +115,43 @@ class DanmakuTests(unittest.TestCase):
             self.assertEqual(obj["source"]["name"], "哔哩哔哩")
             self.assertIn("<i>", obj["data"])
 
+    def test_bilibili_platform_fallback_strict(self):
+        seasons = [{"season": 1, "episodes": [{"ep": 1}, {"ep": 2}]}]
+        season_fn = lambda sid: {"episodes": [{"cid": 1, "title": "第1话"}, {"cid": 2, "title": "第2话"}]}
+        self.assertEqual(dm._match_platform_season(seasons, [("md", 99)], season_fn, lambda n: 555), {1: 555})
+        short = lambda sid: {"episodes": [{"cid": 1, "title": "第1话"}]}
+        self.assertEqual(dm._match_platform_season(seasons, [("md", 99)], short, lambda n: 555), {})
+        multi = seasons + [{"season": 2, "episodes": [{"ep": 1}]}]
+        self.assertEqual(dm._match_platform_season(multi, [("md", 99)], season_fn, lambda n: 555), {})
+        self.assertEqual(dm._match_platform_season(seasons, [("ss", 1), ("md", 99)], season_fn, lambda n: 555), {})
+
+    def test_bilibili_plan_uses_platform_fallback(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            subprocess.run(["git", "init", "-q", td], check=True)
+            path = "动漫/Example"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (folder / "Example - S01E01.strm").write_text("stream")
+            (root / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({"works": [{
+                "id": "work", "title": "Unmatched title", "path": path,
+                "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}]}).encode()))
+            (root / "automation").mkdir()
+            (root / "automation" / "bangumi-state.json").write_text('{"subjects":{}}')
+            (root / "platforms.json").write_text(json.dumps({"work": {"platforms": [
+                {"site": "bilibili", "url": "https://www.bilibili.com/bangumi/media/md123/"}]}}))
+            subprocess.run(["git", "-C", td, "add", "."], check=True)
+            writes = dm.plan_bilibili(
+                root, [], 1000, limit=5,
+                index_fn=lambda: [],
+                season_fn=lambda sid: {"episodes": [{"cid": 77, "title": "第1话"}]},
+                xml_fn=lambda cid: '<i><d p="1,1,25,1,0,0,0,0">hi</d></i>',
+                media_fn=lambda md: 333)
+            out = [v for k, v in writes.items() if k.endswith(".danmaku.json")]
+            self.assertEqual(len(out), 1)
+            self.assertEqual(json.loads(out[0])["source"]["url"],
+                             "https://www.bilibili.com/bangumi/play/ss333")
+
 class ConservativeMatchingTest(unittest.TestCase):
     def test_ambiguous_and_unnumbered(self):
         rows = [{"season_id": 1, "title": "Example"}, {"season_id": 2, "title": "Example"}]
