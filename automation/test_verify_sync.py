@@ -79,6 +79,19 @@ def danmaku_feed(sn=1, n=1, wid=WORK_ID, **over):
     return obj
 
 
+WEBP_BYTES = b"RIFF" + (200).to_bytes(4, "little") + b"WEBP" + b"\0" * 200
+
+
+def cast_obj(subject_id=123, actors=None, **over):
+    obj = {"source": "bangumi", "subject_id": subject_id,
+           "actors": actors if actors is not None else [
+               {"name": "声优A", "role": "角色A", "image": "/api/img?path=cast%2F9.webp"},
+               {"name": "声优B", "role": "角色B", "image": ""},
+           ]}
+    obj.update(over)
+    return obj
+
+
 def episode_files(sn=1, n=1, prefix="示例番", wid=WORK_ID, sources=None, danmaku=None):
     stem = f"{WORK_PATH}/Season {sn:02d}/{prefix} - S{sn:02d}E{n:02d}"
     return {
@@ -163,7 +176,7 @@ class VerifySyncTests(unittest.TestCase):
         files = episode_files(1, 2, sources=sources)
         files[WORK_PATH + "/cast.json"] = json.dumps(
             {"source": "bangumi", "subject_id": 123, "actors": []}).encode()
-        files["cast/9.webp"] = b"RIFF" + b"\0" * 200
+        files["cast/9.webp"] = WEBP_BYTES
         repo.write(files)
         repo.stage(*files)
         out = run_verify(repo, files.keys())
@@ -365,6 +378,83 @@ class VerifySyncTests(unittest.TestCase):
         repo.stage(*files)
         with self.assertRaises(ET.ParseError):
             run_verify(repo, files.keys())
+
+    # --- cast sidecar and images -----------------------------------------
+    def test_cast_sidecar_with_existing_image_passes(self):
+        repo = self.make_repo()
+        repo.write({"cast/9.webp": WEBP_BYTES})
+        repo.stage("cast/9.webp")
+        git(repo.root, "commit", "-qm", "cast image")
+        files = {WORK_PATH + "/cast.json": json.dumps(cast_obj(), ensure_ascii=False).encode()}
+        repo.write(files)
+        repo.stage(*files)
+        out = run_verify(repo, files.keys())
+        self.assertIn("catalog preservation checks passed", out)
+
+    def test_cast_sidecar_with_new_image_passes(self):
+        repo = self.make_repo()
+        files = {WORK_PATH + "/cast.json": json.dumps(cast_obj(), ensure_ascii=False).encode(),
+                 "cast/9.webp": WEBP_BYTES}
+        repo.write(files)
+        repo.stage(*files)
+        out = run_verify(repo, files.keys())
+        self.assertIn("catalog preservation checks passed", out)
+
+    def test_invalid_cast_sidecars_are_rejected(self):
+        cases = [
+            ("non-object", [1, 2], "invalid cast sidecar"),
+            ("wrong source", cast_obj(source="tmdb"), "invalid cast sidecar"),
+            ("missing actors", {"source": "bangumi", "subject_id": 123}, "invalid cast sidecar"),
+            ("string subject id", cast_obj(subject_id="123"), "invalid cast sidecar"),
+            ("actor not object", cast_obj(actors=["声优A"]), "invalid cast actor"),
+            ("empty actor name", cast_obj(actors=[{"name": " ", "role": "r", "image": ""}]),
+             "invalid cast actor"),
+            ("actor role not string", cast_obj(actors=[{"name": "A", "role": 1, "image": ""}]),
+             "invalid cast actor"),
+            ("actor image not string", cast_obj(actors=[{"name": "A", "role": "r", "image": None}]),
+             "invalid cast actor"),
+            ("bad image url", cast_obj(actors=[{"name": "A", "role": "r",
+                                               "image": "https://example.org/a.jpg"}]),
+             "invalid cast image reference"),
+            ("image url without webp", cast_obj(actors=[{"name": "A", "role": "r",
+                                                         "image": "/api/img?path=cast%2F9.jpg"}]),
+             "invalid cast image reference"),
+        ]
+        for label, bad, pattern in cases:
+            with self.subTest(label=label):
+                repo = self.make_repo()
+                files = {WORK_PATH + "/cast.json": json.dumps(bad, ensure_ascii=False).encode()}
+                repo.write(files)
+                repo.stage(*files)
+                self.assertVerifyFails(repo, files.keys(), pattern)
+
+    def test_cast_sidecar_referencing_missing_image_is_rejected(self):
+        repo = self.make_repo()
+        files = {WORK_PATH + "/cast.json": json.dumps(cast_obj(), ensure_ascii=False).encode()}
+        repo.write(files)
+        repo.stage(*files)
+        self.assertVerifyFails(repo, files.keys(), r"missing cast image: cast/9\.webp")
+
+    def test_cast_sidecar_referencing_unstaged_image_is_rejected(self):
+        repo = self.make_repo()
+        repo.write({"cast/9.webp": WEBP_BYTES})
+        files = {WORK_PATH + "/cast.json": json.dumps(cast_obj(), ensure_ascii=False).encode()}
+        repo.write(files)
+        repo.stage(*files)
+        self.assertVerifyFails(repo, files.keys(), r"missing cast image: cast/9\.webp")
+
+    def test_invalid_cast_images_are_rejected(self):
+        cases = [
+            ("not riff", b"\xff\xd8\xff\xe0" + b"\0" * 200),
+            ("riff but not webp", b"RIFF" + (200).to_bytes(4, "little") + b"WAVE" + b"\0" * 200),
+        ]
+        for label, bad in cases:
+            with self.subTest(label=label):
+                repo = self.make_repo()
+                files = {"cast/9.webp": bad}
+                repo.write(files)
+                repo.stage(*files)
+                self.assertVerifyFails(repo, files.keys(), "invalid cast image")
 
     # --- catalog preservation --------------------------------------------
     def test_catalog_new_episode_with_files_passes(self):

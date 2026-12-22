@@ -126,6 +126,31 @@ def main():
             if not isinstance(src, dict) or not all(isinstance(src.get(k), str) and src[k].strip()
                                                      for k in ("name", "url", "license")):
                 raise ValueError("missing danmaku source attribution: " + name)
+        if re.fullmatch(r"动漫/.+/cast\.json", name):
+            obj = json.loads(data)
+            if (not isinstance(obj, dict) or obj.get("source") != "bangumi"
+                    or not isinstance(obj.get("subject_id"), int)
+                    or not isinstance(obj.get("actors"), list)):
+                raise ValueError("invalid cast sidecar: " + name)
+            for actor in obj["actors"]:
+                if (not isinstance(actor, dict)
+                        or not isinstance(actor.get("name"), str) or not actor["name"].strip()
+                        or not isinstance(actor.get("role"), str)
+                        or not isinstance(actor.get("image"), str)):
+                    raise ValueError("invalid cast actor: " + name)
+                image = actor["image"]
+                if not image:
+                    continue
+                match = re.fullmatch(r"/api/img\?path=cast%2[Ff]([0-9A-Za-z_.-]+)\.webp", image)
+                if not match:
+                    raise ValueError("invalid cast image reference: " + name)
+                ref = "cast/" + match.group(1) + ".webp"
+                if ref not in index and ref not in expected:
+                    raise ValueError("missing cast image: " + ref)
+        if re.fullmatch(r"cast/[0-9A-Za-z_.-]+\.webp", name) and data[:4] != b"RIFF":
+            raise ValueError("invalid cast image: " + name)
+        if re.fullmatch(r"cast/[0-9A-Za-z_.-]+\.webp", name) and data[8:12] != b"WEBP":
+            raise ValueError("invalid cast image: " + name)
     if CAT in expected:
         before = catalog(git("show", "HEAD:" + CAT))
         after = catalog(Path(CAT).read_bytes())
