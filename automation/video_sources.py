@@ -11,8 +11,10 @@ import json
 import os
 from pathlib import Path
 import re
+import socket
 import subprocess
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -148,11 +150,23 @@ def candidate_from_item(source, item, ep, batch=False, ep_range=None, season=1):
         out["episode"] = ep
     return out
 
+# Each site lists mirror URLs in preference order; a host that times out or
+# refuses the connection falls through to the next mirror (mikanime.tv is often
+# unreachable while mikanani.me answers, and vice versa).
 SITES = {
-    "mikan_cn": "https://mikanime.tv/RSS/Search?searchstr={query}",
-    "dmhy": "https://www.dmhy.org/topics/rss/rss.xml?keyword={query}",
-    "acg_rip": "https://acg.rip/.xml?term={query}",
-    "nyaa": "https://nyaa.si/?page=rss&q={query}&c=1_2",
+    "mikan_cn": (
+        "https://mikanime.tv/RSS/Search?searchstr={query}",
+        "https://mikanani.me/RSS/Search?searchstr={query}",
+    ),
+    "dmhy": (
+        "https://www.dmhy.org/topics/rss/rss.xml?keyword={query}",
+    ),
+    "acg_rip": (
+        "https://acg.rip/.xml?term={query}",
+    ),
+    "nyaa": (
+        "https://nyaa.si/?page=rss&q={query}&c=1_2",
+    ),
 }
 STATE = "automation/video-source-state.json"
 CATALOG = "catalog.json.gz"
@@ -193,14 +207,25 @@ def rss_items(data):
     return out
 
 
+def search_urls(site, title):
+    query = urllib.parse.quote(title, safe="")
+    return [template.format(query=query) for template in SITES[site]]
+
+
 def search(site, title):
-    url = SITES[site].format(query=urllib.parse.quote(title, safe=""))
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=20) as response:
-        data = response.read(8_000_001)
-    if len(data) > 8_000_000:
-        raise ValueError("RSS response too large")
-    return rss_items(data)
+    last = None
+    for url in search_urls(site, title):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as response:
+                data = response.read(8_000_001)
+            if len(data) > 8_000_000:
+                raise ValueError("RSS response too large")
+            return rss_items(data)
+        except (TimeoutError, socket.timeout, urllib.error.URLError, OSError, ValueError) as exc:
+            last = exc
+            continue
+    raise last if last is not None else RuntimeError("no mirror configured for " + site)
 
 
 def normalized(text):

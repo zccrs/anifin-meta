@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+from unittest import mock
 
 import video_sources as vs
 
@@ -72,6 +73,45 @@ class SourcesTests(unittest.TestCase):
             sources = [p for p in writes if p.endswith(".sources.json")]
             self.assertEqual(len(sources), 1)
             self.assertEqual(json.loads(writes[sources[0]])["season"], 1)
+
+    def test_search_falls_back_to_next_mirror(self):
+        urls = vs.search_urls("mikan_cn", "测试")
+        self.assertEqual(len(urls), 2)
+        self.assertIn("mikanani.me", urls[1])
+        calls = []
+
+        class Resp:
+            data = b'<rss><channel><item><title>Show - 01 [1080p]</title></item></channel></rss>'
+
+            def read(self, n):
+                return self.data
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        def fake_urlopen(req, timeout=0):
+            calls.append(req.full_url)
+            if len(calls) == 1:
+                raise TimeoutError("mirror down")
+            return Resp()
+
+        with mock.patch.object(vs.urllib.request, "urlopen", fake_urlopen):
+            items = vs.search("mikan_cn", "Show")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(items[0]["title"], "Show - 01 [1080p]")
+
+        def always_fail(req, timeout=0):
+            calls.append(req.full_url)
+            raise TimeoutError("mirror down")
+
+        calls.clear()
+        with mock.patch.object(vs.urllib.request, "urlopen", always_fail):
+            with self.assertRaises(TimeoutError):
+                vs.search("mikan_cn", "Show")
+        self.assertEqual(len(calls), 2)
 
     def test_new_episode_bypasses_retry(self):
         with tempfile.TemporaryDirectory() as temp:
