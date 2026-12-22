@@ -1,1 +1,48 @@
-{"schema":1,"work_id":"d830dfd5afc4","title":"D4DJ All Mix","year":"2023","tmdb":"","path":"动漫/2023年-冬季番/D4DJ All Mix (2023)","season":1,"episode":11,"default_index":0,"sources":[{"source":"nyaa","season":1,"release_title":"[DKB] D4DJ All Mix - S02E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]","magnet":"magnet:?xt=urn:btih:1ef7c78b24eefb4614c4e8d0ffd4e00ba452fc59&dn=%5BDKB%5D%20D4DJ%20All%20Mix%20-%20S02E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D","infohash":"1ef7c78b24eefb4614c4e8d0ffd4e00ba452fc59","torrent_url":"","size":0,"pub":"Sun, 19 Mar 2023 18:05:43 -0000","score":685,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","group":"DKB"},"episode":11},{"source":"nyaa","season":1,"release_title":"[ASW] D4DJ All Mix - 11 [1080p HEVC x265 10Bit][AAC]","magnet":"magnet:?xt=urn:btih:794a83b5b85c1e90f6824a935416ae956763dde3&dn=%5BASW%5D%20D4DJ%20All%20Mix%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D","infohash":"794a83b5b85c1e90f6824a935416ae956763dde3","torrent_url":"","size":0,"pub":"Sun, 19 Mar 2023 17:17:30 -0000","score":685,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","group":"ASW"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[天月搬运组] D4DJ All Mix - 11 [1080P][简繁日外挂]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230320/fa9fcdbc74dc2c0fde355b2e6d4fe48090adc039.torrent","size":245681360,"pub":"2023-03-20T04:29:00","score":640,"quality":{"resolution":"1080p","subtitles":"中文","group":"天月搬运组"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "d830dfd5afc4",
+  "title": "D4DJ All Mix",
+  "year": "2023",
+  "tmdb": "",
+  "path": "动漫/2023年-冬季番/D4DJ All Mix (2023)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] D4DJ All Mix - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:794a83b5b85c1e90f6824a935416ae956763dde3&dn=%5BASW%5D%20D4DJ%20All%20Mix%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "794a83b5b85c1e90f6824a935416ae956763dde3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Mar 2023 17:17:30 -0000",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[天月搬运组] D4DJ All Mix - 11 [1080P][简繁日外挂]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230320/fa9fcdbc74dc2c0fde355b2e6d4fe48090adc039.torrent",
+      "size": 245681360,
+      "pub": "2023-03-20T04:29:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬运组"
+      },
+      "episode": 11
+    }
+  ]
+}
