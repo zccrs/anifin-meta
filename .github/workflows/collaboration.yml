@@ -38,6 +38,8 @@ jobs:
             /automation/
             /catalog.json.gz
             /platforms.json
+            /bangumi_tmdb.json
+            /tmdb_ids.json
             /cast/
             /动漫/**/tvshow.nfo
             /动漫/**/cast.json

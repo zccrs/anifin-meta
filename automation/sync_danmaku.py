@@ -77,6 +77,7 @@ def subject_ids(root, catalog):
         if sid.isdigit() and wid:
             by_work.setdefault(wid, set()).add(sid)
     result = {}
+    unresolved = []
     for work in catalog["works"]:
         ids = by_work.get(work["id"], set())
         try:
@@ -91,6 +92,14 @@ def subject_ids(root, catalog):
             pass
         if len(ids) == 1:
             result[work["id"]] = next(iter(ids))
+        elif not ids:
+            unresolved.append(work["id"])
+    if unresolved:
+        from subject_map import mapped_subject_ids
+        mapped = mapped_subject_ids(root, catalog)
+        for wid in unresolved:
+            if wid in mapped:
+                result[wid] = mapped[wid]
     return result
 
 

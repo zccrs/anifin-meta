@@ -63,6 +63,18 @@ at that API without explicit permission for the intended bulk use and public
 redistribution. Its recommended `withRelated=true` option does not grant those
 rights. See the provider's terms and each payload's license before publishing.
 
+## Cast and subject mapping
+
+`sync_cast.py` imports Bangumi character/voice-actor data into per-work
+`cast.json` sidecars and `cast/*.webp` avatars in bounded batches (30 works per
+run, 7-day refresh). Works are matched to a Bangumi subject from the curated
+`automation/bangumi-state.json` / `tvshow.nfo` ids first. Only when neither
+provides an id does it fall back to the local `bangumi_tmdb.json` /
+`tmdb_ids.json` cross-site indexes: the TMDB id must resolve to exactly one
+Bangumi subject, the work must be single-season, and the subject's target
+season (if declared) must match. Ambiguous or conflicting mappings are skipped
+and left untouched.
+
 ## Configuration
 
 In the repository's **Settings → Secrets and variables → Actions**:
