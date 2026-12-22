@@ -42,9 +42,9 @@ def main():
     changed = set(git("diff", "--cached", "--name-only", "--no-renames", "-z").decode().split("\0")) - {""}
     if changed != expected:
         raise ValueError(f"staged path mismatch: missing={len(expected-changed)} extra={len(changed-expected)}")
-    if git("diff", "--cached", "--diff-filter=D", "--name-only", "-z"):
+    if git("diff", "--cached", "--diff-filter=D", "--no-renames", "--name-only", "-z"):
         raise ValueError("automatic deletion is forbidden")
-    modified = git("diff", "--cached", "--diff-filter=M", "--name-only", "-z").decode().split("\0")
+    modified = git("diff", "--cached", "--diff-filter=M", "--no-renames", "--name-only", "-z").decode().split("\0")
     if any(name.endswith(".sources.json") for name in modified):
         raise ValueError("automatic replacement of curated sources is forbidden")
     index = {}
@@ -84,11 +84,15 @@ def main():
         if name.endswith(".sources.json"):
             obj = json.loads(data)
             match = re.search(r"/Season (\d+)/.+?S(\d+)E(\d+)(?:[^/]*)\.sources\.json$", name)
-            if (not match or obj.get("schema") != 1 or obj.get("season") != int(match[1])
+            if (not match or not isinstance(obj, dict) or obj.get("schema") != 1
+                    or obj.get("season") != int(match[1])
                     or int(match[1]) != int(match[2]) or obj.get("episode") != int(match[3])
-                    or obj.get("default_index") != 0 or not 1 <= len(obj.get("sources") or []) <= 3):
+                    or obj.get("default_index") != 0 or not isinstance(obj.get("sources"), list)
+                    or not 1 <= len(obj["sources"]) <= 3):
                 raise ValueError("invalid episode sources: " + name)
             for source in obj["sources"]:
+                if not isinstance(source, dict):
+                    raise ValueError("invalid episode sources: " + name)
                 url = source.get("magnet") or source.get("torrent_url") or ""
                 if not url.startswith(("magnet:?", "https://", "http://")):
                     raise ValueError("invalid source URL: " + name)
@@ -96,6 +100,8 @@ def main():
             from sync_danmaku import validate_feed
             obj = json.loads(data)
             match = re.search(r"/Season (\d+)/.+?S(\d+)E(\d+)(?:[^/]*)\.danmaku\.json$", name)
+            if not isinstance(obj, dict):
+                raise ValueError("invalid danmaku sidecar: " + name)
             # 两种合法格式：旧 feed sidecar 的 episode 为对象；默认B站自动采集为顶层字段。
             if isinstance(obj.get("episode"), dict):
                 ep = obj["episode"]

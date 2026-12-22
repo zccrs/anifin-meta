@@ -56,6 +56,7 @@ def _fetch_webp(root, aid, url, fetch_bytes):
 
 def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
     root = Path(root)
+    limit = max(0, int(limit))
     catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
     ids = subject_ids(root, catalog)
     state_path = root / STATE
@@ -75,27 +76,29 @@ def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
         tasks.append((int(prev.get("last_attempt", 0)), wid, work, ids[wid]))
     tasks.sort(key=lambda x: (x[0], x[1]))
     writes = {}
-    pending_imgs = {}
     if chars_fn is None:
         chars_fn = lambda sid: _get(f"{API}/v0/subjects/{sid}/characters")
     if img_fn is None:
         img_fn = lambda url: _get(url, binary=True)
-    for _, wid, work, sid in tasks[:max(0, limit)]:
+    for _, wid, work, sid in tasks[:limit]:
+        pending_imgs = {}
         prev = entries.get(wid, {})
         try:
             chars = chars_fn(sid) or []
             actors, seen = [], set()
             for ch in chars:
-                if ch.get("type", 1) != 1:
+                if not isinstance(ch, dict) or ch.get("type", 1) != 1:
                     continue
                 role = str(ch.get("name") or "")
                 for actor in ch.get("actors") or []:
+                    if not isinstance(actor, dict):
+                        continue
                     name = str(actor.get("name") or "")
                     if not name or (name, role) in seen:
                         continue
                     seen.add((name, role))
                     aid = str(actor.get("id") or "")
-                    if not aid:
+                    if not aid.isdigit():
                         import hashlib
                         aid = "h" + hashlib.sha1(name.encode()).hexdigest()[:12]
                     image, img_data = _fetch_webp(root, aid, _image_url(actor), img_fn)
