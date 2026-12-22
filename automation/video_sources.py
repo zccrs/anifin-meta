@@ -234,6 +234,46 @@ def matches_title(title, aliases):
                and a in release for a in (normalized(x) for x in aliases))
 
 
+def _cn_num(text):
+    text = str(text or "")
+    if text.isdigit():
+        return int(text)
+    digits = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+              "六": 6, "七": 7, "八": 8, "九": 9}
+    if text == "十":
+        return 10
+    if text.startswith("十"):
+        return 10 + digits.get(text[1:], 0)
+    if "十" in text:
+        a, _, b = text.partition("十")
+        return digits.get(a, 1) * 10 + digits.get(b, 0)
+    return digits.get(text)
+
+
+def title_season(work):
+    """Return the absolute season number shown in the catalog title, if any."""
+    title = str(work.get("title") or "")
+    m = re.search(r"第\s*([0-9一二三四五六七八九十百]+)\s*[季部期]", title)
+    if m:
+        return _cn_num(m.group(1))
+    m = re.search(r"\b(?:Season|Part)\s*(\d+)", title, re.I)
+    if m:
+        return int(m.group(1))
+    m = re.search(r"\bS(\d{1,2})\b", title, re.I)
+    return int(m.group(1)) if m else None
+
+
+def season_mapping(work, seasons):
+    """Map a single-entry catalog entry's absolute release season to its internal season."""
+    if len(seasons) != 1:
+        return {}
+    internal = next(iter(seasons))
+    absolute = title_season(work)
+    if absolute and absolute != internal:
+        return {absolute: internal}
+    return {}
+
+
 def episode_files(root, extra_paths=()):
     # The index includes paths omitted by sparse checkout.
     raw = subprocess.check_output(["git", "-C", str(root), "ls-files", "-z"]).decode().split("\0")
@@ -270,6 +310,7 @@ def collect_work(root, work, missing, search_fn=search):
     found = {}
     errors = []
     seasons = {s for s, n in missing}
+    season_map = season_mapping(work, seasons)
     for site in SITES:
         items = []
         for alias in aliases[:4]:
@@ -291,6 +332,7 @@ def collect_work(root, work, missing, search_fn=search):
                 if len(seasons) != 1:
                     continue
                 season = next(iter(seasons))
+            season = season_map.get(season, season)
             if (season, ep) not in missing:
                 continue
             candidate = candidate_from_item({"id": site}, item, ep, season=season)

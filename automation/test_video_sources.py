@@ -55,6 +55,24 @@ class SourcesTests(unittest.TestCase):
         aliases = vs.aliases_for(Path("/nonexistent"), work)
         self.assertIn("独步万古", aliases)
 
+    def test_sequel_title_maps_release_season_to_internal_season(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/2026年-冬季番/Example Show 第二季"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (folder / "Example Show - S01E01.strm").write_text("placeholder")
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            work = {"id": "abc", "title": "Example Show 第二季", "path": path, "year": "2026",
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}
+            (root / vs.CATALOG).write_bytes(gzip.compress(json.dumps({"works": [work]}).encode()))
+            item = {"title": "Example Show S02E01 [1080p]", "torrent": "magnet:?xt=urn:btih:abc"}
+            writes = vs.plan(root, [], 100, 10, lambda site, title: [item])
+            sources = [p for p in writes if p.endswith(".sources.json")]
+            self.assertEqual(len(sources), 1)
+            self.assertEqual(json.loads(writes[sources[0]])["season"], 1)
+
     def test_new_episode_bypasses_retry(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
