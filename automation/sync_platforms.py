@@ -41,17 +41,18 @@ def platforms_for(item, meta):
     return out
 
 
-def build(catalog, data):
+def build(catalog, data, rejected=None):
     items, meta = data.get("items"), data.get("siteMeta")
     if not isinstance(items, list) or not items or not isinstance(meta, dict) or not meta:
         raise ValueError("invalid bangumi-data feed")
-    by_tmdb, by_title = {}, {}
+    by_tmdb, by_title, item_tmdb = {}, {}, {}
     for i, item in enumerate(items):
         for site in item.get("sites") or []:
             if site.get("site") == "tmdb":
                 match = re.fullmatch(r"(tv|movie)/(\d+)", str(site.get("id") or ""))
                 if match:
                     by_tmdb.setdefault(match.groups(), set()).add(i)
+                    item_tmdb.setdefault(i, set()).add(match.groups())
         names = [item.get("title") or ""]
         for values in (item.get("titleTranslate") or {}).values():
             if isinstance(values, list):
@@ -66,6 +67,16 @@ def build(catalog, data):
         matches = by_tmdb.get((kind, tmdb), set()) if tmdb else set()
         if not matches:
             matches = by_title.get(norm(work.get("title")), set())
+            if len(matches) != 1:
+                continue
+            # A matching title cannot override a conflicting provider ID
+            # or a movie/TV type mismatch.
+            compatible = {i for i in matches if not item_tmdb.get(i) or
+                          any(t == kind and (not tmdb or ident == tmdb)
+                              for t, ident in item_tmdb[i])}
+            if not compatible and rejected is not None:
+                rejected.add(str(work["id"]))
+            matches = compatible
         if len(matches) != 1:
             continue
         item = items[next(iter(matches))]
@@ -76,14 +87,14 @@ def build(catalog, data):
     return result
 
 
-def retain_unmatched(result, previous, catalog):
+def retain_unmatched(result, previous, catalog, rejected=()):
     """Preserve attributed links when a work cannot be matched unambiguously."""
     valid_ids = {str(w["id"]) for w in catalog["works"]}
     for wid, record in previous.items():
         if (wid in valid_ids and wid not in result and isinstance(record, dict)
                 and record.get("source") == "bangumi-data" and record.get("license") == "CC BY 4.0"
                 and record.get("platforms")):
-            result[wid] = record
+            result[wid] = dict(record, needs_review=True) if wid in rejected else record
     return result
 
 
@@ -106,7 +117,8 @@ def main():
         raise ValueError("feed too large")
     with gzip.open(args.meta_root / "catalog.json.gz", "rt", encoding="utf-8") as f:
         catalog = json.load(f)
-    result = build(catalog, json.loads(raw))
+    rejected = set()
+    result = build(catalog, json.loads(raw), rejected)
     print(f"Official platform matches: {len(result)} / {len(catalog['works'])}")
     if not result:
         raise ValueError("no matches, refusing to overwrite")
@@ -115,7 +127,7 @@ def main():
         previous = json.loads(dest.read_text(encoding="utf-8"))
         if not isinstance(previous, dict):
             raise ValueError("invalid existing platform data")
-        retain_unmatched(result, previous, catalog)
+        retain_unmatched(result, previous, catalog, rejected)
     content = json.dumps(result, ensure_ascii=False, separators=(",", ":")).encode()
     if args.apply:
         changed = not dest.exists() or dest.read_bytes() != content

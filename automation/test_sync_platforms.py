@@ -3,6 +3,19 @@ from sync_platforms import build, platforms_for
 
 
 class PlatformSyncTests(unittest.TestCase):
+    def test_title_fallback_rejects_conflicting_provider_id(self):
+        data = {"siteMeta": {"p": {"type": "onair", "urlTemplate": "https://example.org/{{id}}"}},
+                "items": [{"title": "Same", "sites": [{"site": "tmdb", "id": "tv/8"},
+                                                       {"site": "p", "id": "wrong"}]}]}
+        rejected = set()
+        result = build({"works": [{"id": "a", "title": "Same", "tmdb": "7", "library": "动漫"},
+                                  {"id": "b", "title": "Same", "library": "电影"}]}, data, rejected)
+        self.assertEqual(result, {})
+        self.assertEqual(rejected, {"a", "b"})
+        from sync_platforms import retain_unmatched
+        old = {"a": {"source": "bangumi-data", "license": "CC BY 4.0", "platforms": [{"url": "https://example.org"}]}}
+        self.assertTrue(retain_unmatched({}, old, {"works": [{"id": "a"}]}, rejected)["a"]["needs_review"])
+
     def test_typed_ids_and_ambiguous_titles(self):
         data = {"siteMeta": {"p": {"type": "onair", "urlTemplate": "https://example.org/{{id}}"}},
                 "items": [
