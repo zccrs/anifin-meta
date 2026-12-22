@@ -13286,36 +13286,30 @@
       "retry_after": 1798531582
     },
     "3bf498d0d202": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3c6bbe40552a": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
           1
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3c81f893597a": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -13346,13 +13340,11 @@
           24
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3d76c16708a7": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           3,
@@ -13419,13 +13411,11 @@
           16
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3e65330b7637": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           2,
@@ -13452,13 +13442,11 @@
           26
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3e88150969f5": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -13509,13 +13497,11 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3e9bf6836474": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           4,
@@ -13558,26 +13544,22 @@
           10
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3eca58829227": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
           1
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3f1f83c81491": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           3,
@@ -13644,13 +13626,11 @@
           16
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3f1f9cb6e69d": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -13685,13 +13665,11 @@
           8
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3f23a37a2756": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -13734,13 +13712,13 @@
           26
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3f4fc79e6a9d": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           3,
@@ -13779,13 +13757,11 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "3fe0f47ab951": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           3,
@@ -13920,13 +13896,13 @@
           33
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "3ff50c9c219f": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -13969,13 +13945,11 @@
           10
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "40c292bfa2db": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14138,13 +14112,13 @@
           40
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "4105a5fa8c39": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14199,13 +14173,11 @@
           13
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "413d0aec586a": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           3,
@@ -14240,13 +14212,13 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "41907399a650": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14289,26 +14261,22 @@
           10
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "4192383fd363": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
           1
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "421a169e95cc": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14327,13 +14295,13 @@
           4
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "4290a20983ac": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           2,
@@ -14384,13 +14352,11 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "4296aa41c651": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           4,
@@ -14473,13 +14439,13 @@
           20
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "42e320c07dc7": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14542,13 +14508,11 @@
           15
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "43429611609f": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           4,
@@ -14583,13 +14547,13 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "4373f4cec692": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14784,13 +14748,11 @@
           48
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "439a9e980b33": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14841,13 +14803,13 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "4415644cc0a1": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14946,13 +14908,13 @@
           24
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "4469873df03d": {
       "errors": [
-        "acg_rip: URLError"
+        "acg_rip: HTTPError"
       ],
-      "last_attempt": 1797897799,
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -14999,13 +14961,11 @@
           12
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1797951359
     },
     "446ae5c1da7e": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           2,
@@ -15088,13 +15048,11 @@
           20
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "4480082a7005": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797897799,
+      "errors": [],
+      "last_attempt": 1797929759,
       "missing": [
         [
           1,
@@ -15113,7 +15071,7 @@
           4
         ]
       ],
-      "retry_after": 1797919399
+      "retry_after": 1798534559
     },
     "448703025779": {
       "errors": [
