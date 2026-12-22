@@ -322,6 +322,34 @@ class SyncCastTests(unittest.TestCase):
             SC.apply_writes(self.root, {"cast/evil.webp": b"evil"})
         self.assertEqual(target.read_text(), "safe")
 
+    def test_request_timeout_default_and_env_override(self):
+        seen = []
+
+        class _Resp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def read(self, n=-1):
+                return b"[]"
+
+        def fake_urlopen(req, timeout=None):
+            seen.append(timeout)
+            return _Resp()
+
+        with patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("ANIFIN_CAST_TIMEOUT", None)
+            with patch.object(SC.urllib.request, "urlopen", fake_urlopen):
+                SC._get("https://api.bgm.tv/v0/subjects/1/characters")
+        self.assertEqual(seen, [SC.DEFAULT_TIMEOUT])
+
+        for raw, expected in (("90", 90.0), (" 12.5 ", 12.5), ("abc", SC.DEFAULT_TIMEOUT),
+                              ("0", SC.DEFAULT_TIMEOUT), ("-3", SC.DEFAULT_TIMEOUT), ("", SC.DEFAULT_TIMEOUT)):
+            with patch.dict(os.environ, {"ANIFIN_CAST_TIMEOUT": raw}):
+                self.assertEqual(SC._timeout(), expected, raw)
+
 
 if __name__ == "__main__":
     unittest.main()

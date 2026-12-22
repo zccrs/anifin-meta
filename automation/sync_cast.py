@@ -16,9 +16,25 @@ API = "https://api.bgm.tv"
 UA = "AnifinMetadataSync/1.0 (+https://github.com/zccrs/anifin-meta)"
 
 
+DEFAULT_TIMEOUT = 25
+
+
+def _timeout():
+    """Per-request timeout; overridable for slow links via ANIFIN_CAST_TIMEOUT."""
+    raw = os.environ.get("ANIFIN_CAST_TIMEOUT", "").strip()
+    if raw:
+        try:
+            value = float(raw)
+        except ValueError:
+            value = 0
+        if value > 0:
+            return value
+    return DEFAULT_TIMEOUT
+
+
 def _get(url, binary=False):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
-    with urllib.request.urlopen(req, timeout=25) as r:
+    with urllib.request.urlopen(req, timeout=_timeout()) as r:
         data = r.read(16 * 1024 * 1024 + 1)
     if len(data) > 16 * 1024 * 1024:
         raise ValueError("response too large")
