@@ -8,8 +8,30 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import urllib.parse
+from types import SimpleNamespace
 
 import sync_cast as SC
+
+
+class _FakePILImage:
+    def __init__(self, raw):
+        self.raw = raw
+        self.size = (1, 1)
+
+    def convert(self, *args):
+        return self
+
+    def thumbnail(self, *args):
+        pass
+
+    def save(self, buf, fmt, quality=86):
+        buf.write(b"WEBP" + self.raw)
+
+
+class _FakeImageModule:
+    @staticmethod
+    def open(bio):
+        return _FakePILImage(bio.read())
 
 WORK_A_PATH = "动漫/2026年-春季番/示例番 (2026)"
 WORK_B_PATH = "动漫/2026年-春季番/第二部 (2026)"
@@ -39,6 +61,9 @@ class SyncCastTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
+        self._pil_patch = patch.dict(sys.modules, {"PIL": SimpleNamespace(Image=_FakeImageModule)})
+        self._pil_patch.start()
+        self.addCleanup(self._pil_patch.stop)
         self.write_root(works(), {"101": {"work_id": "w1"}, "102": {"work_id": "w2"}})
 
     def tearDown(self):
@@ -76,8 +101,8 @@ class SyncCastTests(unittest.TestCase):
             {"name": "声优A", "role": "旁白", "image": image_url(1)},
         ])
         self.assertNotIn("声优C", json.dumps(obj, ensure_ascii=False))
-        self.assertEqual(writes["cast/1.webp"], b"W" * 500)
-        self.assertEqual(writes["cast/2.webp"], b"W" * 500)
+        self.assertEqual(writes["cast/1.webp"], b"WEBP" + b"W" * 500)
+        self.assertEqual(writes["cast/2.webp"], b"WEBP" + b"W" * 500)
         self.assertNotIn("cast/3.webp", writes)
 
     def test_actor_cap_limits_to_30(self):
@@ -185,9 +210,9 @@ class SyncCastTests(unittest.TestCase):
 
         writes = self.plan({"101": [char("角色", [actor(1, "声优A")])]}, img=fetch)
         self.assertEqual(calls, ["https://img.example/small.jpg"])
-        self.assertEqual(writes["cast/1.webp"], b"N" * 400)
+        self.assertEqual(writes["cast/1.webp"], b"WEBP" + b"N" * 400)
         SC.apply_writes(self.root, writes)
-        self.assertEqual(cached.read_bytes(), b"N" * 400)
+        self.assertEqual(cached.read_bytes(), b"WEBP" + b"N" * 400)
         self.assertEqual(list((self.root / "cast").glob("*.anifin-tmp")), [])
 
     def test_image_fetch_failure_keeps_actor_without_image(self):
