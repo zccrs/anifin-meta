@@ -69,3 +69,8 @@ path = ["airing.json"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 zccrs; derived from catalog metadata rightsholders"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+[[annotations]]
+path = ["**/fanart.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "AniList, TMDB and respective rightsholders; compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "LicenseRef-AniList-API-Terms AND LicenseRef-TMDB-API-Terms AND LicenseRef-ThirdParty-Content-AllRightsReserved"
