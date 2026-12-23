@@ -3379,10 +3379,11 @@
     "tmdb": "88044",
     "title": "重来吧、魔王大人！",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "88044"
-    ]
+    ],
+    "kind": "tv"
   },
   "4687169f2a4e": {
     "tmdb": "",
@@ -3469,11 +3470,12 @@
   "d13a5e123ff6": {
     "tmdb": "91768",
     "title": "小书痴的下克上 领主的养女",
-    "source": "search_orig",
+    "source": "validated",
     "query": "本好きの下剋上 領主の養女",
     "cands": [
       "91768"
-    ]
+    ],
+    "kind": "tv"
   },
   "51dc96923c65": {
     "tmdb": "94404",
@@ -3603,11 +3605,12 @@
     "tmdb": "196285",
     "title": "异世界悠闲农家 第二季",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "196285"
     ],
-    "query": "异世界悠闲农家"
+    "query": "异世界悠闲农家",
+    "kind": "tv"
   },
   "cdf44593607c": {
     "tmdb": "245842",
@@ -3645,10 +3648,11 @@
     "tmdb": "80867",
     "title": "一脸嫌弃表情的妹子给你看胖次",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "80867"
-    ]
+    ],
+    "kind": "tv"
   },
   "4007b5c50b8d": {
     "tmdb": "60761",
@@ -3960,10 +3964,11 @@
     "tmdb": "101099",
     "title": "百妖谱·司府篇",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "101099"
-    ]
+    ],
+    "kind": "tv"
   },
   "271a7b242a56": {
     "tmdb": "113256",
@@ -3995,11 +4000,12 @@
     "tmdb": "99083",
     "title": "弱角友崎同学 第二季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "99083"
     ],
-    "query": "弱角友崎同学"
+    "query": "弱角友崎同学",
+    "kind": "tv"
   },
   "3109e6189c3c": {
     "tmdb": "45356",
@@ -4160,10 +4166,11 @@
     "tmdb": "87478",
     "title": "异世界四重奏",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "87478"
-    ]
+    ],
+    "kind": "tv"
   },
   "944117fb3e38": {
     "tmdb": "255083",
@@ -4179,12 +4186,13 @@
     "tmdb": "114478",
     "title": "星球大战：幻境 第三季",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "114478",
       "289324"
     ],
-    "query": "星球大战：幻境"
+    "query": "星球大战：幻境",
+    "kind": "tv"
   },
   "ad8e088718f8": {
     "tmdb": "",
@@ -4455,11 +4463,12 @@
   "779a3bca84a3": {
     "tmdb": "65930",
     "title": "我的英雄学院 最终季",
-    "source": "search_orig",
+    "source": "validated",
     "query": "僕のヒーローアカデミア FINAL SEASON",
     "cands": [
       "65930"
-    ]
+    ],
+    "kind": "tv"
   },
   "4c22fff55e29": {
     "tmdb": "296287",
@@ -4614,19 +4623,21 @@
     "tmdb": "137065",
     "title": "明日方舟：焰烬曙明",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "137065"
-    ]
+    ],
+    "kind": "tv"
   },
   "33a89cc2bd4e": {
     "tmdb": "82739",
     "title": "青春猪头少年不会梦到圣诞服女郎",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "82739"
-    ]
+    ],
+    "kind": "tv"
   },
   "1d66eabc4fea": {
     "tmdb": "280326",
@@ -4795,10 +4806,11 @@
     "tmdb": "96139",
     "title": "催眠麦克风",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "96139"
-    ]
+    ],
+    "kind": "tv"
   },
   "096351a94928": {
     "tmdb": "120089",
@@ -4842,10 +4854,11 @@
     "tmdb": "137065",
     "title": "明日方舟：冬隐归路",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "137065"
-    ]
+    ],
+    "kind": "tv"
   },
   "28c9fce6cc20": {
     "tmdb": "154526",
@@ -4901,10 +4914,11 @@
     "tmdb": "123525",
     "title": "世界尽头的圣骑士 铁锈之山的君王",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "123525"
-    ]
+    ],
+    "kind": "tv"
   },
   "1266983a8022": {
     "tmdb": "",
@@ -5015,11 +5029,12 @@
     "tmdb": "105211",
     "title": "铁路浪漫谭 第二季",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "105211"
     ],
-    "query": "铁路浪漫谭"
+    "query": "铁路浪漫谭",
+    "kind": "tv"
   },
   "a204e27b4204": {
     "tmdb": "131291",
@@ -5063,10 +5078,11 @@
     "tmdb": "67628",
     "title": "B-PROJECT ～热烈＊Love Call～",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "67628"
-    ]
+    ],
+    "kind": "tv"
   },
   "755a62fa041e": {
     "tmdb": "134924",
@@ -5303,11 +5319,12 @@
   "8ea54c732578": {
     "tmdb": "69346",
     "title": "迷你幼女战记2",
-    "source": "search_orig",
+    "source": "validated",
     "query": "ようじょしぇんき2",
     "cands": [
       "69346"
-    ]
+    ],
+    "kind": "tv"
   },
   "e6da71f74dff": {
     "tmdb": "240576",
@@ -5340,11 +5357,12 @@
     "tmdb": "336065",
     "title": "狐妖小红娘 黄风岭",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "336065",
       "75787"
-    ]
+    ],
+    "kind": "tv"
   },
   "f42d03b22dbc": {
     "tmdb": "110837",
@@ -5705,11 +5723,12 @@
     "tmdb": "138190",
     "title": "地球外少年少女",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "138190",
       "220599"
-    ]
+    ],
+    "kind": "tv"
   },
   "c4b93cbc4160": {
     "tmdb": "",
@@ -5783,11 +5802,12 @@
     "tmdb": "34660",
     "title": "最遊記RELOAD -ZEROIN",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "34660",
       "67009"
-    ]
+    ],
+    "kind": "tv"
   },
   "743d8f33da36": {
     "tmdb": "",
@@ -5858,11 +5878,12 @@
     "tmdb": "56559",
     "title": "闇芝居 十期",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "56559",
       "136895"
-    ]
+    ],
+    "kind": "tv"
   },
   "67d24386cf2a": {
     "tmdb": "",
@@ -6035,10 +6056,11 @@
     "tmdb": "67063",
     "title": "一人之下 5",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "67063"
-    ]
+    ],
+    "kind": "tv"
   },
   "5a7d8ee4a756": {
     "tmdb": "",
@@ -6152,19 +6174,21 @@
     "tmdb": "99080",
     "title": "彼得·格里尔的贤者时间 Super Extra",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "99080"
-    ]
+    ],
+    "kind": "tv"
   },
   "310b6d251396": {
     "tmdb": "61441",
     "title": "飙速宅男 突破极限",
-    "source": "search_orig",
+    "source": "validated",
     "query": "弱虫ペダル LIMIT BREAK",
     "cands": [
       "61441"
-    ]
+    ],
+    "kind": "tv"
   },
   "f4585d0f011a": {
     "tmdb": "213044",
@@ -6310,10 +6334,11 @@
     "tmdb": "53918",
     "title": "向山进发 Next Summit",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "53918"
-    ]
+    ],
+    "kind": "tv"
   },
   "5307a8584ce1": {
     "tmdb": "76139",
@@ -6446,11 +6471,12 @@
     "tmdb": "113217",
     "title": "全力兔子",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "113217",
       "296724"
-    ]
+    ],
+    "kind": "tv"
   },
   "ea3f45fe5f01": {
     "tmdb": "",
@@ -6471,11 +6497,12 @@
   "c68e8f489568": {
     "tmdb": "80007",
     "title": "增田幸助剧场 搞笑漫画日和GO",
-    "source": "search_orig",
+    "source": "validated",
     "query": "増田こうすけ劇場 ギャグマンガ日和GO",
     "cands": [
       "80007"
-    ]
+    ],
+    "kind": "tv"
   },
   "bd867d96c6d0": {
     "tmdb": "206484",
@@ -6644,10 +6671,11 @@
     "tmdb": "50712",
     "title": "黑执事 -绿之魔女篇-",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "50712"
-    ]
+    ],
+    "kind": "tv"
   },
   "7e765a458634": {
     "tmdb": "",
@@ -6658,11 +6686,12 @@
   "b924c076c1c7": {
     "tmdb": "345576",
     "title": "DemVAMPS 吸血恶魔",
-    "source": "search_orig",
+    "source": "validated",
     "query": "デヴァンプス",
     "cands": [
       "345576"
-    ]
+    ],
+    "kind": "tv"
   },
   "6f126c44c54e": {
     "tmdb": "288588",
@@ -6703,11 +6732,12 @@
   "f5c1ebd7f082": {
     "tmdb": "306565",
     "title": "DARK MACHINE 动画版",
-    "source": "search_orig",
+    "source": "validated",
     "query": "DARK MACHINE -The Animation-",
     "cands": [
       "306565"
-    ]
+    ],
+    "kind": "tv"
   },
   "aa2e25ad7750": {
     "tmdb": "342667",
@@ -6942,12 +6972,13 @@
     "tmdb": "83463",
     "title": "画江湖之不良人",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "83463",
       "67954",
       "216820"
-    ]
+    ],
+    "kind": "tv"
   },
   "dc07e3ba1397": {
     "tmdb": "287500",
@@ -6982,19 +7013,21 @@
     "tmdb": "106301",
     "title": "卡片战斗先导者 Divinez Deluxe篇",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "106301"
-    ]
+    ],
+    "kind": "tv"
   },
   "5170a0587b0e": {
     "tmdb": "38464",
     "title": "青之驱魔师 终夜篇",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "38464"
-    ]
+    ],
+    "kind": "tv"
   },
   "70201945e2f8": {
     "tmdb": "106449",
@@ -7082,11 +7115,12 @@
   "2513a73763f2": {
     "tmdb": "83121",
     "title": "辉夜大小姐想让我告白-超级浪漫-",
-    "source": "search_orig",
+    "source": "validated",
     "query": "かぐや様は告らせたい-ウルトラロマンティック-",
     "cands": [
       "83121"
-    ]
+    ],
+    "kind": "tv"
   },
   "e06a66719c07": {
     "tmdb": "",
@@ -7133,11 +7167,12 @@
   "0379f20e40e5": {
     "tmdb": "87473",
     "title": "八十龟酱观察日记 第四册",
-    "source": "search_orig",
+    "source": "validated",
     "query": "八十亀ちゃんかんさつにっき 4さつめ",
     "cands": [
       "87473"
-    ]
+    ],
+    "kind": "tv"
   },
   "c7b39e5c1c0c": {
     "tmdb": "103511",
@@ -7233,19 +7268,21 @@
     "tmdb": "84516",
     "title": "雄兵连3 雷霆万钧",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "84516"
-    ]
+    ],
+    "kind": "tv"
   },
   "1e3e21a1fb87": {
     "tmdb": "123670",
     "title": "创之界限 -#FFFFFF-",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "123670"
-    ]
+    ],
+    "kind": "tv"
   },
   "6ec1e791201d": {
     "tmdb": "117933",
@@ -7270,13 +7307,14 @@
     "tmdb": "70972",
     "title": "快把我哥带走 第五季",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "70972",
       "81875",
       "220284"
     ],
-    "query": "快把我哥带走"
+    "query": "快把我哥带走",
+    "kind": "tv"
   },
   "03e0206115f6": {
     "tmdb": "123684",
@@ -7301,20 +7339,22 @@
   "8c63f8e2892d": {
     "tmdb": "94523",
     "title": "魔法纪录 魔法少女小圆外传 Final SEASON -浅梦的黎明-",
-    "source": "search_orig",
+    "source": "validated",
     "query": "マギアレコード 魔法少女まどか☆マギカ外伝 Final SEASON ‐浅き夢の暁‐",
     "cands": [
       "94523"
-    ]
+    ],
+    "kind": "tv"
   },
   "b2e1ee5b348a": {
     "tmdb": "337331",
     "title": "妖神记 第六季",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "337331"
-    ]
+    ],
+    "kind": "tv"
   },
   "acede005525a": {
     "tmdb": "90293",
@@ -7457,10 +7497,11 @@
     "tmdb": "90999",
     "title": "理科生坠入情网，故尝试证明。",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "90999"
-    ]
+    ],
+    "kind": "tv"
   },
   "90bd07702623": {
     "tmdb": "",
@@ -7527,13 +7568,14 @@
     "tmdb": "106055",
     "title": "Love Live! Superstar!! 第三季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "106055",
       "290354",
       "222074"
     ],
-    "query": "Love Live! Superstar!!"
+    "query": "Love Live! Superstar!!",
+    "kind": "tv"
   },
   "aa1f15e43a9b": {
     "tmdb": "124003",
@@ -7743,10 +7785,11 @@
     "tmdb": "273332",
     "title": "吴承恩缉妖录",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "273332"
-    ]
+    ],
+    "kind": "tv"
   },
   "9a6e0de3954e": {
     "tmdb": "196568",
@@ -7924,10 +7967,11 @@
     "tmdb": "67345",
     "title": "Thunderbolt Fantasy 東離劍遊紀4",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "67345"
-    ]
+    ],
+    "kind": "tv"
   },
   "a577c371efb0": {
     "tmdb": "229192",
@@ -8388,11 +8432,12 @@
     "tmdb": "105248",
     "title": "赛博朋克：边缘行者 第二季",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "105248"
     ],
-    "query": "赛博朋克：边缘行者"
+    "query": "赛博朋克：边缘行者",
+    "kind": "tv"
   },
   "50cd6a3fac37": {
     "tmdb": "73223",
@@ -8585,10 +8630,11 @@
     "tmdb": "65844",
     "title": "为美好的世界献上祝福！",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "65844"
-    ]
+    ],
+    "kind": "tv"
   },
   "856af0039040": {
     "tmdb": "139168",
@@ -8646,30 +8692,33 @@
     "tmdb": "62564",
     "title": "吹响吧！上低音号",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "62564"
-    ]
+    ],
+    "kind": "tv"
   },
   "8dca65476111": {
     "tmdb": "223685",
     "title": "百炼飞升录二季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "223685"
-    ]
+    ],
+    "kind": "tv"
   },
   "33f58fe19ad1": {
     "tmdb": "46004",
     "title": "约会大作战 第五季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "46004",
       "51345"
     ],
-    "query": "约会大作战"
+    "query": "约会大作战",
+    "kind": "tv"
   },
   "8876b1338083": {
     "tmdb": "251708",
@@ -8707,10 +8756,11 @@
     "tmdb": "257045",
     "title": "太平天书之将魂觉醒",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "257045"
-    ]
+    ],
+    "kind": "tv"
   },
   "1f0632bd6b33": {
     "tmdb": "76075",
@@ -8752,10 +8802,11 @@
     "tmdb": "127473",
     "title": "眷思量之风烟迭起",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "127473"
-    ]
+    ],
+    "kind": "tv"
   },
   "3ddcf6ae9db6": {
     "tmdb": "215799",
@@ -8853,10 +8904,11 @@
     "tmdb": "50712",
     "title": "黑执事",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "50712"
-    ]
+    ],
+    "kind": "tv"
   },
   "2614ce14634d": {
     "tmdb": "302809",
@@ -8952,10 +9004,11 @@
     "tmdb": "105556",
     "title": "不要欺负我，长瀞同学 二次攻击",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "105556"
-    ]
+    ],
+    "kind": "tv"
   },
   "844e54f6d09e": {
     "tmdb": "65931",
@@ -8972,10 +9025,11 @@
     "tmdb": "102086",
     "title": "被神捡到的男人",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "102086"
-    ]
+    ],
+    "kind": "tv"
   },
   "269074addd5e": {
     "tmdb": "206558",
@@ -9199,10 +9253,11 @@
     "tmdb": "79514",
     "title": "我家大师兄有点靠谱",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "79514"
-    ]
+    ],
+    "kind": "tv"
   },
   "d293536e6cfd": {
     "tmdb": "",
@@ -9279,10 +9334,11 @@
     "tmdb": "337331",
     "title": "妖神记 第七季",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "337331"
-    ]
+    ],
+    "kind": "tv"
   },
   "2b83297d832d": {
     "tmdb": "48707",
@@ -9299,10 +9355,11 @@
     "tmdb": "102655",
     "title": "D4DJ All Mix",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "102655"
-    ]
+    ],
+    "kind": "tv"
   },
   "3eca58829227": {
     "tmdb": "",
@@ -9323,10 +9380,11 @@
     "tmdb": "83314",
     "title": "弦音 -连结的一射-",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "83314"
-    ]
+    ],
+    "kind": "tv"
   },
   "72ef9a34dab6": {
     "tmdb": "",
@@ -9386,10 +9444,11 @@
     "tmdb": "98229",
     "title": "今天开始闪耀登场",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "98229"
-    ]
+    ],
+    "kind": "tv"
   },
   "4105a5fa8c39": {
     "tmdb": "",
@@ -9556,30 +9615,33 @@
     "tmdb": "64196",
     "title": "不死者之王 第四季",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "64196"
     ],
-    "query": "不死者之王"
+    "query": "不死者之王",
+    "kind": "tv"
   },
   "db8f11fc3d7e": {
     "tmdb": "45997",
     "title": "打工吧！魔王大人 第二季 动画小剧场",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "45997"
     ],
-    "query": "打工吧！魔王大人"
+    "query": "打工吧！魔王大人",
+    "kind": "tv"
   },
   "bb2ac5032ba4": {
     "tmdb": "72636",
     "title": "来自深渊 烈日的黄金乡",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "72636"
-    ]
+    ],
+    "kind": "tv"
   },
   "2a987a198c59": {
     "tmdb": "",
@@ -9757,10 +9819,11 @@
     "tmdb": "46412",
     "title": "传颂之物 二人的白皇",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "46412"
-    ]
+    ],
+    "kind": "tv"
   },
   "359560fa4d7f": {
     "tmdb": "206878",
@@ -9788,10 +9851,11 @@
     "tmdb": "80713",
     "title": "邪神与厨二病少女 X",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "80713"
-    ]
+    ],
+    "kind": "tv"
   },
   "e70cdd6509d2": {
     "tmdb": "",
@@ -10088,11 +10152,12 @@
     "tmdb": "72505",
     "title": "带着智能手机闯荡异世界。 第二季",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "72505"
     ],
-    "query": "带着智能手机闯荡异世界。"
+    "query": "带着智能手机闯荡异世界。",
+    "kind": "tv"
   },
   "57dac2f5d9d6": {
     "tmdb": "204849",
@@ -10189,10 +10254,11 @@
     "tmdb": "261983",
     "title": "战神联盟",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "261983"
-    ]
+    ],
+    "kind": "tv"
   },
   "741a94afa4a5": {
     "tmdb": "229946",
@@ -10321,10 +10387,11 @@
     "tmdb": "249891",
     "title": "夜游生活！",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "249891"
-    ]
+    ],
+    "kind": "tv"
   },
   "a0c50e6c8547": {
     "tmdb": "223911",
@@ -10657,12 +10724,13 @@
     "tmdb": "243644",
     "title": "ELEMON",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "243644",
       "46303",
       "202198"
-    ]
+    ],
+    "kind": "tv"
   },
   "35f80bdde1a4": {
     "tmdb": "",
@@ -10752,10 +10820,11 @@
     "tmdb": "94199",
     "title": "民调局异闻录",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "94199"
-    ]
+    ],
+    "kind": "tv"
   },
   "9590b81c7ac0": {
     "tmdb": "",
