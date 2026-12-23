@@ -425,7 +425,8 @@ def collect_work(root, work, missing, search_fn=search):
                     continue
                 if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", t, re.I):
                     continue
-                if episode_number(t):
+                _ep = episode_number(t)
+                if _ep and any(_ep == n for _s, n in missing):
                     usable = True
                     break
             if usable:
