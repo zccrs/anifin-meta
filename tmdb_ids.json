@@ -4599,10 +4599,10 @@
     ]
   },
   "3647167e20e9": {
-    "tmdb": "341323",
+    "tmdb": "123249",
     "title": "更衣人偶坠入爱河 第二季",
     "year": "2025",
-    "source": "search",
+    "source": "anilist",
     "cands": [
       "341323"
     ]
@@ -5526,10 +5526,10 @@
     "source": "fail"
   },
   "1ab127a5bda0": {
-    "tmdb": "341323",
+    "tmdb": "123249",
     "title": "更衣人偶坠入爱河 第二季",
     "year": "2022",
-    "source": "search",
+    "source": "anilist",
     "cands": [
       "341323"
     ]
@@ -6417,10 +6417,11 @@
     "query": "仙逆剧场版 神临之战"
   },
   "312a8a92cc9b": {
-    "tmdb": "",
+    "tmdb": "215799",
     "title": "战队大失格 第二季",
     "year": "2025",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "178781"
   },
   "22697fdf8b1b": {
     "tmdb": "292624",
@@ -6790,10 +6791,10 @@
     "source": "fail"
   },
   "34dc14db29eb": {
-    "tmdb": "63164",
+    "tmdb": "308977",
     "title": "Keroro军曹☆",
     "year": "2026",
-    "source": "search",
+    "source": "anilist",
     "cands": [
       "63164",
       "308977",
@@ -7553,10 +7554,10 @@
     "query": "逆天剑神"
   },
   "36df3ad18af4": {
-    "tmdb": "57706",
+    "tmdb": "259140",
     "title": "乱马1／2",
     "year": "2026",
-    "source": "search",
+    "source": "anilist",
     "cands": [
       "57706",
       "259140"
@@ -8295,10 +8296,11 @@
     ]
   },
   "daca0eb033ba": {
-    "tmdb": "",
+    "tmdb": "105009",
     "title": "东京复仇者 三天战争篇",
     "year": "2026",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "178083"
   },
   "1d45c65e63af": {
     "tmdb": "220150",
@@ -8370,10 +8372,11 @@
     "source": "fail"
   },
   "62956bfcd742": {
-    "tmdb": "",
+    "tmdb": "95479",
     "title": "咒术回战 死灭回游 前篇",
     "year": "2026",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "172463"
   },
   "893e8a051deb": {
     "tmdb": "",
@@ -8548,10 +8551,11 @@
     "query": "Ichigo Aika Zatsu de Namaiki na Imouto to Warikirenai Ani"
   },
   "72149a4ffa60": {
-    "tmdb": "",
+    "tmdb": "76757",
     "title": "黄金神威 最终章",
     "year": "2026",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "166521"
   },
   "df185f5f3538": {
     "tmdb": "1313587",
@@ -9126,10 +9130,11 @@
     "source": "fail"
   },
   "639e93acabfd": {
-    "tmdb": "",
+    "tmdb": "60572",
     "title": "宝可梦 旅途 目标是宝可梦大师",
     "year": "2023",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "158870"
   },
   "7c9985d06790": {
     "tmdb": "291328",
@@ -9611,10 +9616,11 @@
     "query": "吞噬星空"
   },
   "549f4a4478c3": {
-    "tmdb": "",
+    "tmdb": "87978",
     "title": "萌妻食神之欢喜追婚",
     "year": "2022",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "141878"
   },
   "4ac80a8fb0f3": {
     "tmdb": "",
@@ -10887,10 +10893,11 @@
     "query": "永生"
   },
   "25337ca320b4": {
-    "tmdb": "",
+    "tmdb": "1374121",
     "title": "太素传奇",
     "year": "2024",
-    "source": "fail"
+    "source": "anilist",
+    "anilist": "137718"
   },
   "daa128e425ae": {
     "tmdb": "",
@@ -11435,5 +11442,19 @@
     "source": "tmdb-search",
     "kind": "tv",
     "query": "泰迪熊"
+  },
+  "7a0df88b94b8": {
+    "tmdb": "305313",
+    "title": "罗梅莉亚战记",
+    "year": "2026",
+    "source": "anilist",
+    "anilist": "180894"
+  },
+  "6f5fbcbceec9": {
+    "tmdb": "259140",
+    "title": "乱马1_2",
+    "year": "2026",
+    "source": "anilist",
+    "anilist": "209872"
   }
 }
