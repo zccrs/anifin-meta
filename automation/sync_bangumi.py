@@ -272,6 +272,23 @@ def source_episode(api, raw, today):
     return out
 
 
+def episode_signature(ep):
+    """Identity of an episode for duplicate detection (name + air date + plot).
+
+    Matches tools/dedupe_duplicate_episodes.py: Bangumi sometimes lists the same
+    episode twice inside one season (e.g. a mini/short series merged into a main
+    subject) and re-adding those copies after a cleanup creates phantom
+    episodes whose sidecars do not exist on disk.
+    """
+    if not isinstance(ep, dict):
+        return None
+    name = re.sub(r"[\s\W_]+", "", str(ep.get("name") or "")).casefold()
+    if not name:
+        return None
+    plot = re.sub(r"[\s\W_]+", "", str(ep.get("plot") or "")).casefold()
+    return (name, str(ep.get("aired") or "").strip(), plot)
+
+
 def tracked_files(root):
     raw = subprocess.check_output(["git", "-C", str(root), "ls-files", "-z"])
     return set(raw.decode().split("\0")) - {""}
@@ -510,6 +527,7 @@ def sync(root, api, today, tracked=None, periods=None):
                     put(stem + ".strm", f"{BASE}/v/placeholder/{work['id']}/S{_sn:02d}E{n:02d}\n".encode())
             eps = target_season.setdefault("episodes", [])
             existing = {int(e["ep"]) for e in eps if isinstance(e, dict) and str(e.get("ep", "")).isdigit()}
+            signatures = {sig for sig in (episode_signature(e) for e in eps) if sig}
             # Preserve the existing filename prefix, including curated punctuation.
             known_all = episode_files.get(path, {})
             known_files = known_all.get(target_sn, {}) if isinstance(known_all, dict) and target_sn in known_all else {}
@@ -542,8 +560,13 @@ def sync(root, api, today, tracked=None, periods=None):
                     ep = source_episode(api, raw, today)
                 if not ep or ep["ep"] in existing or ep["ep"] in seen:
                     continue
+                sig = episode_signature(ep)
+                if sig and sig in signatures:
+                    continue
                 n = ep["ep"]
                 seen.add(n)
+                if sig:
+                    signatures.add(sig)
                 stem = f"{path}/Season {target_sn:02d}/{prefix} - S{target_sn:02d}E{n:02d}"
                 # Existing files may be absent in a sparse checkout. Never overwrite them.
                 put(stem + ".nfo", episode_nfo(work, ep, target_sn))

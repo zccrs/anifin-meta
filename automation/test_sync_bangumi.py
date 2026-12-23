@@ -51,6 +51,24 @@ class SyncTest(unittest.TestCase):
             again, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1), **opts)
             self.assertEqual(again, {})
 
+    def test_skips_upstream_duplicate_episode_identity(self):
+        class DupAPI(FakeAPI):
+            def episodes(self, subject):
+                return [
+                    {"id": 1, "ep": 1, "airdate": "2026-10-01", "name": "第一集", "desc": ""},
+                    {"id": 2, "ep": 2, "airdate": "2026-10-08", "name": "第二集", "desc": ""},
+                    {"id": 3, "ep": 3, "airdate": "2026-10-01", "name": "第一集", "desc": ""},
+                    {"id": 4, "ep": 4, "airdate": "2026-10-15", "name": "第四集", "desc": "另一集"},
+                ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, _ = S.sync(root, DupAPI(), dt.date(2026, 12, 1),
+                               tracked=set(), periods=[(2026, 3)])
+            eps = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]["seasons"][0]["episodes"]
+            self.assertEqual([e["ep"] for e in eps], [1, 2, 4])
+            self.assertFalse(any("S01E03" in name for name in writes))
+
     def test_preserves_curated_episodes(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
