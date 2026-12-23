@@ -3635,12 +3635,13 @@
     "tmdb": "94039",
     "title": "非人哉 第三季 第二部分",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "94039",
       "292108"
     ],
-    "query": "非人哉"
+    "query": "非人哉",
+    "kind": "tv"
   },
   "06ddcab5f5bf": {
     "tmdb": "",
@@ -3695,10 +3696,11 @@
     "tmdb": "281233",
     "title": "光阴之外2",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "281233"
-    ]
+    ],
+    "kind": "tv"
   },
   "9230354c23b5": {
     "tmdb": "290019",
@@ -3734,10 +3736,11 @@
     "tmdb": "86031",
     "title": "石纪元 科学与未来",
     "year": "2026",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "86031"
-    ]
+    ],
+    "kind": "tv"
   },
   "5a2fd41caa71": {
     "tmdb": "236534",
@@ -4093,10 +4096,11 @@
     "tmdb": "210181",
     "title": "奇异贤伴 黑色天使",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "210181"
-    ]
+    ],
+    "kind": "tv"
   },
   "dfe9adf48402": {
     "tmdb": "128215",
@@ -4219,11 +4223,12 @@
     "tmdb": "221165",
     "title": "百姓贵族 第三季",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "221165"
     ],
-    "query": "百姓贵族"
+    "query": "百姓贵族",
+    "kind": "tv"
   },
   "1a54564db518": {
     "tmdb": "234776",
@@ -4404,10 +4409,11 @@
     "tmdb": "63926",
     "title": "一拳超人",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "63926"
-    ]
+    ],
+    "kind": "tv"
   },
   "52e9053213af": {
     "tmdb": "233295",
@@ -4534,19 +4540,21 @@
     "tmdb": "221301",
     "title": "宝可梦 礼宾部",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "221301"
-    ]
+    ],
+    "kind": "tv"
   },
   "68a07af3f02b": {
     "tmdb": "207468",
     "title": "怪獣８号",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "207468"
-    ]
+    ],
+    "kind": "tv"
   },
   "93c5fc68a15c": {
     "tmdb": "206343",
@@ -5656,10 +5664,11 @@
     "tmdb": "121964",
     "title": "瓦尼塔斯的手记",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "121964"
-    ]
+    ],
+    "kind": "tv"
   },
   "a2d76cedb686": {
     "tmdb": "93653",
@@ -5856,10 +5865,11 @@
     "tmdb": "106402",
     "title": "万圣街",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "106402"
-    ]
+    ],
+    "kind": "tv"
   },
   "8251b9752bd8": {
     "tmdb": "75865",
@@ -6521,10 +6531,11 @@
     "tmdb": "214587",
     "title": "再见，地球",
     "year": "2025",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "214587"
-    ]
+    ],
+    "kind": "tv"
   },
   "b891741ccc29": {
     "tmdb": "262330",
@@ -7198,20 +7209,22 @@
     "tmdb": "135475",
     "title": "时间囚徒 第二季",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "135475"
     ],
-    "query": "时间囚徒"
+    "query": "时间囚徒",
+    "kind": "tv"
   },
   "20c1aa4b193e": {
     "tmdb": "91768",
     "title": "小书痴的下克上 〜为了成为图书管理员而不择手段〜 领主的养女",
-    "source": "search_orig",
+    "source": "validated",
     "query": "本好きの下剋上 司書になるためには手段を選んでいられません 第3期",
     "cands": [
       "91768"
-    ]
+    ],
+    "kind": "tv"
   },
   "d5dec63cdfae": {
     "tmdb": "",
@@ -7244,11 +7257,12 @@
     "tmdb": "116753",
     "title": "凹凸世界 第四季",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "116753"
     ],
-    "query": "凹凸世界"
+    "query": "凹凸世界",
+    "kind": "tv"
   },
   "07f05429c9a8": {
     "tmdb": "",
@@ -7454,11 +7468,12 @@
   "0688ef17dc88": {
     "tmdb": "137390",
     "title": "小鸟之翼 -高尔夫少女的故事-",
-    "source": "search_orig",
+    "source": "validated",
     "query": "BIRDIE WING -Golf Girls' Story-",
     "cands": [
       "137390"
-    ]
+    ],
+    "kind": "tv"
   },
   "58667d7ab308": {
     "tmdb": "98823",
@@ -7594,13 +7609,14 @@
     "tmdb": "124003",
     "title": "完美世界 第五季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "124003",
       "7120",
       "271413"
     ],
-    "query": "完美世界"
+    "query": "完美世界",
+    "kind": "tv"
   },
   "f1717e9217af": {
     "tmdb": "",
@@ -7693,10 +7709,11 @@
     "tmdb": "90937",
     "title": "动物狂想曲",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "90937"
-    ]
+    ],
+    "kind": "tv"
   },
   "99fe9014af0e": {
     "tmdb": "",
@@ -8984,10 +9001,11 @@
     "tmdb": "97617",
     "title": "魔王学院的不适任者～史上最强的魔王始祖，转生就读子孙们的学校～",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "97617"
-    ]
+    ],
+    "kind": "tv"
   },
   "3ae7e0361b57": {
     "tmdb": "",
@@ -9048,12 +9066,13 @@
     "tmdb": "65931",
     "title": "文豪野犬 第四季",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "65931",
       "110837"
     ],
-    "query": "文豪野犬"
+    "query": "文豪野犬",
+    "kind": "tv"
   },
   "3d79ffbb4401": {
     "tmdb": "102086",
@@ -9241,21 +9260,23 @@
     "tmdb": "94039",
     "title": "非人哉 第二季 第二部分",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "94039",
       "292108"
     ],
-    "query": "非人哉"
+    "query": "非人哉",
+    "kind": "tv"
   },
   "237f5bf23a01": {
     "tmdb": "154681",
     "title": "兵主奇魂 下",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "154681"
-    ]
+    ],
+    "kind": "tv"
   },
   "8e11e6f14057": {
     "tmdb": "",
@@ -9317,22 +9338,24 @@
     "tmdb": "66885",
     "title": "武庚纪 第四季 下",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "66885",
       "299043",
       "234307"
     ],
-    "query": "武庚纪"
+    "query": "武庚纪",
+    "kind": "tv"
   },
   "4ccbe72d0da7": {
     "tmdb": "93653",
     "title": "虚構推理",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "93653"
-    ]
+    ],
+    "kind": "tv"
   },
   "e421911c4563": {
     "tmdb": "",
@@ -9572,10 +9595,11 @@
     "tmdb": "62745",
     "title": "在地下城寻求邂逅是否搞错了什么",
     "year": "2022",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "62745"
-    ]
+    ],
+    "kind": "tv"
   },
   "dc6e1738a409": {
     "tmdb": "",
@@ -9908,10 +9932,11 @@
     "tmdb": "104711",
     "title": "伊甸星原",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "104711"
-    ]
+    ],
+    "kind": "tv"
   },
   "69f29c50e741": {
     "tmdb": "",
@@ -10233,10 +10258,11 @@
     "tmdb": "75787",
     "title": "狐妖小红娘 无暮",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "75787"
-    ]
+    ],
+    "kind": "tv"
   },
   "b5f9da2e0341": {
     "tmdb": "",
@@ -10455,10 +10481,11 @@
     "tmdb": "75787",
     "title": "狐妖小红娘 镜花缘",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "75787"
-    ]
+    ],
+    "kind": "tv"
   },
   "5691d42538c3": {
     "tmdb": "106301",
@@ -10473,12 +10500,13 @@
     "tmdb": "30984",
     "title": "死神",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "30984",
       "2566",
       "117992"
-    ]
+    ],
+    "kind": "tv"
   },
   "08f0d9078508": {
     "tmdb": "",
@@ -10639,10 +10667,11 @@
     "tmdb": "102788",
     "title": "雾山五行",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "102788"
-    ]
+    ],
+    "kind": "tv"
   },
   "f13d39834d81": {
     "tmdb": "",
@@ -10718,10 +10747,11 @@
     "tmdb": "45997",
     "title": "打工吧！！魔王大人",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "45997"
-    ]
+    ],
+    "kind": "tv"
   },
   "7d5d5cdc908e": {
     "tmdb": "116042",
@@ -10746,11 +10776,12 @@
     "tmdb": "95479",
     "title": "咒术回战",
     "year": "2023",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "95479",
       "323824"
-    ]
+    ],
+    "kind": "tv"
   },
   "4fc00fa014b9": {
     "tmdb": "243644",
@@ -10950,11 +10981,12 @@
     "tmdb": "90660",
     "title": "拳愿阿修罗 Season2",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "90660"
     ],
-    "query": "拳愿阿修罗"
+    "query": "拳愿阿修罗",
+    "kind": "tv"
   },
   "3334f37afd6c": {
     "tmdb": "211709",
@@ -10996,11 +11028,12 @@
     "tmdb": "158373",
     "title": "尼尔：自动人形 Ver1.1a 第二季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "158373"
     ],
-    "query": "尼尔：自动人形 Ver1.1a"
+    "query": "尼尔：自动人形 Ver1.1a",
+    "kind": "tv"
   },
   "cf4df289205f": {
     "tmdb": "101972",
@@ -11024,12 +11057,13 @@
     "tmdb": "94039",
     "title": "非人哉 第二季",
     "year": "2024",
-    "source": "search",
+    "source": "validated",
     "cands": [
       "94039",
       "292108"
     ],
-    "query": "非人哉"
+    "query": "非人哉",
+    "kind": "tv"
   },
   "b71d26bb224e": {
     "tmdb": "",
