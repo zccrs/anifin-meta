@@ -19,6 +19,8 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import meta_core as MC
+
 TRUSTED_GROUPS = (
     "lolihouse", "喵萌", "豌豆", "桜都", "樱都", "nekomoe", "ani", "千夏", "幻樱",
     "极影", "dmg", "cass", "caso", "vcb", "dbd", "ai-raws", "shr", "诸神",
@@ -323,8 +325,14 @@ def season_mapping(work, seasons):
 
 def episode_files(root, extra_paths=()):
     # The index includes paths omitted by sparse checkout.
-    raw = subprocess.check_output(["git", "-C", str(root), "ls-files", "-z"]).decode().split("\0")
-    paths = set(raw) | set(extra_paths)
+    paths = set(MC.git_tracked_paths(root)) | set(extra_paths)
+    root = Path(root)
+    if not paths and root.is_dir():
+        # Local update layer is a plain directory, not a Git checkout.
+        try:
+            paths = {p.relative_to(root).as_posix() for p in root.rglob("*.strm")}
+        except OSError:
+            paths = set()
     result = {}
     for path in paths:
         match = re.fullmatch(r"(.*)/Season (\d+)/.+?S(\d+)E(\d+)(?:.*)?\.strm", path)
@@ -490,23 +498,33 @@ def _recency_key(work):
     return year, latest
 
 
-def plan(root, extra_paths, now, limit, search_fn=search):
+def source_document(work, season, episode, sources):
+    """Build a `.sources.json` document (shared by online and local refresh)."""
+    info = MC.attribution("public-rss")
+    sites = sorted({str(s.get("source") or "") for s in sources if isinstance(s, dict)} - {""})
+    return {
+        "schema": 1, "work_id": work.get("id"), "title": work.get("title"),
+        "year": str(work.get("year") or ""), "tmdb": str(work.get("tmdb") or ""),
+        "path": work.get("path"), "season": int(season), "episode": int(episode),
+        "default_index": 0, "sources": sources,
+        "license": info["license"],
+        "provenance": {"source": "public-rss", "sites": sites,
+                       "license": info["license"], "notice": "NOTICE.md"},
+    }
+
+
+def plan(root, extra_paths, now, limit, search_fn=search, catalog=None):
+    root = Path(root)
     extra_paths = set(extra_paths)
     new_sources = {p[:-5] + ".sources.json" for p in extra_paths if p.endswith(".strm")}
-    catalog = json.loads(gzip.decompress((root / CATALOG).read_bytes()))
+    if catalog is None:
+        catalog = json.loads(gzip.decompress((root / CATALOG).read_bytes()))
     state_path = root / STATE
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     entries = state.setdefault("works", {})
     files, existing = episode_files(root, extra_paths)
     tasks = []
-    airing_file = os.environ.get("ANIFIN_AIRING_FILE", "").strip()
-    airing_ids = None
-    if airing_file:
-        af = Path(airing_file)
-        if not af.is_absolute():
-            af = root / af
-        if af.exists():
-            airing_ids = {str(x.get("id")) for x in (json.loads(af.read_text(encoding="utf-8")).get("works") or [])}
+    airing_ids = MC.airing_ids(root)
     for work in catalog["works"]:
         if airing_ids is not None and str(work.get("id")) not in airing_ids:
             continue
@@ -547,20 +565,30 @@ def plan(root, extra_paths, now, limit, search_fn=search):
         workers = 6
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(12, workers))) as pool:
         results = list(pool.map(run_task, selected))
+    prov_entries = []
     for (_, _, wid, work, missing), (found, errors) in zip(selected, results):
         for (sn, ep), sources in found.items():
             path = missing[(sn, ep)]
-            obj = {"schema": 1, "work_id": wid, "title": work["title"],
-                   "year": str(work.get("year") or ""), "tmdb": str(work.get("tmdb") or ""),
-                   "path": work["path"], "season": sn, "episode": ep,
-                   "default_index": 0, "sources": sources}
+            obj = source_document(work, sn, ep, sources)
             writes[path] = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
+            prov_entries.append({
+                "path": path, "work_id": str(wid), "season": int(sn), "episode": int(ep),
+                "sources": len(sources),
+                "sites": sorted({str(s.get("source") or "") for s in sources
+                                 if isinstance(s, dict)} - {""}),
+                "source": "public-rss", "license": MC.attribution("public-rss")["license"],
+            })
         remaining = set(missing) - set(found)
         retry_hours = float(os.environ.get("ANIFIN_SOURCE_RETRY_HOURS") or "168")
         delay = 6 * 3600 if errors else int(retry_hours * 3600)
         entries[wid] = {"last_attempt": now, "retry_after": now + delay,
                         "missing": sorted([list(x) for x in remaining]), "errors": errors}
         print(f"{wid}: found {len(found)}/{len(missing)}, errors={','.join(errors) or 'none'}", flush=True)
+    if prov_entries:
+        MC.merge_provenance(root, writes, "episode_sources", prov_entries,
+                            key_fields=("path",),
+                            source="public-rss",
+                            license=MC.attribution("public-rss")["license"])
     if tasks:
         writes[STATE] = (json.dumps(state, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
     print(f"Source scan: eligible={len(tasks)}, attempted={min(limit, len(tasks))}, files={len(writes)}", flush=True)
@@ -579,16 +607,9 @@ def main():
     extra = Path(args.input_paths).read_bytes().decode().split("\0") if args.input_paths else []
     writes = plan(root, extra, int(time.time()), max(0, args.limit))
     if args.apply:
-        for name, data in writes.items():
-            dest = root / name
-            if not dest.resolve().is_relative_to(root) or dest.is_symlink():
-                raise ValueError("unsafe destination: " + name)
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            temp = dest.with_name(dest.name + ".anifin-tmp")
-            temp.write_bytes(data)
-            os.replace(temp, dest)
+        MC.apply_writes(root, writes)
         if args.paths_file:
-            Path(args.paths_file).write_bytes(b"".join(p.encode() + b"\0" for p in writes))
+            Path(args.paths_file).write_bytes(MC.paths_bytes(writes))
 
 
 if __name__ == "__main__":

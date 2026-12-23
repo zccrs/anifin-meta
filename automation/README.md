@@ -118,3 +118,20 @@ The collaboration workflow refreshes `platforms.json` from
 [bangumi-data](https://github.com/bangumi-data/bangumi-data) (CC BY 4.0).
 It matches typed TMDB IDs or unique normalized titles, preserves attributed
 links for unmatched existing works, and rejects invalid URLs.
+
+## Shared core and local refresh
+
+`meta_core.py` holds the logic shared by the GitHub Actions scripts and the
+app's local metadata refresh (`app/meta_auto.py`): reading `catalog.json.gz` and
+`airing.json`, selecting airing works, atomic safe writes, and
+provenance/license attribution. `local_refresh.py` calls the same collectors
+(`video_sources.collect_work`, `sync_cast.build_cast`, the Bilibili danmaku
+helpers, `sync_platforms.build`) and returns writes for the app's local update
+layer only; it never modifies the read-only built-in or official layers.
+
+Generated sidecars include `license`/`provenance` fields and record entries in
+`provenance/*.json` (`episode_sources`, `bangumi_cast`, `danmaku_bilibili`,
+`danmaku_feed`, `bangumi_sync`). The app triggers refresh passes from episode
+events and `video_events` wakeups; `tools/batch_import_metadata.py` batch-runs
+the ready-made Bangumi/TMDB/AniList/Fribb/media-index importers and records
+dataset-level provenance.

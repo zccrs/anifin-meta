@@ -10,6 +10,8 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+import meta_core as MC
+
 DEFAULT_URL = "https://unpkg.com/bangumi-data@0.3/dist/data.json"
 MAX_BYTES = 32 * 1024 * 1024
 
@@ -82,7 +84,9 @@ def build(catalog, data, rejected=None):
         item = items[next(iter(matches))]
         platforms = platforms_for(item, meta)
         if platforms:
+            info = MC.attribution("bangumi-data")
             result[str(work["id"])] = {"source": "bangumi-data", "license": "CC BY 4.0",
+                                      "source_url": info["url"],
                                       "title": item.get("title") or "", "platforms": platforms}
     return result
 
@@ -115,8 +119,7 @@ def main():
             raw = response.read(MAX_BYTES + 1)
     if len(raw) > MAX_BYTES:
         raise ValueError("feed too large")
-    with gzip.open(args.meta_root / "catalog.json.gz", "rt", encoding="utf-8") as f:
-        catalog = json.load(f)
+    catalog = MC.load_catalog(args.meta_root)
     rejected = set()
     result = build(catalog, json.loads(raw), rejected)
     print(f"Official platform matches: {len(result)} / {len(catalog['works'])}")

@@ -15,6 +15,8 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import meta_core as MC
+
 UA = "AnifinMetaSync/1.0 (https://github.com/zccrs/anifin-meta)"
 STATE = "automation/bangumi-state.json"
 CAT = "catalog.json.gz"
@@ -316,6 +318,7 @@ def sync(root, api, today, tracked=None, periods=None):
             if norm(alias):
                 names.setdefault(norm(alias), set()).add(w["id"])
     writes, notes = {}, []
+    prov_entries = []
     episode_files = {}
     for filename in sorted(tracked):
         match = re.fullmatch(r"(.*)/Season (\d+)/(.+) - S(\d+)E(\d+)\.strm", filename)
@@ -352,6 +355,7 @@ def sync(root, api, today, tracked=None, periods=None):
             if (not sid.isdigit() or subject.get("nsfw") or subject.get("platform") not in ("TV", "WEB")
                     or not str(subject.get("date") or "").startswith(str(year))):
                 continue
+            prov_entry = None
             aliases = {norm(subject.get(k)) for k in ("name_cn", "name")} - {""}
             entry = state["subjects"].get(sid)
             work = by_id.get(entry.get("work_id")) if entry else None
@@ -427,7 +431,8 @@ def sync(root, api, today, tracked=None, periods=None):
                         "plot": plot, "tmdb": "", "imdb": "",
                         "episodes": 0, "library": "动漫", "groups": [], "quality": [],
                         "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
-                        "seasons": [{"season": 1, "episodes": []}], "path": path, "quarters": [q]}
+                        "seasons": [{"season": 1, "episodes": []}], "path": path, "quarters": [q],
+                        "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
                     untranslated = []
                     if title_pending:
                         untranslated.append("title")
@@ -449,6 +454,12 @@ def sync(root, api, today, tracked=None, periods=None):
                     for a in aliases | {norm(title)}:
                         names.setdefault(a, set()).add(wid)
                     changed_catalog = True
+                    prov_entry = {
+                        "work_id": wid, "path": path, "subject_id": sid,
+                        "title": title, "episodes_added": 0, "created": True,
+                        "source": "bangumi", "license": MC.attribution("bangumi")["license"],
+                    }
+                    prov_entries.append(prov_entry)
                 if assigned.get(work["id"]) not in (None, sid):
                     notes.append(f"skip duplicate source mapping: {sid}")
                     continue
@@ -540,11 +551,24 @@ def sync(root, api, today, tracked=None, periods=None):
                 eps.append(ep)
                 existing.add(n)
                 changed_catalog = True
+                if prov_entry is None:
+                    prov_entry = {
+                        "work_id": work["id"], "path": path, "subject_id": sid,
+                        "title": work.get("title") or "", "episodes_added": 0,
+                        "created": False,
+                        "source": "bangumi", "license": MC.attribution("bangumi")["license"],
+                    }
+                    prov_entries.append(prov_entry)
+                prov_entry["episodes_added"] += 1
             eps.sort(key=lambda e: int(e.get("ep") or 0))
             work["episodes"] = max(int(work.get("episodes") or 0), max(existing, default=0))
     if changed_catalog:
         catalog["count"] = len(works)
         writes[CAT] = gzip.compress(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0)
+    if prov_entries:
+        MC.merge_provenance(root, writes, "bangumi_sync", prov_entries,
+                            key_fields=("work_id", "path"), source="bangumi",
+                            license=MC.attribution("bangumi")["license"])
     state_data = encode_json(state)
     if not state_path.exists() or state_path.read_bytes() != state_data:
         writes[STATE] = state_data

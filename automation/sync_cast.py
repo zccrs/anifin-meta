@@ -12,6 +12,7 @@ import urllib.parse
 from pathlib import Path
 
 from sync_danmaku import subject_ids
+import meta_core as MC
 
 STATE = "automation/cast-state.json"
 API = "https://api.bgm.tv"
@@ -92,10 +93,57 @@ def _fetch_webp(root, aid, url, fetch_bytes):
         return "", b""
 
 
-def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
+def cast_document(sid, actors):
+    """Build a `cast.json` document with attribution/provenance fields."""
+    info = MC.attribution("bangumi")
+    return {
+        "source": "bangumi", "subject_id": int(sid), "actors": actors,
+        "license": info["license"],
+        "source_url": "https://bgm.tv/subject/%s" % int(sid),
+        "provenance": {"name": info["name"], "url": info["url"],
+                       "license": info["license"], "terms": info["terms"]},
+    }
+
+
+def build_cast(root, sid, chars_fn, img_fn):
+    """Fetch characters for one subject; return (document, pending image files)."""
+    root = Path(root)
+    chars = chars_fn(sid) or []
+    actors, seen = [], set()
+    pending_imgs = {}
+    for ch in chars:
+        if not isinstance(ch, dict) or ch.get("type", 1) != 1:
+            continue
+        role = str(ch.get("name") or "")
+        for actor in ch.get("actors") or []:
+            if not isinstance(actor, dict):
+                continue
+            name = str(actor.get("name") or "")
+            if not name or (name, role) in seen:
+                continue
+            seen.add((name, role))
+            aid = str(actor.get("id") or "")
+            if not aid.isdigit():
+                import hashlib
+                aid = "h" + hashlib.sha1(name.encode()).hexdigest()[:12]
+            image, img_data = _fetch_webp(root, aid, _image_url(actor), img_fn)
+            if img_data:
+                pending_imgs[f"cast/{aid}.webp"] = img_data
+            actors.append({"name": name, "role": role, "image": image})
+            if len(actors) >= 30:
+                break
+        if len(actors) >= 30:
+            break
+    if not actors:
+        return None, {}
+    return cast_document(sid, actors), pending_imgs
+
+
+def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None, catalog=None):
     root = Path(root)
     limit = max(0, int(limit))
-    catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+    if catalog is None:
+        catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
     ids = subject_ids(root, catalog)
     state_path = root / STATE
     state = json.loads(state_path.read_text()) if state_path.exists() else {"works": {}}
@@ -118,47 +166,33 @@ def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
         chars_fn = lambda sid: _get(f"{API}/v0/subjects/{sid}/characters")
     if img_fn is None:
         img_fn = lambda url: _get(url, binary=True)
+    prov_entries = []
     for _, wid, work, sid in tasks[:limit]:
-        pending_imgs = {}
         prev = entries.get(wid, {})
         try:
-            chars = chars_fn(sid) or []
-            actors, seen = [], set()
-            for ch in chars:
-                if not isinstance(ch, dict) or ch.get("type", 1) != 1:
-                    continue
-                role = str(ch.get("name") or "")
-                for actor in ch.get("actors") or []:
-                    if not isinstance(actor, dict):
-                        continue
-                    name = str(actor.get("name") or "")
-                    if not name or (name, role) in seen:
-                        continue
-                    seen.add((name, role))
-                    aid = str(actor.get("id") or "")
-                    if not aid.isdigit():
-                        import hashlib
-                        aid = "h" + hashlib.sha1(name.encode()).hexdigest()[:12]
-                    image, img_data = _fetch_webp(root, aid, _image_url(actor), img_fn)
-                    if img_data:
-                        pending_imgs[f"cast/{aid}.webp"] = img_data
-                    actors.append({"name": name, "role": role, "image": image})
-                    if len(actors) >= 30:
-                        break
-                if len(actors) >= 30:
-                    break
-            if actors:
+            obj, pending_imgs = build_cast(root, sid, chars_fn, img_fn)
+            if obj:
                 writes.update(pending_imgs)
-                pending_imgs.clear()
-                obj = {"source": "bangumi", "subject_id": int(sid), "actors": actors}
-                writes[work["path"] + "/cast.json"] = (
+                path = work["path"] + "/cast.json"
+                writes[path] = (
                     json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
-                entries[wid] = {"last_attempt": now, "retry_after": now + 7 * 86400, "cast_count": len(actors)}
+                entries[wid] = {"last_attempt": now, "retry_after": now + 7 * 86400,
+                                "cast_count": len(obj["actors"])}
+                prov_entries.append({
+                    "path": path, "work_id": str(wid), "subject_id": int(sid),
+                    "actors": len(obj["actors"]),
+                    "with_image": sum(1 for a in obj["actors"] if a.get("image")),
+                    "source": "bangumi", "license": MC.attribution("bangumi")["license"],
+                })
             else:
                 entries[wid] = {"last_attempt": now, "retry_after": now + 7 * 86400, "cast_count": 0}
         except Exception as exc:
             print(f"Cast {wid}: {type(exc).__name__}")
             entries[wid] = {"last_attempt": now, "retry_after": now + 6 * 3600}
+    if prov_entries:
+        MC.merge_provenance(root, writes, "bangumi_cast", prov_entries,
+                            key_fields=("path",), source="bangumi",
+                            license=MC.attribution("bangumi")["license"])
     if tasks and limit:
         writes[STATE] = (json.dumps(state, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
     print(f"Cast scan: eligible={len(tasks)}, attempted={min(max(0, limit), len(tasks))}, files={len(writes)}")
@@ -166,15 +200,7 @@ def plan_cast(root, now, limit=30, chars_fn=None, img_fn=None):
 
 
 def apply_writes(root, writes):
-    root = Path(root).resolve()
-    for name, data in writes.items():
-        dest = root / name
-        if not dest.resolve().is_relative_to(root) or dest.is_symlink():
-            raise ValueError("unsafe destination: " + name)
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        tmp = dest.with_name(dest.name + ".anifin-tmp")
-        tmp.write_bytes(data)
-        os.replace(tmp, dest)
+    MC.apply_writes(root, writes)
 
 
 def main():
@@ -188,7 +214,7 @@ def main():
     if a.apply:
         apply_writes(a.root, writes)
         if a.paths_file:
-            Path(a.paths_file).write_bytes(b"".join(p.encode() + b"\0" for p in writes))
+            Path(a.paths_file).write_bytes(MC.paths_bytes(writes))
 
 
 if __name__ == "__main__":

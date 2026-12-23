@@ -17,6 +17,7 @@ import xml.etree.ElementTree as ET
 import zlib
 
 from video_sources import episode_files
+import meta_core as MC
 
 STATE = "automation/danmaku-state.json"
 MAX_RESPONSE = 32 * 1024 * 1024
@@ -57,20 +58,22 @@ def fetch(template, token, bangumi_id):
 
 
 def index_blobs(root):
-    data = subprocess.check_output(["git", "-C", str(root), "ls-files", "-s", "-z"]).decode()
-    result = {}
-    for row in data.split("\0"):
-        if row:
-            meta, path = row.split("\t", 1)
-            mode, sha, stage = meta.split()
-            if stage != "0":
-                raise ValueError("unmerged index")
-            result[path] = (mode, sha)
-    return result
+    return MC.git_index_blobs(root)
 
 
-def subject_ids(root, catalog):
-    state = json.loads((root / "automation/bangumi-state.json").read_text())
+def subject_ids(root, catalog, fallback_roots=()):
+    roots = [Path(root)] + [Path(x) for x in fallback_roots]
+    state = None
+    for base in roots:
+        path = base / "automation/bangumi-state.json"
+        if path.exists():
+            state = json.loads(path.read_text())
+            break
+    if state is None:
+        if fallback_roots:
+            state = {"subjects": {}}
+        else:
+            state = json.loads((Path(root) / "automation/bangumi-state.json").read_text())
     by_work = {}
     for sid, row in state.get("subjects", {}).items():
         wid = row.get("work_id")
@@ -79,24 +82,33 @@ def subject_ids(root, catalog):
     result = {}
     unresolved = []
     for work in catalog["works"]:
-        ids = by_work.get(work["id"], set())
-        try:
-            node = ET.parse(root / work["path"] / "tvshow.nfo").getroot()
+        ids = set(by_work.get(work["id"], set()))
+        for base in roots:
+            nfo = base / work["path"] / "tvshow.nfo"
+            if not nfo.exists():
+                continue
+            try:
+                node = ET.parse(nfo).getroot()
+            except (OSError, ET.ParseError):
+                continue
             sid = (node.findtext("bangumiid") or "").strip()
             if not sid:
                 sid = next(((n.text or "").strip() for n in node.findall("uniqueid")
                             if (n.get("type") or "").lower() == "bangumi"), "")
             if sid.isdigit():
                 ids = ids | {sid}
-        except (OSError, ET.ParseError):
-            pass
+            break
         if len(ids) == 1:
             result[work["id"]] = next(iter(ids))
         elif not ids:
             unresolved.append(work["id"])
     if unresolved:
         from subject_map import mapped_subject_ids
-        mapped = mapped_subject_ids(root, catalog)
+        mapped = {}
+        for base in roots:
+            mapped = mapped_subject_ids(base, catalog)
+            if mapped:
+                break
         for wid in unresolved:
             if wid in mapped:
                 result[wid] = mapped[wid]
@@ -132,14 +144,16 @@ def validate_feed(feed, sid):
             raise ValueError("unsupported payload format")
 
 
-def plan(root, extra_paths, template, token, now, limit=10, fetch_fn=fetch):
+def plan(root, extra_paths, template, token, now, limit=10, fetch_fn=fetch,
+         catalog=None, fallback_roots=()):
     if not template:
         print("Danmaku sync disabled: DANMAKU_FEED_URL is not configured")
         return {}
     if "{bangumi_id}" not in template or urllib.parse.urlsplit(template).scheme != "https":
         raise ValueError("DANMAKU_FEED_URL must be an HTTPS template with {bangumi_id}")
-    catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
-    ids = subject_ids(root, catalog)
+    if catalog is None:
+        catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+    ids = subject_ids(root, catalog, fallback_roots=fallback_roots)
     files, _ = episode_files(root, extra_paths)
     index = index_blobs(root)
     state_path = root / STATE
@@ -167,6 +181,7 @@ def plan(root, extra_paths, template, token, now, limit=10, fetch_fn=fetch):
         tasks.append((int(prev.get("last_attempt", 0)), wid, ids[wid], paths))
     tasks.sort(key=lambda x: (x[0], x[1]))
     writes = {}
+    prov_entries = []
     for _, wid, sid, paths in tasks[:limit]:
         prev = entries.get(wid, {})
         managed = dict(prev.get("managed") or {})
@@ -193,6 +208,12 @@ def plan(root, extra_paths, template, token, now, limit=10, fetch_fn=fetch):
                 sha = blob_hash(data)
                 if current != ("100644", sha):
                     writes[path] = data
+                    prov_entries.append({
+                        "path": path, "work_id": str(wid), "bangumi_id": str(sid),
+                        "season": ep["season"], "episode": ep["episode"],
+                        "source": feed["source"].get("name") or "",
+                        "license": feed["source"].get("license") or "",
+                    })
                 managed[path] = sha
         except (OSError, ValueError, TypeError, KeyError, ET.ParseError) as exc:
             # Never log a URL or token supplied by the operator.
@@ -200,6 +221,9 @@ def plan(root, extra_paths, template, token, now, limit=10, fetch_fn=fetch):
             error = True
         entries[wid] = {"last_attempt": now, "retry_after": now + (6 * 3600 if error else 7 * 86400),
                         "episodes": sorted([list(k) for k in paths]), "managed": managed}
+    if prov_entries:
+        MC.merge_provenance(root, writes, "danmaku_feed", prov_entries,
+                            key_fields=("path",), source="licensed-feed")
     if tasks and limit:
         writes[STATE] = encode(state)
     print(f"Danmaku: eligible={len(tasks)}, attempted={min(limit, len(tasks))}, files={len(writes)}")
@@ -388,11 +412,24 @@ def _match_bili_season(work, seasons, index_rows):
     return {sn: next(iter(ids)) for sn, ids in sn_map.items() if len(ids) == 1}
 
 
+def danmaku_document(wid, bangumi_id, season, episode, source, xml):
+    """Build the default Bilibili XML sidecar document."""
+    info = MC.attribution("bilibili_danmaku")
+    return {"schema": 1, "work_id": wid, "bangumi_id": bangumi_id,
+            "season": season, "episode": episode, "source": source,
+            "license": source.get("license") or info["license"],
+            "provenance": {"name": info["name"], "url": info["url"],
+                           "license": source.get("license") or info["license"]},
+            "format": "xml", "revision": str(int(time.time())), "data": xml}
+
+
 def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season_fn=_bili_season,
-                  xml_fn=_bili_xml, media_fn=_bili_media_season):
+                  xml_fn=_bili_xml, media_fn=_bili_media_season,
+                  catalog=None, fallback_roots=()):
     """默认弹幕模式：自动从 B站番剧索引匹配作品，按集 cid 下载 B站 XML 弹幕。"""
-    catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
-    ids = subject_ids(root, catalog)
+    if catalog is None:
+        catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+    ids = subject_ids(root, catalog, fallback_roots=fallback_roots)
     files, _ = episode_files(root, extra_paths)
     index = index_blobs(root)
     state_path = root / STATE
@@ -434,6 +471,7 @@ def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season
             tasks.append((int(prev.get("last_attempt", 0)), wid, work, seasons, paths, pending))
     tasks.sort(key=lambda x: (x[0], x[1]))
     writes = {}
+    prov_entries = []
     for _, wid, work, seasons, paths, pending in tasks[:limit]:
         prev = entries.get(wid, {})
         managed = dict(prev.get("managed") or {})
@@ -469,11 +507,9 @@ def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season
                     xml = xml_fn(cid)
                     if not xml:
                         continue
-                    obj = {"schema": 1, "work_id": wid, "bangumi_id": ids.get(wid, ""),
-                           "season": psn, "episode": pn,
-                           "source": {"name": "哔哩哔哩", "url": "https://www.bilibili.com/bangumi/play/ss%s" % sid,
-                                      "cid": int(cid), "license": "哔哩哔哩弹幕网用户使用协议"},
-                           "format": "xml", "revision": str(int(time.time())), "data": xml}
+                    source = {"name": "哔哩哔哩", "url": "https://www.bilibili.com/bangumi/play/ss%s" % sid,
+                              "cid": int(cid), "license": "哔哩哔哩弹幕网用户使用协议"}
+                    obj = danmaku_document(wid, ids.get(wid, ""), psn, pn, source, xml)
                     data = encode(obj)
                     if len(data) > MAX_RESPONSE:
                         raise ValueError("episode too large")
@@ -483,12 +519,23 @@ def plan_bilibili(root, extra_paths, now, limit=10, index_fn=_bili_index, season
                         continue
                     if cur != ("100644", sha):
                         writes[path] = data
+                        prov_entries.append({
+                            "path": path, "work_id": str(wid),
+                            "bangumi_id": str(ids.get(wid, "")),
+                            "season": psn, "episode": pn, "cid": int(cid),
+                            "source": "bilibili",
+                            "license": source["license"],
+                        })
                     managed[path] = sha
         except Exception as exc:
             print(f"Danmaku {wid}: {type(exc).__name__}")
             err = True
         entries[wid] = {"last_attempt": now, "retry_after": now + (6 * 3600 if err else 7 * 86400),
                         "episodes": sorted([list(k) for k in paths]), "managed": managed}
+    if prov_entries:
+        MC.merge_provenance(root, writes, "danmaku_bilibili", prov_entries,
+                            key_fields=("path",), source="bilibili",
+                            license=MC.attribution("bilibili_danmaku")["license"])
     if tasks and limit:
         writes[STATE] = encode(state)
     print(f"Danmaku Bilibili: eligible={len(tasks)}, attempted={min(limit, len(tasks))}, files={len(writes)}")
@@ -512,16 +559,9 @@ def main():
     else:
         writes = plan_bilibili(root, extra, int(time.time()), max(0, args.limit))
     if args.apply:
-        for name, data in writes.items():
-            dest = root / name
-            if not dest.resolve().is_relative_to(root) or dest.is_symlink():
-                raise ValueError("unsafe destination")
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            tmp = dest.with_name(dest.name + ".anifin-tmp")
-            tmp.write_bytes(data)
-            os.replace(tmp, dest)
+        MC.apply_writes(root, writes)
         if args.paths_file:
-            Path(args.paths_file).write_bytes(b"".join(p.encode() + b"\0" for p in writes))
+            Path(args.paths_file).write_bytes(MC.paths_bytes(writes))
 
 
 if __name__ == "__main__":
