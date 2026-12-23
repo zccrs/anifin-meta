@@ -396,8 +396,6 @@ def collect_work(root, work, missing, search_fn=search):
                 continue
             seen.add(identity)
             unique.append(c)
-            if len(unique) == 20:
-                break
         found[key] = unique
     return found, sorted(set(errors))
 
