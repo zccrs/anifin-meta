@@ -368,7 +368,8 @@ def aliases_for(root, work):
     aliases = [work.get("title") or ""]
     try:
         node = ET.parse(root / work["path"] / "tvshow.nfo").getroot()
-        aliases += [node.findtext("originaltitle") or "", node.findtext("title") or ""]
+        aliases += [node.findtext("originaltitle") or "", node.findtext("title") or "",
+                    node.findtext("sorttitle") or ""]
     except (OSError, ET.ParseError):
         pass
     # Episode file names keep the original (romaji/Japanese) title even when

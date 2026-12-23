@@ -175,6 +175,28 @@ class SourcesTests(unittest.TestCase):
             aliases = vs.aliases_for(root, work)
             self.assertIn("Code Geass Dakkan no Rozé", aliases)
 
+
+    def test_sequel_part_one_not_confused_with_part_two_releases(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = "动漫/2023年-夏季番/无职转生 第二季 (2023)"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text(
+                "<tv><title>无职转生 第二季</title><sorttitle>Mushoku Tensei II</sorttitle></tv>")
+            work = {"id": "c7b03755ca45", "title": "无职转生 第二季", "path": path, "year": "2023",
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1}, {"ep": 2}]}]}
+            def fake_search(site, query):
+                # 中文标题只会返回第二季后半（按总集号 13-24）的发布；罗马字标题才返回前半 1-13。
+                if "Mushoku Tensei II" in query:
+                    return [{"title": "Mushoku Tensei II - 01 [1080p]", "torrent": "magnet:?xt=urn:btih:aa"},
+                            {"title": "Mushoku Tensei II - 02 [1080p]", "torrent": "magnet:?xt=urn:btih:bb"}]
+                return [{"title": "无职转生 第二季 - 13 [1080p]", "torrent": "magnet:?xt=urn:btih:cc"},
+                        {"title": "无职转生 第二季 - 14 [1080p]", "torrent": "magnet:?xt=urn:btih:dd"}]
+            found, errors = vs.collect_work(root, work, {(1, 1): "a", (1, 2): "b"}, fake_search)
+            self.assertEqual(sorted(found), [(1, 1), (1, 2)])
+            self.assertEqual(errors, [])
+
     def test_dead_site_is_not_retried_for_every_alias(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
