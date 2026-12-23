@@ -140,6 +140,7 @@ def candidate_from_item(source, item, ep, batch=False, ep_range=None, season=1):
         "torrent_url": "" if magnet else torrent,
         "size": size or 0,
         "pub": str(item.get("pub") or ""),
+        "page_url": str(item.get("link") or "").strip(),
         "score": sc,
         "quality": q,
     }
@@ -203,6 +204,7 @@ def rss_items(data):
             ih = match.group(1) if match else ""
         out.append({"title": fields.get("title", ""), "torrent": torrent,
                     "infohash": ih, "size": size,
+                    "link": fields.get("link") or "",
                     "pub": fields.get("pubDate") or fields.get("published") or fields.get("updated") or ""})
     return out
 
@@ -347,6 +349,18 @@ def aliases_for(root, work):
     base = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", title, flags=re.I).strip()
     if base and base != title:
         aliases.append(base)
+    # Subtitles in catalogue titles (e.g. 无职转生 第二季 ～到了异世界…～) often
+    # sit between the franchise name and the season marker; add the head and
+    # the bare franchise name so search can find releases with either order.
+    for sep in ("～", "〜", "~"):
+        if sep in title:
+            head = title.split(sep, 1)[0].strip()
+            if head:
+                aliases.append(head)
+            root = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", head, flags=re.I).strip()
+            if root:
+                aliases.append(root)
+            break
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
 
 
@@ -358,12 +372,27 @@ def collect_work(root, work, missing, search_fn=search):
     season_map = season_mapping(work, seasons)
     for site in SITES:
         items = []
-        for alias in aliases[:4]:
+        for alias in aliases[:6]:
+            got = []
             try:
-                items.extend(search_fn(site, alias))
+                got = search_fn(site, alias)
+                items.extend(got)
             except Exception as exc:
                 errors.append(f"{site}: {type(exc).__name__}")
-            if any(matches_title(str(item.get("title") or ""), aliases) for item in items):
+            # Only stop on a usable single-episode hit; a season-batch result
+            # has a matching title but no episode number and must not suppress
+            # trying shorter aliases.
+            usable = False
+            for item in got:
+                t = str(item.get("title") or "")
+                if not matches_title(t, aliases):
+                    continue
+                if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", t, re.I):
+                    continue
+                if episode_number(t):
+                    usable = True
+                    break
+            if usable:
                 break
         for item in items:
             title = str(item.get("title") or "")
@@ -375,6 +404,11 @@ def collect_work(root, work, missing, search_fn=search):
             season = release_season(title)
             if season is None:
                 if len(seasons) != 1:
+                    continue
+                declared = title_season(work)
+                if declared and declared > 1:
+                    # A short alias can match season-1 releases; never assign a
+                    # season-less release to a catalogue entry declaring a later season.
                     continue
                 # Season-less releases are often an earlier season of a
                 # long-running show (e.g. a 2018 release matched against
