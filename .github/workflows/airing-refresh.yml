@@ -1,0 +1,63 @@
+name: Airing metadata refresh
+
+on:
+  schedule:
+    - cron: '11,41 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metadata-collaboration-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANIFIN_SOURCE_RETRY_HOURS: '6'
+      ANIFIN_SOURCES_WORKERS: '6'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            /.github/
+            /automation/
+            /catalog.json.gz
+            /platforms.json
+            /bangumi_tmdb.json
+            /tmdb_ids.json
+            /动漫/**/tvshow.nfo
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh newest/airing sources and danmaku
+        shell: bash
+        run: |
+          set -euo pipefail
+          : > "$RUNNER_TEMP/paths"
+          python automation/video_sources.py --apply --limit 8 --paths-file "$RUNNER_TEMP/source-paths"
+          cat "$RUNNER_TEMP/source-paths" >> "$RUNNER_TEMP/paths"
+          python automation/sync_danmaku.py --apply --limit 3 --paths-file "$RUNNER_TEMP/danmaku-paths"
+          cat "$RUNNER_TEMP/danmaku-paths" >> "$RUNNER_TEMP/paths"
+          if [[ -s "$RUNNER_TEMP/paths" ]]; then
+            GIT_LITERAL_PATHSPECS=1 git add --sparse --pathspec-from-file="$RUNNER_TEMP/paths" --pathspec-file-nul
+          fi
+          git diff --cached --check
+      - name: Commit and push
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --cached --quiet; then
+            echo "No metadata changes"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: refresh airing video sources and danmaku'
+          git push origin "HEAD:${GITHUB_REF_NAME}"

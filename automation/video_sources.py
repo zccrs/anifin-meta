@@ -544,7 +544,8 @@ def plan(root, extra_paths, now, limit, search_fn=search):
                    "default_index": 0, "sources": sources}
             writes[path] = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
         remaining = set(missing) - set(found)
-        delay = 6 * 3600 if errors else 7 * 86400
+        retry_hours = float(os.environ.get("ANIFIN_SOURCE_RETRY_HOURS") or "168")
+        delay = 6 * 3600 if errors else int(retry_hours * 3600)
         entries[wid] = {"last_attempt": now, "retry_after": now + delay,
                         "missing": sorted([list(x) for x in remaining]), "errors": errors}
         print(f"{wid}: found {len(found)}/{len(missing)}, errors={','.join(errors) or 'none'}", flush=True)
