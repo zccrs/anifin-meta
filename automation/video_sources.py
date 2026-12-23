@@ -400,6 +400,25 @@ def collect_work(root, work, missing, search_fn=search):
     return found, sorted(set(errors))
 
 
+def _recency_key(work):
+    """Sort helper: newer works first, then newer episode air dates."""
+    year = 0
+    raw_year = str(work.get("year") or "")
+    m = re.search(r"(19|20)\d{2}", raw_year)
+    if m:
+        try:
+            year = int(m.group(0))
+        except ValueError:
+            year = 0
+    latest = ""
+    for season in work.get("seasons") or []:
+        for ep in season.get("episodes") or []:
+            aired = str(ep.get("aired") or "")
+            if aired > latest:
+                latest = aired
+    return year, latest
+
+
 def plan(root, extra_paths, now, limit, search_fn=search):
     extra_paths = set(extra_paths)
     new_sources = {p[:-5] + ".sources.json" for p in extra_paths if p.endswith(".strm")}
@@ -427,12 +446,25 @@ def plan(root, extra_paths, now, limit, search_fn=search):
             continue
         priority = 0 if new_sources.intersection(missing.values()) else 1 if prev and new else 2
         tasks.append((priority, int(prev.get("last_attempt", 0)), work["id"], work, missing))
-    tasks.sort(key=lambda t: t[:3])
+    def _task_key(t):
+        year, latest = _recency_key(t[3])
+        latest_key = 0
+        if latest:
+            try:
+                latest_key = -int(latest.replace("-", ""))
+            except ValueError:
+                latest_key = 0
+        return (-year, latest_key, t[0], t[1], t[2])
+    tasks.sort(key=_task_key)
     writes = {}
     selected = tasks[:limit]
     def run_task(task):
         return collect_work(root, task[3], task[4], search_fn)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+    try:
+        workers = int(os.environ.get("ANIFIN_SOURCES_WORKERS") or "6")
+    except ValueError:
+        workers = 6
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(12, workers))) as pool:
         results = list(pool.map(run_task, selected))
     for (_, _, wid, work, missing), (found, errors) in zip(selected, results):
         for (sn, ep), sources in found.items():
