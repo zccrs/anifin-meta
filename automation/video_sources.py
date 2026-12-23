@@ -336,6 +336,34 @@ def episode_files(root, extra_paths=()):
     return result, {p for p in paths if p.endswith(".sources.json")}
 
 
+def _filename_aliases(root, work):
+    """Original-language titles from episode file names (e.g. romaji names).
+
+    The catalog title and tvshow.nfo often hold only the Chinese title, while
+    release sites index the show by its romaji/Japanese name. Episode NFO and
+    .strm file names keep that name ("Code Geass  Dakkan no Rozé - S01E01.nfo").
+    """
+    out = []
+    try:
+        seasons = sorted((root / work["path"]).glob("Season *"))
+    except (OSError, KeyError, TypeError):
+        return out
+    for folder in seasons[:3]:
+        try:
+            files = sorted(folder.glob("*.nfo"))[:1] + sorted(folder.glob("*.strm"))[:1]
+        except OSError:
+            continue
+        for path in files:
+            stem = re.sub(r"\s*-\s*S\d{1,2}E\d{1,3}.*$", "", path.stem)
+            stem = re.sub(r"\s*\(\d{4}\)$", "", stem)
+            stem = re.sub(r"\s+", " ", stem).strip()
+            if stem:
+                out.append(stem)
+        if out:
+            break
+    return out
+
+
 def aliases_for(root, work):
     aliases = [work.get("title") or ""]
     try:
@@ -343,6 +371,9 @@ def aliases_for(root, work):
         aliases += [node.findtext("originaltitle") or "", node.findtext("title") or ""]
     except (OSError, ET.ParseError):
         pass
+    # Episode file names keep the original (romaji/Japanese) title even when
+    # tvshow.nfo only carries the Chinese one, which release sites do not index.
+    aliases += _filename_aliases(root, work)
     # Some sites (notably Mikan) index a sequel under its base title, e.g.
     # "独步万古" while the catalog title is "独步万古 第二季".
     title = str(work.get("title") or "").strip()
@@ -357,9 +388,9 @@ def aliases_for(root, work):
             head = title.split(sep, 1)[0].strip()
             if head:
                 aliases.append(head)
-            root = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", head, flags=re.I).strip()
-            if root:
-                aliases.append(root)
+            head_root = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", head, flags=re.I).strip()
+            if head_root:
+                aliases.append(head_root)
             break
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
 
@@ -379,6 +410,10 @@ def collect_work(root, work, missing, search_fn=search):
                 items.extend(got)
             except Exception as exc:
                 errors.append(f"{site}: {type(exc).__name__}")
+                # A dead host (DNS/TLS/timeout) fails for every alias; only an
+                # HTTP error can be specific to the query, so keep trying then.
+                if not isinstance(exc, urllib.error.HTTPError):
+                    break
             # Only stop on a usable single-episode hit; a season-batch result
             # has a matching title but no episode number and must not suppress
             # trying shorter aliases.

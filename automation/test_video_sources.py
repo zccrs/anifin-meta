@@ -162,5 +162,38 @@ class SourcesTests(unittest.TestCase):
             self.assertIn(vs.STATE, vs.plan(root, [], 100, 10, lambda *_: []))
 
 
+    def test_filename_aliases_keep_original_title(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = "动漫/2024年-春季番/某中文名 (2024)"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (folder / "Code Geass  Dakkan no Rozé - S01E01.nfo").write_text("<episode/>")
+            (folder / "tvshow.nfo").write_text(
+                "<tv><title>某中文名</title><originaltitle>某中文名</originaltitle></tv>")
+            work = {"title": "某中文名", "path": path}
+            aliases = vs.aliases_for(root, work)
+            self.assertIn("Code Geass Dakkan no Rozé", aliases)
+
+    def test_dead_site_is_not_retried_for_every_alias(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = "动漫/2024年-春季番/Example Show 第二季 (2024)"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (folder / "Example Show - S01E01.nfo").write_text("<episode/>")
+            work = {"id": "abc", "title": "Example Show 第二季", "path": path, "year": "2024",
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}
+            aliases = vs.aliases_for(root, work)
+            self.assertGreater(len(aliases), 1)
+            calls = []
+            def dead(site, title):
+                calls.append(site)
+                raise TimeoutError()
+            found, errors = vs.collect_work(root, work, {(1, 1)}, dead)
+            self.assertEqual(found, {})
+            self.assertEqual(len(calls), len(vs.SITES))
+            self.assertTrue(all("TimeoutError" in e for e in errors))
+
 if __name__ == "__main__":
     unittest.main()

@@ -9,7 +9,10 @@ The source collector scans the entire catalog for missing per-episode
 `.sources.json` files. It searches Mikan, DMHY, ACG.RIP and Nyaa RSS, retains up
 to three ranked candidates, and never replaces existing source files. It does
 not download video files. Ambiguous titles and releases without a clear episode
-number are skipped. Whole-season releases are excluded.
+number are skipped. Whole-season releases are excluded. Searches also try the
+original-language title taken from episode file names (romaji names that the
+catalog title and `tvshow.nfo` often lack), and a site that fails to connect is
+not retried for the remaining aliases.
 
 Each run processes at most 30 works with missing sources, using three workers.
 New missing episodes are eligible immediately. Unsuccessful searches are retried
