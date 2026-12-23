@@ -63,3 +63,9 @@ path = ["bangumi_tmdb.json"]
 precedence = "override"
 SPDX-FileCopyrightText = "open-ani/bangumi-tmdb contributors; compilation copyright 2026 zccrs"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["airing.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 zccrs; derived from catalog metadata rightsholders"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"

@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 zccrs
+# SPDX-License-Identifier: CC-BY-NC-SA-4.0
 #!/usr/bin/env python3
 """维护 airing.json：记录仍在更新/未完结的番剧，完结后自动移除标记。"""
 import argparse
