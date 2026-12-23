@@ -53,10 +53,16 @@ SPDX-FileCopyrightText = "Bilibili and respective rightsholders; compilation cop
 SPDX-License-Identifier = "LicenseRef-Bilibili-User-Agreement AND LicenseRef-ThirdParty-Content-AllRightsReserved"
 
 [[annotations]]
-path = ["**/poster.webp", "**/*-thumb.webp", "**/*.nfo", "translation_cache.json"]
+path = ["**/poster.webp", "**/*.nfo", "translation_cache.json"]
 precedence = "override"
 SPDX-FileCopyrightText = "Third-party rightsholders; compilation/translations copyright 2026 zccrs"
 SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved"
+
+[[annotations]]
+path = ["**/*-thumb.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Third-party rightsholders (local media library, TMDB, etc.); compilation copyright 2026 zccrs"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0 AND LicenseRef-TMDB-API-Terms AND LicenseRef-ThirdParty-Content-AllRightsReserved"
 
 [[annotations]]
 path = ["bangumi_tmdb.json"]
