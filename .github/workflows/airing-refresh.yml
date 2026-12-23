@@ -20,6 +20,7 @@ jobs:
       PYTHONDONTWRITEBYTECODE: '1'
       ANIFIN_SOURCE_RETRY_HOURS: '6'
       ANIFIN_SOURCES_WORKERS: '6'
+      ANIFIN_AIRING_FILE: 'airing.json'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,6 +33,7 @@ jobs:
             /bangumi_tmdb.json
             /tmdb_ids.json
             /动漫/**/tvshow.nfo
+            /airing.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -41,6 +43,10 @@ jobs:
         run: |
           set -euo pipefail
           : > "$RUNNER_TEMP/paths"
+          python automation/update_airing.py --apply
+          if ! git diff --quiet -- airing.json; then
+            git add airing.json
+          fi
           python automation/video_sources.py --apply --limit 8 --paths-file "$RUNNER_TEMP/source-paths"
           cat "$RUNNER_TEMP/source-paths" >> "$RUNNER_TEMP/paths"
           python automation/sync_danmaku.py --apply --limit 3 --paths-file "$RUNNER_TEMP/danmaku-paths"

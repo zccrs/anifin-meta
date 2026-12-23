@@ -497,7 +497,17 @@ def plan(root, extra_paths, now, limit, search_fn=search):
     entries = state.setdefault("works", {})
     files, existing = episode_files(root, extra_paths)
     tasks = []
+    airing_file = os.environ.get("ANIFIN_AIRING_FILE", "").strip()
+    airing_ids = None
+    if airing_file:
+        af = Path(airing_file)
+        if not af.is_absolute():
+            af = root / af
+        if af.exists():
+            airing_ids = {str(x.get("id")) for x in (json.loads(af.read_text(encoding="utf-8")).get("works") or [])}
     for work in catalog["works"]:
+        if airing_ids is not None and str(work.get("id")) not in airing_ids:
+            continue
         missing = {}
         for season in work.get("seasons") or []:
             sn = int(season["season"])
