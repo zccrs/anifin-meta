@@ -3386,10 +3386,12 @@
     "kind": "tv"
   },
   "4687169f2a4e": {
-    "tmdb": "",
+    "tmdb": "124761",
     "title": "风姿物语 仙罗篇",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Fengzi Wuyu Xian Luo Pian"
   },
   "cc23ff8c6b96": {
     "tmdb": "",
@@ -3542,10 +3544,12 @@
     ]
   },
   "196805942216": {
-    "tmdb": "",
+    "tmdb": "1653994",
     "title": "遮天剧场版 背棺战王腾",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "遮天剧场版 背棺战王腾"
   },
   "ec2175561981": {
     "tmdb": "229192",
@@ -3674,10 +3678,12 @@
     "query": "入间同学入魔了"
   },
   "8b523c50ac59": {
-    "tmdb": "",
+    "tmdb": "1665092",
     "title": "吞噬星空剧场版 决战原始星",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "吞噬星空剧场版 决战原始星"
   },
   "851bbf0f1fb5": {
     "tmdb": "",
@@ -3862,15 +3868,12 @@
     "source": "fail"
   },
   "c5f3f4c160bc": {
-    "tmdb": "67814",
+    "tmdb": "206484",
     "title": "诛仙 第二季",
     "year": "2024",
-    "source": "search",
-    "cands": [
-      "67814",
-      "280326",
-      "227570"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "诛仙"
   },
   "07be550c27db": {
     "tmdb": "218493",
@@ -4157,10 +4160,12 @@
     "source": "fail"
   },
   "bd083bbdae29": {
-    "tmdb": "",
+    "tmdb": "1353364",
     "title": "转瞬即逝",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "转瞬即逝"
   },
   "2b3cf0db6e5f": {
     "tmdb": "87478",
@@ -4311,14 +4316,12 @@
     ]
   },
   "ceac561972e1": {
-    "tmdb": "280326",
+    "tmdb": "259537",
     "title": "剑来 第二季",
     "year": "2025",
-    "source": "search",
-    "cands": [
-      "280326",
-      "227570"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "剑来"
   },
   "6346515570ee": {
     "tmdb": "283880",
@@ -4407,15 +4410,12 @@
     ]
   },
   "52e9053213af": {
-    "tmdb": "33823",
+    "tmdb": "233295",
     "title": "仙剑奇侠传三",
     "year": "2025",
-    "source": "search",
-    "cands": [
-      "33823",
-      "233295",
-      "302035"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "仙剑奇侠传三"
   },
   "1884952cabcf": {
     "tmdb": "",
@@ -4561,14 +4561,11 @@
     "query": "神墓"
   },
   "d606fb576360": {
-    "tmdb": "130368",
+    "tmdb": "206534",
     "title": "苍兰诀 第二季",
     "year": "2025",
-    "source": "search",
-    "cands": [
-      "130368",
-      "206534"
-    ],
+    "source": "tmdb-search",
+    "kind": "tv",
     "query": "苍兰诀"
   },
   "2ffb73ff7568": {
@@ -4640,14 +4637,12 @@
     "kind": "tv"
   },
   "1d66eabc4fea": {
-    "tmdb": "280326",
+    "tmdb": "153869",
     "title": "紫川 第二季",
     "year": "2025",
-    "source": "search",
-    "cands": [
-      "280326",
-      "227570"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "紫川"
   },
   "b5b4609a0e89": {
     "tmdb": "107255",
@@ -4681,10 +4676,12 @@
     ]
   },
   "79c4d6da5d34": {
-    "tmdb": "",
+    "tmdb": "1488147",
     "title": "斗罗大陆剧场版 剑道尘心",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "斗罗大陆剧场版 剑道尘心"
   },
   "2adedcaf5acf": {
     "tmdb": "288404",
@@ -4873,14 +4870,12 @@
     "query": "极速车魂"
   },
   "c2343adf6494": {
-    "tmdb": "76570",
+    "tmdb": "1221210",
     "title": "画江湖之天罡",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "76570",
-      "321294"
-    ]
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "画江湖之天罡"
   },
   "fe0407ba48d6": {
     "tmdb": "",
@@ -5143,15 +5138,12 @@
     ]
   },
   "4c85665ca1b0": {
-    "tmdb": "25707",
+    "tmdb": "77240",
     "title": "足球小将",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "25707",
-      "24106",
-      "65835"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Captain Tsubasa Season 2 - Junior Youth-hen"
   },
   "edbcd8c2f4ec": {
     "tmdb": "106449",
@@ -5183,13 +5175,12 @@
     "query": "师兄啊师兄"
   },
   "d6e612d9028e": {
-    "tmdb": "108965",
+    "tmdb": "1211621",
     "title": "中国惊奇先生",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "108965"
-    ]
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "中国惊奇先生"
   },
   "3c7487f87776": {
     "tmdb": "113137",
@@ -5202,10 +5193,12 @@
     "query": "女友成堆"
   },
   "39f76bf48425": {
-    "tmdb": "",
+    "tmdb": "1205861",
     "title": "风起洛阳之双子追凶",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "风起洛阳之双子追凶"
   },
   "3ace526e3134": {
     "tmdb": "302824",
@@ -5284,15 +5277,11 @@
     ]
   },
   "d190ef6b5073": {
-    "tmdb": "107371",
+    "tmdb": "312823",
     "title": "一念永恒 第四季",
     "year": "2026",
-    "source": "search",
-    "cands": [
-      "107371",
-      "312823",
-      "331477"
-    ],
+    "source": "tmdb-search",
+    "kind": "tv",
     "query": "一念永恒"
   },
   "86f59dce67c8": {
@@ -5464,10 +5453,12 @@
     "query": "是王者啊？"
   },
   "cda25c55f800": {
-    "tmdb": "",
+    "tmdb": "123542",
     "title": "时光代理人 第三季 Part One",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "时光代理人"
   },
   "6309a6fd35b0": {
     "tmdb": "104518",
@@ -5639,10 +5630,12 @@
     "source": "fail"
   },
   "23588c607086": {
-    "tmdb": "",
+    "tmdb": "1112597",
     "title": "咏梅",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "咏梅"
   },
   "6fdcd50a2719": {
     "tmdb": "292676",
@@ -5748,10 +5741,12 @@
     ]
   },
   "89b4992b0254": {
-    "tmdb": "",
+    "tmdb": "1093774",
     "title": "摇滚永生",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "摇滚永生"
   },
   "44bd70d370a1": {
     "tmdb": "88806",
@@ -5810,10 +5805,12 @@
     "kind": "tv"
   },
   "743d8f33da36": {
-    "tmdb": "",
+    "tmdb": "946967",
     "title": "银河☆高速公路",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "银河☆高速公路"
   },
   "f82bc9a27735": {
     "tmdb": "",
@@ -6267,10 +6264,12 @@
     "source": "fail"
   },
   "ad35b02d475b": {
-    "tmdb": "",
+    "tmdb": "989937",
     "title": "七大罪 怨嗟的爱丁堡 前篇",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "七大罪 怨嗟的爱丁堡 前篇"
   },
   "60e7e0f50f30": {
     "tmdb": "",
@@ -6294,13 +6293,12 @@
     ]
   },
   "3be62df3eb24": {
-    "tmdb": "202990",
+    "tmdb": "1062071",
     "title": "两人份的证明",
     "year": "2022",
-    "source": "search",
-    "cands": [
-      "202990"
-    ]
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "两人份的证明"
   },
   "f16d0fbd7f66": {
     "tmdb": "232441",
@@ -6411,10 +6409,12 @@
     ]
   },
   "4f8cbff23cad": {
-    "tmdb": "",
+    "tmdb": "1483614",
     "title": "仙逆剧场版 神临之战",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "仙逆剧场版 神临之战"
   },
   "312a8a92cc9b": {
     "tmdb": "",
@@ -6553,16 +6553,20 @@
     ]
   },
   "e92626678862": {
-    "tmdb": "",
+    "tmdb": "1431009",
     "title": "神印王座剧场版 伊莱克斯传奇",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "神印王座剧场版 伊莱克斯传奇"
   },
   "297f5e87956e": {
-    "tmdb": "",
+    "tmdb": "130237",
     "title": "测不准的阿波连同学 第二季",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "测不准的阿波连同学"
   },
   "9cdbbe235dbd": {
     "tmdb": "154494",
@@ -6678,10 +6682,12 @@
     "kind": "tv"
   },
   "7e765a458634": {
-    "tmdb": "",
+    "tmdb": "1474048",
     "title": "鲁邦三世 钱形与两个鲁邦",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "鲁邦三世 钱形与两个鲁邦"
   },
   "b924c076c1c7": {
     "tmdb": "345576",
@@ -6821,16 +6827,20 @@
     ]
   },
   "1499ae556cee": {
-    "tmdb": "",
+    "tmdb": "220286",
     "title": "异修罗 第二季",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "异修罗"
   },
   "84c846e763c2": {
-    "tmdb": "",
+    "tmdb": "225458",
     "title": "火凤燎原 第二季",
     "year": "2025",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "火凤燎原"
   },
   "7c222fe32984": {
     "tmdb": "",
@@ -7553,10 +7563,12 @@
     ]
   },
   "538413887ddf": {
-    "tmdb": "",
+    "tmdb": "1360489",
     "title": "盒中之海",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "盒中之海"
   },
   "5875019d18d5": {
     "tmdb": "",
@@ -7657,14 +7669,12 @@
     "query": "镇魂街"
   },
   "1c4c5fd20cbf": {
-    "tmdb": "235589",
+    "tmdb": "272930",
     "title": "虎x鹤 妖师录",
     "year": "2024",
-    "source": "search",
-    "cands": [
-      "235589",
-      "272930"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "虎x鹤 妖师录"
   },
   "567ef3fb7997": {
     "tmdb": "106055",
@@ -7827,10 +7837,12 @@
     "source": "fail"
   },
   "b658a7a2b093": {
-    "tmdb": "",
+    "tmdb": "1398725",
     "title": "吞噬星空剧场版 血洛大陆",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "吞噬星空剧场版 血洛大陆"
   },
   "625c7d3a3ff1": {
     "tmdb": "69500",
@@ -8037,10 +8049,12 @@
     ]
   },
   "63bafa236ce5": {
-    "tmdb": "",
+    "tmdb": "1814090",
     "title": "永远的大和号 REBEL3199 第七章 虹色的轮回",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "永远的大和号 REBEL3199 第七章 虹色的轮回"
   },
   "2db40b38ec58": {
     "tmdb": "60761",
@@ -8170,10 +8184,12 @@
     "query": "完美世界"
   },
   "fa4e6ecebb41": {
-    "tmdb": "",
+    "tmdb": "1669841",
     "title": "死神 千年血战篇-祸进谭-",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "死神 千年血战篇-祸进谭-"
   },
   "62a4d78da9af": {
     "tmdb": "101099",
@@ -8185,10 +8201,12 @@
     ]
   },
   "5ec73f04bd00": {
-    "tmdb": "",
+    "tmdb": "1599191",
     "title": "仙逆剧场版 弑仙之战",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "仙逆剧场版 弑仙之战"
   },
   "3f1f83c81491": {
     "tmdb": "146339",
@@ -8392,10 +8410,12 @@
     "source": "fail"
   },
   "de602365758f": {
-    "tmdb": "",
+    "tmdb": "1614539",
     "title": "BanG Dream! Ave Mujica prima aurora",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "BanG Dream! Ave Mujica prima aurora"
   },
   "1ad1caa93ac8": {
     "tmdb": "306762",
@@ -8512,16 +8532,20 @@
     ]
   },
   "320ba95c8aba": {
-    "tmdb": "",
+    "tmdb": "1599184",
     "title": "斗破苍穹剧场版 双帝之战",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "斗破苍穹剧场版 双帝之战"
   },
   "217243c0031a": {
-    "tmdb": "",
+    "tmdb": "300015",
     "title": "草莓哀歌～粗糙又放肆的妹妹与无法干脆的哥哥～",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Ichigo Aika Zatsu de Namaiki na Imouto to Warikirenai Ani"
   },
   "72149a4ffa60": {
     "tmdb": "",
@@ -8530,10 +8554,12 @@
     "source": "fail"
   },
   "df185f5f3538": {
-    "tmdb": "",
+    "tmdb": "1313587",
     "title": "GROTESQQQUE -怪诞-",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "GROTESQQQUE -グロテスク-"
   },
   "a6f3e622bb39": {
     "tmdb": "",
@@ -8551,16 +8577,20 @@
     ]
   },
   "dc15d8eea6d9": {
-    "tmdb": "",
+    "tmdb": "910850",
     "title": "机动战士高达 闪光的哈萨维 喀耳刻的魔女",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "机动战士高达 闪光的哈萨维 喀耳刻的魔女"
   },
   "d8f1d21e0736": {
-    "tmdb": "",
+    "tmdb": "1461201",
     "title": "祈念守护人",
     "year": "2026",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "祈念守护人"
   },
   "9bb01ed24a51": {
     "tmdb": "134667",
@@ -8572,25 +8602,19 @@
     ]
   },
   "291cf8c10c9b": {
-    "tmdb": "91470",
+    "tmdb": "71194",
     "title": "全职高手",
     "year": "2024",
-    "source": "search",
-    "cands": [
-      "91470",
-      "71194",
-      "306929"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "全职高手"
   },
   "4d8ec8aaf590": {
-    "tmdb": "117992",
+    "tmdb": "312645",
     "title": "死神少爷与黑女仆 第三季",
     "year": "2024",
-    "source": "search",
-    "cands": [
-      "117992",
-      "312645"
-    ],
+    "source": "tmdb-search",
+    "kind": "tv",
     "query": "死神少爷与黑女仆"
   },
   "c3c09bb3bd52": {
@@ -8647,10 +8671,12 @@
     "query": "有兽焉"
   },
   "f032bc6ec0d1": {
-    "tmdb": "",
+    "tmdb": "218833",
     "title": "蔚蓝档案 动画版",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Blue Archive The Animation"
   },
   "02bede1ae973": {
     "tmdb": "240682",
@@ -8778,10 +8804,12 @@
     "source": "fail"
   },
   "8913e6af2c2b": {
-    "tmdb": "",
+    "tmdb": "257047",
     "title": "歌查德短篇动画 咔嚓动画 拿下富良洲高中七大不可思议吧！",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Gotchard Short Anime Gotchanime - Furasu Koukou Nanafushigi wo Gotcha Seyo!"
   },
   "020719337e1f": {
     "tmdb": "",
@@ -8840,15 +8868,12 @@
     ]
   },
   "c2a9ea0f94c1": {
-    "tmdb": "76806",
-    "title": "妖神记",
+    "tmdb": "337331",
+    "title": "妖神记 第八季",
     "year": "2024",
-    "source": "search",
-    "cands": [
-      "76806",
-      "337331",
-      "300017"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "妖神记"
   },
   "a5f3da36bf78": {
     "tmdb": "156571",
@@ -8879,16 +8904,20 @@
     "query": "Fate／Grand Order 藤丸立香想不明白"
   },
   "642ce3ead696": {
-    "tmdb": "",
+    "tmdb": "1265726",
     "title": "NICO／AGONY 苦痛",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "NICO AGONY"
   },
   "f0ebda4686b1": {
-    "tmdb": "",
+    "tmdb": "90855",
     "title": "圣斗士星矢：黄道十二宫战士 战斗圣域",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Saint Seiya Knights of the Zodiac Battle Sanctuary Part 2"
   },
   "b8fb791f9892": {
     "tmdb": "78941",
@@ -8911,15 +8940,12 @@
     "kind": "tv"
   },
   "2614ce14634d": {
-    "tmdb": "302809",
+    "tmdb": "83463",
     "title": "画江湖之不良人Ⅵ",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "302809",
-      "83463",
-      "67954"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "画江湖之不良人Ⅵ"
   },
   "e5dbe97b4289": {
     "tmdb": "128824",
@@ -8966,10 +8992,12 @@
     "source": "fail"
   },
   "84741087d67b": {
-    "tmdb": "",
+    "tmdb": "1027159",
     "title": "鲁邦三世 VS 猫眼三姐妹",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "鲁邦三世 VS 猫眼三姐妹"
   },
   "be7c60937210": {
     "tmdb": "248086",
@@ -8989,10 +9017,12 @@
     "source": "fail"
   },
   "95653585c5ee": {
-    "tmdb": "",
+    "tmdb": "1093017",
     "title": "同梦之旅",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "同梦之旅"
   },
   "4519c4671d44": {
     "tmdb": "",
@@ -9082,13 +9112,12 @@
     "query": "埃及神明们的日常"
   },
   "d2c4f386a9d0": {
-    "tmdb": "36048",
+    "tmdb": "1102431",
     "title": "天体観測",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "36048"
-    ]
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "天体観測"
   },
   "dcde97c3e9e5": {
     "tmdb": "",
@@ -9190,10 +9219,12 @@
     "source": "fail"
   },
   "03a56b2b470c": {
-    "tmdb": "",
+    "tmdb": "1102556",
     "title": "胡言乱语的世界情节剧",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "胡言乱语的世界情节剧"
   },
   "a69ac4095136": {
     "tmdb": "",
@@ -9239,14 +9270,11 @@
     ]
   },
   "cf69f1cbf795": {
-    "tmdb": "156688",
+    "tmdb": "312644",
     "title": "狩火之王 第二季",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "156688",
-      "312644"
-    ],
+    "source": "tmdb-search",
+    "kind": "tv",
     "query": "狩火之王"
   },
   "48fe900a1a17": {
@@ -9319,10 +9347,12 @@
     ]
   },
   "29e0fff446f0": {
-    "tmdb": "",
+    "tmdb": "1102552",
     "title": "一定要与猫和解",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "一定要与猫和解"
   },
   "85fb0a4c7ec0": {
     "tmdb": "",
@@ -9341,15 +9371,12 @@
     "kind": "tv"
   },
   "2b83297d832d": {
-    "tmdb": "48707",
+    "tmdb": "1102550",
     "title": "秘密的花园",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "48707",
-      "60138",
-      "113987"
-    ]
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "秘密的花园"
   },
   "d830dfd5afc4": {
     "tmdb": "102655",
@@ -9463,20 +9490,20 @@
     "source": "fail"
   },
   "59b3d298dba5": {
-    "tmdb": "280326",
+    "tmdb": "111576",
     "title": "影宅 第二季",
     "year": "2022",
-    "source": "search",
-    "cands": [
-      "280326",
-      "227570"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "影宅"
   },
   "625d0d053e44": {
-    "tmdb": "",
+    "tmdb": "64196",
     "title": "不死者之王 噗咧噗咧昴宿星团 4",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Overlord Ple Ple Pleiades 4"
   },
   "fc969fde08d0": {
     "tmdb": "79481",
@@ -9692,10 +9719,12 @@
     "source": "fail"
   },
   "bc653b80c005": {
-    "tmdb": "",
+    "tmdb": "877957",
     "title": "漂流家园",
     "year": "2022",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "漂流家园"
   },
   "406f6408131d": {
     "tmdb": "98123",
@@ -9765,14 +9794,12 @@
     "source": "fail"
   },
   "f47e6dec297b": {
-    "tmdb": "291010",
+    "tmdb": "206557",
     "title": "战国千年",
     "year": "2022",
-    "source": "search",
-    "cands": [
-      "291010",
-      "206557"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "战国千年"
   },
   "674e8f23dc63": {
     "tmdb": "",
@@ -9864,10 +9891,12 @@
     "source": "fail"
   },
   "1767e97d2488": {
-    "tmdb": "",
+    "tmdb": "80795",
     "title": "机动奥特曼 最终季",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "ULTRAMAN FINAL"
   },
   "ad000d0ffc1b": {
     "tmdb": "104711",
@@ -10514,14 +10543,12 @@
     "source": "fail"
   },
   "439a9e980b33": {
-    "tmdb": "280326",
+    "tmdb": "156571",
     "title": "永生 第二季",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "280326",
-      "227570"
-    ]
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "永生"
   },
   "7500313b1eb7": {
     "tmdb": "",
@@ -10586,10 +10613,12 @@
     "query": "百姓贵族"
   },
   "20b87ed642b5": {
-    "tmdb": "",
+    "tmdb": "1064835",
     "title": "七大罪 怨嗟的爱丁堡 后篇",
     "year": "2023",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "七大罪 怨嗟的爱丁堡 后篇"
   },
   "b88914b1572b": {
     "tmdb": "335043",
@@ -10638,14 +10667,11 @@
     "source": "fail"
   },
   "05bea0679f6d": {
-    "tmdb": "117992",
+    "tmdb": "312645",
     "title": "死神少爷与黑女仆 第二季",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "117992",
-      "312645"
-    ],
+    "source": "tmdb-search",
+    "kind": "tv",
     "query": "死神少爷与黑女仆"
   },
   "4290a20983ac": {
@@ -10943,10 +10969,12 @@
     "query": "女神咖啡厅"
   },
   "92abdb6e7514": {
-    "tmdb": "",
+    "tmdb": "238892",
     "title": "我要【格挡】一切 ～逆向误解的世界最强想成为冒险者～",
     "year": "2024",
-    "source": "fail"
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "Ore wa Subete wo [Parry] Suru Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai"
   },
   "d09e3f9f94f1": {
     "tmdb": "103874",
@@ -11037,13 +11065,12 @@
     "source": "fail"
   },
   "aac07f1d05e9": {
-    "tmdb": "83121",
+    "tmdb": "1575337",
     "title": "超辉夜姬！",
     "year": "2026",
-    "source": "search",
-    "cands": [
-      "83121"
-    ]
+    "source": "tmdb-search",
+    "kind": "movie",
+    "query": "超辉夜姬！"
   },
   "8907682864a1": {
     "tmdb": "91097",
@@ -11384,5 +11411,29 @@
     "year": "2026",
     "source": "media-index",
     "subject_id": "606716"
+  },
+  "4b3321f1deee": {
+    "tmdb": "223916",
+    "title": "肥志百科",
+    "year": "2026",
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "肥志百科"
+  },
+  "9a8482f81912": {
+    "tmdb": "303310",
+    "title": "宝可梦动画图鉴 第六季 云岫寻踪",
+    "year": "2026",
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "宝可梦动画图鉴"
+  },
+  "bc9e0e4100e2": {
+    "tmdb": "201834",
+    "title": "泰迪熊",
+    "year": "2026",
+    "source": "tmdb-search",
+    "kind": "tv",
+    "query": "泰迪熊"
   }
 }
