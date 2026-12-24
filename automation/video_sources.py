@@ -497,7 +497,7 @@ def _pick_mikan_entry(entries, aliases):
             best, best_score = e, score
     return best if best_score >= 50 else None
 
-def _mikan_bangumi_items(aliases):
+def _mikan_bangumi_items(aliases, year=None):
     """Port Ani-RSS Mikan lookup: search HTML -> /Home/Bangumi/<id> -> all subgroup rows/magnets."""
     bases = []
     for tpl in SITES.get("mikan_cn", ()):
@@ -554,6 +554,47 @@ def _mikan_bangumi_items(aliases):
                     out.append({"title": title, "torrent": magnet, "infohash": "", "size": size,
                                 "link": base + "/Home/Episode/" + (re.search(r'/Home/Episode/([0-9a-f]+)', row).group(1) if re.search(r'/Home/Episode/([0-9a-f]+)', row) else ""),
                                 "pub": pub, "subgroup": gname})
+            # Mikan 的番剧页只列每个字幕组最近的若干条（例如 LoliHouse 的
+            # 无职转生 2 期 只列到 10 集），但站内搜索能搜到 11-13 集。
+            # 用同一组搜索别名补全并按磁力去重，避免同一字幕组只有 10 集。
+            seen = {(it.get("torrent") or it.get("link") or it.get("title")) for it in out}
+            for q in [a for a in aliases if a][:3]:
+                try:
+                    sp = _mikan_html_items(base, q)
+                except Exception:
+                    continue
+                for row in re.findall(r"<tr[^>]*>(.*?)</tr>", sp, re.S):
+                    title_m = re.search(r'<a[^>]*class="magnet-link-wrap"[^>]*>(.*?)</a>', row, re.S)
+                    magnet_m = re.search(r'data-clipboard-text="([^"]+)"', row)
+                    if not title_m or not magnet_m:
+                        continue
+                    title = _html.unescape(re.sub(r"<[^>]+>", "", title_m.group(1))).strip()
+                    magnet = _html.unescape(magnet_m.group(1)).strip()
+                    key = magnet or title
+                    if not title or not magnet or key in seen:
+                        continue
+                    if not matches_title(title, aliases):
+                        continue
+                    seen.add(key)
+                    size_m = re.search(r">\s*(\d+(?:\.\d+)?)\s*([KMGT]B)\s*<", row, re.I)
+                    size = 0
+                    if size_m:
+                        mult = {"KB": 1024, "MB": 1024**2, "GB": 1024**3, "TB": 1024**4}.get(size_m.group(2).upper(), 1)
+                        try:
+                            size = int(float(size_m.group(1)) * mult)
+                        except ValueError:
+                            size = 0
+                    date_m = re.search(r"(\d{4}/\d{2}/\d{2}(?:\s+\d{2}:\d{2}(?::\d{2})?)?)", row)
+                    pub = date_m.group(1) if date_m else ""
+                    if year:
+                        ym = re.search(r"(19|20)\d{2}", str(year))
+                        pm = re.search(r"(19|20)\d{2}", pub)
+                        if ym and pm and ym.group(0) != pm.group(0):
+                            continue
+                    ep_m = re.search(r"/Home/Episode/([0-9a-f]+)", row)
+                    out.append({"title": title, "torrent": magnet, "infohash": "", "size": size,
+                                "link": base + "/Home/Episode/" + (ep_m.group(1) if ep_m else ""),
+                                "pub": pub, "subgroup": ""})
             if out:
                 return out
         except Exception:
@@ -575,10 +616,11 @@ def _work_bgm_id(root, work):
 def _anime_garden_items(bgm_id, api_host="https://api.animes.garden"):
     if not bgm_id:
         return []
-    data = urllib.parse.urlencode({"subject": str(bgm_id), "pageSize": "200", "duplicate": "false"}).encode()
-    req = urllib.request.Request(api_host.rstrip("/") + "/resources", data=data,
-                                 headers={"User-Agent": UA, "Accept": "application/json",
-                                          "Content-Type": "application/x-www-form-urlencoded"})
+    # GET + query string is required: POST form currently ignores `subject`
+    # and returns the global latest feed (polluting every work with random titles).
+    query = urllib.parse.urlencode({"subject": str(bgm_id), "pageSize": "200", "duplicate": "false"})
+    req = urllib.request.Request(api_host.rstrip("/") + "/resources?" + query,
+                                 headers={"User-Agent": UA, "Accept": "application/json"})
     try:
         d = json.loads(urllib.request.urlopen(req, timeout=20).read() or b"{}")
     except Exception:
@@ -638,7 +680,7 @@ def collect_work(root, work, missing, search_fn=search):
         items = []
         trusted = False
         if site == "mikan_cn" and search_fn is search:
-            items = _mikan_bangumi_items(aliases)
+            items = _mikan_bangumi_items(aliases, work.get("year"))
             aliases_to_search = []
             trusted = True
         elif site == "anime_garden" and search_fn is search:

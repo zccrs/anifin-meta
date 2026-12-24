@@ -10,26 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:8788d705d374488514cafc6b14a77265b0c98fbd",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 910268416,
-      "pub": "2026-12-23T13:24:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/8788d705d374488514cafc6b14a77265b0c98fbd",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 9
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] Dreamland - 09 [CR][1080P][DUAL][CHS&CHT&EN][MKV]",
@@ -122,8 +102,7 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt",
-      "anime_garden"
+      "anibt"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -8,90 +8,11 @@
   "season": 1,
   "episode": 24,
   "default_index": 0,
-  "sources": [
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[ANi] 重生者的魔法一定要特別 第二季 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
-      "magnet": "magnet:?xt=urn:btih:XUNSALTL3LVUDH7LMYZB4Q5XRFJTLUR2",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 315830272,
-      "pub": "2026-12-23T17:25:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733315_ANi_-_24_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
-      "score": 600,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ANi"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 重生者的魔法一定要特別 第二季 / Kikansha no Mahou wa Tokubetsu desu 2nd Season - 24 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:362034790dadb10fe9f41fa03eb3469c8cbed9a3",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 262006784,
-      "pub": "2026-12-23T17:26:02.706Z",
-      "page_url": "https://bangumi.moe/torrent/6b2c042a992853e4c93fad76",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[黒ネズミたち] 重生者的魔法一定要特別 第二季 / Kikansha no Mahou wa Tokubetsu desu 2nd Season - 24 (Baha 1920x1080 AVC AAC MP4)",
-      "magnet": "magnet:?xt=urn:btih:a80f53d094350c4ba44f7c4f17d843fc5de29287",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 330950656,
-      "pub": "2026-12-23T17:25:50.996Z",
-      "page_url": "https://bangumi.moe/torrent/6b2c041e992853e4c93fac11",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "group": "黒ネズミたち"
-      },
-      "episode": 24
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[LoliHouse] 归还者的魔法要特别 / 重生者的魔法一定要特别 / Kikansha no Mahou wa Tokubetsu desu - 24 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END](检索：第二季)",
-      "magnet": "magnet:?xt=urn:btih:S25HUAEXNUEIPQRDDA3ZMLIAR22WCOEF",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 335753216,
-      "pub": "2026-12-24T08:08:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733324_LoliHouse_Kikansha_no_Mahou_wa_Tokubetsu_desu_-_24_WebRip_1080p_HEVC-10bit_AAC_END.html",
-      "score": 875,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "LoliHouse"
-      },
-      "episode": 24
-    }
-  ],
+  "sources": [],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
-    "sites": [
-      "anime_garden"
-    ],
+    "sites": [],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
   }

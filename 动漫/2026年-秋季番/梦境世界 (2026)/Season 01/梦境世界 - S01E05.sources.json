@@ -10,44 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[GM-Team][国漫][雪中悍刀行][Warriors Brisk in Snow][2026][05][HEVC][GB][4K]",
-      "magnet": "magnet:?xt=urn:btih:RJDPWLBLRK44Y3JZ4FHD6D4GCLQJ4KHI",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 1395863552,
-      "pub": "2026-12-23T15:35:00.000Z",
-      "page_url": "https://share.dmhy.org/topics/view/733306_GM-Team_Warriors_Brisk_in_Snow_2026_05_HEVC_GB_4K.html",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 5
-    },
-    {
-      "source": "anime_garden",
-      "season": 1,
-      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:e6f0bf914aab80894a72aa1412e9a646c0371752",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 905969664,
-      "pub": "2026-12-23T13:28:00.000Z",
-      "page_url": "https://mikanani.me/Home/Episode/e6f0bf914aab80894a72aa1412e9a646c0371752",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "subtitles": "中文",
-        "group": "Nix-Raws"
-      },
-      "episode": 5
-    },
-    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[火影忍者疾风传(Naruto Shippuuden)] 第27章「鹿丸秘传 暗默中浮现的云朵」第5话「东云」[493(713)][1080p+720p][mkv][简/繁]（附网盘）",
@@ -177,7 +139,6 @@
     "source": "public-rss",
     "sites": [
       "anibt",
-      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
