@@ -197,6 +197,31 @@ class SourcesTests(unittest.TestCase):
             self.assertEqual(sorted(found), [(1, 1), (1, 2)])
             self.assertEqual(errors, [])
 
+    def test_wrong_season_hit_does_not_stop_alias_search(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = "动漫/2023年-夏季番/无职转生 第二季 (2023)"
+            folder = root / path / "Season 01"
+            folder.mkdir(parents=True)
+            (root / path / "tvshow.nfo").write_text(
+                "<tv><title>无职转生 第二季</title><sorttitle>Mushoku Tensei II</sorttitle></tv>")
+            work = {"id": "c7b03755ca45", "title": "无职转生 第二季", "path": path, "year": "2023",
+                    "seasons": [{"season": 1, "episodes": [{"ep": i} for i in range(1, 14)]}]}
+            def fake_search(site, query):
+                if "无职转生 第二季" in query and "～" in query:
+                    return []
+                if "Mushoku Tensei II" in query:
+                    return [{"title": "Mushoku Tensei Jobless Reincarnation S03E13 1080p",
+                             "torrent": "magnet:?xt=urn:btih:aa"}]
+                if "无职转生 第二季" in query:
+                    return [{"title": "无职转生 第二季 - 07 [1080p]",
+                             "torrent": "magnet:?xt=urn:btih:bb"}]
+                return []
+            missing = {(1, i): f"e{i}" for i in range(1, 14)}
+            found, errors = vs.collect_work(root, work, missing, fake_search)
+            self.assertEqual(sorted(found), [(1, 7)])
+            self.assertEqual(errors, [])
+
     def test_dead_site_is_not_retried_for_every_alias(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

@@ -404,6 +404,25 @@ def aliases_for(root, work):
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
 
 
+def resolve_season(work, title, seasons):
+    season = release_season(title)
+    if season is None:
+        if len(seasons) != 1:
+            return None
+        declared = title_season(work)
+        if declared and declared > 1:
+            # A short alias can match season-1 releases; never assign a
+            # season-less release to a catalogue entry declaring a later season.
+            return None
+        # Season-less releases are often an earlier season of a
+        # long-running show (e.g. a 2018 release matched against
+        # "星辰变 第六季" from 2025), so skip ones that predate it.
+        if older_release(title, work):
+            return None
+        season = next(iter(seasons))
+    return season_mapping(work, seasons).get(season, season)
+
+
 def collect_work(root, work, missing, search_fn=search):
     aliases = aliases_for(root, work)
     found = {}
@@ -434,7 +453,8 @@ def collect_work(root, work, missing, search_fn=search):
                 if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", t, re.I):
                     continue
                 _ep = episode_number(t)
-                if _ep and any(_ep == n for _s, n in missing):
+                _season = resolve_season(work, t, seasons)
+                if _ep and _season is not None and (_season, _ep) in missing:
                     usable = True
                     break
             if usable:
@@ -446,22 +466,9 @@ def collect_work(root, work, missing, search_fn=search):
             if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", title, re.I):
                 continue
             ep = episode_number(title)
-            season = release_season(title)
-            if season is None:
-                if len(seasons) != 1:
-                    continue
-                declared = title_season(work)
-                if declared and declared > 1:
-                    # A short alias can match season-1 releases; never assign a
-                    # season-less release to a catalogue entry declaring a later season.
-                    continue
-                # Season-less releases are often an earlier season of a
-                # long-running show (e.g. a 2018 release matched against
-                # "星辰变 第六季" from 2025), so skip ones that predate it.
-                if older_release(title, work):
-                    continue
-                season = next(iter(seasons))
-            season = season_map.get(season, season)
+            season = resolve_season(work, title, seasons)
+            if season is None or ep is None:
+                continue
             if (season, ep) not in missing:
                 continue
             candidate = candidate_from_item({"id": site}, item, ep, season=season)
