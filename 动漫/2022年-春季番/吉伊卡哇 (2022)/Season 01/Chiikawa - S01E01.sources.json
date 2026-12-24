@@ -168,6 +168,25 @@
         "group": "NC-Raws"
       },
       "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Chiikawa - S01E01 (ちいかわ) [YTB.WEB-DL 1080P AVC, Opus M-AUD, M-SUB][2DA4FD42]",
+      "magnet": "magnet:?xt=urn:btih:083f9add8462036602df0e9232caf29c485482bc&dn=%5BGecko%5D%20Chiikawa%20-%20S01E01%20%28%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%29%20%5BYTB.WEB-DL%201080P%20AVC%2C%20Opus%20M-AUD%2C%20M-SUB%5D%5B2DA4F",
+      "infohash": "083f9add8462036602df0e9232caf29c485482bc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 24 Dec 2026 15:05:39 -0000",
+      "page_url": "https://nyaa.si/download/2200686.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -176,7 +195,8 @@
     "sites": [
       "acg_rip",
       "dmhy",
-      "mikan_cn"
+      "mikan_cn",
+      "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Hakozume - Kouban Joshi no Gyakushuu - 05 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:fb6b11089d0cbdad6d66609e8f6ddc9910006bb8&dn=%5BASW%5D%20Hakozume%20-%20Kouban%20Joshi%20no%20Gyakushuu%20-%2005%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "fb6b11089d0cbdad6d66609e8f6ddc9910006bb8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Feb 2022 16:55:43 -0000",
+      "page_url": "https://nyaa.si/download/1485968.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 5
+    },
+    {
       "source": "mikan_cn",
       "season": 1,
       "release_title": "[NaN-Raws]秘密内幕-女警的反击[5][Bahamut][WEB-DL][1080P][AVC_AAC][CHT][MP4][new-ani.me]",
@@ -18,6 +37,25 @@
       "torrent_url": "https://mikanime.tv/Download/20220202/903b96fb336fe32cc475fc53b6edbd0625df9de4.torrent",
       "size": 455941824,
       "pub": "2022-02-02T23:37:55.329",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "NaN-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NaN-Raws]秘密内幕-女警的反击[5][Bahamut][WEB-DL][1080P][AVC_AAC][CHT][MP4][new-ani.me]",
+      "magnet": "magnet:?xt=urn:btih:903b96fb336fe32cc475fc53b6edbd0625df9de4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 455941816,
+      "pub": "2022/02/02 23:37",
+      "page_url": "https://mikanani.me/Home/Episode/903b96fb336fe32cc475fc53b6edbd0625df9de4",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -42,61 +80,6 @@
         "video_codec": "AVC",
         "media": "WEB-DL",
         "group": "Lilith-Raws"
-      },
-      "episode": 5
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NC-Raws] 秘密内幕-女警的反击 / Hakozume - 05 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20220202/1b337b5c4bfa9dfb58066f8e5272751c688cab40.torrent",
-      "size": 678879552,
-      "pub": "2022-02-02T23:32:14.497",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "NC-Raws"
-      },
-      "episode": 5
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ASW] Hakozume - Kouban Joshi no Gyakushuu - 05 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:fb6b11089d0cbdad6d66609e8f6ddc9910006bb8&dn=%5BASW%5D%20Hakozume%20-%20Kouban%20Joshi%20no%20Gyakushuu%20-%2005%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
-      "infohash": "fb6b11089d0cbdad6d66609e8f6ddc9910006bb8",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 02 Feb 2022 16:55:43 -0000",
-      "page_url": "https://nyaa.si/download/1485968.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
-      },
-      "episode": 5
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[NaN-Raws]秘密内幕-女警的反击[5][Bahamut][WEB-DL][1080P][AVC_AAC][CHT][MP4][new-ani.me]",
-      "magnet": "magnet:?xt=urn:btih:903b96fb336fe32cc475fc53b6edbd0625df9de4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 455941816,
-      "pub": "2022/02/02 23:37",
-      "page_url": "https://mikanani.me/Home/Episode/903b96fb336fe32cc475fc53b6edbd0625df9de4",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "NaN-Raws"
       },
       "episode": 5
     },
@@ -173,6 +156,23 @@
       "episode": 5
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NC-Raws] 秘密内幕-女警的反击 / Hakozume - 05 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20220202/1b337b5c4bfa9dfb58066f8e5272751c688cab40.torrent",
+      "size": 678879552,
+      "pub": "2022-02-02T23:32:14.497",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 5
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[NC-Raws] 秘密内幕-女警的反击 / Hakozume - 05 (B-Global 1920x1080 HEVC AAC MKV)",
@@ -222,6 +222,42 @@
       "quality": {
         "resolution": "1080p",
         "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NC-Raws] 秘密内幕-女警的反击 / Hakozume - 05 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:1b337b5c4bfa9dfb58066f8e5272751c688cab40&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 678879559,
+      "pub": "2022/02/02 23:32",
+      "page_url": "https://mikanani.me/Home/Episode/1b337b5c4bfa9dfb58066f8e5272751c688cab40",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NC-Raws] 秘密内幕-女警的反击 / Hakozume - 05 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:d723df738cf76f49cf30e84b6716c4fe3fe63f58&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 455941816,
+      "pub": "2022/02/02 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/d723df738cf76f49cf30e84b6716c4fe3fe63f58",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
         "group": "NC-Raws"
       },
       "episode": 5

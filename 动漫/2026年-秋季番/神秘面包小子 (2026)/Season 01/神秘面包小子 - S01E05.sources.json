@@ -10,22 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 05 [AMZN][1080P][JP][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/366776.torrent",
-      "size": 0,
-      "pub": "Sun, 01 Nov 2026 19:01:50 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 5
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 05 [AMZN][1080P][JP][MKV]",
@@ -59,6 +43,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 5
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 05 [AMZN][1080P][JP][MKV]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/366776.torrent",
+      "size": 0,
+      "pub": "Sun, 01 Nov 2026 19:01:50 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 05 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:3421277f61b319f47ba004ad8c71a8507f36f9e6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 297784320,
+      "pub": "2026-11-02T03:00:49.653Z",
+      "page_url": "https://bangumi.moe/torrent/6ae7fce1992853e4c9d5ca07",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -66,7 +84,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
-      "anibt"
+      "anibt",
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

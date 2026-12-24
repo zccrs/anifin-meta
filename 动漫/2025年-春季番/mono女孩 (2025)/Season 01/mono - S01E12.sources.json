@@ -10,6 +10,25 @@
   "default_index": 0,
   "sources": [
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Ojisan wa Kawaii Mono ga Osuki. - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:46ef17f85989084e02086946fba0b0c9ab60c6ee&dn=%5BASW%5D%20Ojisan%20wa%20Kawaii%20Mono%20ga%20Osuki.%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "46ef17f85989084e02086946fba0b0c9ab60c6ee",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Dec 2026 15:05:46 -0000",
+      "page_url": "https://nyaa.si/download/2199499.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
       "source": "acg_rip",
       "season": 1,
       "release_title": "[桜都字幕组] mono女孩 / Mono [12][1080p][简繁内封]",
@@ -18,6 +37,24 @@
       "torrent_url": "https://acg.rip/t/332044.torrent",
       "size": 306311168,
       "pub": "Fri, 04 Jul 2025 09:23:56 -0700",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] mono女孩 / Mono [12][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:fc7a3db20287c8a696ddb6099b30251776f4c85a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 306310021,
+      "pub": "2025/07/05 00:23",
+      "page_url": "https://mikanani.me/Home/Episode/fc7a3db20287c8a696ddb6099b30251776f4c85a",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -52,43 +89,6 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Sat, 05 Jul 2025 00:23:28 +0800",
-      "score": 640,
-      "quality": {
-        "resolution": "1080p",
-        "subtitles": "中文",
-        "group": "桜都字幕组"
-      },
-      "episode": 12
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ASW] Ojisan wa Kawaii Mono ga Osuki. - 12 [1080p HEVC x265 10Bit][AAC]",
-      "magnet": "magnet:?xt=urn:btih:46ef17f85989084e02086946fba0b0c9ab60c6ee&dn=%5BASW%5D%20Ojisan%20wa%20Kawaii%20Mono%20ga%20Osuki.%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
-      "infohash": "46ef17f85989084e02086946fba0b0c9ab60c6ee",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sun, 20 Dec 2026 15:05:46 -0000",
-      "page_url": "https://nyaa.si/download/2199499.torrent",
-      "score": 685,
-      "quality": {
-        "resolution": "1080p",
-        "bit_depth": 10,
-        "video_codec": "HEVC",
-        "group": "ASW"
-      },
-      "episode": 12
-    },
-    {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[桜都字幕组] mono女孩 / Mono [12][1080p][简繁内封]",
-      "magnet": "magnet:?xt=urn:btih:fc7a3db20287c8a696ddb6099b30251776f4c85a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
-      "infohash": "",
-      "torrent_url": "",
-      "size": 306310021,
-      "pub": "2025/07/05 00:23",
-      "page_url": "https://mikanani.me/Home/Episode/fc7a3db20287c8a696ddb6099b30251776f4c85a",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -673,6 +673,154 @@
       "score": 0,
       "quality": {
         "group": "Dymy字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 婚戒物语II / Kekkon Yubiwa Monogatari II - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:5c1fa94518e4a131cafb2fc81984d1f5540afb62&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 683881267,
+      "pub": "2025/12/21 00:34",
+      "page_url": "https://mikanani.me/Home/Episode/5c1fa94518e4a131cafb2fc81984d1f5540afb62",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】[物语系列 / Monogatari Series: Off & Monster Season][12][忍物语][BDRip][1080p][简繁日双语][含副音轨]",
+      "magnet": "magnet:?xt=urn:btih:633b2d892044e0fd08d995ddd7785167bed18680&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 831730483,
+      "pub": "2025/06/01 09:27",
+      "page_url": "https://mikanani.me/Home/Episode/633b2d892044e0fd08d995ddd7785167bed18680",
+      "score": 720,
+      "quality": {
+        "resolution": "1080p",
+        "media": "BDRip",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[MingY&Billion Meta Lab] mono女孩 / mono [12][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:1b51f430ebfdd9bd5a69fc53e0d56a4dc785c9d8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 403680788,
+      "pub": "2025/12/07 14:57",
+      "page_url": "https://mikanani.me/Home/Episode/1b51f430ebfdd9bd5a69fc53e0d56a4dc785c9d8",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY&Billion Meta Lab"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[MingY&Billion Meta Lab] mono女孩 / mono [12][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:607bf51327928c2edbadf7e22d386ef18d6cd53d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 403492044,
+      "pub": "2025/12/07 14:57",
+      "page_url": "https://mikanani.me/Home/Episode/607bf51327928c2edbadf7e22d386ef18d6cd53d",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY&Billion Meta Lab"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[MingY&Billion Meta Lab] mono女孩 / mono [12][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:b463fb11388998dc297d2e15319c42065bda55cd&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 221668966,
+      "pub": "2025/12/07 14:58",
+      "page_url": "https://mikanani.me/Home/Episode/b463fb11388998dc297d2e15319c42065bda55cd",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY&Billion Meta Lab"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 中禅寺老师的灵怪讲义实录 解谜就交给老师 / Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara. - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e6ea7a03f7cc0c5a2346ff8d976467cc1b68ff65&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 346239795,
+      "pub": "2025/06/24 14:29",
+      "page_url": "https://mikanani.me/Home/Episode/e6ea7a03f7cc0c5a2346ff8d976467cc1b68ff65",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 中禅寺老师妖怪讲义录 解谜就交给老师 / Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara. - 12 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:e8fa96b70e55ab51b6811512858f680399fb5cb5&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 753296998,
+      "pub": "2025/06/29 02:30",
+      "page_url": "https://mikanani.me/Home/Episode/e8fa96b70e55ab51b6811512858f680399fb5cb5",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 中禅寺老师妖怪讲义录 解谜就交给老师 / Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara. - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:40b8a92faeecc6b94824d3d79a98e6050b6e5552&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 300521881,
+      "pub": "2025/06/24 01:30",
+      "page_url": "https://mikanani.me/Home/Episode/40b8a92faeecc6b94824d3d79a98e6050b6e5552",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
       },
       "episode": 12
     }

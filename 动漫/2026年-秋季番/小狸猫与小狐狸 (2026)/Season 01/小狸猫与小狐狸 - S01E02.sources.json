@@ -64,13 +64,33 @@
         "group": "黒ネズミたち"
       },
       "episode": 2
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Tanuki and Kitsune / 小狸貓和小狐狸 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:656393d2e72f0f5e167015b02900d14388af79d9",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 16115712,
+      "pub": "2026-10-10T22:30:38.803Z",
+      "page_url": "https://bangumi.moe/torrent/6acabc8e992853e4c9858f52",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

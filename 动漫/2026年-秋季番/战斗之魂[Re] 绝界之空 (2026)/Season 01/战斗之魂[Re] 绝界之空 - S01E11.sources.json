@@ -121,6 +121,45 @@
         "group": "黒ネズミたち"
       },
       "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 战斗之魂［Re］绝界之空 / バトルスピリッツ［Re］绝界の空 / Battle Spirits Re Zekkai no Sora S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:68670ebf0e8798f53a6887b7f85de0845c2d6f2d",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 891289600,
+      "pub": "2026-12-22T14:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/68670ebf0e8798f53a6887b7f85de0845c2d6f2d",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Battle Spirits 絕界之空 [11] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:V5ZOIH7M62VPUST4BRQGZ4L4BAFZ6VVH",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 415550464,
+      "pub": "2026-12-22T14:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733215_ANi_Battle_Spirits_11_-_Re_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -128,6 +167,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

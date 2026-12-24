@@ -84,6 +84,43 @@
         "resolution": "1080p"
       },
       "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 恶魔纹章 / Demons' Crest - 04 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:2VPZM2DA7MG4Z2PUE4X5627B63ZLHFPK",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 496185344,
+      "pub": "2026-11-21T11:15:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731309_LoliHouse_Demons_Crest_-_04_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "惡魔紋章「デモンズ・クレスト」Devils Crest S01E04 1080p 日英雙語-多國字幕",
+      "magnet": "magnet:?xt=urn:btih:HUQZAQ7VEJDBFFZD67YXQNJ5DMZN5J3J",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 729598976,
+      "pub": "2026-11-20T13:44:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731274_Devils_Crest_S01E04_1080p_-.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -91,6 +128,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "anime_garden",
       "dmhy",
       "mikan_cn"
     ],

@@ -64,13 +64,33 @@
         "group": "黒ネズミたち"
       },
       "episode": 4
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Tanuki and Kitsune / 小狸貓和小狐狸 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:XTLY7XWMSCFPW3OI72TVDBBDB65RPZ54",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 13840384,
+      "pub": "2026-10-24T22:30:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/729620_ANi_Tanuki_and_Kitsune_-_04_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
-      "anibt"
+      "anibt",
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

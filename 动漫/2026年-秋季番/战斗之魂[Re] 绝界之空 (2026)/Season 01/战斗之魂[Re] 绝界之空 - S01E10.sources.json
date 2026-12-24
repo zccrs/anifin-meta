@@ -29,24 +29,6 @@
       "episode": 10
     },
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E10 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][E8E2B5A0]",
-      "magnet": "magnet:?xt=urn:btih:c6e170e7ce33124a236a531e1f79762e0c918117&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E10%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
-      "infohash": "c6e170e7ce33124a236a531e1f79762e0c918117",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 16 Dec 2026 03:45:51 -0000",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
-      },
-      "episode": 10
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[Nix-Raws] 战斗之魂［Re］绝界之空 / バトルスピリッツ［Re］絶界の空 / Battle Spirits Re Zekkai no Sora S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
@@ -105,6 +87,24 @@
       "episode": 10
     },
     {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E10 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][E8E2B5A0]",
+      "magnet": "magnet:?xt=urn:btih:c6e170e7ce33124a236a531e1f79762e0c918117&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E10%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
+      "infohash": "c6e170e7ce33124a236a531e1f79762e0c918117",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 03:45:51 -0000",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 10
+    },
+    {
       "source": "anibt",
       "season": 1,
       "release_title": "[黒ネズミたち] Battle Spirits [Re] 絕界之空 / Battle Spirits [Re]: Zekkai no Kuu - 10 (ABEMA 1920x1080 AVC AAC MKV)",
@@ -139,6 +139,45 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 战斗之魂［Re］绝界之空 / バトルスピリッツ［Re］绝界の空 / Battle Spirits Re Zekkai no Sora S01E10 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:811754058e579ed6dbc373fe0debe074b065789e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1019424768,
+      "pub": "2026-12-15T14:33:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/811754058e579ed6dbc373fe0debe074b065789e",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Battle Spirits 絕界之空 [10] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:L27QQ37B3C4PIYR6F6WW5Y3UMBNSBZFU",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 614360064,
+      "pub": "2026-12-15T14:31:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/732843_ANi_Battle_Spirits_10_-_Re_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -146,6 +185,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "mikan_cn",
       "nyaa"
     ],

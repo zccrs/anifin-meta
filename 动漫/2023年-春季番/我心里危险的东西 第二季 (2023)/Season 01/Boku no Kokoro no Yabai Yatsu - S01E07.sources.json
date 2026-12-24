@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "【推しの子】 我心里危险的东西 / Boku no Kokoro no Yabai Yatsu - 07 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20230514/0033824363ae3cec1628f8100826c2bda815c1b4.torrent",
-      "size": 231200528,
-      "pub": "",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "推しの子"
-      },
-      "episode": 7
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[喵萌奶茶屋&LoliHouse] 我内心的糟糕念头 / Boku no Kokoro no Yabai Yatsu - 07 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
@@ -122,6 +105,23 @@
       "episode": 7
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【推しの子】 我心里危险的东西 / Boku no Kokoro no Yabai Yatsu - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230514/0033824363ae3cec1628f8100826c2bda815c1b4.torrent",
+      "size": 231200528,
+      "pub": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "推しの子"
+      },
+      "episode": 7
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★04月新番★[我內心的糟糕念頭/Boku no Kokoro no Yabai Yatsu][07][720p][繁日雙語][招募翻譯]",
@@ -154,6 +154,24 @@
         "resolution": "720p",
         "subtitles": "中文",
         "group": "喵萌奶茶屋"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【推しの子】 我心里危险的东西 / Boku no Kokoro no Yabai Yatsu - 07 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:0033824363ae3cec1628f8100826c2bda815c1b4&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 231200522,
+      "pub": "2023/05/14 02:00",
+      "page_url": "https://mikanani.me/Home/Episode/0033824363ae3cec1628f8100826c2bda815c1b4",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "推しの子"
       },
       "episode": 7
     }

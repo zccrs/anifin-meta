@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[GJ.Y] 迪阿姆帝国物语～从断头台开始的，公主转生逆转传～ / Tearmoon Teikoku Monogatari - 03 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20231022/aa1e8fc73bbb6f4f458f4e626f74300a65ea0a9e.torrent",
-      "size": 295876704,
-      "pub": "2023-10-22T00:01:16.377",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "GJ.Y"
-      },
-      "episode": 3
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[喵萌奶茶屋&LoliHouse] 迪阿姆帝国物语 / Tearmoon Teikoku Monogatari - 03 [WebRip 1080p HEVC-10bit AAC][简体内封字幕]",
@@ -62,6 +45,80 @@
         "resolution": "1080p",
         "subtitles": "中文",
         "group": "喵萌奶茶屋"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 迪阿姆帝国物语～从断头台开始的，公主转生逆转传～ / Tearmoon Teikoku Monogatari - 03 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20231022/aa1e8fc73bbb6f4f458f4e626f74300a65ea0a9e.torrent",
+      "size": 295876704,
+      "pub": "2023-10-22T00:01:16.377",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 迪阿姆帝国物语 / Tearmoon Teikoku Monogatari - 03 [WebRip 1080p HEVC-10bit AAC][简体内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:4d56c1efdc0a69a9b6239c3b24d204ccfb13570a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 500695040,
+      "pub": "2023/10/24 11:31",
+      "page_url": "https://mikanime.tv/Home/Episode/4d56c1efdc0a69a9b6239c3b24d204ccfb13570a",
+      "score": 855,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★10月新番★[迪阿姆帝国物语 / Tearmoon Teikoku Monogatari][03][1080p][简体][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:2d66dbc43957a15bfff4ee9641cf769a2d51abb6&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 467769753,
+      "pub": "2023/10/24 08:02",
+      "page_url": "https://mikanime.tv/Home/Episode/2d66dbc43957a15bfff4ee9641cf769a2d51abb6",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 迪阿姆帝国物语～从断头台开始的，公主转生逆转传～ / Tearmoon Teikoku Monogatari - 03 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:aa1e8fc73bbb6f4f458f4e626f74300a65ea0a9e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 295876689,
+      "pub": "2023/10/22 00:01",
+      "page_url": "https://mikanime.tv/Home/Episode/aa1e8fc73bbb6f4f458f4e626f74300a65ea0a9e",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
       },
       "episode": 3
     }

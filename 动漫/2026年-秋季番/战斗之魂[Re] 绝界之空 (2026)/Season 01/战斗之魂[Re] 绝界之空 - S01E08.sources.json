@@ -10,24 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E08 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][8439267E]",
-      "magnet": "magnet:?xt=urn:btih:27518a1997f3f1792e145f8ecd3e5c9a39aeb5a6&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E08%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
-      "infohash": "27518a1997f3f1792e145f8ecd3e5c9a39aeb5a6",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Wed, 25 Nov 2026 03:36:28 -0000",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "Gecko"
-      },
-      "episode": 8
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ANi] Battle Spirits 絕界之空 [8] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
@@ -56,6 +38,24 @@
       "size": 744507748,
       "pub": "1795577789337",
       "page_url": "",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Battle Spirits [Re] ZEKKAI NO KU - S01E08 (Battle Spirits [Re] 絶界の空; Battle Spirits [Re] Zekkai no Kuu) [CTHP.WEB-DL 1080P AVC, AAC, M-SUB][8439267E]",
+      "magnet": "magnet:?xt=urn:btih:27518a1997f3f1792e145f8ecd3e5c9a39aeb5a6&dn=%5BGecko%5D%20Battle%20Spirits%20%5BRe%5D%20ZEKKAI%20NO%20KU%20-%20S01E08%20%28Battle%20Spirits%20%5BRe%5D%20%E7%B5%B6%E7%95%8C%E3%81%AE%E7%A9%BA%3B%20Bat",
+      "infohash": "27518a1997f3f1792e145f8ecd3e5c9a39aeb5a6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 25 Nov 2026 03:36:28 -0000",
       "score": 550,
       "quality": {
         "resolution": "1080p",
@@ -100,6 +100,25 @@
         "group": "黒ネズミたち"
       },
       "episode": 8
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] Battle Spirits 絕界之空 [8] - Re [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:55IAFRSGSNU7ZNLR2TFIB373SGYSP2Q3",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 360080384,
+      "pub": "2026-11-24T14:33:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/731527_ANi_Battle_Spirits_8_-_Re_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -107,6 +126,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

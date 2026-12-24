@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[GJ.Y] 我心里危险的东西 / Boku no Kokoro no Yabai Yatsu - 12 (B-Global 1920x1080 HEVC AAC MKV)",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20230618/cfd57b356a9967a8dbe94cb4537ba8a194e9182c.torrent",
-      "size": 225066352,
-      "pub": "",
-      "score": 525,
-      "quality": {
-        "resolution": "1080p",
-        "video_codec": "HEVC",
-        "group": "GJ.Y"
-      },
-      "episode": 12
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[喵萌奶茶屋&LoliHouse] 我内心的糟糕念头 / Boku no Kokoro no Yabai Yatsu - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
@@ -122,6 +105,23 @@
       "episode": 12
     },
     {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 我心里危险的东西 / Boku no Kokoro no Yabai Yatsu - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230618/cfd57b356a9967a8dbe94cb4537ba8a194e9182c.torrent",
+      "size": 225066352,
+      "pub": "",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 12
+    },
+    {
       "source": "dmhy",
       "season": 1,
       "release_title": "【喵萌奶茶屋】★04月新番★[我內心的糟糕念頭/Boku no Kokoro no Yabai Yatsu][12][720p][繁日雙語][招募翻譯]",
@@ -154,6 +154,24 @@
         "resolution": "720p",
         "subtitles": "中文",
         "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 我心里危险的东西 / Boku no Kokoro no Yabai Yatsu - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:cfd57b356a9967a8dbe94cb4537ba8a194e9182c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 225066352,
+      "pub": "2023/06/18 02:00",
+      "page_url": "https://mikanani.me/Home/Episode/cfd57b356a9967a8dbe94cb4537ba8a194e9182c",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
       },
       "episode": 12
     }

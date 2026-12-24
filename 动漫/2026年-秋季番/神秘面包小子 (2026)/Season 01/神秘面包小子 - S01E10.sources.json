@@ -10,22 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 10 [AMZN][1080P][JP][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/369453.torrent",
-      "size": 0,
-      "pub": "Sun, 06 Dec 2026 19:01:58 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 10
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 10 [AMZN][1080P][JP][MKV]",
@@ -59,6 +43,40 @@
         "group": "黒ネズミたち"
       },
       "episode": 10
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 10 [AMZN][1080P][JP][MKV]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/369453.torrent",
+      "size": 0,
+      "pub": "Sun, 06 Dec 2026 19:01:58 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 10 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:117202d895a869fe8127b8f226c684945f899474",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 297469952,
+      "pub": "2026-12-07T03:00:44.916Z",
+      "page_url": "https://bangumi.moe/torrent/6b16215c992853e4c970c6e6",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -66,7 +84,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
-      "anibt"
+      "anibt",
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

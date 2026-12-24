@@ -10,22 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "acg_rip",
-      "season": 1,
-      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 07 [AMZN][1080P][JP][MKV]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://acg.rip/t/367848.torrent",
-      "size": 0,
-      "pub": "Sun, 15 Nov 2026 19:01:57 -0800",
-      "score": 500,
-      "quality": {
-        "resolution": "1080p",
-        "group": "ToonsHub"
-      },
-      "episode": 7
-    },
-    {
       "source": "anibt",
       "season": 1,
       "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 07 [AMZN][1080P][JP][MKV]",
@@ -77,6 +61,58 @@
         "group": "黒ネズミたち"
       },
       "episode": 7
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[ToonsHub] 神秘面包小子 / Pandorobo - 07 [AMZN][1080P][JP][MKV]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/367848.torrent",
+      "size": 0,
+      "pub": "Sun, 15 Nov 2026 19:01:57 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "ToonsHub"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e20ce601ebc6f8e6f4c75751e26df9c5b93c29db",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 297417728,
+      "pub": "2026-11-28T13:31:40.756Z",
+      "page_url": "https://bangumi.moe/torrent/6b0ad7bc992853e4c905bb4a",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 麵包小偷 / Pan Dorobou - 07 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:f395203620af1529494f0e843a95b9e2d725195a",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 297407488,
+      "pub": "2026-11-16T03:00:46.910Z",
+      "page_url": "https://bangumi.moe/torrent/6afa71de992853e4c9047f4d",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 7
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,7 +120,8 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
-      "anibt"
+      "anibt",
+      "anime_garden"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"

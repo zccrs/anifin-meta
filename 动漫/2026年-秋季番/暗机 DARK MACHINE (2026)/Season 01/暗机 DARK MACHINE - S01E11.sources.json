@@ -383,6 +383,46 @@
         "group": "SubsPlease"
       },
       "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[LoliHouse] 暗机 DARK MACHINE / DARK MACHINE THE ANIMATION - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:URUYU2VFEVHKN7NC4SXSTUVBYCNZGSN6",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1039977472,
+      "pub": "2026-12-23T07:29:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733267_LoliHouse_DARK_MACHINE_DARK_MACHINE_THE_ANIMATION_-_11_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[ANi] DARK MACHINE THE ANIMATION / 闇機 DARK MACHINE - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6KQQWBIE2LSHOGR2CYWB6SKV3G37CR3H",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 709780480,
+      "pub": "2026-12-22T18:26:00.000Z",
+      "page_url": "https://share.dmhy.org/topics/view/733239_ANi_DARK_MACHINE_THE_ANIMATION_DARK_MACHINE_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -390,6 +430,7 @@
     "source": "public-rss",
     "sites": [
       "anibt",
+      "anime_garden",
       "dmhy",
       "mikan_cn",
       "nyaa"
