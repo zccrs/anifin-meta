@@ -91,6 +91,8 @@ def main():
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--year-min", type=int, default=0)
+    ap.add_argument("--skip-ids", default="")
+    ap.add_argument("--order", default="newest")
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
     root = Path(args.root).resolve()
@@ -113,9 +115,16 @@ def main():
         p = root / str(w.get("path") or "")
         if p.is_dir() and any(p.glob("**/*.sources.json")):
             works.append(w)
+    skip_ids = {x.strip() for x in str(args.skip_ids or "").split(",") if x.strip()}
+    if skip_ids:
+        works = [w for w in works if str(w.get("id")) not in skip_ids]
+    if args.order == "newest":
+        works.sort(key=lambda w: V._recency_key(w), reverse=True)
+    elif args.order == "oldest":
+        works.sort(key=lambda w: V._recency_key(w))
     if args.limit:
         works = works[:args.limit]
-    print(f"refresh existing works={len(works)} workers={args.workers} apply={args.apply}", flush=True)
+    print(f"refresh existing works={len(works)} workers={args.workers} order={args.order} apply={args.apply}", flush=True)
     done = added = changed = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futs = {pool.submit(refresh_one, root, w, not args.apply): w for w in works}
