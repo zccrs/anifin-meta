@@ -93,6 +93,7 @@ def refresh_sources(write_root, read_root, works, now, limit=4, state=None,
     if limit <= 0:
         return writes, {"attempted": 0, "found": 0}
     search_fn = search_fn or VS.search
+    site_health = VS.SiteHealth()
     attempted = 0
     for work in works or []:
         if attempted >= limit:
@@ -112,7 +113,8 @@ def refresh_sources(write_root, read_root, works, now, limit=4, state=None,
         attempted += 1
         read = Path(read_root) if (Path(read_root) / str(work.get("path") or "")).is_dir() else Path(write_root)
         try:
-            found, errors = VS.collect_work(read, work, missing, search_fn)
+            found, errors = VS.collect_work(read, work, missing, search_fn,
+                                            site_health=site_health)
         except Exception as exc:                       # noqa: BLE001
             found, errors = {}, [type(exc).__name__]
         for (sn, ep), sources in found.items():

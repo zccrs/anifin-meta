@@ -242,6 +242,81 @@ class SourcesTests(unittest.TestCase):
             self.assertEqual(len(calls), len(vs.SITES) + len(vs.EXTRA_SITES))
             self.assertTrue(all("TimeoutError" in e for e in errors))
 
+
+    def _mini_root(self, temp):
+        root = Path(temp)
+        path = "动漫/2024年-春季番/Example Show 第二季 (2024)"
+        folder = root / path / "Season 01"
+        folder.mkdir(parents=True)
+        (folder / "Example Show - S01E01.nfo").write_text("<episode/>")
+        return root, {"id": "abc", "title": "Example Show 第二季", "path": path,
+                      "year": "2024", "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}
+
+    def test_site_health_skips_dead_hosts_after_threshold(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, work = self._mini_root(temp)
+            health = vs.SiteHealth(threshold=2)
+            calls = []
+            def dead(site, title):
+                calls.append(site)
+                raise TimeoutError()
+            per_round = len(vs.SITES) + len(vs.EXTRA_SITES)
+            _found, errors = vs.collect_work(root, work, {(1, 1)}, dead, site_health=health)
+            self.assertEqual(len(calls), per_round)
+            self.assertEqual(health.dead, set())
+            # 第二轮每个站点第二次宿主级失败 → 本轮标记为 dead
+            vs.collect_work(root, work, {(1, 1)}, dead, site_health=health)
+            self.assertEqual(len(calls), per_round * 2)
+            self.assertEqual(health.dead, set(vs.SITES) | set(vs.EXTRA_SITES))
+            # 第三轮不再等任何站点的超时，但错误里保留 skipped 印记（不退避 7 天）
+            calls[:] = []
+            found, errors = vs.collect_work(root, work, {(1, 1)}, dead, site_health=health)
+            self.assertEqual(calls, [])
+            self.assertEqual(found, {})
+            self.assertEqual(len(errors), per_round)
+            self.assertTrue(all("skipped_dead_host" in e for e in errors))
+
+    def test_site_health_ok_resets_fatal_streak(self):
+        health = vs.SiteHealth(threshold=2)
+        health.record_fatal("nyaa")
+        health.record_fatal("nyaa")
+        self.assertTrue(health.is_dead("nyaa"))
+        health2 = vs.SiteHealth(threshold=2)
+        health2.record_fatal("nyaa")
+        health2.record_ok("nyaa")
+        health2.record_fatal("nyaa")
+        self.assertFalse(health2.is_dead("nyaa"))
+
+    def test_plan_shares_circuit_breaker_across_works(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            works = []
+            for i in range(5):
+                path = f"动漫/2024年-春季番/Example Show {i}"
+                folder = root / path / "Season 01"
+                folder.mkdir(parents=True)
+                (folder / "Example Show - S01E01.nfo").write_text("<episode/>")
+                (folder / f"Example Show - S01E01.strm").write_text("placeholder")
+                works.append({"id": f"w{i}", "title": "Example Show", "path": path,
+                              "year": "2024",
+                              "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]})
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            (root / vs.CATALOG).write_bytes(gzip.compress(json.dumps({"works": works}).encode()))
+            calls = []
+            def dead(site, title):
+                calls.append(site)
+                raise TimeoutError()
+            with mock.patch.dict("os.environ", {"ANIFIN_SOURCES_WORKERS": "1"}):
+                writes = vs.plan(root, [], 100, 10, dead)
+            per_round = len(vs.SITES) + len(vs.EXTRA_SITES)
+            # 5 部作品里只有前 3 部真的探测站点，后 2 部直接跳过
+            self.assertEqual(len(calls), per_round * vs.DEAD_AFTER)
+            self.assertEqual(len([p for p in writes if p.endswith(".sources.json")]), 0)
+            state = json.loads(writes[vs.STATE])
+            self.assertTrue(all("skipped_dead_host" in e
+                                for e in state["works"]["w4"]["errors"]))
+
 if __name__ == "__main__":
     unittest.main()
 

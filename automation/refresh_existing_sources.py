@@ -44,7 +44,7 @@ def merge_sources(old, new):
     return merged
 
 
-def refresh_one(root, work, dry_run=False):
+def refresh_one(root, work, dry_run=False, site_health=None):
     files, _existing = V.episode_files(root)
     targets = {}
     for (path, sn, ep), paths in files.items():
@@ -53,7 +53,7 @@ def refresh_one(root, work, dry_run=False):
     if not targets:
         return {"id": work.get("id"), "title": work.get("title"), "added": 0, "files": 0, "skipped": True}
     all_missing = {k: k for k in targets}
-    found, errors = V.collect_work(root, work, all_missing)
+    found, errors = V.collect_work(root, work, all_missing, site_health=site_health)
     writes = {}
     added_total = 0
     changed = 0
@@ -126,8 +126,10 @@ def main():
         works = works[:args.limit]
     print(f"refresh existing works={len(works)} workers={args.workers} order={args.order} apply={args.apply}", flush=True)
     done = added = changed = 0
+    # 一轮扫描内共享站点健康度：宿主级故障几次后本轮不再逐个等超时
+    site_health = V.SiteHealth()
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-        futs = {pool.submit(refresh_one, root, w, not args.apply): w for w in works}
+        futs = {pool.submit(refresh_one, root, w, not args.apply, site_health): w for w in works}
         for fut in concurrent.futures.as_completed(futs):
             done += 1
             try:
@@ -141,7 +143,8 @@ def main():
                 print(f"[{done}/{len(works)}] {r.get('title')} +{r.get('added')} ({r.get('files')} files) total_added={added}", flush=True)
             elif done % 25 == 0 or done == len(works):
                 print(f"[{done}/{len(works)}] progress total_added={added} changed_files={changed}", flush=True)
-    print(f"DONE works={done} added_candidates={added} changed_files={changed} apply={args.apply}", flush=True)
+    dead = ",".join(sorted(site_health.dead))
+    print(f"DONE works={done} added_candidates={added} changed_files={changed} apply={args.apply} dead_sites={dead or 'none'}", flush=True)
     return 0
 
 

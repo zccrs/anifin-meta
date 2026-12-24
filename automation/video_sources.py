@@ -14,6 +14,7 @@ from pathlib import Path
 import re
 import socket
 import subprocess
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -178,6 +179,41 @@ UA = "AnifinMetadata/1.0 (+https://github.com/zccrs/anifin-meta)"
 
 
 EXTRA_SITES = ("anime_garden", "anibt")
+
+
+# 一个站点在本轮扫描里连续失败这么多次（非 HTTPError 的宿主级错误），
+# 就认为它在本次运行内不可用，后面所有作品都不再逐个等它的超时。
+DEAD_AFTER = 3
+
+
+class SiteHealth(object):
+    """Per-run circuit breaker for public source sites.
+
+    A dead host (DNS/TLS/timeout) fails identically for every work, so each
+    work would otherwise pay the full socket timeout.  We only mark a site
+    dead after several consecutive host-level failures inside one run, and
+    any successful response resets its counter.
+    """
+
+    def __init__(self, threshold=DEAD_AFTER):
+        self.threshold = max(1, int(threshold))
+        self._lock = threading.Lock()
+        self._fatal = {}
+        self.dead = set()
+
+    def is_dead(self, site):
+        return site in self.dead
+
+    def record_ok(self, site):
+        with self._lock:
+            self._fatal.pop(site, None)
+
+    def record_fatal(self, site):
+        with self._lock:
+            count = self._fatal.get(site, 0) + 1
+            self._fatal[site] = count
+            if count >= self.threshold:
+                self.dead.add(site)
 
 
 def rss_items(data):
@@ -677,7 +713,7 @@ def _anibt_items(bgm_id, host="https://anibt.net"):
     return out
 
 
-def collect_work(root, work, missing, search_fn=search):
+def collect_work(root, work, missing, search_fn=search, site_health=None):
 
 
     aliases = aliases_for(root, work)
@@ -689,6 +725,11 @@ def collect_work(root, work, missing, search_fn=search):
     for site in list(SITES) + list(EXTRA_SITES):
         items = []
         trusted = False
+        if site_health is not None and site_health.is_dead(site):
+            # 本轮内已证实宿主不可达：跳过但保留错误印记，避免被当成
+            # 「明确无公开候选」而拉长退避到 7 天。
+            errors.append(f"{site}: skipped_dead_host")
+            continue
         if site == "mikan_cn" and search_fn is search:
             items = _mikan_bangumi_items(aliases, work.get("year"))
             aliases_to_search = []
@@ -710,10 +751,16 @@ def collect_work(root, work, missing, search_fn=search):
                 items.extend(got)
             except Exception as exc:
                 errors.append(f"{site}: {type(exc).__name__}")
+                fatal = not isinstance(exc, urllib.error.HTTPError)
+                if fatal and site_health is not None:
+                    site_health.record_fatal(site)
                 # A dead host (DNS/TLS/timeout) fails for every alias; only an
                 # HTTP error can be specific to the query, so keep trying then.
-                if not isinstance(exc, urllib.error.HTTPError):
+                if fatal:
                     break
+            else:
+                if site_health is not None:
+                    site_health.record_ok(site)
             # Only stop on a usable single-episode hit; a season-batch result
             # has a matching title but no episode number and must not suppress
             # trying shorter aliases.
@@ -844,8 +891,10 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
     tasks.sort(key=_task_key)
     writes = {}
     selected = tasks[:limit]
+    site_health = SiteHealth()
+
     def run_task(task):
-        return collect_work(root, task[3], task[4], search_fn)
+        return collect_work(root, task[3], task[4], search_fn, site_health=site_health)
     try:
         workers = int(os.environ.get("ANIFIN_SOURCES_WORKERS") or "6")
     except ValueError:
@@ -885,7 +934,8 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
                             license=MC.attribution("public-rss")["license"])
     if tasks:
         writes[STATE] = (json.dumps(state, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
-    print(f"Source scan: eligible={len(tasks)}, attempted={min(limit, len(tasks))}, files={len(writes)}", flush=True)
+    dead = ",".join(sorted(site_health.dead))
+    print(f"Source scan: eligible={len(tasks)}, attempted={min(limit, len(tasks))}, files={len(writes)}, dead_sites={dead or 'none'}", flush=True)
     return writes
 
 
