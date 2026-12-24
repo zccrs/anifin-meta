@@ -437,7 +437,7 @@ def _mikan_html_items(base, searchstr):
     import urllib.request
     url = base.rstrip("/") + "/Home/Search?searchstr=" + urllib.parse.quote(searchstr)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
-    return urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+    return urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
 
 
 def _mikan_entries(html_text):
@@ -562,14 +562,13 @@ def _mikan_bangumi_items(aliases, year=None):
             # 用同一组搜索别名补全并按磁力去重，避免同一字幕组只有 10 集。
             seen = {(it.get("torrent") or it.get("link") or it.get("title")) for it in out}
             _queries, _seenq = [], set()
-            for _a in aliases:
-                if not _a:
-                    continue
+            _short = sorted([a for a in aliases if a], key=len)[:1]
+            for _a in _short:
                 for _q in (_a, re.sub(r"第\s*([0-9一二三四五六七八九十]+)\s*季",
                                        lambda m: str(_cn_num(m.group(1))) + "期", _a)):
                     if _q and _q not in _seenq:
                         _seenq.add(_q); _queries.append(_q)
-            for q in _queries[:6]:
+            for q in _queries[:2]:
                 try:
                     sp = _mikan_html_items(base, q)
                 except Exception:
