@@ -1,1 +1,336 @@
-{"schema":1,"work_id":"c726c10fabac","title":"不道德公会","year":"2022","tmdb":"","path":"动漫/2022年-秋季番/不道德公会 (2022)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Clarita] 不道德公会 / 无良公会 / Futoku no Guild - 11 [无修版 Uncensored ver.][WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20221222/9accbc50470abc7022a5b00183956b75380df22f.torrent","size":431562432,"pub":"2022-12-22T17:36:11.722","score":825,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"Clarita"},"episode":11},{"source":"dmhy","season":1,"release_title":"[Clarita] 不道德公会 / 无良公会 / Futoku no Guild - 11 [无修版 Uncensored ver.][WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:TLGLYUCHBK6HAIVFWAAYHFLLOU4A34RP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"9accbc50470abc7022a5b00183956b75380df22f","torrent_url":"","size":1,"pub":"Thu, 22 Dec 2022 17:36:12 +0800","score":825,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"Clarita"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[ANi] Immoral Guild -  不道德公会 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20221215/fa5638587303649292670678385d353591a13002.torrent","size":545479744,"pub":"2022-12-15T00:02:30.256","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "c726c10fabac",
+  "title": "不道德公会",
+  "year": "2022",
+  "tmdb": "194831",
+  "path": "动漫/2022年-秋季番/不道德公会 (2022)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Clarita] 不道德公会 / 无良公会 / Futoku no Guild - 11 [无修版 Uncensored ver.][WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20221222/9accbc50470abc7022a5b00183956b75380df22f.torrent",
+      "size": 431562432,
+      "pub": "2022-12-22T17:36:11.722",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Clarita"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Clarita] 不道德公会 / 无良公会 / Futoku no Guild - 11 [无修版 Uncensored ver.][WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:TLGLYUCHBK6HAIVFWAAYHFLLOU4A34RP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "9accbc50470abc7022a5b00183956b75380df22f",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 22 Dec 2022 17:36:12 +0800",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Clarita"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Immoral Guild -  不道德公会 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20221215/fa5638587303649292670678385d353591a13002.torrent",
+      "size": 545479744,
+      "pub": "2022-12-15T00:02:30.256",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Clarita] 不道德公会 / 无良公会 / Futoku no Guild - 11 [无修版 Uncensored ver.][WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:TLGLYUCHBK6HAIVFWAAYHFLLOU4A34RP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 22 Dec 2022 17:36:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/625191_Clarita_Futoku_no_Guild_-_11_Uncensored_ver_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Clarita"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Anime Time] Futoku No Guild - 11 [Uncensored] [1080p][HEVC 10bit x265][AAC][Eng Sub] [Weekly] Immoral Guild",
+      "magnet": "magnet:?xt=urn:btih:e9bf0acf6e37212a4a1adb835a22747358cececf&dn=%5BAnime%20Time%5D%20Futoku%20No%20Guild%20-%2011%20%5BUncensored%5D%20%5B1080p%5D%5BHEVC%2010bit%20x265%5D%5BAAC%5D%5BEng",
+      "infohash": "e9bf0acf6e37212a4a1adb835a22747358cececf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 19 Dec 2022 19:26:59 -0000",
+      "page_url": "https://nyaa.si/download/1615766.torrent",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Anime Time"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[猎户不鸽压制] 无良公会 / 不道德公会 Futoku no Guild（无圣光版） [11] [1080p] [简中内嵌] [2022年10月番]",
+      "magnet": "magnet:?xt=urn:btih:MP5MGJEMSMR4XNHOJ6B2PP7P63VNWVCP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.miotracker.com%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fmediaclub.tv%2Fannounce.php&tr=http%3A%2F%2Fmilanesitracker.tekcities.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%2Fannounce&tr=https%3A%2F%2Ft.btcland.xyz%2Fannounce&tr=https%3A%2F%2Ftp.m-team.cc%2Fannounce.php&tr=https%3A%2F%2Ftr.burnabyhighstar.com%2Fannounce&tr=https%3A%2F%2Ftr.doogh.club%2Fannounce&tr=https%3A%2F%2Ftr.fuckbitcoin.xyz%2Fannounce&tr=https%3A%2F%2Ftr.highstar.shop%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%2Fannounce&tr=https%3A%2F%2Ftracker.vectahosting.eu%3A8443%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F207.241.226.111%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.231.226%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A1b10%3A1000%3A8101%3A0%3A242%3Aac11%3A2%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A470%3A1%3A189%3A0%3A1%3A2%3A3%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2a04%3Aac00%3A1%3A3dd8%3A%3A1%3A2710%5D%3A2710%2Fannounce&tr=http%3A%2F%2Fbuny.uk%3A6969%2Fannounce&tr=http%3A%2F%2Ffosstorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Fhome.yxgz.vip%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.nucozer-tracker.ml%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.zerobytes.xyz%3A1337%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Frt.optizone.ru%2Fannounce&tr=http%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=http%3A%2F%2Ftracker1.bt.moack.co.kr%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%2Fannounce&tr=https%3A%2F%2Ftr.torland.ga%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%2Fannounce&tr=https%3A%2F%2Ftracker.iriseden.fr%2Fannounce&tr=https%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=https%3A%2F%2Ftracker.nitrix.me%2Fannounce&tr=https%3A%2F%2Ftracker.yarr.pt%2Fannounce&tr=http%3A%2F%2Fbtracker.top%3A11451%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Ftk.nvacg.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftracker.loadbt.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%2Fannounce&tr=http%3A%2F%2Fopentracker.xyz%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=https%3A%2F%2Fchihaya-heroku.120181311.xyz%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrenttracker.nwc.acsalaska.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=https%3A%2F%2Fabir0dev.github.io%2Fannounce&tr=https%3A%2F%2Fopentracker.cc%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%2Fannounce&tr=https%3A%2F%2Ftr.abirxo.cf%2Fannounce&tr=https%3A%2F%2Ftracker.feb217.tk%3A8443%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.merded.xyz%3A8000%2Fannounce&tr=http%3A%2F%2F5rt.tace.ru%3A60889%2Fannounce&tr=http%3A%2F%2Fbt.3kb.xyz%2Fannounce&tr=http%3A%2F%2Fcloud.nyap2p.com%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=http%3A%2F%2Frt.tace.ru%2Fannounce&tr=http%3A%2F%2Fsiambit.org%2Fannounce.php&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker-cdn.moeking.me%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dutchtracking.nl%2Fannounce&tr=http%3A%2F%2Ftracker.noobsubs.net%2Fannounce&tr=http%3A%2F%2Ftracker.trackerfix.com%2Fannounce&tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.steins-gate.moe%3A2096%2Fannounce&tr=https%3A%2F%2Ftracker.coalition.space%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=https%3A%2F%2Ftracker.parrotsec.org%2Fannounce&tr=https%3A%2F%2Ftracker.sloppyta.co%2Fannounce&tr=https%3A%2F%2Ftracker6.lelux.fi%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 11:34:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624483_Futoku_no_Guild_11_1080p_2022_10.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户不鸽压制"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 不道德公會 / Futoku no Guild - 11 [Baha][WEB-DL][1080p][AVC AAC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:UJK6VXI6YWAHOS6PJ3VRDFPK3KG357GR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 01:15:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624460_Lilith-Raws_Futoku_no_Guild_-_11_Baha_WEB-DL_1080p_AVC_AAC_CHT_MP4.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Anime Chap] Futoku no Guild S01E11 - Uncensored v2 [ATX 1080p] {OP & ED Lyrics} - Episode 11 (Immoral Guild)",
+      "magnet": "magnet:?xt=urn:btih:46736fda49209fd165bf981b0754234c9d561cd4&dn=%5BAnime%20Chap%5D%20Futoku%20no%20Guild%20S01E11%20-%20Uncensored%20v2%20%5BATX%201080p%5D%20%7BOP%20%26%20ED%20Lyrics%7D",
+      "infohash": "46736fda49209fd165bf981b0754234c9d561cd4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Dec 2022 15:19:31 -0000",
+      "page_url": "https://nyaa.si/download/1615263.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Anime Chap"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【爪爪Studio】★10月新番[無良公會/Futoku no Guild][11][無修版][1080p][HEVC][BIG5]][MP4][招募時軸特效]",
+      "magnet": "magnet:?xt=urn:btih:DKUM3DVHK5PSS374HSOOJTKY2REAC35I&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fbz.tracker.bz%3A80%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen-v6.demonoid.ch%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.computel.fr%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.servequake.com%3A9999%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.yoshi210.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftrackme.theom.nz%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cangku.moe%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.m-team.cc%3A443%2Fannounce.php&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannoun",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 22:55:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624519_Studio_10_Futoku_no_Guild_11_1080p_HEVC_BIG5_MP4.html",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "爪爪Studio"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【爪爪Studio】★10月新番[无良公会/Futoku no Guild][11][无修版][1080p][HEVC][GB][MP4][招募时轴特效]",
+      "magnet": "magnet:?xt=urn:btih:B3DRW7PPLVLLCVMHC6MYNCCK464RG7XR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fbz.tracker.bz%3A80%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen-v6.demonoid.ch%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.computel.fr%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.servequake.com%3A9999%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.yoshi210.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftrackme.theom.nz%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cangku.moe%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.m-team.cc%3A443%2Fannounce.php&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannoun",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 22:53:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624517_Studio_10_Futoku_no_Guild_11_1080p_HEVC_GB_MP4.html",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "爪爪Studio"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Futoku no Guild S01E11 (Uncensored) [1080p] [HEVC TVRip] (Immoral Guild)",
+      "magnet": "magnet:?xt=urn:btih:54c70b1dc308d6e8fd5fe825c1c81a7ac612121b&dn=%5BEMBER%5D%20Futoku%20no%20Guild%20S01E11%20%28Uncensored%29%20%5B1080p%5D%20%5BHEVC%20TVRip%5D%20%28Immoral%20Guild%29",
+      "infohash": "54c70b1dc308d6e8fd5fe825c1c81a7ac612121b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 23 Dec 2022 14:38:14 -0000",
+      "page_url": "https://nyaa.si/download/1616928.torrent",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "EMBER"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[NC-Raws] 不道德公會 / Futoku no Guild - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:ESHOLOSJJHJBRP5FB7HFOVXSQGSGE5WZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 00:01:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624445_NC-Raws_Futoku_no_Guild_-_11_Baha_1920x1080_AVC_AAC_MP4.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "NC-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【爪爪Studio】★10月新番[無良公會/Futoku no Guild][11][無修版][1080p][AVC][BIG5][MP4][招募時軸特效]",
+      "magnet": "magnet:?xt=urn:btih:3RRFXBKDJTVK5AARGYKHAQCZFGBQTLNG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fbz.tracker.bz%3A80%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen-v6.demonoid.ch%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.computel.fr%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.servequake.com%3A9999%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.yoshi210.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftrackme.theom.nz%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cangku.moe%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.m-team.cc%3A443%2Fannounce.php&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannoun",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 22:54:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624518_Studio_10_Futoku_no_Guild_11_1080p_AVC_BIG5_MP4.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "爪爪Studio"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【爪爪Studio】★10月新番[无良公会/Futoku no Guild][11][无修版][1080p][AVC][GB][MP4][招募时轴特效]",
+      "magnet": "magnet:?xt=urn:btih:TIMR2VRO62VNNTWRQ4XAZWVXOLSSSTPM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fbz.tracker.bz%3A80%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen-v6.demonoid.ch%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.computel.fr%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.servequake.com%3A9999%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.yoshi210.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftrackme.theom.nz%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cangku.moe%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.m-team.cc%3A443%2Fannounce.php&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannoun",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 22:53:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624516_Studio_10_Futoku_no_Guild_11_1080p_AVC_GB_MP4.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "爪爪Studio"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[jackie] Futoku no Guild - 11 (Uncensored) [720p x264 AAC][46522492].mkv",
+      "magnet": "magnet:?xt=urn:btih:3348b4f73d70031cfa02472adbd8e9bcda438e53&dn=%5Bjackie%5D%20Futoku%20no%20Guild%20-%2011%20%28Uncensored%29%20%5B720p%20x264%20AAC%5D%5B46522492%5D.mkv",
+      "infohash": "3348b4f73d70031cfa02472adbd8e9bcda438e53",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 14 Dec 2022 16:07:50 -0000",
+      "page_url": "https://nyaa.si/download/1613679.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "group": "jackie"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[NC-Raws] 不道德公会 / Futoku no Guild - 11 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:E7CBWCN3LJOZEHZCKJJ5UPSZYTHMYBA6&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 15 Dec 2022 00:01:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/624448_NC-Raws_Futoku_no_Guild_-_11_B-Global_3840x2160_HEVC_AAC_MKV.html",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[NC-Raws] 不道德公会 / Futoku no Guild - 11 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:27c41b09bb5a5d921f225253da3e59c4cecc041e&dn=%5BNC-Raws%5D%20%E4%B8%8D%E9%81%93%E5%BE%B7%E5%85%AC%E4%BC%9A%20/%20Futoku%20no%20Guild%20-%2011%20%28B-Global%203840x2160%20HEVC%20AAC%20MKV%29",
+      "infohash": "27c41b09bb5a5d921f225253da3e59c4cecc041e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 14 Dec 2022 16:01:33 -0000",
+      "page_url": "https://nyaa.si/download/1613666.torrent",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

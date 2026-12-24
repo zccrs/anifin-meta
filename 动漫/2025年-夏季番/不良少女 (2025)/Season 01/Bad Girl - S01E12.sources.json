@@ -1,1 +1,619 @@
-{"schema":1,"work_id":"7307f504af18","title":"不良少女","year":"2025","tmdb":"258000","path":"动漫/2025年-夏季番/不良少女 (2025)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[桜都字幕组] 不良少女 / Bad Girl [12][1080p][繁体内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250923/05156cb4d3c4d272d21ff9ea3ab7642ae72f5f68.torrent","size":314813984,"pub":"2025-09-23T01:16:32.969","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"桜都字幕组"},"episode":12},{"source":"dmhy","season":1,"release_title":"[桜都字幕組] 不良少女 / Bad Girl [12][1080p][繁體內嵌]","magnet":"magnet:?xt=urn:btih:AUKWZNGTYTJHFUQ77HVDVN3EFLTS6X3I&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce","infohash":"05156cb4d3c4d272d21ff9ea3ab7642ae72f5f68","torrent_url":"","size":1,"pub":"Tue, 23 Sep 2025 01:16:33 +0800","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"桜都字幕組"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[ANi] Bad Girl /  Bad Girl 不良少女 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250920/46d386d692a4e7419316a0709430a97c9476da99.torrent","size":258578848,"pub":"2025-09-20T23:31:37.895643","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "7307f504af18",
+  "title": "不良少女",
+  "year": "2025",
+  "tmdb": "258000",
+  "path": "动漫/2025年-夏季番/不良少女 (2025)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 不良少女 / Bad Girl [12][1080p][繁体内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250923/05156cb4d3c4d272d21ff9ea3ab7642ae72f5f68.torrent",
+      "size": 314813984,
+      "pub": "2025-09-23T01:16:32.969",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 不良少女 / Bad Girl [12][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:AUKWZNGTYTJHFUQ77HVDVN3EFLTS6X3I&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "05156cb4d3c4d272d21ff9ea3ab7642ae72f5f68",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Sep 2025 01:16:33 +0800",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Bad Girl /  Bad Girl 不良少女 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250920/46d386d692a4e7419316a0709430a97c9476da99.torrent",
+      "size": 258578848,
+      "pub": "2025-09-20T23:31:37.895643",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Bad Girl - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:21ba48db83d29d1ee8ce1dcce1281d1369520969&dn=%5BASW%5D%20Bad%20Girl%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "21ba48db83d29d1ee8ce1dcce1281d1369520969",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 17:20:55 -0000",
+      "page_url": "https://nyaa.si/download/2022008.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Bad Girl - S01E12 [1080p][END][HEVC x265 10bit][weekly]",
+      "magnet": "magnet:?xt=urn:btih:250dc2c06b216a74b84e75eb15e021cb6f0188f6&dn=%5BDKB%5D%20Bad%20Girl%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5Bweekly%5D",
+      "infohash": "250dc2c06b216a74b84e75eb15e021cb6f0188f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 17:18:39 -0000",
+      "page_url": "https://nyaa.si/download/2022007.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 坏女孩 / Bad Girl [12][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:JU5JNWKTAIBPDURB65RWTYDYRMTJWLLJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Sep 2025 01:17:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/703710_Bad_Girl_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [1080p ADN WEBRip HEVC AAC][MultiSub][CDA7D12D]",
+      "magnet": "magnet:?xt=urn:btih:7b345cd6c04b5ec892a75df3e6b70990a20df463&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B1080p%20ADN%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BCDA7D12D%5D",
+      "infohash": "7b345cd6c04b5ec892a75df3e6b70990a20df463",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 22:55:30 -0000",
+      "page_url": "https://nyaa.si/download/2022164.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 不良少女 / Bad Girl [12][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:AUKWZNGTYTJHFUQ77HVDVN3EFLTS6X3I&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Sep 2025 01:16:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/703709_Bad_Girl_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 坏女孩 / Bad Girl [12][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:U3QYZ5LHMOZMGS6XFHC473SPOKJRCKJ4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Sep 2025 01:14:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/703708_Bad_Girl_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Bad Girl /  Bad Girl 不良少女 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:I3JYNVUSUTTUDEYWUBYJIMFJPSKHNWUZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Fbtn-prod.ghostchu-services.top%2Ftracker%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Ftracker%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 20 Sep 2025 23:31:39 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/703497_ANi_Bad_Girl_Bad_Girl_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [1080p ADN WEB-DL AVC AAC][MultiSub][8CCC1139]",
+      "magnet": "magnet:?xt=urn:btih:9e40b671d6c422c779b834d5fbb9635aa4be770e&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B1080p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B8CCC1139%5D",
+      "infohash": "9e40b671d6c422c779b834d5fbb9635aa4be770e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 16:37:58 -0000",
+      "page_url": "https://nyaa.si/download/2021959.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [1080p HIDIVE WEB-DL AVC AAC][2E70C61F]",
+      "magnet": "magnet:?xt=urn:btih:caa020c49be00105c70e08b562f4ae27c0538861&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B1080p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B2E70C61F%5D",
+      "infohash": "caa020c49be00105c70e08b562f4ae27c0538861",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:33:30 -0000",
+      "page_url": "https://nyaa.si/download/2021899.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 不良少女 / Bad Girl [12][1080p][简繁日内封]（坏女孩 / 壞女孩）",
+      "magnet": "magnet:?xt=urn:btih:JVCTBP2IU4UZA7OD2NQI3QWB7KDRZACP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 07 Oct 2025 20:21:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704568_MingY_Bad_Girl_12_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 不良少女 / Bad Girl [12][1080p][繁日內嵌]（壞女孩）",
+      "magnet": "magnet:?xt=urn:btih:QYHFTZIW2CXKDXJPP3Z5I677OJDIQOKZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 07 Oct 2025 20:21:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704567_MingY_Bad_Girl_12_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 不良少女 / Bad Girl [12][1080p][简日内嵌]（坏女孩）",
+      "magnet": "magnet:?xt=urn:btih:MF4QBRU4KBDUKVKFOUPEKXL3KW57AN3J&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 07 Oct 2025 20:21:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704566_MingY_Bad_Girl_12_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Bad Girl S01E12 Goodbye-Ill Give You All of Them-The Ultimate Bad Girl 1080p HIDI WEB-DL DUAL AAC2.0 H 264-VARYG (Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:883c6606d56c0549d6afd9c95522e7af7622683a&dn=Bad%20Girl%20S01E12%20Goodbye-Ill%20Give%20You%20All%20of%20Them-The%20Ultimate%20Bad%20Girl%201080p%20HID",
+      "infohash": "883c6606d56c0549d6afd9c95522e7af7622683a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 14 Jan 2026 17:06:42 -0000",
+      "page_url": "https://nyaa.si/download/2064245.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Bad Girl S01E12 1080p HIDIVE WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:f540735e8cab8e37a9932e8962ad98ea08b3dbeb&dn=%5BToonsHub%5D%20Bad%20Girl%20S01E12%201080p%20HIDIVE%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20En",
+      "infohash": "f540735e8cab8e37a9932e8962ad98ea08b3dbeb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 14 Jan 2026 17:04:38 -0000",
+      "page_url": "https://nyaa.si/download/2064243.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Bad Girl S01E12 Goodbye-Ill Give You All of Them-The Ultimate Bad Girl 1080p HIDI WEB-DL AAC2.0 H 264-VARYG",
+      "magnet": "magnet:?xt=urn:btih:3259bd1a47779374c1cdd3ea1941cceaa96dcc9c&dn=Bad%20Girl%20S01E12%20Goodbye-Ill%20Give%20You%20All%20of%20Them-The%20Ultimate%20Bad%20Girl%201080p%20HID",
+      "infohash": "3259bd1a47779374c1cdd3ea1941cceaa96dcc9c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Sep 2025 15:38:07 -0000",
+      "page_url": "https://nyaa.si/download/2024551.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Bad Girl S01E12 1080p ADN WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:77a420736ffb48b51c3168f75f0620476cd5bb96&dn=Bad%20Girl%20S01E12%201080p%20ADN%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-Subs%29",
+      "infohash": "77a420736ffb48b51c3168f75f0620476cd5bb96",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 17:33:23 -0000",
+      "page_url": "https://nyaa.si/download/2022014.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Bad Girl S01E12 1080p HIDI WEB-DL AAC2.0 H 264-VARYG",
+      "magnet": "magnet:?xt=urn:btih:ec1297b4f8376356b4d8b36de44c77394e62410d&dn=Bad%20Girl%20S01E12%201080p%20HIDI%20WEB-DL%20AAC2.0%20H%20264-VARYG",
+      "infohash": "ec1297b4f8376356b4d8b36de44c77394e62410d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 17:17:37 -0000",
+      "page_url": "https://nyaa.si/download/2022006.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlus+] Bad Girl - S01E12 (AMZN WEB-DL 1080p AVC AAC)",
+      "magnet": "magnet:?xt=urn:btih:2e6e8d0cd32a365ad1e3313998bc85abc1c1fb78&dn=%5BSubsPlus%2B%5D%20Bad%20Girl%20-%20S01E12%20%28AMZN%20WEB-DL%201080p%20AVC%20AAC%29",
+      "infohash": "2e6e8d0cd32a365ad1e3313998bc85abc1c1fb78",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:55:39 -0000",
+      "page_url": "https://nyaa.si/download/2021914.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "SubsPlus+"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bad Girl - 12 (1080p) [96B67460].mkv",
+      "magnet": "magnet:?xt=urn:btih:3bae5ffedcbdeffaf403e9da5b278c00c8a12e3c&dn=%5BSubsPlease%5D%20Bad%20Girl%20-%2012%20%281080p%29%20%5B96B67460%5D.mkv",
+      "infohash": "3bae5ffedcbdeffaf403e9da5b278c00c8a12e3c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:34:34 -0000",
+      "page_url": "https://nyaa.si/download/2021905.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Bad Girl S01E12 1080p HIDIVE WEB-DL AAC2.0 H.264 (English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:731a080d0fb5975a66b3d8f0aa61857ec2212a2d&dn=%5BToonsHub%5D%20Bad%20Girl%20S01E12%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28English-Sub%29",
+      "infohash": "731a080d0fb5975a66b3d8f0aa61857ec2212a2d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:33:24 -0000",
+      "page_url": "https://nyaa.si/download/2021898.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[sgt] Bad Girl - S01E12 (WEB 1080p HEVC)",
+      "magnet": "magnet:?xt=urn:btih:c289b41ea6d1da97de470eae91d318778ef49081&dn=%5Bsgt%5D%20Bad%20Girl%20-%20S01E12%20%28WEB%201080p%20HEVC%29",
+      "infohash": "c289b41ea6d1da97de470eae91d318778ef49081",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Sep 2025 03:29:35 -0000",
+      "page_url": "https://nyaa.si/download/2022788.torrent",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "sgt"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Bad Girl - 12 [1080p] [AV1] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:d83fc605d7898a1920aa8a304325dfb15163d100&dn=%5Bdenisplay%5D%20Bad%20Girl%20-%2012%20%5B1080p%5D%20%5BAV1%5D%20%28Weekly%29",
+      "infohash": "d83fc605d7898a1920aa8a304325dfb15163d100",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 23 Sep 2025 10:42:50 -0000",
+      "page_url": "https://nyaa.si/download/2023138.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "denisplay"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [720p ADN WEB-DL AVC AAC][MultiSub][E664DC07]",
+      "magnet": "magnet:?xt=urn:btih:cd51bbf8bbef269ddc55ce1aebf9340871446666&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B720p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BE664DC07%5D",
+      "infohash": "cd51bbf8bbef269ddc55ce1aebf9340871446666",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 16:37:40 -0000",
+      "page_url": "https://nyaa.si/download/2021958.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [720p HIDIVE WEB-DL AVC AAC][778F2CF2]",
+      "magnet": "magnet:?xt=urn:btih:db3b429fc559449cf8d0f50d0b4430057e162fe7&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B720p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B778F2CF2%5D",
+      "infohash": "db3b429fc559449cf8d0f50d0b4430057e162fe7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:33:44 -0000",
+      "page_url": "https://nyaa.si/download/2021900.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bad Girl - 12 (720p) [CAE58EB9].mkv",
+      "magnet": "magnet:?xt=urn:btih:d422645d4aa5a5d4a977cabfb4bf944e18118e04&dn=%5BSubsPlease%5D%20Bad%20Girl%20-%2012%20%28720p%29%20%5BCAE58EB9%5D.mkv",
+      "infohash": "d422645d4aa5a5d4a977cabfb4bf944e18118e04",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:34:15 -0000",
+      "page_url": "https://nyaa.si/download/2021903.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Bad Girl - 12 [720p] [AV1]",
+      "magnet": "magnet:?xt=urn:btih:6f59c26dc3c251070d37696c244898cc08d754b8&dn=%5Bdenisplay%5D%20Bad%20Girl%20-%2012%20%5B720p%5D%20%5BAV1%5D",
+      "infohash": "6f59c26dc3c251070d37696c244898cc08d754b8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 23 Sep 2025 10:42:49 -0000",
+      "page_url": "https://nyaa.si/download/2023137.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "denisplay"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [480p ADN WEB-DL AVC AAC][MultiSub][D2F6C469]",
+      "magnet": "magnet:?xt=urn:btih:d1828fa0e1be9a9b4c63e000a4870b5d670801d4&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B480p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BD2F6C469%5D",
+      "infohash": "d1828fa0e1be9a9b4c63e000a4870b5d670801d4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 16:37:39 -0000",
+      "page_url": "https://nyaa.si/download/2021957.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bad Girl - 12 [480p HIDIVE WEB-DL AVC AAC][2C162553]",
+      "magnet": "magnet:?xt=urn:btih:8f2d2a571d43ed10b9bbef44fb953b453eba446e&dn=%5BErai-raws%5D%20Bad%20Girl%20-%2012%20%5B480p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B2C162553%5D",
+      "infohash": "8f2d2a571d43ed10b9bbef44fb953b453eba446e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:33:53 -0000",
+      "page_url": "https://nyaa.si/download/2021901.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bad Girl - 12 (480p) [5BEA3B1A].mkv",
+      "magnet": "magnet:?xt=urn:btih:d35686040458a814e2ea666f426ef89b5bac927d&dn=%5BSubsPlease%5D%20Bad%20Girl%20-%2012%20%28480p%29%20%5B5BEA3B1A%5D.mkv",
+      "infohash": "d35686040458a814e2ea666f426ef89b5bac927d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Sep 2025 15:34:01 -0000",
+      "page_url": "https://nyaa.si/download/2021902.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Bad Girl - 12 [480p] [AV1]",
+      "magnet": "magnet:?xt=urn:btih:6f20078bc57f96ee9fcae44741b125cb73b83dbd&dn=%5Bdenisplay%5D%20Bad%20Girl%20-%2012%20%5B480p%5D%20%5BAV1%5D",
+      "infohash": "6f20078bc57f96ee9fcae44741b125cb73b83dbd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 23 Sep 2025 10:42:47 -0000",
+      "page_url": "https://nyaa.si/download/2023136.torrent",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "denisplay"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

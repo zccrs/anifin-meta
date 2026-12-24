@@ -1,1 +1,77 @@
-{"schema":1,"work_id":"7dd792277c01","title":"循环","year":"2024","tmdb":"255003","path":"动漫/2024年-冬季番/循环 (2024)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi]  用【循环利息】强制收回借出的魔力 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261220/3fb372be3648ffc20ee06eab7128bd6cea08b678.torrent","size":392062560,"pub":"2026-12-20T02:00:49.425188","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 用【循环利息】强制收回借出的魔力 / Revo - 12 (Baha 1920x1080 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261220/aed51ef08841dcffa194bd36aa0eb072f2483a95.torrent","size":391852864,"pub":"2026-12-20T02:01:24.363728","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "7dd792277c01",
+  "title": "循环",
+  "year": "2024",
+  "tmdb": "255003",
+  "path": "动漫/2024年-冬季番/循环 (2024)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  用【循环利息】强制收回借出的魔力 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261220/3fb372be3648ffc20ee06eab7128bd6cea08b678.torrent",
+      "size": 392062560,
+      "pub": "2026-12-20T02:00:49.425188",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 用【循环利息】强制收回借出的魔力 / Revo - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261220/aed51ef08841dcffa194bd36aa0eb072f2483a95.torrent",
+      "size": 391852864,
+      "pub": "2026-12-20T02:01:24.363728",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Loop 7-kaime no Akuyaku Reijou wa, Moto Tekikoku de Jiyuu Kimama na Hanayome Seikatsu wo Mankitsu suru - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:03f5684e8059a3826793fba4d777f61f50bc0281&dn=%5BDKB%5D%20Loop%207-kaime%20no%20Akuyaku%20Reijou%20wa%2C%20Moto%20Tekikoku%20de%20Jiyuu%20Kimama%20na%20Hanayo",
+      "infohash": "03f5684e8059a3826793fba4d777f61f50bc0281",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 24 Mar 2024 15:56:34 -0000",
+      "page_url": "https://nyaa.si/download/1794198.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

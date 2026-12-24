@@ -1,1 +1,364 @@
-{"schema":1,"work_id":"25d58b957f69","title":"调酒师 神之杯","year":"2024","tmdb":"225168","path":"动漫/2024年-春季番/调酒师 神之杯 (2024)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"【悠哈璃羽字幕社】[调酒师 神之杯/王牌酒保 Bartender - Kami no Glass][12][x264 1080p][CHS]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241019/64ec1175ac801e91b589464b38382676b2596b5b.torrent","size":238037232,"pub":"2024-10-19T15:32:13.142","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"悠哈璃羽字幕社"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "25d58b957f69",
+  "title": "调酒师 神之杯",
+  "year": "2024",
+  "tmdb": "225168",
+  "path": "动漫/2024年-春季番/调酒师 神之杯 (2024)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[调酒师 神之杯/王牌酒保 Bartender - Kami no Glass][12][x264 1080p][CHS]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241019/64ec1175ac801e91b589464b38382676b2596b5b.torrent",
+      "size": 238037232,
+      "pub": "2024-10-19T15:32:13.142",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Bartender - Kami no Glass (Bartender - Glass of God) - S01E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:c7c612319c0efcd045e6051a187bdce61a55b9ca&dn=%5BJudas%5D%20Bartender%20-%20Kami%20no%20Glass%20%28Bartender%20-%20Glass%20of%20God%29%20-%20S01E12%20%5B1080p%5D%5BHE",
+      "infohash": "c7c612319c0efcd045e6051a187bdce61a55b9ca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 18:23:58 -0000",
+      "page_url": "https://nyaa.si/download/1835666.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Bartender: Kami no Glass - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:6bb0f41992a24ba92f2bed47cb4cca9a381639a9&dn=%5BDKB%5D%20Bartender%3A%20Kami%20no%20Glass%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs",
+      "infohash": "6bb0f41992a24ba92f2bed47cb4cca9a381639a9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 17:39:44 -0000",
+      "page_url": "https://nyaa.si/download/1835657.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Bartender - Kami no Glass - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:d5488259437c31b427ac1998f571f5e4e5bea024&dn=%5BASW%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "d5488259437c31b427ac1998f571f5e4e5bea024",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 17:10:48 -0000",
+      "page_url": "https://nyaa.si/download/1835627.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Bartender Kami no Glass /  王牌酒保 Glass of God - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2LMDTXQ43PD2M4OBRVEDDKMGTT3GOFIV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 20 Jun 2024 00:03:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/672455_ANi_Bartender_Kami_no_Glass_Glass_of_God_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Bartender: Kami no Glass S01E12 [1080p] [HEVC WEBRip]",
+      "magnet": "magnet:?xt=urn:btih:a72fcb66ed5f92404b1f152e8e04ff00d0d12766&dn=%5BEMBER%5D%20Bartender%3A%20Kami%20no%20Glass%20S01E12%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D",
+      "infohash": "a72fcb66ed5f92404b1f152e8e04ff00d0d12766",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Jun 2024 04:57:18 -0000",
+      "page_url": "https://nyaa.si/download/1835756.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bartender - Kami no Glass - 12 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:b1e3ecfb52bf1c2808a3911c661621a3f534c823&dn=%5BErai-raws%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG",
+      "infohash": "b1e3ecfb52bf1c2808a3911c661621a3f534c823",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 17:41:16 -0000",
+      "page_url": "https://nyaa.si/download/1835658.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] BARTENDER Glass of God - S01E12 [English Dub] [CR WEB-DL 1080p] [D9E59D0F] (Bartender: Kami no Glass)",
+      "magnet": "magnet:?xt=urn:btih:6ea6ffc5c66d279266f8e9e2d11ea172b0ec6032&dn=%5BYameii%5D%20BARTENDER%20Glass%20of%20God%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5BD9E59D",
+      "infohash": "6ea6ffc5c66d279266f8e9e2d11ea172b0ec6032",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Oct 2024 21:14:26 -0000",
+      "page_url": "https://nyaa.si/download/1883579.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] BARTENDER Glass of God S01E12 1080p CR WEB-DL AAC2.0 H.264 (Bartender: Kami no Glass, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:344e60ece1c6788173af9f002bd0b2941f842eb9&dn=%5BToonsHub%5D%20BARTENDER%20Glass%20of%20God%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Bartender",
+      "infohash": "344e60ece1c6788173af9f002bd0b2941f842eb9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Oct 2024 21:13:01 -0000",
+      "page_url": "https://nyaa.si/download/1883576.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "BARTENDER Glass of God S01E12 An Important Job 1080p CR WEB-DL AAC2.0 H 264-VARYG (Bartender: Kami no Glass, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ff407586d5afe758e5c2e56555e5a231251490ad&dn=BARTENDER%20Glass%20of%20God%20S01E12%20An%20Important%20Job%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARY",
+      "infohash": "ff407586d5afe758e5c2e56555e5a231251490ad",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 23:35:59 -0000",
+      "page_url": "https://nyaa.si/download/1835714.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bartender - Kami no Glass - 12 (1080p) [F5327758].mkv",
+      "magnet": "magnet:?xt=urn:btih:8a6c1be6d54d5245e4bd1dbfd3c1a21cf5ab5e38&dn=%5BSubsPlease%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%281080p%29%20%5BF5327758%5D.mkv",
+      "infohash": "8a6c1be6d54d5245e4bd1dbfd3c1a21cf5ab5e38",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 16:32:49 -0000",
+      "page_url": "https://nyaa.si/download/1835619.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bartender - Kami no Glass - 12 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:7cab608d43b08ebda6c13e67fb55134803f72530&dn=%5BErai-raws%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-",
+      "infohash": "7cab608d43b08ebda6c13e67fb55134803f72530",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 16:31:56 -0000",
+      "page_url": "https://nyaa.si/download/1835612.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[調酒師 神之杯/王牌酒保 Bartender - Kami no Glass][12][x264 1080p][CHT]",
+      "magnet": "magnet:?xt=urn:btih:ZSPKV7ZQOHN6XUPZAZM5A77I2M5WEXKI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 19 Oct 2024 15:32:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/680998_Bartender_-_Kami_no_Glass_12_x264_1080p_CHT.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[調酒師 神之杯/王牌酒保 Bartender - Kami no Glass][12][x264 1080p][CHS]",
+      "magnet": "magnet:?xt=urn:btih:MTWBC5NMQAPJDNMJIZFTQOBGO2ZFS223&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 19 Oct 2024 15:32:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/680997_Bartender_-_Kami_no_Glass_12_x264_1080p_CHS.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] BARTENDER Glass of God - S01E12 [English Dub] [CR WEB-DL 720p] [2411E58C] (Bartender: Kami no Glass)",
+      "magnet": "magnet:?xt=urn:btih:11832632ca2e3dbf5cc1e94c6982c732e2887e79&dn=%5BYameii%5D%20BARTENDER%20Glass%20of%20God%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B2411E58",
+      "infohash": "11832632ca2e3dbf5cc1e94c6982c732e2887e79",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Oct 2024 21:13:38 -0000",
+      "page_url": "https://nyaa.si/download/1883577.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bartender - Kami no Glass - 12 (720p) [6222A93A].mkv",
+      "magnet": "magnet:?xt=urn:btih:32b5817d495e8e44af9ca6f4bfbbde794c0f18a7&dn=%5BSubsPlease%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%28720p%29%20%5B6222A93A%5D.mkv",
+      "infohash": "32b5817d495e8e44af9ca6f4bfbbde794c0f18a7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 16:32:19 -0000",
+      "page_url": "https://nyaa.si/download/1835616.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bartender - Kami no Glass - 12 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:0e7af5a73bdaed5bd0b778c4105af32800e73021&dn=%5BErai-raws%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-B",
+      "infohash": "0e7af5a73bdaed5bd0b778c4105af32800e73021",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 16:32:17 -0000",
+      "page_url": "https://nyaa.si/download/1835615.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Bartender - Kami no Glass - 12 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:15ad38d0668313ee8a570bb831994b21d8887dfc&dn=%5BErai-raws%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-B",
+      "infohash": "15ad38d0668313ee8a570bb831994b21d8887dfc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 16:32:34 -0000",
+      "page_url": "https://nyaa.si/download/1835617.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bartender - Kami no Glass - 12 (480p) [6EFDF8A1].mkv",
+      "magnet": "magnet:?xt=urn:btih:0b55e2c3df612f3e0ab9d4df05f09aa8af210ea8&dn=%5BSubsPlease%5D%20Bartender%20-%20Kami%20no%20Glass%20-%2012%20%28480p%29%20%5B6EFDF8A1%5D.mkv",
+      "infohash": "0b55e2c3df612f3e0ab9d4df05f09aa8af210ea8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 16:32:05 -0000",
+      "page_url": "https://nyaa.si/download/1835614.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

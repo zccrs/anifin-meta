@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"02d43fe945fe","title":"死亡账号","year":"2026","tmdb":"286291","path":"动漫/2026年-冬季番/死亡账号 (2026)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 死亡账号 / Dead Account - 02 (B-Global 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260117/b2def95cc3f77604fc5f890f1ce84ae5dd9d56f8.torrent","size":268645184,"pub":"2026-01-17T23:00:47.460098","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "02d43fe945fe",
+  "title": "死亡账号",
+  "year": "2026",
+  "tmdb": "286291",
+  "path": "动漫/2026年-冬季番/死亡账号 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 死亡账号 / Dead Account - 02 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260117/b2def95cc3f77604fc5f890f1ce84ae5dd9d56f8.torrent",
+      "size": 268645184,
+      "pub": "2026-01-17T23:00:47.460098",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Dead Account /  死亡帳號 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2C4BITFX4Z6XG6UKRPVZYLMWFH5QREP7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 17 Jan 2026 23:02:18 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/711292_ANi_Dead_Account_-_02_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,578 @@
-{"schema":1,"work_id":"102a51a34855","title":"为美好的世界献上爆焰！","year":"2023","tmdb":"203040","path":"动漫/2023年-春季番/为美好的世界献上爆焰！ (2023)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[北宇治字幕组&MingYSub] 为美好的世界献上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][繁日内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230627/27a9f94deb0d7adb574d4a465288fc288c47dfe3.torrent","size":289427936,"pub":"2023-06-27T23:33:31.275","score":715,"quality":{"resolution":"1080p","video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"北宇治字幕组&MingYSub"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[北宇治字幕组&MingYSub] 為美好的世界獻上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][繁日內嵌]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/282616.torrent","size":289425408,"pub":"Tue, 27 Jun 2023 08:33:32 -0700","score":715,"quality":{"resolution":"1080p","video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"北宇治字幕组&MingYSub"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[北宇治字幕组&MingYSub] 为美好的世界献上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][简日内嵌]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/282617.torrent","size":288489472,"pub":"Tue, 27 Jun 2023 08:33:48 -0700","score":715,"quality":{"resolution":"1080p","video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"北宇治字幕组&MingYSub"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "102a51a34855",
+  "title": "为美好的世界献上爆焰！",
+  "year": "2023",
+  "tmdb": "203040",
+  "path": "动漫/2023年-春季番/为美好的世界献上爆焰！ (2023)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[北宇治字幕组&MingYSub] 为美好的世界献上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][繁日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230627/27a9f94deb0d7adb574d4a465288fc288c47dfe3.torrent",
+      "size": 289427936,
+      "pub": "2023-06-27T23:33:31.275",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组&MingYSub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[北宇治字幕组&MingYSub] 為美好的世界獻上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][繁日內嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/282616.torrent",
+      "size": 289425408,
+      "pub": "Tue, 27 Jun 2023 08:33:32 -0700",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组&MingYSub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[北宇治字幕组&MingYSub] 为美好的世界献上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][简日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/282617.torrent",
+      "size": 288489472,
+      "pub": "Tue, 27 Jun 2023 08:33:48 -0700",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组&MingYSub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Anime Time] Kono Subarashii Sekai ni Bakuen wo! - 12 [1080p][HEVC 10bit x265][Multi Sub] [Weekly] (Konosuba - An Explosion On This Wonderful World!)",
+      "magnet": "magnet:?xt=urn:btih:3d5ec3928494bc72ad1d9825997c92187738a38d&dn=%5BAnime%20Time%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%5B1080p%5D%5BHEVC%2010bit%20x265%5D%5BM",
+      "infohash": "3d5ec3928494bc72ad1d9825997c92187738a38d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 22 Jun 2023 11:36:59 -0000",
+      "page_url": "https://nyaa.si/download/1685471.torrent",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Anime Time"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[北宇治字幕组&MingYSub] 为美好的世界献上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:PK442FHBP2TP42RFC4XBUSEZGLZMXLGI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 27 Jun 2023 23:34:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/644136_MingYSub_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_Webrip_1080p_HEVC_AAC.html",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组&MingYSub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[北宇治字幕组&MingYSub] 为美好的世界献上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7UC3J7RIUPBNTGKPET37ERUI44SYSJBG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 27 Jun 2023 23:33:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/644135_MingYSub_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_Webrip_1080p_HEVC_AAC.html",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组&MingYSub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[北宇治字幕组&MingYSub] 為美好的世界獻上爆焰！/Kono Subarashii Sekai ni Bakuen wo! [12][Webrip][1080p][HEVC_AAC][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:E6U7STPLBV5NWV2NJJDFFCH4FCGEPX7D&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 27 Jun 2023 23:33:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/644134_MingYSub_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_Webrip_1080p_HEVC_AAC.html",
+      "score": 715,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组&MingYSub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Kono Subarashii Sekai ni Bakuen wo! - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:ed143cbf1a5bfce29c1f0340898db8488551d03b&dn=%5BDKB%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D",
+      "infohash": "ed143cbf1a5bfce29c1f0340898db8488551d03b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Jun 2023 17:19:47 -0000",
+      "page_url": "https://nyaa.si/download/1685206.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kono Subarashii Sekai ni Bakuen wo! - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:f9c9bfd3160dca5349f6a402cb8b28b36a19b781&dn=%5BASW%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "f9c9bfd3160dca5349f6a402cb8b28b36a19b781",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Jun 2023 17:07:53 -0000",
+      "page_url": "https://nyaa.si/download/1685199.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Rom & Rem] Kono Subarashii Sekai ni Bakuen wo! - 12 [Web][H265][10bits][1080p][AAC]",
+      "magnet": "magnet:?xt=urn:btih:a8182827c16566af407171c8927ee8819323f0a1&dn=%5BRom%20%26%20Rem%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%5BWeb%5D%5BH265%5D%5B10bits%5D%5B1080p%5D%5B",
+      "infohash": "a8182827c16566af407171c8927ee8819323f0a1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Jun 2023 19:43:22 -0000",
+      "page_url": "https://nyaa.si/download/1685281.torrent",
+      "score": 660,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "group": "Rom & Rem"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【千夏字幕組】【對這美好的世界釋放爆焰!_Kono Subarashii Sekai Ni Bakuen Wo!】[第12話][1080p_HEVC][簡繁內封][招募新人][完]",
+      "magnet": "magnet:?xt=urn:btih:EEH6ODE7EFV5BX7AB2EU3ZHG6BRVXJFO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=ttp%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 27 Jun 2023 14:45:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/644078_%21_Kono_Subarashii_Sekai_Ni_Bakuen_Wo%21_12_1080p_HEVC.html",
+      "score": 645,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "千夏字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫猫字幕社&猫恋汉化组][4月新番][为美好的世界献上爆焰！][Kono Subarashii Sekai ni Bakuen wo!][12][1080P][MP4][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:5JUF5MFGLF3P7V27VA2EQB435RTU4NEZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 09:26:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643907_4_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080P_MP4.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "漫猫字幕社&猫恋汉化组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 为美好的世界献上爆焰！ / Kono Subarashii Sekai ni Bakuen wo!  [12][1080P@60FPS][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:WFUHXYVUDLZ6RNOJYRH4TYYHR2YVYOEY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 00:33:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643876_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080P_60FPS.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 为美好的世界献上爆焰！ / Kono Subarashii Sekai ni Bakuen wo!  [12][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5J4APVFOABXG2W7WSFXJIDAF3SHTV7HP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 00:32:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643875_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[天月搬運組] 為美好的世界獻上爆焰！ / Kono Subarashii Sekai ni Bakuen wo! - 12 [1080P][簡繁日外掛]",
+      "magnet": "magnet:?xt=urn:btih:SVFUYNVTNVTVYTSTTLGRTXGJCNIEL2OL&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 22 Jun 2023 02:33:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643586_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_-_12_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬運組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 为美好的世界献上爆焰！ / Kono Subarashii Sekai ni Bakuen wo!  [12][1080p][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:BME4TTAVQMHRNL7FLLMER6YH6AFDJB3U&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 00:32:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643874_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 为美好的世界献上爆焰！ / Kono Subarashii Sekai ni Bakuen wo!  [12][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:XIKNK6K72CBZNXYZRKOJLN6FB5EVQLO5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 00:32:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643873_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【千夏字幕組】【對這美好的世界釋放爆焰_Kono Subarashii Sekai ni Bakuen wo!】[第12話][1080p_AVC][繁體][招募新人][完]",
+      "magnet": "magnet:?xt=urn:btih:L6M43HIDWDEYX64BAI7IMY7Q3LRZINO2&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=ttp%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 27 Jun 2023 14:45:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/644077_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080p_AVC.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "千夏字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【千夏字幕组】【对这美好的世界释放爆焰_Kono Subarashii Sekai ni Bakuen wo!】[第12话][1080p_AVC][简体][招募新人][完]",
+      "magnet": "magnet:?xt=urn:btih:AWEULBTEV2JBAPL4E5MZAH2PHPRSVJ3L&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=ttp%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 27 Jun 2023 14:45:19 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/644076_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080p_AVC.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "千夏字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫貓字幕社&貓戀漢化組][4月新番][為美好的世界獻上爆焰！][Kono Subarashii Sekai ni Bakuen wo!][12][1080P][MP4][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:LEMIPZTVU2QVG4GBFDTQD2YLNAH4XVKD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 09:26:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643908_4_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_1080P_MP4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "漫貓字幕社&貓戀漢化組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Kono Subarashii Sekai ni Bakuen wo! S01E12 [1080p] [HEVC WEBRip] (KonoSuba: An Explosion on This Wonderful World!)",
+      "magnet": "magnet:?xt=urn:btih:2e0d4fb46b4965a6b8b768ce41836b3d157520f9&dn=%5BEMBER%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20S01E12%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28KonoSu",
+      "infohash": "2e0d4fb46b4965a6b8b768ce41836b3d157520f9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 22 Jun 2023 02:29:33 -0000",
+      "page_url": "https://nyaa.si/download/1685378.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 為美好的世界獻上爆焰！ / Kono Subarashii Sekai ni Bakuen wo! - 12 [Baha][WEB-DL][1080p][AVC AAC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:VLY5SP7XQBCQR5MGKJMTLDFWKQ2HIPRT&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 22 Jun 2023 00:02:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643572_Lilith-Raws_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_-_12_Baha_WEB-DL_1080p_AVC_AAC_CHT_MP4.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kono Subarashii Sekai ni Bakuen wo! - 12 (1080p) [8F98F6A2].mkv",
+      "magnet": "magnet:?xt=urn:btih:2081231658b54d98b91192248aad02fbb4f4215e&dn=%5BSubsPlease%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%281080p%29%20%5B8F98F6A2%5D.mkv",
+      "infohash": "2081231658b54d98b91192248aad02fbb4f4215e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Jun 2023 16:01:33 -0000",
+      "page_url": "https://nyaa.si/download/1685167.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[為美好的世界獻上爆焰!_Kono Subarashii Sekai ni Bakuen wo!][12][x264 1080p][CHT]",
+      "magnet": "magnet:?xt=urn:btih:4MOUM7EZ3BQIKP5RQTBNIAFWZL3G2ZR2&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%3A80%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.cn%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Jul 2023 23:22:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645450_%21_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_x264_1080p_CHT.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[为美好的世界献上爆焰!_Kono Subarashii Sekai ni Bakuen wo!][12][x264 1080p][CHS]",
+      "magnet": "magnet:?xt=urn:btih:VSNAKC6SSSAI7KT742O77EDHDMHHGM56&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%3A80%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.cn%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Jul 2023 23:22:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645449_%21_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_x264_1080p_CHS.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫猫字幕社&猫恋汉化组][4月新番][为美好的世界献上爆焰！][Kono Subarashii Sekai ni Bakuen wo!][12][720P][MP4][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:PDAVAJRZTRSCPT2D2SGUUYZKFLKXHDLV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 09:25:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643905_4_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_720P_MP4.html",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "漫猫字幕社&猫恋汉化组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[漫貓字幕社&貓戀漢化組][4月新番][為美好的世界獻上爆焰！][Kono Subarashii Sekai ni Bakuen wo!][12][720P][MP4][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:UVKHIYPNQVGDXQLFWATT7J4J2EA567GO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fp2p.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fparag.rs%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%3A80%2Fannounce&tr=http%3A%2F%2Fv6-tracker.0g.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ft1.hloli.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.loligirl.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 25 Jun 2023 09:26:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643906_4_Kono_Subarashii_Sekai_ni_Bakuen_wo%21_12_720P_MP4.html",
+      "score": 240,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "漫貓字幕社&貓戀漢化組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kono Subarashii Sekai ni Bakuen wo! - 12 (720p) [85028A1C].mkv",
+      "magnet": "magnet:?xt=urn:btih:0302252f524eb574ca89111a1b4be0794585fcff&dn=%5BSubsPlease%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%28720p%29%20%5B85028A1C%5D.mkv",
+      "infohash": "0302252f524eb574ca89111a1b4be0794585fcff",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Jun 2023 16:01:09 -0000",
+      "page_url": "https://nyaa.si/download/1685164.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ADS] Kono Subarashii Sekai ni Bakuen wo! - 12 (720p).mkv",
+      "magnet": "magnet:?xt=urn:btih:5df9fee43b394fa7f135501be479ad52c07025c2&dn=%5BADS%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%28720p%29.mkv",
+      "infohash": "5df9fee43b394fa7f135501be479ad52c07025c2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 22 Jun 2023 01:33:18 -0000",
+      "page_url": "https://nyaa.si/download/1685372.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "ADS"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kono Subarashii Sekai ni Bakuen wo! - 12 (480p) [F83B1188].mkv",
+      "magnet": "magnet:?xt=urn:btih:fac5430ef299342bdc93c1f8e3f2e51c4ae7614e&dn=%5BSubsPlease%5D%20Kono%20Subarashii%20Sekai%20ni%20Bakuen%20wo%21%20-%2012%20%28480p%29%20%5BF83B1188%5D.mkv",
+      "infohash": "fac5430ef299342bdc93c1f8e3f2e51c4ae7614e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 21 Jun 2023 16:01:06 -0000",
+      "page_url": "https://nyaa.si/download/1685163.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

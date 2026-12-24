@@ -1,1 +1,478 @@
-{"schema":1,"work_id":"d0959720525c","title":"我家的英雄","year":"2023","tmdb":"204412","path":"动漫/2023年-春季番/我家的英雄 (2023)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 我家的英雄 / My Home Hero - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230717/695ffbe5c8145dbb8095613b45ffcfbbb0fe47b9.torrent","size":391643136,"pub":"2023-07-17T20:42:40.121","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 我家的英雄 / My Home Hero - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"magnet:?xt=urn:btih:NFP7XZOICRO3XAEVME5UL76PXOYP4R5Z&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"695ffbe5c8145dbb8095613b45ffcfbbb0fe47b9","torrent_url":"","size":1,"pub":"Mon, 17 Jul 2023 20:42:33 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"【喵萌奶茶屋】★04月新番★[我家的英雄 / My Home Hero][12][1080p][繁日双语][招募翻译]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230717/50c0dd94ab50726df96288b03e47df6ec81d247d.torrent","size":510656512,"pub":"2023-07-17T07:08:00","score":640,"quality":{"resolution":"1080p","subtitles":"中文","group":"喵萌奶茶屋"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "d0959720525c",
+  "title": "我家的英雄",
+  "year": "2023",
+  "tmdb": "204412",
+  "path": "动漫/2023年-春季番/我家的英雄 (2023)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 我家的英雄 / My Home Hero - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230717/695ffbe5c8145dbb8095613b45ffcfbbb0fe47b9.torrent",
+      "size": 391643136,
+      "pub": "2023-07-17T20:42:40.121",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 我家的英雄 / My Home Hero - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:NFP7XZOICRO3XAEVME5UL76PXOYP4R5Z&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "695ffbe5c8145dbb8095613b45ffcfbbb0fe47b9",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 17 Jul 2023 20:42:33 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[我家的英雄 / My Home Hero][12][1080p][繁日双语][招募翻译]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230717/50c0dd94ab50726df96288b03e47df6ec81d247d.torrent",
+      "size": 510656512,
+      "pub": "2023-07-17T07:08:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 我家的英雄 / My Home Hero - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:NFP7XZOICRO3XAEVME5UL76PXOYP4R5Z&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 17 Jul 2023 20:42:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645920_LoliHouse_My_Home_Hero_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] My Home Hero - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:baf67c08da7b66657c8af392e07e234756d26988&dn=%5BDKB%5D%20My%20Home%20Hero%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "baf67c08da7b66657c8af392e07e234756d26988",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 16:31:40 -0000",
+      "page_url": "https://nyaa.si/download/1684111.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] My Home Hero - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:921745728c79176f4a7c619e7211558c21aa7a67&dn=%5BASW%5D%20My%20Home%20Hero%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "921745728c79176f4a7c619e7211558c21aa7a67",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 16:08:29 -0000",
+      "page_url": "https://nyaa.si/download/1684098.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[我家的英雄 / My Home Hero][12][1080p][繁日雙語][招募翻譯]",
+      "magnet": "magnet:?xt=urn:btih:KDAN3FFLKBZG36LCRCYD4R67N3EB2JD5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 17 Jul 2023 07:08:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645868_04_My_Home_Hero_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[我家的英雄 / My Home Hero][12][1080p][简日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:ITNVFHH76Y6TW7KTPQLHOKSNRSORCCPI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 17 Jul 2023 07:08:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645867_04_My_Home_Hero_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 我家的英雄 / My Home Hero [12][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:I5DA7CVJD6VX4O7IQ6DS2DX3ENOU26UE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 21 Jun 2023 07:25:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643530_My_Home_Hero_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[天月搬運組] 我家的英雄 / My Home Hero - 12 [1080P][簡繁日外掛]",
+      "magnet": "magnet:?xt=urn:btih:A2YUKXBKP5N3HDT5SN6W5QMBSWOH4BM5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 19 Jun 2023 03:49:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643353_My_Home_Hero_-_12_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬運組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 我家的英雄 / My Home Hero [12][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:X3GPM2737X5MCS2WEWJNVB4Z6H7MNUSA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 21 Jun 2023 07:25:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643529_My_Home_Hero_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 我家的英雄 / My Home Hero [12][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:S35F2R4A5YYHV3IGO6OJVSEHHORHMQUG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 21 Jun 2023 07:24:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643528_My_Home_Hero_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] My Home Hero -  我家的英雄 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JTDJTPQWWTCWUIBQEDG3KDILONMN7W5Q&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 18 Jun 2023 23:04:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643301_ANi_My_Home_Hero_-_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] My Home Hero - 12 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:b67e9a0d8bb1a3f05f73edd494f350edbce4d75e&dn=%5BErai-raws%5D%20My%20Home%20Hero%20-%2012%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA",
+      "infohash": "b67e9a0d8bb1a3f05f73edd494f350edbce4d75e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 19:07:53 -0000",
+      "page_url": "https://nyaa.si/download/1684162.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 我家的英雄 / My Home Hero - 12 [Baha][WEB-DL][1080p][AVC AAC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:MFAORXTBF4QXSCMQNHPOTE5XUKEPXI7S&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 18 Jun 2023 23:04:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/643300_Lilith-Raws_My_Home_Hero_-_12_Baha_WEB-DL_1080p_AVC_AAC_CHT_MP4.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] My Home Hero - S01E12 [English Dub] [CR WEB-DL 1080p] [A26506CD]",
+      "magnet": "magnet:?xt=urn:btih:f92ff6b8752cdaacfc1fa5e48beb97d4922dd259&dn=%5BYameii%5D%20My%20Home%20Hero%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5BA26506CD%5D",
+      "infohash": "f92ff6b8752cdaacfc1fa5e48beb97d4922dd259",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Jul 2023 20:02:35 -0000",
+      "page_url": "https://nyaa.si/download/1688969.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] My Home Hero - 12 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:c0c66b1a7985c4fbdb182a780cc152a9ad50ed38&dn=%5BErai-raws%5D%20My%20Home%20Hero%20-%2012%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5BS",
+      "infohash": "c0c66b1a7985c4fbdb182a780cc152a9ad50ed38",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 15:01:42 -0000",
+      "page_url": "https://nyaa.si/download/1683999.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] My Home Hero - 12 (1080p) [6FBA7136].mkv",
+      "magnet": "magnet:?xt=urn:btih:c09b2df1a874cba9226a5d1319d0be471ec9feb5&dn=%5BSubsPlease%5D%20My%20Home%20Hero%20-%2012%20%281080p%29%20%5B6FBA7136%5D.mkv",
+      "infohash": "c09b2df1a874cba9226a5d1319d0be471ec9feb5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 15:01:32 -0000",
+      "page_url": "https://nyaa.si/download/1683998.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[我家的英雄 / My Home Hero][12][720p][繁日雙語][招募翻譯]",
+      "magnet": "magnet:?xt=urn:btih:BBEETU3CYCXGP2IIJC7AK6CQPTQW6S2C&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 17 Jul 2023 07:08:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645866_04_My_Home_Hero_12_720p.html",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[我家的英雄 / My Home Hero][12][720p][简日双语][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:WW2OVFMPXSBYBWDQQBSQOVVFQF7EIZBN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 17 Jul 2023 07:08:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/645865_04_My_Home_Hero_12_720p.html",
+      "score": 290,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] My Home Hero - S01E12 [English Dub] [CR WEB-DL 720p] [142BC5AA]",
+      "magnet": "magnet:?xt=urn:btih:20f6355938a64b7b97c82895ad534a9eee6acf30&dn=%5BYameii%5D%20My%20Home%20Hero%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B142BC5AA%5D",
+      "infohash": "20f6355938a64b7b97c82895ad534a9eee6acf30",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Jul 2023 20:05:49 -0000",
+      "page_url": "https://nyaa.si/download/1688970.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] My Home Hero - 12 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:ee90c6a1d061b0cd240b9ce707dd44340fdb093b&dn=%5BErai-raws%5D%20My%20Home%20Hero%20-%2012%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5BSP",
+      "infohash": "ee90c6a1d061b0cd240b9ce707dd44340fdb093b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 15:02:26 -0000",
+      "page_url": "https://nyaa.si/download/1684001.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] My Home Hero - 12 (720p) [A6705A4C].mkv",
+      "magnet": "magnet:?xt=urn:btih:c5a4c60944996c71919bfedb16c733f67546156b&dn=%5BSubsPlease%5D%20My%20Home%20Hero%20-%2012%20%28720p%29%20%5BA6705A4C%5D.mkv",
+      "infohash": "c5a4c60944996c71919bfedb16c733f67546156b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 15:01:10 -0000",
+      "page_url": "https://nyaa.si/download/1683996.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] My Home Hero - 12 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:3f0387a663232c7a7f2a2b344f71ccb108a810f8&dn=%5BErai-raws%5D%20My%20Home%20Hero%20-%2012%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5BSP",
+      "infohash": "3f0387a663232c7a7f2a2b344f71ccb108a810f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 15:02:54 -0000",
+      "page_url": "https://nyaa.si/download/1684003.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] My Home Hero - 12 (480p) [A434ECD7].mkv",
+      "magnet": "magnet:?xt=urn:btih:d91d7caafab6879659a736bafa5b8a3c826dd10a&dn=%5BSubsPlease%5D%20My%20Home%20Hero%20-%2012%20%28480p%29%20%5BA434ECD7%5D.mkv",
+      "infohash": "d91d7caafab6879659a736bafa5b8a3c826dd10a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 18 Jun 2023 15:01:01 -0000",
+      "page_url": "https://nyaa.si/download/1683994.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

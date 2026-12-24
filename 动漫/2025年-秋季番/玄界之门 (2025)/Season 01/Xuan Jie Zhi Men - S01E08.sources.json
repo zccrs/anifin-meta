@@ -1,1 +1,57 @@
-{"schema":1,"work_id":"2f270a2430e8","title":"玄界之门","year":"2025","tmdb":"301429","path":"动漫/2025年-秋季番/玄界之门 (2025)","season":1,"episode":8,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 玄界之门 / The Gate of Mystical Realm - 08 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260102/7f4fc168c71c0016f3c34f52e175a7f70cac6aa6.torrent","size":771122816,"pub":"2026-01-02T10:01:13.61706","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":8}]}
+{
+  "schema": 1,
+  "work_id": "2f270a2430e8",
+  "title": "玄界之门",
+  "year": "2025",
+  "tmdb": "301429",
+  "path": "动漫/2025年-秋季番/玄界之门 (2025)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 玄界之门 / The Gate of Mystical Realm - 08 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260102/7f4fc168c71c0016f3c34f52e175a7f70cac6aa6.torrent",
+      "size": 771122816,
+      "pub": "2026-01-02T10:01:13.61706",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[FSP DN] The Gate of Mystical Realm - 08 (4K) | 玄界之门",
+      "magnet": "magnet:?xt=urn:btih:87d69fe4b159b6bf02c32e6307131e943e504617&dn=%5BFSP%20DN%5D%20The%20Gate%20of%20Mystical%20Realm%20-%2008%20%284K%29%20%7C%20%E7%8E%84%E7%95%8C%E4%B9%8B%E9%97%A8",
+      "infohash": "87d69fe4b159b6bf02c32e6307131e943e504617",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 31 Dec 2025 20:45:38 -0000",
+      "page_url": "https://nyaa.si/download/2059490.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "FSP DN"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

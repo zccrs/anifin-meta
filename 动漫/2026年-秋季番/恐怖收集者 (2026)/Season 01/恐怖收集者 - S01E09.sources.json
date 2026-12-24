@@ -59,6 +59,57 @@
         "group": "黒ネズミたち"
       },
       "episode": 9
+    },
+    {
+      "source": "anime_garden",
+      "season": 1,
+      "release_title": "[Nix-Raws] 超巡！超条前辈 / 超巡！超条前辈 / 超巡！超条先辈 / Choujun Choujou Senpai S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:8788d705d374488514cafc6b14a77265b0c98fbd",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 910268416,
+      "pub": "2026-12-23T13:24:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/8788d705d374488514cafc6b14a77265b0c98fbd",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "anibt",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 恐怖收集者 / Kyoufu Collector - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:55afc4efc058f244e0745c285e088e3e0bfcc84e&dn=%5BDynamis+One%5D+Kyoufu+Collector+-+09+%28CR+1920x1080+AVC+AAC+MKV%29+%5BDC1387E8%5D.mkv&xl=992512955&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 992512955,
+      "pub": "1796490942156",
+      "page_url": "",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "anibt",
+      "anime_garden",
+      "dmhy",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

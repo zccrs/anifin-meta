@@ -1,1 +1,421 @@
-{"schema":1,"work_id":"7821d4ac183d","title":"小城日常","year":"2025","tmdb":"272118","path":"动漫/2025年-夏季番/小城日常 (2025)","season":1,"episode":13,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[SweetSub&LoliHouse] 小城日常 / CITY THE ANIMATION - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250930/423d8716908e7852cbf42e00fab230a1f91b497f.torrent","size":967175040,"pub":"2025-09-30T01:52:15.528","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":13},{"source":"dmhy","season":1,"release_title":"[SweetSub&LoliHouse] 小城日常 / CITY THE ANIMATION - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"magnet:?xt=urn:btih:II6YOFUQRZ4FFS7UFYAPVMRQUH4RWSL7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"423d8716908e7852cbf42e00fab230a1f91b497f","torrent_url":"","size":1,"pub":"Tue, 30 Sep 2025 01:52:10 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":13},{"source":"mikan_cn","season":1,"release_title":"小城日常 / 京日城 / CITY THE ANIMATION - 13 [1080P][Bilibili][WEB-DL][AVC AAC][简日双语]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250928/c566d875117270578e65e370231d71e33815dbff.torrent","size":591281536,"pub":"2025-09-28T23:31:58.177","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文"},"episode":13}]}
+{
+  "schema": 1,
+  "work_id": "7821d4ac183d",
+  "title": "小城日常",
+  "year": "2025",
+  "tmdb": "272118",
+  "path": "动漫/2025年-夏季番/小城日常 (2025)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 小城日常 / CITY THE ANIMATION - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250930/423d8716908e7852cbf42e00fab230a1f91b497f.torrent",
+      "size": 967175040,
+      "pub": "2025-09-30T01:52:15.528",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 小城日常 / CITY THE ANIMATION - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:II6YOFUQRZ4FFS7UFYAPVMRQUH4RWSL7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "423d8716908e7852cbf42e00fab230a1f91b497f",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 30 Sep 2025 01:52:10 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 13
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "小城日常 / 京日城 / CITY THE ANIMATION - 13 [1080P][Bilibili][WEB-DL][AVC AAC][简日双语]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250928/c566d875117270578e65e370231d71e33815dbff.torrent",
+      "size": 591281536,
+      "pub": "2025-09-28T23:31:58.177",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 小城日常 / CITY THE ANIMATION - 13 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:II6YOFUQRZ4FFS7UFYAPVMRQUH4RWSL7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 30 Sep 2025 01:52:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704081_SweetSub_LoliHouse_CITY_THE_ANIMATION_-_13_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][小城日常][CITY THE ANIMATION][13][WebRip][1080P][AVC 8bit][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:T6QOA33PRCULQCMN27B772XBNRUZC65J&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 30 Sep 2025 00:25:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704077_SweetSub_CITY_THE_ANIMATION_13_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][小城日常][CITY THE ANIMATION][13][WebRip][1080P][AVC 8bit][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:PGRRDYZUTKCS4MZIT6DCIFC5435PBUDH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 30 Sep 2025 00:24:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704076_SweetSub_CITY_THE_ANIMATION_13_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] City The Animation - S01E13 [1080p][END][HEVC x265 10bit][Dual-Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:2edf51ec9bf055c3f087b996666d1b5618baf54a&dn=%5BDKB%5D%20City%20The%20Animation%20-%20S01E13%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BDual-Audio%5D%5BMult",
+      "infohash": "2edf51ec9bf055c3f087b996666d1b5618baf54a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 18:43:40 -0000",
+      "page_url": "https://nyaa.si/download/2025164.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 小城日常 / City the Animation [13][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:G5MUTOMKOREH7RENGBBLWMQTQKV65KPU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 03 Oct 2025 13:24:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704261_City_the_Animation_13_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 小城日常 CITY THE ANIMATION - 13 [Bilibili WEB-DL 1080P AVC 8bit AAC MP4][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7V32SHMSUF6LAESWMNJTG5M7YGNF32AM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.wareztorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=http%3A%2F%2Fns3109441.mypdns.org%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.bjut.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.expli.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=http%3A%2F%2Fopen.trackerlist.xyz%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.aburaya.live%3A443%2Fannounce&tr=http%3A%2F%2Fipv4.rer.lol%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.jdx3.org%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%3A80%2Fannounce&tr=https%3A%2F%2Ft.213891.xyz%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%3A443%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.netmap.top%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.privateseedbox.xyz%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 29 Sep 2025 08:17:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704034_Prejudice-Studio_CITY_THE_ANIMATION_-_13_Bilibili_WEB-DL_1080P_AVC_8bit_AAC_MP4.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] City the Animation - 13 [1080p AMZN WEBRip HEVC EAC3][MultiSub][7C8DA394]",
+      "magnet": "magnet:?xt=urn:btih:72e3b8c1051eca0d2a5d6b5eabf32a9cc6d8c753&dn=%5BErai-raws%5D%20City%20the%20Animation%20-%2013%20%5B1080p%20AMZN%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub%5D%5B7C8D",
+      "infohash": "72e3b8c1051eca0d2a5d6b5eabf32a9cc6d8c753",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 18:08:09 -0000",
+      "page_url": "https://nyaa.si/download/2025145.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 小城日常 / City the Animation [13][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:IWNZBK5LDQALV6CDMCNXMNVD74LSN2HS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 03 Oct 2025 13:23:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704260_City_the_Animation_13_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 小城日常 / City the Animation [13][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:SK55LP6KGTQSIYAOE34FAVMIMO4LDGOV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 03 Oct 2025 13:23:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704259_City_the_Animation_13_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] City the Animation - 13 [1080p AMZN WEB-DL AVC EAC3][MultiSub][6EDDCBCF]",
+      "magnet": "magnet:?xt=urn:btih:72375f225eee5b088e2d106a2f9a62556c20f7c3&dn=%5BErai-raws%5D%20City%20the%20Animation%20-%2013%20%5B1080p%20AMZN%20WEB-DL%20AVC%20EAC3%5D%5BMultiSub%5D%5B6EDDC",
+      "infohash": "72375f225eee5b088e2d106a2f9a62556c20f7c3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 16:08:21 -0000",
+      "page_url": "https://nyaa.si/download/2025038.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] CITY THE ANIMATION S01E13 1080p AMZN WEB-DL DDP2.0 H.265 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:dbe7a01753ce2a4918f46f236d9fa3e131540bbc&dn=%5BToonsHub%5D%20CITY%20THE%20ANIMATION%20S01E13%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.265%20%28Dual-Audio%2C",
+      "infohash": "dbe7a01753ce2a4918f46f236d9fa3e131540bbc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 15:32:05 -0000",
+      "page_url": "https://nyaa.si/download/2025013.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "CITY THE ANIMATION S01E13 13 1080p AMZN WEB-DL MULTi DDP2.0 H 264-VARYG (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:acb1957a1946cf07cd4038d23b63376654d57e56&dn=CITY%20THE%20ANIMATION%20S01E13%2013%201080p%20AMZN%20WEB-DL%20MULTi%20DDP2.0%20H%20264-VARYG%20%28Multi-A",
+      "infohash": "acb1957a1946cf07cd4038d23b63376654d57e56",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 16:56:25 -0000",
+      "page_url": "https://nyaa.si/download/2025094.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "CITY THE ANIMATION S01E13 13 1080p AMZN WEB-DL DUAL DDP2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:269baca64eb32a7e7a9f07d581d78a57837405f6&dn=CITY%20THE%20ANIMATION%20S01E13%2013%201080p%20AMZN%20WEB-DL%20DUAL%20DDP2.0%20H%20264-VARYG%20%28Dual-Aud",
+      "infohash": "269baca64eb32a7e7a9f07d581d78a57837405f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 16:53:58 -0000",
+      "page_url": "https://nyaa.si/download/2025091.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] CITY THE ANIMATION S01E13 1080p AMZN WEB-DL DDP2.0 H.264 (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d9cd469cc3551acbfe9469abb6d47fffb146ada2&dn=%5BToonsHub%5D%20CITY%20THE%20ANIMATION%20S01E13%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Audio",
+      "infohash": "d9cd469cc3551acbfe9469abb6d47fffb146ada2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 15:34:07 -0000",
+      "page_url": "https://nyaa.si/download/2025015.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] CITY THE ANIMATION S01E13 1080p AMZN WEB-DL DDP2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3dd38d8bf81906e5cdb4dde987de806632b1d423&dn=%5BToonsHub%5D%20CITY%20THE%20ANIMATION%20S01E13%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Dual-Audio%2C",
+      "infohash": "3dd38d8bf81906e5cdb4dde987de806632b1d423",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 15:32:51 -0000",
+      "page_url": "https://nyaa.si/download/2025014.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "小城日常 CITY THE ANIMATION S01E13 1080p 日英雙語-多國字幕",
+      "magnet": "magnet:?xt=urn:btih:E2N2ZJSOWMVH46U7A7KYDV4KK6BXIBPW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 29 Sep 2025 10:24:34 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704041_CITY_THE_ANIMATION_S01E13_1080p_-.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] City the Animation - 13 [720p AMZN WEB-DL AVC EAC3][MultiSub][1FF570FC]",
+      "magnet": "magnet:?xt=urn:btih:b12a2e7abfd0ef4e99bc843f508c47f8fa31ef51&dn=%5BErai-raws%5D%20City%20the%20Animation%20-%2013%20%5B720p%20AMZN%20WEB-DL%20AVC%20EAC3%5D%5BMultiSub%5D%5B1FF570",
+      "infohash": "b12a2e7abfd0ef4e99bc843f508c47f8fa31ef51",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 16:08:18 -0000",
+      "page_url": "https://nyaa.si/download/2025037.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] City the Animation - 13 [540p AMZN WEB-DL AVC EAC3][MultiSub][1C2B6879]",
+      "magnet": "magnet:?xt=urn:btih:b4b85607f40d6303bf5d0606f0f23652261dd38d&dn=%5BErai-raws%5D%20City%20the%20Animation%20-%2013%20%5B540p%20AMZN%20WEB-DL%20AVC%20EAC3%5D%5BMultiSub%5D%5B1C2B68",
+      "infohash": "b4b85607f40d6303bf5d0606f0f23652261dd38d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Sep 2025 16:08:17 -0000",
+      "page_url": "https://nyaa.si/download/2025036.torrent",
+      "score": 100,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 13
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,373 @@
-{"schema":1,"work_id":"2fe8e7fd2104","title":"神之水滴","year":"2026","tmdb":"306121","path":"动漫/2026年-春季番/神之水滴 (2026)","season":1,"episode":22,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E22 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260904/ce52e53543855d470771b7d7628acf291ad5a8fd.torrent","size":1503238528,"pub":"2026-09-04T23:33:50.912198","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":22},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 神之雫 / Kami no Shizuku - 22 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260910/633fbbfe847daf4a1acddcd59d65105514704de5.torrent","size":747005568,"pub":"2026-09-10T02:31:06.324032","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":22}]}
+{
+  "schema": 1,
+  "work_id": "2fe8e7fd2104",
+  "title": "神之水滴",
+  "year": "2026",
+  "tmdb": "306121",
+  "path": "动漫/2026年-春季番/神之水滴 (2026)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E22 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260904/ce52e53543855d470771b7d7628acf291ad5a8fd.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-04T23:33:50.912198",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 22 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260910/633fbbfe847daf4a1acddcd59d65105514704de5.torrent",
+      "size": 747005568,
+      "pub": "2026-09-10T02:31:06.324032",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kami no Shizuku - 22 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:12775655ac2fda9fa1f947732cdcaa1c7d7b693a&dn=%5BASW%5D%20Kami%20no%20Shizuku%20-%2022%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "12775655ac2fda9fa1f947732cdcaa1c7d7b693a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 16:31:47 -0000",
+      "page_url": "https://nyaa.si/download/2156318.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 22 [1080p CR WEBRip HEVC AAC][MultiSub][1C83E565]",
+      "magnet": "magnet:?xt=urn:btih:91aaba1c84c0f4d4f2214e3cd840a49177da0324&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2022%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B1C83E565%5D",
+      "infohash": "91aaba1c84c0f4d4f2214e3cd840a49177da0324",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Sep 2026 21:53:36 -0000",
+      "page_url": "https://nyaa.si/download/2161151.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Kami no Shizuku /  神之雫 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:WYZ4WMG4Y7GHROLOVLDVEF5KSD4ETB6K&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 04 Sep 2026 23:30:47 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726323_ANi_Kami_no_Shizuku_-_22_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 22 [1080p CR WEB-DL AVC AAC][MultiSub][8090C9DF]",
+      "magnet": "magnet:?xt=urn:btih:b997f818b3fcc871a042f7d9f9e66042a8f531c6&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2022%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B8090C9DF%5D",
+      "infohash": "b997f818b3fcc871a042f7d9f9e66042a8f531c6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:31:02 -0000",
+      "page_url": "https://nyaa.si/download/2156236.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Drops of God - S01E22 v2 [English Dub] [CR WEB-DL 1080p H264 AAC] [625A1F35] (Kami no Shizuku)",
+      "magnet": "magnet:?xt=urn:btih:125683bdee1e87b77394a599f354c7cdf7ab2ff5&dn=%5BYameii%5D%20The%20Drops%20of%20God%20-%20S01E22%20v2%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B",
+      "infohash": "125683bdee1e87b77394a599f354c7cdf7ab2ff5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 22:02:53 -0000",
+      "page_url": "https://nyaa.si/download/2163211.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] The Drops of God S01E22 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Kami no Shizuku",
+      "magnet": "magnet:?xt=urn:btih:2aedcf09c00e149cafee0d0577774ebb88c05796&dn=%5BAnoZu%5D%20The%20Drops%20of%20God%20S01E22%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20H.264%20%7C%20Kami%20",
+      "infohash": "2aedcf09c00e149cafee0d0577774ebb88c05796",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:44:20 -0000",
+      "page_url": "https://nyaa.si/download/2163041.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Drops of God S01E22 Gentle Fragrance of Distant Days 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Kami no Shizuku, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:835096acc1ab0b528e9ef4025e34a33e52da9be5&dn=The%20Drops%20of%20God%20S01E22%20Gentle%20Fragrance%20of%20Distant%20Days%201080p%20CR%20WEB-DL%20DUAL%20AA",
+      "infohash": "835096acc1ab0b528e9ef4025e34a33e52da9be5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:40:58 -0000",
+      "page_url": "https://nyaa.si/download/2163035.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Drops of God S01E22 1080p CR WEB-DL DUAL AAC2.0 H.264 (Kami no Shizuku, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:abe2b55defc25f91e1dfc29181afc7c4e3c83686&dn=%5BToonsHub%5D%20The%20Drops%20of%20God%20S01E22%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Kami%20no%20Sh",
+      "infohash": "abe2b55defc25f91e1dfc29181afc7c4e3c83686",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:35:52 -0000",
+      "page_url": "https://nyaa.si/download/2163021.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] The Drops of God S01E22 1080p CR WEB-DL AAC 2.0 H.264 | Kami no Shizuku",
+      "magnet": "magnet:?xt=urn:btih:01673347078ca3af4ea479a8786e51917859bc75&dn=%5BAnoZu%5D%20The%20Drops%20of%20God%20S01E22%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Kami%20no%20Shizuku",
+      "infohash": "01673347078ca3af4ea479a8786e51917859bc75",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 16:05:11 -0000",
+      "page_url": "https://nyaa.si/download/2156289.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Drops of God S01E22 Gentle Fragrance of Distant Days 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kami no Shizuku, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f89994592b88278e840d81fc5bdbf5d3dd0fa307&dn=The%20Drops%20of%20God%20S01E22%20Gentle%20Fragrance%20of%20Distant%20Days%201080p%20CR%20WEB-DL%20AAC2.0%20",
+      "infohash": "f89994592b88278e840d81fc5bdbf5d3dd0fa307",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:37:56 -0000",
+      "page_url": "https://nyaa.si/download/2156259.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Drops of God S01E22 1080p CR WEB-DL AAC2.0 H.264 (Kami no Shizuku, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:705bbd8fabc56d80692bbdb2105416fa1b62bdc2&dn=%5BToonsHub%5D%20The%20Drops%20of%20God%20S01E22%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Kami%20no%20Shizuku",
+      "infohash": "705bbd8fabc56d80692bbdb2105416fa1b62bdc2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:34:44 -0000",
+      "page_url": "https://nyaa.si/download/2156248.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kami no Shizuku - 22 (1080p) [0E54E8FA].mkv",
+      "magnet": "magnet:?xt=urn:btih:25fdf1b8ed81f073f6d0f140e5214548a03da6b8&dn=%5BSubsPlease%5D%20Kami%20no%20Shizuku%20-%2022%20%281080p%29%20%5B0E54E8FA%5D.mkv",
+      "infohash": "25fdf1b8ed81f073f6d0f140e5214548a03da6b8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:32:01 -0000",
+      "page_url": "https://nyaa.si/download/2156245.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 22 [720p CR WEB-DL AVC AAC][MultiSub][D92FE598]",
+      "magnet": "magnet:?xt=urn:btih:4b4d98acb3b99997248a39900ee59f2cba192d0d&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2022%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BD92FE598%5D",
+      "infohash": "4b4d98acb3b99997248a39900ee59f2cba192d0d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:31:18 -0000",
+      "page_url": "https://nyaa.si/download/2156239.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Drops of God - S01E22 v2 [English Dub] [CR WEB-DL 720p H264 AAC] [854C381E] (Kami no Shizuku)",
+      "magnet": "magnet:?xt=urn:btih:5feda694f19d1d4e7e7ddac6faca1e16ba1acf2a&dn=%5BYameii%5D%20The%20Drops%20of%20God%20-%20S01E22%20v2%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B8",
+      "infohash": "5feda694f19d1d4e7e7ddac6faca1e16ba1acf2a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 22:03:17 -0000",
+      "page_url": "https://nyaa.si/download/2163213.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kami no Shizuku - 22 (720p) [2A98DA09].mkv",
+      "magnet": "magnet:?xt=urn:btih:84089885efae67200b51192d4d9d3c4c16303a0d&dn=%5BSubsPlease%5D%20Kami%20no%20Shizuku%20-%2022%20%28720p%29%20%5B2A98DA09%5D.mkv",
+      "infohash": "84089885efae67200b51192d4d9d3c4c16303a0d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:31:59 -0000",
+      "page_url": "https://nyaa.si/download/2156244.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 22 [480p CR WEB-DL AVC AAC][MultiSub][761B5F35]",
+      "magnet": "magnet:?xt=urn:btih:b4fac4345449348c9072b88b94cfbd2a828e12dc&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2022%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B761B5F35%5D",
+      "infohash": "b4fac4345449348c9072b88b94cfbd2a828e12dc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:31:28 -0000",
+      "page_url": "https://nyaa.si/download/2156242.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kami no Shizuku - 22 (480p) [A350A680].mkv",
+      "magnet": "magnet:?xt=urn:btih:81be60aef4512262e77414709a4985910ffbce23&dn=%5BSubsPlease%5D%20Kami%20no%20Shizuku%20-%2022%20%28480p%29%20%5BA350A680%5D.mkv",
+      "infohash": "81be60aef4512262e77414709a4985910ffbce23",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:31:58 -0000",
+      "page_url": "https://nyaa.si/download/2156243.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 22
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

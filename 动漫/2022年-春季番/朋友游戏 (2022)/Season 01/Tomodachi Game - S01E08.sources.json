@@ -1,1 +1,396 @@
-{"schema":1,"work_id":"3f8f7676f05c","title":"朋友游戏","year":"2022","tmdb":"","path":"动漫/2022年-春季番/朋友游戏 (2022)","season":1,"episode":8,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[离谱Sub] 朋友游戏 / トモダチゲーム / Tomodachi Game [08][HEVC AAC][1080p][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20220611/b0549d22b6a3f580ce02bce27a62aa8169c86723.torrent","size":589194880,"pub":"2022-06-11T22:32:00","score":615,"quality":{"resolution":"1080p","video_codec":"HEVC","subtitles":"中文","group":"离谱Sub"},"episode":8},{"source":"dmhy","season":1,"release_title":"[离谱Sub] 朋友游戏 / トモダチゲーム / Tomodachi Game [08][HEVC AAC][1080p][简繁内封]","magnet":"magnet:?xt=urn:btih:WBKJ2IVWUP2YBTQCXTRHUYVKQFU4QZZD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce","infohash":"b0549d22b6a3f580ce02bce27a62aa8169c86723","torrent_url":"","size":1,"pub":"Sat, 11 Jun 2022 22:32:37 +0800","score":615,"quality":{"resolution":"1080p","video_codec":"HEVC","subtitles":"中文","group":"离谱Sub"},"episode":8},{"source":"mikan_cn","season":1,"release_title":"[极彩字幕组] 朋友游戏 / Tomodachi Game [08][1080P][简体内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20220608/31eea9cf6ae3af1c148c782a07d043cc3d76b028.torrent","size":675073216,"pub":"2022-06-08T14:44:00","score":570,"quality":{"resolution":"1080p","subtitles":"中文","group":"极彩字幕组"},"episode":8}]}
+{
+  "schema": 1,
+  "work_id": "3f8f7676f05c",
+  "title": "朋友游戏",
+  "year": "2022",
+  "tmdb": "137718",
+  "path": "动漫/2022年-春季番/朋友游戏 (2022)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 朋友游戏 / トモダチゲーム / Tomodachi Game [08][HEVC AAC][1080p][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20220611/b0549d22b6a3f580ce02bce27a62aa8169c86723.torrent",
+      "size": 589194880,
+      "pub": "2022-06-11T22:32:00",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 朋友游戏 / トモダチゲーム / Tomodachi Game [08][HEVC AAC][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:WBKJ2IVWUP2YBTQCXTRHUYVKQFU4QZZD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "b0549d22b6a3f580ce02bce27a62aa8169c86723",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 11 Jun 2022 22:32:37 +0800",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[极彩字幕组] 朋友游戏 / Tomodachi Game [08][1080P][简体内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20220608/31eea9cf6ae3af1c148c782a07d043cc3d76b028.torrent",
+      "size": 675073216,
+      "pub": "2022-06-08T14:44:00",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "极彩字幕组"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Tomodachi Game - 08 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:04b21d35b07279dd28d042672e77204b4438a503&dn=%5BASW%5D%20Tomodachi%20Game%20-%2008%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "04b21d35b07279dd28d042672e77204b4438a503",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:46:59 -0000",
+      "page_url": "https://nyaa.si/download/1532652.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 朋友游戏 / トモダチゲーム / Tomodachi Game [08][HEVC AAC][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:WBKJ2IVWUP2YBTQCXTRHUYVKQFU4QZZD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 11 Jun 2022 22:32:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/602713_Sub_Tomodachi_Game_08_HEVC_AAC_1080p.html",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Tomodachi Game S01E08 [1080p] [HEVC WEBRip]",
+      "magnet": "magnet:?xt=urn:btih:799b3e4f30b1e3ed384a81f26971d542322d8f37&dn=%5BEMBER%5D%20Tomodachi%20Game%20S01E08%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D",
+      "infohash": "799b3e4f30b1e3ed384a81f26971d542322d8f37",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 22:07:46 -0000",
+      "page_url": "https://nyaa.si/download/1532794.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 朋友遊戲 / トモダチゲーム / Tomodachi Game [08][AVC AAC][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:KFHNCB6FF4N2BQDQZQPDV2GVTTVU5HCC&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 29 May 2022 21:03:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/601591_Sub_Tomodachi_Game_08_AVC_AAC_1080p.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 朋友游戏 / トモダチゲーム / Tomodachi Game [08][AVC AAC][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:M4EBOZX2WXFHRWSJOAVDMZTCN7I4P7DF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 29 May 2022 21:03:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/601590_Sub_Tomodachi_Game_08_AVC_AAC_1080p.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[極彩字幕组] 朋友游戏 / Tomodachi Game [08][1080P][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:DYS4HZH7VYR5YYD3X6AUPMNSREOOLREO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.iro.moe%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 27 May 2022 17:07:40 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/601365_Tomodachi_Game_08_1080P.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "極彩字幕组"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MagicStar] 朋友游戏R4 最终回 / トモダチゲームR4 EP08 END [WEBDL] [1080p]【生】【附日字】",
+      "magnet": "magnet:?xt=urn:btih:X5DGSCI3KCVJ3Y4TTHVNRZ2IJUXDVFHP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 13 Sep 2022 16:30:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/613272_MagicStar_R4_R4_EP08_END_WEBDL_1080p.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "MagicStar"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Tomodachi Game - 08 [English Dub] [WEB-DL 1080p] [CEE686FF]",
+      "magnet": "magnet:?xt=urn:btih:297569c01b4f179e3c9216dcdf9ac481f58eed0b&dn=%5BYameii%5D%20Tomodachi%20Game%20-%2008%20%5BEnglish%20Dub%5D%20%5BWEB-DL%201080p%5D%20%5BCEE686FF%5D",
+      "infohash": "297569c01b4f179e3c9216dcdf9ac481f58eed0b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jun 2022 21:13:25 -0000",
+      "page_url": "https://nyaa.si/download/1538803.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tomodachi Game - 08 (1080p) [4B414425].mkv",
+      "magnet": "magnet:?xt=urn:btih:8832c1db35208a3e63c4d97dce7a3588a22580b5&dn=%5BSubsPlease%5D%20Tomodachi%20Game%20-%2008%20%281080p%29%20%5B4B414425%5D.mkv",
+      "infohash": "8832c1db35208a3e63c4d97dce7a3588a22580b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:01:15 -0000",
+      "page_url": "https://nyaa.si/download/1532631.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tomodachi Game - 08 [1080p][Multiple Subtitle][EB1503B7].mkv",
+      "magnet": "magnet:?xt=urn:btih:ced23a5607ddeb521dd6f6b44596b11d330d5849&dn=%5BErai-raws%5D%20Tomodachi%20Game%20-%2008%20%5B1080p%5D%5BMultiple%20Subtitle%5D%5BEB1503B7%5D.mkv",
+      "infohash": "ced23a5607ddeb521dd6f6b44596b11d330d5849",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:00:42 -0000",
+      "page_url": "https://nyaa.si/download/1532626.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[YuiSubs] Tomodachi Game - 08  (x265 H.265 1080p)",
+      "magnet": "magnet:?xt=urn:btih:7715724b140a8459909d469289fd4d8641b23fcf&dn=%5BYuiSubs%5D%20Tomodachi%20Game%20-%2008%20%20%28x265%20H.265%201080p%29",
+      "infohash": "7715724b140a8459909d469289fd4d8641b23fcf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:37:27 -0000",
+      "page_url": "https://nyaa.si/download/1532649.torrent",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "YuiSubs"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Tomodachi Game - 08 [English Dub] [WEB-DL 720p] [01DEA586]",
+      "magnet": "magnet:?xt=urn:btih:97084c35fdd87b9ae21ddf76af47b1c4e4cfafd1&dn=%5BYameii%5D%20Tomodachi%20Game%20-%2008%20%5BEnglish%20Dub%5D%20%5BWEB-DL%20720p%5D%20%5B01DEA586%5D",
+      "infohash": "97084c35fdd87b9ae21ddf76af47b1c4e4cfafd1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jun 2022 21:11:51 -0000",
+      "page_url": "https://nyaa.si/download/1538802.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tomodachi Game - 08 (720p) [7907A7C7].mkv",
+      "magnet": "magnet:?xt=urn:btih:252bd219f0e3358f353f101ee6fcb5e98ee23ffd&dn=%5BSubsPlease%5D%20Tomodachi%20Game%20-%2008%20%28720p%29%20%5B7907A7C7%5D.mkv",
+      "infohash": "252bd219f0e3358f353f101ee6fcb5e98ee23ffd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:00:58 -0000",
+      "page_url": "https://nyaa.si/download/1532629.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tomodachi Game - 08 [720p][Multiple Subtitle][74F312B1].mkv",
+      "magnet": "magnet:?xt=urn:btih:6d8cd79536f7da5cd356ccf08de9abafbaf131c1&dn=%5BErai-raws%5D%20Tomodachi%20Game%20-%2008%20%5B720p%5D%5BMultiple%20Subtitle%5D%5B74F312B1%5D.mkv",
+      "infohash": "6d8cd79536f7da5cd356ccf08de9abafbaf131c1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:00:34 -0000",
+      "page_url": "https://nyaa.si/download/1532624.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tomodachi Game - 08 (480p) [C3435C8A].mkv",
+      "magnet": "magnet:?xt=urn:btih:603f308d015560feff51506022efb582381effcf&dn=%5BSubsPlease%5D%20Tomodachi%20Game%20-%2008%20%28480p%29%20%5BC3435C8A%5D.mkv",
+      "infohash": "603f308d015560feff51506022efb582381effcf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:00:47 -0000",
+      "page_url": "https://nyaa.si/download/1532627.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tomodachi Game - 08 [480p][Multiple Subtitle][755512E9].mkv",
+      "magnet": "magnet:?xt=urn:btih:0f9e9d9c32aed5315eee7a9373f102eef5cfec94&dn=%5BErai-raws%5D%20Tomodachi%20Game%20-%2008%20%5B480p%5D%5BMultiple%20Subtitle%5D%5B755512E9%5D.mkv",
+      "infohash": "0f9e9d9c32aed5315eee7a9373f102eef5cfec94",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 May 2022 15:00:27 -0000",
+      "page_url": "https://nyaa.si/download/1532623.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【4月新番】【朋友游戏  Tomodachi Game】【08】【GB_MP4】【1280X720】",
+      "magnet": "magnet:?xt=urn:btih:JXPQOEKJ3UG42H7DST2L53L7REF52EF6&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 29 May 2022 21:45:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/601597_4_Tomodachi_Game_08_GB_MP4_1280X720.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 8
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【幻樱字幕组】【4月新番】【朋友游戏  Tomodachi Game】【08】【BIG5_MP4】【1280X720】",
+      "magnet": "magnet:?xt=urn:btih:CZUZEAMAQ3ZVTYKGNTO2DZYAZLIRUHIA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 29 May 2022 21:45:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/601596_4_Tomodachi_Game_08_BIG5_MP4_1280X720.html",
+      "score": 50,
+      "quality": {
+        "group": "幻樱字幕组"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

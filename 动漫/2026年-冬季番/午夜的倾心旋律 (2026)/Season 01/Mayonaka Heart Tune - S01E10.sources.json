@@ -1,1 +1,551 @@
-{"schema":1,"work_id":"11ff0b7b2a16","title":"午夜的倾心旋律","year":"2026","tmdb":"285933","path":"动漫/2026年-冬季番/午夜的倾心旋律 (2026)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[澄空学园&动漫国字幕组&LoliHouse] 午夜的倾心旋律 / Mayonaka Heart Tune - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260314/044dad78040654e13916a656458fc5fc343ef6ea.torrent","size":485134176,"pub":"2026-03-14T23:50:20.531","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"澄空学园&动漫国字幕组&LoliHouse"},"episode":10},{"source":"dmhy","season":1,"release_title":"[澄空学园&动漫国字幕组&LoliHouse] 午夜的倾心旋律 / Mayonaka Heart Tune - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:ARG226AEAZKOCOIWUZLELD6F7Q2D55XK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"044dad78040654e13916a656458fc5fc343ef6ea","torrent_url":"","size":1,"pub":"Sat, 14 Mar 2026 23:50:18 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"澄空学园&动漫国字幕组&LoliHouse"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[❀拨雪寻春❀] 午夜的倾心旋律 / 真夜中ハートチューン / Mayonaka Heart Tune / Tune In to the Midnight Heart - 10 [WebRip][HEVC-10bit 1080p][简繁日内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260320/5df466a5fe965fb7ef93dc8b08cb6cbf86735d74.torrent","size":470915488,"pub":"2026-03-20T15:50:00","score":825,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"❀拨雪寻春❀"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "11ff0b7b2a16",
+  "title": "午夜的倾心旋律",
+  "year": "2026",
+  "tmdb": "285933",
+  "path": "动漫/2026年-冬季番/午夜的倾心旋律 (2026)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[澄空学园&动漫国字幕组&LoliHouse] 午夜的倾心旋律 / Mayonaka Heart Tune - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260314/044dad78040654e13916a656458fc5fc343ef6ea.torrent",
+      "size": 485134176,
+      "pub": "2026-03-14T23:50:20.531",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "澄空学园&动漫国字幕组&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&动漫国字幕组&LoliHouse] 午夜的倾心旋律 / Mayonaka Heart Tune - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:ARG226AEAZKOCOIWUZLELD6F7Q2D55XK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "044dad78040654e13916a656458fc5fc343ef6ea",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Mar 2026 23:50:18 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "澄空学园&动漫国字幕组&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 午夜的倾心旋律 / 真夜中ハートチューン / Mayonaka Heart Tune / Tune In to the Midnight Heart - 10 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260320/5df466a5fe965fb7ef93dc8b08cb6cbf86735d74.torrent",
+      "size": 470915488,
+      "pub": "2026-03-20T15:50:00",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[澄空学园&动漫国字幕组&LoliHouse] 午夜的倾心旋律 / Mayonaka Heart Tune - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:ARG226AEAZKOCOIWUZLELD6F7Q2D55XK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Mar 2026 23:50:18 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/714965_LoliHouse_Mayonaka_Heart_Tune_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "澄空学园&动漫国字幕组&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 午夜的倾心旋律 / 真夜中ハートチューン / Mayonaka Heart Tune / Tune In to the Midnight Heart - 10 [WebRip][HEVC-10bit 1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:LX2GNJP6SZP3P34T3SFQRS3MX6DHGXLU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 20 Mar 2026 15:50:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715290_Mayonaka_Heart_Tune_Tune_In_to_the_Midnight_Heart_-_10_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 午夜的倾心旋律 / 真夜中ハートチューン / Mayonaka Heart Tune / Tune In to the Midnight Heart - 10 [WebRip][HEVC-10bit 1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:DNEO365BVJJCDCSMFGDMGIWNQ6FYCAN4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 20 Mar 2026 15:49:31 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715289_Mayonaka_Heart_Tune_Tune_In_to_the_Midnight_Heart_-_10_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[❀拨雪寻春❀] 午夜的倾心旋律 / 真夜中ハートチューン / Mayonaka Heart Tune / Tune In to the Midnight Heart - 10 [WebRip][HEVC-10bit 1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:PYAM5NUQ56OXQN3SMKZJHZZ6B7SRG7LE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.dmcomic.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 20 Mar 2026 15:49:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715288_Mayonaka_Heart_Tune_Tune_In_to_the_Midnight_Heart_-_10_WebRip_HEVC-10bit_1080p.html",
+      "score": 825,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "❀拨雪寻春❀"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Mayonaka Heart Tune - S01E10 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:d8cf2f5ca6bcc9ee61d2630fd8711753ad7572a4&dn=%5BDKB%5D%20Mayonaka%20Heart%20Tune%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "d8cf2f5ca6bcc9ee61d2630fd8711753ad7572a4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 17:55:13 -0000",
+      "page_url": "https://nyaa.si/download/2084761.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Mayonaka Heart Tune - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:48cb9c438e2042d19ca85bf546ff2e1d8e21d577&dn=%5BASW%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "48cb9c438e2042d19ca85bf546ff2e1d8e21d577",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:45:02 -0000",
+      "page_url": "https://nyaa.si/download/2084684.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 午夜的傾心旋律 / Mayonaka Heart Tune [10][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:QON4TBNXRQYIKZ7CT52KT4CEPWFO5BMR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 21 Mar 2026 21:40:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715369_Mayonaka_Heart_Tune_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 午夜的倾心旋律 / Mayonaka Heart Tune [10][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:Z3BX6IGKAFMEW45W4PRZ3WZZ75OUBEND&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 21 Mar 2026 21:38:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715368_Mayonaka_Heart_Tune_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 午夜的倾心旋律 / Mayonaka Heart Tune [10][WebRip][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:OHO6UDSLF5PGLPEGHVBLPWXWSIMZXR6G&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 21 Mar 2026 21:38:06 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715367_Mayonaka_Heart_Tune_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Mayonaka Heart Tune - 10 [1080p CR WEBRip HEVC AAC][MultiSub][BDECE8EF]",
+      "magnet": "magnet:?xt=urn:btih:4564a0d3cd48c4f553f80b58e207b42fb6c73fb6&dn=%5BErai-raws%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BBDECE8",
+      "infohash": "4564a0d3cd48c4f553f80b58e207b42fb6c73fb6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Apr 2026 23:10:44 -0000",
+      "page_url": "https://nyaa.si/download/2094480.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Mayonaka Heart Tune - 10 [1080p CR WEB-DL AVC AAC][MultiSub][A4FD56E2]",
+      "magnet": "magnet:?xt=urn:btih:f7e2ab3533b0409a865fec247bd9aa9feea658ff&dn=%5BErai-raws%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BA4FD56E",
+      "infohash": "f7e2ab3533b0409a865fec247bd9aa9feea658ff",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:00:48 -0000",
+      "page_url": "https://nyaa.si/download/2084647.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Tune In to the Midnight Heart S01E10 1080p BILI WEB-DL AAC2.0 H.265 (Mayonaka Heart Tune, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5a2069a6171c8f2e51270fe8a8413c2be457cbbd&dn=%5BToonsHub%5D%20Tune%20In%20to%20the%20Midnight%20Heart%20S01E10%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28",
+      "infohash": "5a2069a6171c8f2e51270fe8a8413c2be457cbbd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:00:58 -0000",
+      "page_url": "https://nyaa.si/download/2084648.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Tune In to the Midnight Heart - S01E10 [English Dub] [CR WEB-DL 1080p H264 AAC] [ACBD168C] (Mayonaka Heart Tune)",
+      "magnet": "magnet:?xt=urn:btih:a874bc94f9d9171c0582ac8708aa9387b27b2b37&dn=%5BYameii%5D%20Tune%20In%20to%20the%20Midnight%20Heart%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H",
+      "infohash": "a874bc94f9d9171c0582ac8708aa9387b27b2b37",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 Mar 2026 23:19:51 -0000",
+      "page_url": "https://nyaa.si/download/2089913.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Tune In to the Midnight Heart S01E10 1080p CR WEB-DL DUAL AAC2.0 H.264 (Mayonaka Heart Tune, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4156aef9eb84ac11a6a320fe0e5abca24e666290&dn=%5BToonsHub%5D%20Tune%20In%20to%20the%20Midnight%20Heart%20S01E10%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.26",
+      "infohash": "4156aef9eb84ac11a6a320fe0e5abca24e666290",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 Mar 2026 14:16:34 -0000",
+      "page_url": "https://nyaa.si/download/2089736.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Tune In to the Midnight Heart S01E10 Kiss or Hug-Black Cats and White Dogs 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Mayonaka Heart Tune, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:0937b7b74e056298881f19978799b4b488590282&dn=Tune%20In%20to%20the%20Midnight%20Heart%20S01E10%20Kiss%20or%20Hug-Black%20Cats%20and%20White%20Dogs%201080p",
+      "infohash": "0937b7b74e056298881f19978799b4b488590282",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 Mar 2026 14:04:14 -0000",
+      "page_url": "https://nyaa.si/download/2089731.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Tune In to the Midnight Heart S01E10 1080p CR WEB-DL AAC2.0 H 264-VARYG (Mayonaka Heart Tune, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2f2b20f8fcc897e8e71d20c7894cd70218e053cc&dn=Tune%20In%20to%20the%20Midnight%20Heart%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Mayonak",
+      "infohash": "2f2b20f8fcc897e8e71d20c7894cd70218e053cc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:02:56 -0000",
+      "page_url": "https://nyaa.si/download/2084663.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Mayonaka Heart Tune - 10 (1080p) [1D6EAD1E].mkv",
+      "magnet": "magnet:?xt=urn:btih:e501dbc0a23c84d7935b15d6cfbe097f09a69bb7&dn=%5BSubsPlease%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%281080p%29%20%5B1D6EAD1E%5D.mkv",
+      "infohash": "e501dbc0a23c84d7935b15d6cfbe097f09a69bb7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:02:00 -0000",
+      "page_url": "https://nyaa.si/download/2084659.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Tune In to the Midnight Heart S01E10 1080p CR WEB-DL AAC2.0 H.264 (Mayonaka Heart Tune, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c96643e82ad4f979e2e073d7c75ebcdcfb48376a&dn=%5BToonsHub%5D%20Tune%20In%20to%20the%20Midnight%20Heart%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Ma",
+      "infohash": "c96643e82ad4f979e2e073d7c75ebcdcfb48376a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:01:53 -0000",
+      "page_url": "https://nyaa.si/download/2084657.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[shincaps] Mayonaka Heart Tune - 10 (ANIPLUS 1920x1080 H264 AAC).ts",
+      "magnet": "magnet:?xt=urn:btih:28f19787f3bb22f197286dfae58b5cc8f7c6298e&dn=%5Bshincaps%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%28ANIPLUS%201920x1080%20H264%20AAC%29.ts",
+      "infohash": "28f19787f3bb22f197286dfae58b5cc8f7c6298e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 15:00:53 -0000",
+      "page_url": "https://nyaa.si/download/2084686.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "shincaps"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[New-raws] Mayonaka Heart Tune - 10 [1080p] [Bstation].mkv",
+      "magnet": "magnet:?xt=urn:btih:a31dcf405d7b7d8359ead977eaafa393b3a00ac3&dn=%5BNew-raws%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%5B1080p%5D%20%5BBstation%5D.mkv",
+      "infohash": "a31dcf405d7b7d8359ead977eaafa393b3a00ac3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:05:08 -0000",
+      "page_url": "https://nyaa.si/download/2084664.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "New-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Mayonaka Heart Tune - 10 [720p CR WEB-DL AVC AAC][MultiSub][6946C0AE]",
+      "magnet": "magnet:?xt=urn:btih:fa4b9edcf4d04f8be9cfb024a6f7040836b067aa&dn=%5BErai-raws%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B6946C0AE",
+      "infohash": "fa4b9edcf4d04f8be9cfb024a6f7040836b067aa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:01:00 -0000",
+      "page_url": "https://nyaa.si/download/2084649.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Tune In to the Midnight Heart - S01E10 [English Dub] [CR WEB-DL 720p H264 AAC] [AEC83A2B] (Mayonaka Heart Tune)",
+      "magnet": "magnet:?xt=urn:btih:9baa0f85e6b6d31984816f5e67084ee22e5cf9a8&dn=%5BYameii%5D%20Tune%20In%20to%20the%20Midnight%20Heart%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H2",
+      "infohash": "9baa0f85e6b6d31984816f5e67084ee22e5cf9a8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 Mar 2026 23:18:17 -0000",
+      "page_url": "https://nyaa.si/download/2089912.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Mayonaka Heart Tune - 10 (720p) [4368AFDC].mkv",
+      "magnet": "magnet:?xt=urn:btih:0be07fcb93f64cf26f8942312a0c100612b19dd2&dn=%5BSubsPlease%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%28720p%29%20%5B4368AFDC%5D.mkv",
+      "infohash": "0be07fcb93f64cf26f8942312a0c100612b19dd2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:01:54 -0000",
+      "page_url": "https://nyaa.si/download/2084658.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Mayonaka Heart Tune - 10 [480p CR WEB-DL AVC AAC][MultiSub][4BFD2A17]",
+      "magnet": "magnet:?xt=urn:btih:89b2c71e1f61afa1084204347dd11e0a3db9a905&dn=%5BErai-raws%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B4BFD2A17",
+      "infohash": "89b2c71e1f61afa1084204347dd11e0a3db9a905",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:01:15 -0000",
+      "page_url": "https://nyaa.si/download/2084651.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Mayonaka Heart Tune - 10 (480p) [ED0BC477].mkv",
+      "magnet": "magnet:?xt=urn:btih:2c4280a1197690693d5bd2370baba415f20cb430&dn=%5BSubsPlease%5D%20Mayonaka%20Heart%20Tune%20-%2010%20%28480p%29%20%5BED0BC477%5D.mkv",
+      "infohash": "2c4280a1197690693d5bd2370baba415f20cb430",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 10 Mar 2026 14:01:53 -0000",
+      "page_url": "https://nyaa.si/download/2084656.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

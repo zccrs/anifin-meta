@@ -1,1 +1,94 @@
-{"schema":1,"work_id":"04aec04d8caf","title":"与妖为邻","year":"2024","tmdb":"196287","path":"动漫/2024年-春季番/与妖为邻 (2024)","season":1,"episode":7,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 与妖为邻 / Tonari no Youkai-san - 07 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240519/a2fad772502c2f5af78b70462193d5fab928b590.torrent","size":1449551488,"pub":"2024-05-19T02:46:48.762","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":7}]}
+{
+  "schema": 1,
+  "work_id": "04aec04d8caf",
+  "title": "与妖为邻",
+  "year": "2024",
+  "tmdb": "196287",
+  "path": "动漫/2024年-春季番/与妖为邻 (2024)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 与妖为邻 / Tonari no Youkai-san - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240519/a2fad772502c2f5af78b70462193d5fab928b590.torrent",
+      "size": 1449551488,
+      "pub": "2024-05-19T02:46:48.762",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Tonari no Youkai-san - 07 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:f8e5f1c2d04d2938861ed7948620c14efeed46af&dn=%5BASW%5D%20Tonari%20no%20Youkai-san%20-%2007%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "f8e5f1c2d04d2938861ed7948620c14efeed46af",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 18 May 2024 20:06:26 -0000",
+      "page_url": "https://nyaa.si/download/1821064.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tonari no Youkai-san - 07 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:3b8eff837dfd0f8054bddc5dadde13a5aca13740&dn=%5BErai-raws%5D%20Tonari%20no%20Youkai-san%20-%2007%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR",
+      "infohash": "3b8eff837dfd0f8054bddc5dadde13a5aca13740",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 May 2024 01:22:53 -0000",
+      "page_url": "https://nyaa.si/download/1821136.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Tonari no Yokai-san S01E07 1080p CR WEB-DL AAC2.0 H 264-VARYG (Tonari no Youkai-san, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:dd2a75870a3aa879fa6e2594de3f8cf098a630ab&dn=Tonari%20no%20Yokai-san%20S01E07%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Tonari%20no%20Youkai-",
+      "infohash": "dd2a75870a3aa879fa6e2594de3f8cf098a630ab",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 18 May 2024 18:47:58 -0000",
+      "page_url": "https://nyaa.si/download/1821019.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 7
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

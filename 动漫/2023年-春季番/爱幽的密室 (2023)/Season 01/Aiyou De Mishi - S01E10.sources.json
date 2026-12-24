@@ -1,1 +1,125 @@
-{"schema":1,"work_id":"0b797c316f03","title":"爱幽的密室","year":"2023","tmdb":"139182","path":"动漫/2023年-春季番/爱幽的密室 (2023)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"【推しの子】 爱幽的密室 / X&Y - 10 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230607/caa9a97faf3377a28e94833cf0dfd2e0be601aa3.torrent","size":1191853440,"pub":"2023-06-07T12:01:29.33","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"推しの子"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[GJ.Y] 爱幽的密室 / X&Y - 10 (B-Global Donghua 2048x870 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230609/1759f4dfe339e374ddaa26d28ce2aac55c5cec15.torrent","size":170246800,"pub":"2023-06-09T11:00:38.273","score":25,"quality":{"video_codec":"HEVC","group":"GJ.Y"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "0b797c316f03",
+  "title": "爱幽的密室",
+  "year": "2023",
+  "tmdb": "139182",
+  "path": "动漫/2023年-春季番/爱幽的密室 (2023)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【推しの子】 爱幽的密室 / X&Y - 10 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230607/caa9a97faf3377a28e94833cf0dfd2e0be601aa3.torrent",
+      "size": 1191853440,
+      "pub": "2023-06-07T12:01:29.33",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "推しの子"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 爱幽的密室 / X&Y - 10 (B-Global Donghua 2048x870 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230609/1759f4dfe339e374ddaa26d28ce2aac55c5cec15.torrent",
+      "size": 170246800,
+      "pub": "2023-06-09T11:00:38.273",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Aiyou de Mishi - 10 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:1e98b5f0eba1be71c1d1161c6c660ea4e5705666&dn=%5BErai-raws%5D%20Aiyou%20de%20Mishi%20-%2010%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BS",
+      "infohash": "1e98b5f0eba1be71c1d1161c6c660ea4e5705666",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Jun 2023 06:31:09 -0000",
+      "page_url": "https://nyaa.si/download/1679970.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Aiyou de Mishi - 10 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:5a16b43c0744f4d5476afbf6df7520b7e6488148&dn=%5BErai-raws%5D%20Aiyou%20de%20Mishi%20-%2010%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "5a16b43c0744f4d5476afbf6df7520b7e6488148",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Jun 2023 04:00:55 -0000",
+      "page_url": "https://nyaa.si/download/1679945.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Aiyou de Mishi - 10 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:aca7242f15acfb63cf1d129168ffb2f4876c0a17&dn=%5BErai-raws%5D%20Aiyou%20de%20Mishi%20-%2010%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "aca7242f15acfb63cf1d129168ffb2f4876c0a17",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Jun 2023 04:01:18 -0000",
+      "page_url": "https://nyaa.si/download/1679950.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Aiyou de Mishi - 10 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:cc08c16c95143a27696648048a195442a8c981fa&dn=%5BErai-raws%5D%20Aiyou%20de%20Mishi%20-%2010%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "cc08c16c95143a27696648048a195442a8c981fa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 07 Jun 2023 04:01:39 -0000",
+      "page_url": "https://nyaa.si/download/1679952.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

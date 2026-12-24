@@ -1,1 +1,435 @@
-{"schema":1,"work_id":"9d46ebca5b57","title":"七魔剑支配天下","year":"2023","tmdb":"153337","path":"动漫/2023年-夏季番/七魔剑支配天下 (2023)","season":1,"episode":14,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 主宰七魔剑 / 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20231007/b39b1cf11c42c13a4b67b682f0e724b00c7e55d5.torrent","size":323013824,"pub":"2023-10-07T16:43:58.915","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":14},{"source":"acg_rip","season":1,"release_title":"[LoliHouse] 主宰七魔剑 / 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/289240.torrent","size":323011584,"pub":"Sat, 07 Oct 2023 01:43:56 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":14},{"source":"mikan_cn","season":1,"release_title":"[天月搬运组] 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [Ani-One Asia][WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20231007/4e081e1da37f0fe58b63c87d159457fb189195f8.torrent","size":212598784,"pub":"2023-10-07T15:22:13.882","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"天月搬运组"},"episode":14}]}
+{
+  "schema": 1,
+  "work_id": "9d46ebca5b57",
+  "title": "七魔剑支配天下",
+  "year": "2023",
+  "tmdb": "153337",
+  "path": "动漫/2023年-夏季番/七魔剑支配天下 (2023)",
+  "season": 1,
+  "episode": 14,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 主宰七魔剑 / 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20231007/b39b1cf11c42c13a4b67b682f0e724b00c7e55d5.torrent",
+      "size": 323013824,
+      "pub": "2023-10-07T16:43:58.915",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 14
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[LoliHouse] 主宰七魔剑 / 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/289240.torrent",
+      "size": 323011584,
+      "pub": "Sat, 07 Oct 2023 01:43:56 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 14
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[天月搬运组] 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [Ani-One Asia][WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20231007/4e081e1da37f0fe58b63c87d159457fb189195f8.torrent",
+      "size": 212598784,
+      "pub": "2023-10-07T15:22:13.882",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "天月搬运组"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 主宰七魔剑 / 七魔剑支配天下 / Nanatsu no Maken ga Shihai suru - 14 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:WONRZ4I4ILATUS3HW2BPBZZEWAGH4VOV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 07 Oct 2023 16:43:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/652936_LoliHouse_Nanatsu_no_Maken_ga_Shihai_suru_-_14_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[天月搬運組] 七魔劍支配天下 / Nanatsu no Maken ga Shihai suru - 14 [Ani-One Asia][WebRip 1080p HEVC-10bit AAC][簡繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:JYEB4HNDP4H6LC3DZB6RLFCX7MMJDFPY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 07 Oct 2023 15:22:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/652931_Nanatsu_no_Maken_ga_Shihai_suru_-_14_Ani-One_Asia_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "天月搬運組"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Nanatsu no Maken ga Shihai suru - 14 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:a6dcd8d51ffb9b109d4bd7b8d420128f06d211f8&dn=%5BASW%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%2014%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "a6dcd8d51ffb9b109d4bd7b8d420128f06d211f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 12 Oct 2023 16:17:48 -0000",
+      "page_url": "https://nyaa.si/download/1728098.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Nanatsu no Maken ga Shihai Suru (Reign of the Seven Spellblades) - S01E14 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:8f1e710cddad57bf1f38498280a6d43514d61da2&dn=%5BJudas%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20Suru%20%28Reign%20of%20the%20Seven%20Spellblades%29%20-%20S01E1",
+      "infohash": "8f1e710cddad57bf1f38498280a6d43514d61da2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 21:45:01 -0000",
+      "page_url": "https://nyaa.si/download/1725544.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Nanatsu no Maken ga Shihai suru - S01E14 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:037086b24649087e1516199f93e226a81eed18b8&dn=%5BDKB%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%20S01E14%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Su",
+      "infohash": "037086b24649087e1516199f93e226a81eed18b8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 18:40:39 -0000",
+      "page_url": "https://nyaa.si/download/1725474.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Nanatsu no Maken ga Shihai suru - 14 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:635583498353edf7bdcbb7d99b5740b2c3984823&dn=%5BASW%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%2014%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "635583498353edf7bdcbb7d99b5740b2c3984823",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 17:59:26 -0000",
+      "page_url": "https://nyaa.si/download/1725461.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Nanatsu no Maken ga Shihai suru S01E14 [1080p] [HEVC WEBRip] (Reign of the Seven Spellblades)",
+      "magnet": "magnet:?xt=urn:btih:80c5619ccf9e0923ccaca78a3773f97d68a7a7e1&dn=%5BEMBER%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20S01E14%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Reign%20of%20t",
+      "infohash": "80c5619ccf9e0923ccaca78a3773f97d68a7a7e1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 07 Oct 2023 06:24:39 -0000",
+      "page_url": "https://nyaa.si/download/1725662.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 七魔劍支配天下 / Nanatsu no Maken ga Shihai suru - 14 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:LI72XRH2THGJ2HRGKUVVWEKYDNEFFW5Y&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 07 Oct 2023 02:09:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/652910_Lilith-Raws_Nanatsu_no_Maken_ga_Shihai_suru_-_14_Baha_WebDL_1080p_AVC_AAC_CHT.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Reign of the Seven Spellblades - S01E14 [English Dub] [CR WEB-DL 1080p] [207809CB] (Nanatsu no Maken ga Shihai Suru)",
+      "magnet": "magnet:?xt=urn:btih:7ff92daf73c515430bdd78bc84cd69a8163565fe&dn=%5BYameii%5D%20Reign%20of%20the%20Seven%20Spellblades%20-%20S01E14%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D",
+      "infohash": "7ff92daf73c515430bdd78bc84cd69a8163565fe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 20 Oct 2023 20:28:48 -0000",
+      "page_url": "https://nyaa.si/download/1731828.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nanatsu no Maken ga Shihai Suru - 14 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][RUS]",
+      "magnet": "magnet:?xt=urn:btih:f028cfe3218f6f9ed986c3bf995e922e3bf6716d&dn=%5BErai-raws%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20Suru%20-%2014%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG",
+      "infohash": "f028cfe3218f6f9ed986c3bf995e922e3bf6716d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:48:22 -0000",
+      "page_url": "https://nyaa.si/download/1725405.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Nanatsu no Maken ga Shihai suru - 14 (1080p) [D1753680].mkv",
+      "magnet": "magnet:?xt=urn:btih:c55e18422ee2f76a6f9bef420d5a4c583de5fccd&dn=%5BSubsPlease%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%2014%20%281080p%29%20%5BD1753680%5D.mkv",
+      "infohash": "c55e18422ee2f76a6f9bef420d5a4c583de5fccd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:32:16 -0000",
+      "page_url": "https://nyaa.si/download/1725390.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[New-raws] Nanatsu no Maken ga Shihai suru - 14 [1080p] [ENG].mkv",
+      "magnet": "magnet:?xt=urn:btih:9c6e31ebdcca914cb038f95cbafbb048b459940e&dn=%5BNew-raws%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%2014%20%5B1080p%5D%20%5BENG%5D.mkv",
+      "infohash": "9c6e31ebdcca914cb038f95cbafbb048b459940e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:45:24 -0000",
+      "page_url": "https://nyaa.si/download/1725404.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "New-raws"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[芝士动物朋友]七魔剑支配天下 / Nanatsu no Maken ga Shihai Suru[14][CR-WebRip][720p+420p8][AVC+AAC][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:SCAR4LEQCLA7SINV2IDTFE5Z4E2UGZAK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Oct 2023 18:58:45 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/653576_Nanatsu_no_Maken_ga_Shihai_Suru_14_CR-WebRip_720p_420p8_AVC_AAC.html",
+      "score": 270,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "芝士动物朋友"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Reign of the Seven Spellblades - S01E14 [English Dub] [CR WEB-DL 720p] [A4918517] (Nanatsu no Maken ga Shihai Suru)",
+      "magnet": "magnet:?xt=urn:btih:07d51cb68faed13370ea91e917a84c58b4ef8495&dn=%5BYameii%5D%20Reign%20of%20the%20Seven%20Spellblades%20-%20S01E14%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20",
+      "infohash": "07d51cb68faed13370ea91e917a84c58b4ef8495",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 20 Oct 2023 20:23:03 -0000",
+      "page_url": "https://nyaa.si/download/1731827.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nanatsu no Maken ga Shihai Suru - 14 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][RUS]",
+      "magnet": "magnet:?xt=urn:btih:dc29cd35178baf59d2f16896abe9c76f757b3e43&dn=%5BErai-raws%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20Suru%20-%2014%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D",
+      "infohash": "dc29cd35178baf59d2f16896abe9c76f757b3e43",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:48:35 -0000",
+      "page_url": "https://nyaa.si/download/1725407.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Nanatsu no Maken ga Shihai suru - 14 (720p) [64A6D7D5].mkv",
+      "magnet": "magnet:?xt=urn:btih:c0d19eea3facedc859d4f0f4e6b40c59579084df&dn=%5BSubsPlease%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%2014%20%28720p%29%20%5B64A6D7D5%5D.mkv",
+      "infohash": "c0d19eea3facedc859d4f0f4e6b40c59579084df",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:31:23 -0000",
+      "page_url": "https://nyaa.si/download/1725387.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 14
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[芝士动物朋友]七魔剑支配天下 / Nanatsu no Maken ga Shihai Suru[14][CR-WebRip][990p+420p10][HEVC+OPUS][简繁内封]【新组招募】",
+      "magnet": "magnet:?xt=urn:btih:Q2D7ERTFYZVFCTBTRJ7B3IILPAZXRHCO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 08 Oct 2023 04:09:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/653000_Nanatsu_no_Maken_ga_Shihai_Suru_14_CR-WebRip_990p_420p10_HEVC_OPUS.html",
+      "score": 165,
+      "quality": {
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "芝士动物朋友"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nanatsu no Maken ga Shihai Suru - 14 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][RUS]",
+      "magnet": "magnet:?xt=urn:btih:d048671064edc2326bff7b11d8cd26fef32e28e4&dn=%5BErai-raws%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20Suru%20-%2014%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D",
+      "infohash": "d048671064edc2326bff7b11d8cd26fef32e28e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:49:13 -0000",
+      "page_url": "https://nyaa.si/download/1725408.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Nanatsu no Maken ga Shihai suru - 14 (480p) [F2EA4CC1].mkv",
+      "magnet": "magnet:?xt=urn:btih:b7357ee46c38b69c4275c9080a081f84bb777ce6&dn=%5BSubsPlease%5D%20Nanatsu%20no%20Maken%20ga%20Shihai%20suru%20-%2014%20%28480p%29%20%5BF2EA4CC1%5D.mkv",
+      "infohash": "b7357ee46c38b69c4275c9080a081f84bb777ce6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 06 Oct 2023 16:31:04 -0000",
+      "page_url": "https://nyaa.si/download/1725386.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 14
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,57 @@
-{"schema":1,"work_id":"8beee6ee43c5","title":"剑网3·沈剑心的365天","year":"2025","tmdb":"305604","path":"动漫/2025年-秋季番/剑网3·沈剑心的365天 (2025)","season":1,"episode":23,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 剑网3·沈剑心的365天 / The Man From Dao Xiang Cun - 23 (B-Global Donghua 4096x1716 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251220/76fe2d1571b0d1170a8c1dd14d7b9bbe30aa0152.torrent","size":201116880,"pub":"2025-12-20T19:49:05.755099","score":25,"quality":{"video_codec":"HEVC","group":"黒ネズミたち"},"episode":23}]}
+{
+  "schema": 1,
+  "work_id": "8beee6ee43c5",
+  "title": "剑网3·沈剑心的365天",
+  "year": "2025",
+  "tmdb": "305604",
+  "path": "动漫/2025年-秋季番/剑网3·沈剑心的365天 (2025)",
+  "season": 1,
+  "episode": 23,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 剑网3·沈剑心的365天 / The Man From Dao Xiang Cun - 23 (B-Global Donghua 4096x1716 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251220/76fe2d1571b0d1170a8c1dd14d7b9bbe30aa0152.torrent",
+      "size": 201116880,
+      "pub": "2025-12-20T19:49:05.755099",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 23
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] The Man From Dao Xiang Cun - S01E23 (剑网3·沈剑心的365天; Jian Wang 3: Shen Jianxin de 365 Tian) [BILI.WEB-DL 1920x804 HEVC, AAC, SUB][D0B5E9F4]",
+      "magnet": "magnet:?xt=urn:btih:115ae4537497006715f0cdeafec4a7a2ec047db8&dn=%5BGecko%5D%20The%20Man%20From%20Dao%20Xiang%20Cun%20-%20S01E23%20%28%E5%89%91%E7%BD%913%C2%B7%E6%B2%88%E5%89%91%E5%BF%83%E7%9A%84365%E5%A4%A9%3B%20Jian%20Wang%203%3A%20Shen%20Jia",
+      "infohash": "115ae4537497006715f0cdeafec4a7a2ec047db8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Dec 2025 05:24:35 -0000",
+      "page_url": "https://nyaa.si/download/2055963.torrent",
+      "score": 75,
+      "quality": {
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 23
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

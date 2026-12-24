@@ -1,1 +1,97 @@
-{"schema":1,"work_id":"2ec9a5e8d4d9","title":"魔域英雄传说","year":"2025","tmdb":"247367","path":"动漫/2025年-冬季番/魔域英雄传说 (2025)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 魔域英雄传说 / Übel Blatt - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250308/da7bd52c409b84a86ec08f316b72c4aa37d02832.torrent","size":818109504,"pub":"2025-03-08T14:51:07.988","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "2ec9a5e8d4d9",
+  "title": "魔域英雄传说",
+  "year": "2025",
+  "tmdb": "247367",
+  "path": "动漫/2025年-冬季番/魔域英雄传说 (2025)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔域英雄传说 / Übel Blatt - 09 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250308/da7bd52c409b84a86ec08f316b72c4aa37d02832.torrent",
+      "size": 818109504,
+      "pub": "2025-03-08T14:51:07.988",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Übel Blatt S01E09 [1080p] [HEVC WEBRip DDP] (Ubel Blatt)",
+      "magnet": "magnet:?xt=urn:btih:fe0c2d4cfc20a832bc8de7bb94e7defeab456680&dn=%5BEMBER%5D%20%C3%9Cbel%20Blatt%20S01E09%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D%20%28Ubel%20Blatt%29",
+      "infohash": "fe0c2d4cfc20a832bc8de7bb94e7defeab456680",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 08 Mar 2025 18:34:56 -0000",
+      "page_url": "https://nyaa.si/download/1945505.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[B0NES] Ubel Blatt (2025) - S01E09 (09) [1080p WEBRip AV1 Opus 2.0 Multi-Subs] (Übel Blatt) (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:c3635d7cb454b15b7fe37a2a9523a83bf414fef0&dn=%5BB0NES%5D%20Ubel%20Blatt%20%282025%29%20-%20S01E09%20%2809%29%20%5B1080p%20WEBRip%20AV1%20Opus%202.0%20Multi-Subs%5D%20%28",
+      "infohash": "c3635d7cb454b15b7fe37a2a9523a83bf414fef0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 07 Mar 2025 20:59:32 -0000",
+      "page_url": "https://nyaa.si/download/1945128.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "B0NES"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ubel Blatt S01E09 Junge Blatter Young Leaves 1080p AMZN WEB-DL DDP2.0 H 264-VARYG (Übel Blatt, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ceb63009cbca1061ce9e1498f1be43f3c659a668&dn=Ubel%20Blatt%20S01E09%20Junge%20Blatter%20Young%20Leaves%201080p%20AMZN%20WEB-DL%20DDP2.0%20H%20264-VARY",
+      "infohash": "ceb63009cbca1061ce9e1498f1be43f3c659a668",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 07 Mar 2025 16:32:16 -0000",
+      "page_url": "https://nyaa.si/download/1944990.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

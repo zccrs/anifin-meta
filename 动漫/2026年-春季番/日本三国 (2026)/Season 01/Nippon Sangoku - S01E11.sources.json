@@ -1,1 +1,365 @@
-{"schema":1,"work_id":"4a245b8d0821","title":"日本三国","year":"2026","tmdb":"312474","path":"动漫/2026年-春季番/日本三国 (2026)","season":1,"episode":11,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[LoliHouse] 日本三国 / Nippon Sangoku / 日本三國 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/356518.torrent","size":1083450368,"pub":"Wed, 17 Jun 2026 03:22:17 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 日本三国 / Nippon Sangoku / 日本三国 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260617/d5e3b48cec8e77946724f6011a9b805ed287baa6.torrent","size":1073741824,"pub":"2026-06-17T18:22:00","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":11},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 日本三国 / Nippon Sangoku / 日本三國 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:2XR3JDHMRZ3ZIZZE6YARVG4AL3JIPOVG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce","infohash":"d5e3b48cec8e77946724f6011a9b805ed287baa6","torrent_url":"","size":1,"pub":"Wed, 17 Jun 2026 18:22:15 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "4a245b8d0821",
+  "title": "日本三国",
+  "year": "2026",
+  "tmdb": "312474",
+  "path": "动漫/2026年-春季番/日本三国 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[LoliHouse] 日本三国 / Nippon Sangoku / 日本三國 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/356518.torrent",
+      "size": 1083450368,
+      "pub": "Wed, 17 Jun 2026 03:22:17 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 日本三国 / Nippon Sangoku / 日本三国 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260617/d5e3b48cec8e77946724f6011a9b805ed287baa6.torrent",
+      "size": 1073741824,
+      "pub": "2026-06-17T18:22:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 日本三国 / Nippon Sangoku / 日本三國 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:2XR3JDHMRZ3ZIZZE6YARVG4AL3JIPOVG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "d5e3b48cec8e77946724f6011a9b805ed287baa6",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 17 Jun 2026 18:22:15 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 日本三国 / Nippon Sangoku / 日本三國 - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:2XR3JDHMRZ3ZIZZE6YARVG4AL3JIPOVG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 17 Jun 2026 18:22:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/721081_LoliHouse_Nippon_Sangoku_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[亿次研同好会&三明治摆烂组] 日本三国 NipponSangoku [11][1080P][HEVC-10bit][简繁日内封].mkv",
+      "magnet": "magnet:?xt=urn:btih:D4Q2L7PHOIL4II3AKRXBCCVL7AOVJBAJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.tracker.harry.lu%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 12 Jul 2026 14:17:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/722581_NipponSangoku_11_1080P_HEVC-10bit_mkv.html",
+      "score": 775,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "亿次研同好会&三明治摆烂组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Nippon Sangoku - S01E11 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:39be22fb793f8b5693186793860e21bbd4ea00da&dn=%5BDKB%5D%20Nippon%20Sangoku%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BDual-Audio%5D%5BMulti-Subs%5D%5Bw",
+      "infohash": "39be22fb793f8b5693186793860e21bbd4ea00da",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 18:47:55 -0000",
+      "page_url": "https://nyaa.si/download/2121813.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nippon Sangoku - 11 [1080p AMZN WEBRip HEVC EAC3][MultiSub][38FF447F]",
+      "magnet": "magnet:?xt=urn:btih:96637a7ddf26baf9a76a718f882c1ff47d3cf94f&dn=%5BErai-raws%5D%20Nippon%20Sangoku%20-%2011%20%5B1080p%20AMZN%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub%5D%5B38FF447F",
+      "infohash": "96637a7ddf26baf9a76a718f882c1ff47d3cf94f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 18:23:53 -0000",
+      "page_url": "https://nyaa.si/download/2121809.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nippon Sangoku - 11 [1080p AMZN WEB-DL AVC EAC3][MultiSub][4CBA72EE]",
+      "magnet": "magnet:?xt=urn:btih:ef29e107c9279b7a1ef0491059b3c703182b5b2d&dn=%5BErai-raws%5D%20Nippon%20Sangoku%20-%2011%20%5B1080p%20AMZN%20WEB-DL%20AVC%20EAC3%5D%5BMultiSub%5D%5B4CBA72EE%5D",
+      "infohash": "ef29e107c9279b7a1ef0491059b3c703182b5b2d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 16:53:23 -0000",
+      "page_url": "https://nyaa.si/download/2121757.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[億次研同好會&三明治擺爛組] 日本三國 NipponSangoku [11][1080P][繁日內嵌].mp4",
+      "magnet": "magnet:?xt=urn:btih:NH45E2ZYDHLDNL5QMTB632J6OAINKEWW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.tracker.harry.lu%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 12 Jul 2026 14:17:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/722580_NipponSangoku_11_1080P_mp4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "億次研同好會&三明治擺爛組"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[亿次研同好会&三明治摆烂组] 日本三国 NipponSangoku [11][1080P][简日内嵌].mp4",
+      "magnet": "magnet:?xt=urn:btih:5VNLKLCEZ2ZI3VQADLCX26HXG6C7ERB7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.tracker.harry.lu%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 12 Jul 2026 14:17:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/722579_NipponSangoku_11_1080P_mp4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "亿次研同好会&三明治摆烂组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] NIPPON SANGOKU The Three Nations of the Crimson Sun S01E11 1080p AMZN WEB-DL DUAL DDP2.0 H.265 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5177e84220bb9c9ac7f728e82c12a8cffe8782b2&dn=%5BToonsHub%5D%20NIPPON%20SANGOKU%20The%20Three%20Nations%20of%20the%20Crimson%20Sun%20S01E11%201080p%20AMZN",
+      "infohash": "5177e84220bb9c9ac7f728e82c12a8cffe8782b2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 16:26:15 -0000",
+      "page_url": "https://nyaa.si/download/2121747.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Sokudo] NIPPON SANGOKU The Three Nations of the Crimson Sun S01E11 [1080p WEB-DL AV1][Dual Audio] (weekly)",
+      "magnet": "magnet:?xt=urn:btih:bfaffafacd357f94ce8070bb8a29a2598acd283e&dn=%5BSokudo%5D%20NIPPON%20SANGOKU%20The%20Three%20Nations%20of%20the%20Crimson%20Sun%20S01E11%20%5B1080p%20WEB-D",
+      "infohash": "bfaffafacd357f94ce8070bb8a29a2598acd283e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 21 Jun 2026 20:25:42 -0000",
+      "page_url": "https://nyaa.si/download/2124254.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Sokudo"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "NIPPON SANGOKU The Three Nations of the Crimson Sun S01E11 Lie on Firewood and Council the Heavens 1080p AMZN WEB-DL MULTi DDP2.0 H 264-VARYG (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b75a520dba23cde319b7f624f94fa0518260c86e&dn=NIPPON%20SANGOKU%20The%20Three%20Nations%20of%20the%20Crimson%20Sun%20S01E11%20Lie%20on%20Firewood%20and%20C",
+      "infohash": "b75a520dba23cde319b7f624f94fa0518260c86e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 13:03:58 -0000",
+      "page_url": "https://nyaa.si/download/2121651.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "NIPPON SANGOKU The Three Nations of the Crimson Sun S01E11 Lie on Firewood and Council the Heavens 1080p AMZN WEB-DL DUAL DDP2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:75790e829bbf33b9fff238416d4e4c658369aff0&dn=NIPPON%20SANGOKU%20The%20Three%20Nations%20of%20the%20Crimson%20Sun%20S01E11%20Lie%20on%20Firewood%20and%20C",
+      "infohash": "75790e829bbf33b9fff238416d4e4c658369aff0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 12:59:42 -0000",
+      "page_url": "https://nyaa.si/download/2121639.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] NIPPON SANGOKU The Three Nations of the Crimson Sun S01E11 1080p AMZN WEB-DL MULTi DDP2.0 H.264 (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8b71e3531c4fe4c60d0f5b38bd80f0f0cb470fc2&dn=%5BToonsHub%5D%20NIPPON%20SANGOKU%20The%20Three%20Nations%20of%20the%20Crimson%20Sun%20S01E11%201080p%20AMZN",
+      "infohash": "8b71e3531c4fe4c60d0f5b38bd80f0f0cb470fc2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 12:03:34 -0000",
+      "page_url": "https://nyaa.si/download/2121633.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] NIPPON SANGOKU The Three Nations of the Crimson Sun S01E11 1080p AMZN WEB-DL DUAL DDP2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:01875a8f58d27c468bee1e7b3ab4db23b2e6d1bb&dn=%5BToonsHub%5D%20NIPPON%20SANGOKU%20The%20Three%20Nations%20of%20the%20Crimson%20Sun%20S01E11%201080p%20AMZN",
+      "infohash": "01875a8f58d27c468bee1e7b3ab4db23b2e6d1bb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 12:02:11 -0000",
+      "page_url": "https://nyaa.si/download/2121632.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nippon Sangoku - 11 [720p AMZN WEB-DL AVC EAC3][MultiSub][D461DF62]",
+      "magnet": "magnet:?xt=urn:btih:cd4cf11051786985df186649e517b9d4079ad431&dn=%5BErai-raws%5D%20Nippon%20Sangoku%20-%2011%20%5B720p%20AMZN%20WEB-DL%20AVC%20EAC3%5D%5BMultiSub%5D%5BD461DF62%5D",
+      "infohash": "cd4cf11051786985df186649e517b9d4079ad431",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 16:53:24 -0000",
+      "page_url": "https://nyaa.si/download/2121758.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Nippon Sangoku - 11 [540p AMZN WEB-DL AVC EAC3][MultiSub][D66724C1]",
+      "magnet": "magnet:?xt=urn:btih:78f4b4c0406b96210d24a194f0480af6d0afcac5&dn=%5BErai-raws%5D%20Nippon%20Sangoku%20-%2011%20%5B540p%20AMZN%20WEB-DL%20AVC%20EAC3%5D%5BMultiSub%5D%5BD66724C1%5D",
+      "infohash": "78f4b4c0406b96210d24a194f0480af6d0afcac5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Jun 2026 16:53:25 -0000",
+      "page_url": "https://nyaa.si/download/2121759.torrent",
+      "score": 100,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

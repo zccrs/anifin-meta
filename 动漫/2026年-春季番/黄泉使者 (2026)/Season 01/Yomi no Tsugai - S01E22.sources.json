@@ -1,1 +1,363 @@
-{"schema":1,"work_id":"b456f43d4510","title":"黄泉使者","year":"2026","tmdb":"260463","path":"动漫/2026年-春季番/黄泉使者 (2026)","season":1,"episode":22,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 黄泉使者 / Yomi no Tsugai - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260906/1c915b2d64ba910428c82a299e4d057ead5d45e9.torrent","size":547608320,"pub":"2026-09-06T10:09:17.341","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":22},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 黄泉使者 / Yomi no Tsugai - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:DSIVWLLEXKIQIKGIFIUZ4TIFP2WV2RPJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"1c915b2d64ba910428c82a299e4d057ead5d45e9","torrent_url":"","size":1,"pub":"Sun, 06 Sep 2026 10:09:16 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":22},{"source":"mikan_cn","season":1,"release_title":"[NEST] 黄泉使者 / 黄泉のツガイ / Daemons of the Shadow Realm - 22 [V2][CR WEB-DL 1080p AVC AAC][简繁日内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260924/9b397fb8bb4fad1dbe008cbe1eeb7522fa6e0a35.torrent","size":1503238528,"pub":"2026-09-24T14:26:26.010284","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"NEST"},"episode":22}]}
+{
+  "schema": 1,
+  "work_id": "b456f43d4510",
+  "title": "黄泉使者",
+  "year": "2026",
+  "tmdb": "260463",
+  "path": "动漫/2026年-春季番/黄泉使者 (2026)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260906/1c915b2d64ba910428c82a299e4d057ead5d45e9.torrent",
+      "size": 547608320,
+      "pub": "2026-09-06T10:09:17.341",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:DSIVWLLEXKIQIKGIFIUZ4TIFP2WV2RPJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "1c915b2d64ba910428c82a299e4d057ead5d45e9",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 06 Sep 2026 10:09:16 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NEST] 黄泉使者 / 黄泉のツガイ / Daemons of the Shadow Realm - 22 [V2][CR WEB-DL 1080p AVC AAC][简繁日内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260924/9b397fb8bb4fad1dbe008cbe1eeb7522fa6e0a35.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-24T14:26:26.010284",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "NEST"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 黄泉使者 / Yomi no Tsugai - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:DSIVWLLEXKIQIKGIFIUZ4TIFP2WV2RPJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 06 Sep 2026 10:09:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726440_LoliHouse_Yomi_no_Tsugai_-_22_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Anime Time] Daemons Of The Shadow Realm (Yomi no Tsugai) - S01E22 [1080p][HEVC 10bit x265][AAC][Dual-Audio] [Multi Sub] [Weekly]",
+      "magnet": "magnet:?xt=urn:btih:2895e3042c204ca24fe41d3df3687d1d847c3c2f&dn=%5BAnime%20Time%5D%20Daemons%20Of%20The%20Shadow%20Realm%20%28Yomi%20no%20Tsugai%29%20-%20S01E22%20%5B1080p%5D%5BHEVC%20",
+      "infohash": "2895e3042c204ca24fe41d3df3687d1d847c3c2f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 02:54:50 -0000",
+      "page_url": "https://nyaa.si/download/2163863.torrent",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Anime Time"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Yomi no Tsugai - S01E22 [1080p][HEVC x265 10bit][Multi-Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:c3ae9df6eba4413af4a2c275055a9a87405c1083&dn=%5BDKB%5D%20Yomi%20no%20Tsugai%20-%20S01E22%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Audio%5D%5BMulti-Subs%5D%5B",
+      "infohash": "c3ae9df6eba4413af4a2c275055a9a87405c1083",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 15 Oct 2026 18:32:46 -0000",
+      "page_url": "https://nyaa.si/download/2174393.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Yomi no Tsugai (Daemons of the Shadow Realm) - S01E22 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:1e437ec5c5b637690da3e448ea3087353a7d04af&dn=%5BJudas%5D%20Yomi%20no%20Tsugai%20%28Daemons%20of%20the%20Shadow%20Realm%29%20-%20S01E22%20%5B1080p%5D%5BHEVC%20x265%20",
+      "infohash": "1e437ec5c5b637690da3e448ea3087353a7d04af",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:54:35 -0000",
+      "page_url": "https://nyaa.si/download/2163608.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[猎户压制部] 黄泉使者 / Yomi no Tsugai [22] [1080p] [繁日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:4MDIOQT5F7QK4O5IJIM2N3FDQRBQFFMU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.miotracker.com%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fmediaclub.tv%2Fannounce.php&tr=http%3A%2F%2Fmilanesitracker.tekcities.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%2Fannounce&tr=https%3A%2F%2Ft.btcland.xyz%2Fannounce&tr=https%3A%2F%2Ftp.m-team.cc%2Fannounce.php&tr=https%3A%2F%2Ftr.burnabyhighstar.com%2Fannounce&tr=https%3A%2F%2Ftr.doogh.club%2Fannounce&tr=https%3A%2F%2Ftr.fuckbitcoin.xyz%2Fannounce&tr=https%3A%2F%2Ftr.highstar.shop%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%2Fannounce&tr=https%3A%2F%2Ftracker.vectahosting.eu%3A8443%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F207.241.226.111%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.231.226%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A1b10%3A1000%3A8101%3A0%3A242%3Aac11%3A2%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A470%3A1%3A189%3A0%3A1%3A2%3A3%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2a04%3Aac00%3A1%3A3dd8%3A%3A1%3A2710%5D%3A2710%2Fannounce&tr=http%3A%2F%2Fbuny.uk%3A6969%2Fannounce&tr=http%3A%2F%2Ffosstorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Fhome.yxgz.vip%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.nucozer-tracker.ml%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.zerobytes.xyz%3A1337%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Frt.optizone.ru%2Fannounce&tr=http%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=http%3A%2F%2Ftracker1.bt.moack.co.kr%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%2Fannounce&tr=https%3A%2F%2Ftr.torland.ga%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%2Fannounce&tr=https%3A%2F%2Ftracker.iriseden.fr%2Fannounce&tr=https%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=https%3A%2F%2Ftracker.nitrix.me%2Fannounce&tr=https%3A%2F%2Ftracker.yarr.pt%2Fannounce&tr=http%3A%2F%2Fbtracker.top%3A11451%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Ftk.nvacg.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftracker.loadbt.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%2Fannounce&tr=http%3A%2F%2Fopentracker.xyz%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=https%3A%2F%2Fchihaya-heroku.120181311.xyz%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrenttracker.nwc.acsalaska.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=https%3A%2F%2Fabir0dev.github.io%2Fannounce&tr=https%3A%2F%2Fopentracker.cc%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%2Fannounce&tr=https%3A%2F%2Ftr.abirxo.cf%2Fannounce&tr=https%3A%2F%2Ftracker.feb217.tk%3A8443%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.merded.xyz%3A8000%2Fannounce&tr=http%3A%2F%2F5rt.tace.ru%3A60889%2Fannounce&tr=http%3A%2F%2Fbt.3kb.xyz%2Fannounce&tr=http%3A%2F%2Fcloud.nyap2p.com%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=http%3A%2F%2Frt.tace.ru%2Fannounce&tr=http%3A%2F%2Fsiambit.org%2Fannounce.php&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker-cdn.moeking.me%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dutchtracking.nl%2Fannounce&tr=http%3A%2F%2Ftracker.noobsubs.net%2Fannounce&tr=http%3A%2F%2Ftracker.trackerfix.com%2Fannounce&tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.steins-gate.moe%3A2096%2Fannounce&tr=https%3A%2F%2Ftracker.coalition.space%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=https%3A%2F%2Ftracker.parrotsec.org%2Fannounce&tr=https%3A%2F%2Ftracker.sloppyta.co%2Fannounce&tr=https%3A%2F%2Ftracker6.lelux.fi%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=http%3A%2F%2Ftaciturn-shadow.spb.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%2Fannounce&tr=https%3A%2F%2Ftracker.gcrenwp.top%2Fannounce&tr=https%3A%2F%2Ftracker.kmzs123.cn%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%2Fannounce&tr=https%3A%2F%2Ftrackers.mlsub.net%2Fannounce&tr=http%3A%2F%2Ftr.kxmp.cf%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 22:20:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726547_Yomi_no_Tsugai_22_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[猎户压制部] 黄泉的使者 / Yomi no Tsugai [22] [1080p] [简日内嵌] [2026年4月番]",
+      "magnet": "magnet:?xt=urn:btih:JMYORYY5VY3XIQBM2TD2IGQEUBGD53D2&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fopen.miotracker.com%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Fmediaclub.tv%2Fannounce.php&tr=http%3A%2F%2Fmilanesitracker.tekcities.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%2Fannounce&tr=https%3A%2F%2Ft.btcland.xyz%2Fannounce&tr=https%3A%2F%2Ftp.m-team.cc%2Fannounce.php&tr=https%3A%2F%2Ftr.burnabyhighstar.com%2Fannounce&tr=https%3A%2F%2Ftr.doogh.club%2Fannounce&tr=https%3A%2F%2Ftr.fuckbitcoin.xyz%2Fannounce&tr=https%3A%2F%2Ftr.highstar.shop%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%2Fannounce&tr=https%3A%2F%2Ftracker.vectahosting.eu%3A8443%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F207.241.226.111%3A6969%2Fannounce&tr=http%3A%2F%2F207.241.231.226%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A1b10%3A1000%3A8101%3A0%3A242%3Aac11%3A2%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2001%3A470%3A1%3A189%3A0%3A1%3A2%3A3%5D%3A6969%2Fannounce&tr=http%3A%2F%2F%5B2a04%3Aac00%3A1%3A3dd8%3A%3A1%3A2710%5D%3A2710%2Fannounce&tr=http%3A%2F%2Fbuny.uk%3A6969%2Fannounce&tr=http%3A%2F%2Ffosstorrents.com%3A6969%2Fannounce&tr=http%3A%2F%2Fhome.yxgz.vip%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.tracker.ink%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.hotplug.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.birkenwald.de%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.nucozer-tracker.ml%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.zerobytes.xyz%3A1337%2Fannounce&tr=http%3A%2F%2Ffxtt.ru%2Fannounce&tr=http%3A%2F%2Fpow7.com%2Fannounce&tr=http%3A%2F%2Frt.optizone.ru%2Fannounce&tr=http%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=http%3A%2F%2Ftracker1.bt.moack.co.kr%2Fannounce&tr=http%3A%2F%2Ftracker2.dler.org%2Fannounce&tr=https%3A%2F%2Ftr.torland.ga%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%2Fannounce&tr=https%3A%2F%2Ftracker.iriseden.fr%2Fannounce&tr=https%3A%2F%2Ftracker.lelux.fi%2Fannounce&tr=https%3A%2F%2Ftracker.nitrix.me%2Fannounce&tr=https%3A%2F%2Ftracker.yarr.pt%2Fannounce&tr=http%3A%2F%2Fbtracker.top%3A11451%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%2Fannounce&tr=http%3A%2F%2Ftk.nvacg.org%3A3333%2Fannounce&tr=http%3A%2F%2Ftracker.loadbt.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.srv00.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%2Fannounce&tr=http%3A%2F%2Fopentracker.xyz%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=https%3A%2F%2Fchihaya-heroku.120181311.xyz%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%2Fannounce&tr=ws%3A%2F%2Fhub.bugout.link%3A80%2Fannounce&tr=http%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftorrenttracker.nwc.acsalaska.net%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=https%3A%2F%2Fabir0dev.github.io%2Fannounce&tr=https%3A%2F%2Fopentracker.cc%2Fannounce&tr=https%3A%2F%2Ftr.abir.ga%2Fannounce&tr=https%3A%2F%2Ftr.abirxo.cf%2Fannounce&tr=https%3A%2F%2Ftracker.feb217.tk%3A8443%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.merded.xyz%3A8000%2Fannounce&tr=http%3A%2F%2F5rt.tace.ru%3A60889%2Fannounce&tr=http%3A%2F%2Fbt.3kb.xyz%2Fannounce&tr=http%3A%2F%2Fcloud.nyap2p.com%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4announce.sktorrent.eu%3A6969%2Fannounce&tr=http%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=http%3A%2F%2Frt.tace.ru%2Fannounce&tr=http%3A%2F%2Fsiambit.org%2Fannounce.php&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker-cdn.moeking.me%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.dutchtracking.nl%2Fannounce&tr=http%3A%2F%2Ftracker.noobsubs.net%2Fannounce&tr=http%3A%2F%2Ftracker.trackerfix.com%2Fannounce&tr=http%3A%2F%2Ftracker.vraphim.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.steins-gate.moe%3A2096%2Fannounce&tr=https%3A%2F%2Ftracker.coalition.space%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%2Fannounce&tr=https%3A%2F%2Ftracker.parrotsec.org%2Fannounce&tr=https%3A%2F%2Ftracker.sloppyta.co%2Fannounce&tr=https%3A%2F%2Ftracker6.lelux.fi%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=http%3A%2F%2Ftaciturn-shadow.spb.ru%3A6969%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%2Fannounce&tr=http%3A%2F%2Ftracker.electro-torrent.pl%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.co%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%2Fannounce.php&tr=http%3A%2F%2Fwww.wareztorrent.com%2Fannounce&tr=https%3A%2F%2Ftracker.gcrenwp.top%2Fannounce&tr=https%3A%2F%2Ftracker.kmzs123.cn%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%2Fannounce&tr=https%3A%2F%2Ftrackers.mlsub.net%2Fannounce&tr=http%3A%2F%2Ftr.kxmp.cf%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 22:20:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726546_Yomi_no_Tsugai_22_1080p_2026_4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "猎户压制部"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[搬運][ANi] Yomi no Tsugai / 黃泉使者 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:DDXZMLGN6RHVUYNHDFQW37NX5VP3AVH7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 06 Sep 2026 08:22:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726433_ANi_Yomi_no_Tsugai_-_22_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "搬運"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Daemons of the Shadow Realm S01E22 The Kagemori Brothers and the Kuroya Siblings 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Yomi no Tsugai, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:311e2f95e85dfaab7ce95d03749e4c5290663c99&dn=Daemons%20of%20the%20Shadow%20Realm%20S01E22%20The%20Kagemori%20Brothers%20and%20the%20Kuroya%20Siblings",
+      "infohash": "311e2f95e85dfaab7ce95d03749e4c5290663c99",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Dec 2026 07:01:29 -0000",
+      "page_url": "https://nyaa.si/download/2193659.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Daemons of the Shadow Realm S01E22 1080p NF WEB-DL MULTi AAC2.0 H.264 (Yomi no Tsugai, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2858d3dbf6e869de0e3218000319fee50ba7ddfc&dn=%5BToonsHub%5D%20Daemons%20of%20the%20Shadow%20Realm%20S01E22%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H.264",
+      "infohash": "2858d3dbf6e869de0e3218000319fee50ba7ddfc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Dec 2026 07:01:05 -0000",
+      "page_url": "https://nyaa.si/download/2193658.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Daemons of the Shadow Realm S01E22 The Kagemori Brothers and the Kuroya Siblings 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Yomi no Tsugai, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5e3856b96057a20466c945868dae52db6f3039f6&dn=Daemons%20of%20the%20Shadow%20Realm%20S01E22%20The%20Kagemori%20Brothers%20and%20the%20Kuroya%20Siblings",
+      "infohash": "5e3856b96057a20466c945868dae52db6f3039f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 26 Sep 2026 16:02:57 -0000",
+      "page_url": "https://nyaa.si/download/2166474.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Daemons of the Shadow Realm - S01E22 [English Dub] [CR WEB-DL 1080p H264 AAC] [C4136324] (Yomi no Tsugai)",
+      "magnet": "magnet:?xt=urn:btih:7f30493879c3c21cec9f4a4384c0a51cb6da8835&dn=%5BYameii%5D%20Daemons%20of%20the%20Shadow%20Realm%20-%20S01E22%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H26",
+      "infohash": "7f30493879c3c21cec9f4a4384c0a51cb6da8835",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:14:26 -0000",
+      "page_url": "https://nyaa.si/download/2163590.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] Daemons of the Shadow Realm S01E22 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Yomi no Tsugai",
+      "magnet": "magnet:?xt=urn:btih:67ec4f3624c607ec2a0bccd38825a3633f1cf3eb&dn=%5BAnoZu%5D%20Daemons%20of%20the%20Shadow%20Realm%20S01E22%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20H.",
+      "infohash": "67ec4f3624c607ec2a0bccd38825a3633f1cf3eb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:06:31 -0000",
+      "page_url": "https://nyaa.si/download/2163578.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Daemons of the Shadow Realm S01E22 The Kagemori Brothers and the Kuroya Siblings 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Yomi no Tsugai, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4d2ccf218dfcc2ff97005fe70c21cafee426ec35&dn=Daemons%20of%20the%20Shadow%20Realm%20S01E22%20The%20Kagemori%20Brothers%20and%20the%20Kuroya%20Siblings",
+      "infohash": "4d2ccf218dfcc2ff97005fe70c21cafee426ec35",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:04:26 -0000",
+      "page_url": "https://nyaa.si/download/2163570.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Daemons of the Shadow Realm S01E22 1080p CR WEB-DL DUAL AAC2.0 H.264 (Yomi no Tsugai, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:65256e42f9be1ffc39037fd30a49b54275e3984b&dn=%5BToonsHub%5D%20Daemons%20of%20the%20Shadow%20Realm%20S01E22%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20",
+      "infohash": "65256e42f9be1ffc39037fd30a49b54275e3984b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:03:29 -0000",
+      "page_url": "https://nyaa.si/download/2163567.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Daemons of the Shadow Realm - S01E22 [English Dub] [CR WEB-DL 720p H264 AAC] [8D30EE2F] (Yomi no Tsugai)",
+      "magnet": "magnet:?xt=urn:btih:67bb60f1522e10a025973f9b3043d2e258c77923&dn=%5BYameii%5D%20Daemons%20of%20the%20Shadow%20Realm%20-%20S01E22%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264",
+      "infohash": "67bb60f1522e10a025973f9b3043d2e258c77923",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:13:53 -0000",
+      "page_url": "https://nyaa.si/download/2163589.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 22
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

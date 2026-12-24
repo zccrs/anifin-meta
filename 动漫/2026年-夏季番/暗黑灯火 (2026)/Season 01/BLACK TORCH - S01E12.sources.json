@@ -1,1 +1,528 @@
-{"schema":1,"work_id":"246074a5e075","title":"暗黑灯火","year":"2026","tmdb":"","path":"动漫/2026年-夏季番/暗黑灯火 (2026)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] BLACK TORCH 暗黑灯火 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260920/49481553ef9b0bdea481355429214d20e437abb2.torrent","size":1181116032,"pub":"2026-09-20T06:28:00","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[LoliHouse] BLACK TORCH 暗黑灯火 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"magnet:?xt=urn:btih:JFEBKU7PTMF55JEBGVKCSIKNEDSDPK5S&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"49481553ef9b0bdea481355429214d20e437abb2","torrent_url":"","size":1,"pub":"Sun, 20 Sep 2026 06:28:01 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 暗黑灯火 / BLACK TORCH / BLACK TORCH S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260919/e4622f89185e08ae1e37d3561a32027f79ee7617.torrent","size":1288490240,"pub":"2026-09-19T23:49:26.130736","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "246074a5e075",
+  "title": "暗黑灯火",
+  "year": "2026",
+  "tmdb": "285993",
+  "path": "动漫/2026年-夏季番/暗黑灯火 (2026)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260920/49481553ef9b0bdea481355429214d20e437abb2.torrent",
+      "size": 1181116032,
+      "pub": "2026-09-20T06:28:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:JFEBKU7PTMF55JEBGVKCSIKNEDSDPK5S&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "49481553ef9b0bdea481355429214d20e437abb2",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 Sep 2026 06:28:01 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 暗黑灯火 / BLACK TORCH / BLACK TORCH S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260919/e4622f89185e08ae1e37d3561a32027f79ee7617.torrent",
+      "size": 1288490240,
+      "pub": "2026-09-19T23:49:26.130736",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - BLACK TORCH - 12 [2160p IQ WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:c69e8953d22c4f12cfc8805e560f380a36c30239&dn=%5BDoomdos%5D%20-%20BLACK%20TORCH%20-%2012%20%5B2160p%20IQ%20WEB-DL%5D",
+      "infohash": "c69e8953d22c4f12cfc8805e560f380a36c30239",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 21:29:40 -0000",
+      "page_url": "https://nyaa.si/download/2164320.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] BLACK TORCH 暗黑灯火 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:JFEBKU7PTMF55JEBGVKCSIKNEDSDPK5S&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 Sep 2026 06:28:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727403_LoliHouse_BLACK_TORCH_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Anime Time] Black Torch - S01E12 [1080p][HEVC 10bit x265][AAC][Dual-Audio] [Multi Sub] [Weekly]",
+      "magnet": "magnet:?xt=urn:btih:521a2f6ca4048dcd7b9f822d9b649acc35545d3f&dn=%5BAnime%20Time%5D%20Black%20Torch%20-%20S01E12%20%5B1080p%5D%5BHEVC%2010bit%20x265%5D%5BAAC%5D%5BDual-Audio%5D%20%5BMul",
+      "infohash": "521a2f6ca4048dcd7b9f822d9b649acc35545d3f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Sep 2026 02:59:10 -0000",
+      "page_url": "https://nyaa.si/download/2163865.torrent",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Anime Time"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Black Torch - S01E12 [1080p][END][HEVC x265 10bit][Dual Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:23df6773cfd73ff7719e577358b3809bf4dd573a&dn=%5BDKB%5D%20Black%20Torch%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BDual%20Audio%5D%5BMulti-Subs%5D",
+      "infohash": "23df6773cfd73ff7719e577358b3809bf4dd573a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 17:44:37 -0000",
+      "page_url": "https://nyaa.si/download/2163683.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Black Torch - S01E12 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:b46f27fa45696c4c630de86083f97e5afb59c246&dn=%5BJudas%5D%20Black%20Torch%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BDual-Audio%5D%5BMulti-Subs%5D%20%28W",
+      "infohash": "b46f27fa45696c4c630de86083f97e5afb59c246",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 15:04:38 -0000",
+      "page_url": "https://nyaa.si/download/2163520.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Black Torch - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:a07a015bc260f8f282980d4813624482acedd8e4&dn=%5BASW%5D%20Black%20Torch%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "a07a015bc260f8f282980d4813624482acedd8e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 14:30:39 -0000",
+      "page_url": "https://nyaa.si/download/2163504.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Black Torch - 12 [1080p CR WEBRip HEVC AAC][MultiSub][2B21FE1E]",
+      "magnet": "magnet:?xt=urn:btih:995aa5778df8106a6e6cc1aaaba074348d6a103a&dn=%5BErai-raws%5D%20Black%20Torch%20-%2012%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B2B21FE1E%5D",
+      "infohash": "995aa5778df8106a6e6cc1aaaba074348d6a103a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:52:23 -0000",
+      "page_url": "https://nyaa.si/download/2163603.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi]  BLACK TORCH 闇黑燈火 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:JMTY6565BKWGAHG242G2DP7GO5FLTJGW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 19 Sep 2026 21:01:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727365_ANi_BLACK_TORCH_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Black Torch - 12 [1080p CR WEB-DL AVC AAC][MultiSub][2C6A8189]",
+      "magnet": "magnet:?xt=urn:btih:daa8f7174cb5acc4ccd54cb836656bd96cd39ba4&dn=%5BErai-raws%5D%20Black%20Torch%20-%2012%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B2C6A8189%5D",
+      "infohash": "daa8f7174cb5acc4ccd54cb836656bd96cd39ba4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:01:43 -0000",
+      "page_url": "https://nyaa.si/download/2163457.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 闇黑燈火 / Black Torch - 12 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:RDFFBLFGLKEAYK7IZX7V3VLOKQ6GYCHJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 Sep 2026 01:45:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727386_Skymoon-Raws_Black_Torch_-_12_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "BLACK TORCH S01E12 ONCE AGAIN 1080p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4ec2365fa4396476cc9a8d16091a47cec883c6a6&dn=BLACK%20TORCH%20S01E12%20ONCE%20AGAIN%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20%28Multi-Au",
+      "infohash": "4ec2365fa4396476cc9a8d16091a47cec883c6a6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:33:06 -0000",
+      "page_url": "https://nyaa.si/download/2163479.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] BLACK TORCH - S01E12 [English Dub] [CR WEB-DL 1080p H264 AAC] [F9F4ED1F]",
+      "magnet": "magnet:?xt=urn:btih:e29db0c328c756b8ebd806ebcf58715d0e6cbb39&dn=%5BYameii%5D%20BLACK%20TORCH%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5BF9F4ED1F",
+      "infohash": "e29db0c328c756b8ebd806ebcf58715d0e6cbb39",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:09:41 -0000",
+      "page_url": "https://nyaa.si/download/2163475.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] BLACK TORCH S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5229f6cb0c80e200fc75b048671f9648e1eb331c&dn=%5BToonsHub%5D%20BLACK%20TORCH%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20Mul",
+      "infohash": "5229f6cb0c80e200fc75b048671f9648e1eb331c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:05:49 -0000",
+      "page_url": "https://nyaa.si/download/2163469.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - BLACK TORCH - 12 [1080p IQ WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:a5002febfd29a86de34d693dea7e13a774ab9311&dn=%5BDoomdos%5D%20-%20BLACK%20TORCH%20-%2012%20%5B1080p%20IQ%20WEB-DL%5D",
+      "infohash": "a5002febfd29a86de34d693dea7e13a774ab9311",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:05:47 -0000",
+      "page_url": "https://nyaa.si/download/2163468.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "BLACK TORCH S01E12 ONCE AGAIN 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b2976e5f55409152a051a7b5aa843da6b6e57232&dn=BLACK%20TORCH%20S01E12%20ONCE%20AGAIN%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28Dual-Audi",
+      "infohash": "b2976e5f55409152a051a7b5aa843da6b6e57232",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:05:23 -0000",
+      "page_url": "https://nyaa.si/download/2163467.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] BLACK TORCH S01E12 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264",
+      "magnet": "magnet:?xt=urn:btih:cf75ea4b82e318197cc74ee216e1589dc8e22823&dn=%5BAnoZu%5D%20BLACK%20TORCH%20S01E12%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20H.264",
+      "infohash": "cf75ea4b82e318197cc74ee216e1589dc8e22823",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:04:11 -0000",
+      "page_url": "https://nyaa.si/download/2163466.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Cattleya] BLACK TORCH - S01E12 - ONCE AGAIN (CR WEB-DL 1080p AAC H264) [4D4E3A6F]",
+      "magnet": "magnet:?xt=urn:btih:aa5fb97fa70413e8e048ba1514e90a779c4be0c5&dn=%5BCattleya%5D%20BLACK%20TORCH%20-%20S01E12%20-%20ONCE%20AGAIN%20%28CR%20WEB-DL%201080p%20AAC%20H264%29%20%5B4D4E3A6",
+      "infohash": "aa5fb97fa70413e8e048ba1514e90a779c4be0c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:03:05 -0000",
+      "page_url": "https://nyaa.si/download/2163465.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] BLACK TORCH S01E12 1080p AMZN WEB-DL DDP2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:544286425ebe496267dab39dbb466ad2ce34dc25&dn=%5BToonsHub%5D%20BLACK%20TORCH%20S01E12%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "544286425ebe496267dab39dbb466ad2ce34dc25",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:02:45 -0000",
+      "page_url": "https://nyaa.si/download/2163464.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Black Torch - 12 (1080p) [7E56618F].mkv",
+      "magnet": "magnet:?xt=urn:btih:aebcd78e2d43640352ea0cb6ffacd0df35a963f6&dn=%5BSubsPlease%5D%20Black%20Torch%20-%2012%20%281080p%29%20%5B7E56618F%5D.mkv",
+      "infohash": "aebcd78e2d43640352ea0cb6ffacd0df35a963f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:01:55 -0000",
+      "page_url": "https://nyaa.si/download/2163459.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Black Torch - 12 [720p CR WEB-DL AVC AAC][MultiSub][C2C147C3]",
+      "magnet": "magnet:?xt=urn:btih:01dfb5ecf6236ac6344189ba975942ec2cb5ce8f&dn=%5BErai-raws%5D%20Black%20Torch%20-%2012%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BC2C147C3%5D",
+      "infohash": "01dfb5ecf6236ac6344189ba975942ec2cb5ce8f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:02:01 -0000",
+      "page_url": "https://nyaa.si/download/2163461.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] BLACK TORCH - S01E12 [English Dub] [CR WEB-DL 720p H264 AAC] [6FB4BA3F]",
+      "magnet": "magnet:?xt=urn:btih:35044df028f56348301ae926d22388e55d768f5f&dn=%5BYameii%5D%20BLACK%20TORCH%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B6FB4BA3F%5D",
+      "infohash": "35044df028f56348301ae926d22388e55d768f5f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:08:52 -0000",
+      "page_url": "https://nyaa.si/download/2163474.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Black Torch - 12 (720p) [AA4FC196].mkv",
+      "magnet": "magnet:?xt=urn:btih:773d797eb2ae2368e9ca8f5c2e6f7c24fcd64e7c&dn=%5BSubsPlease%5D%20Black%20Torch%20-%2012%20%28720p%29%20%5BAA4FC196%5D.mkv",
+      "infohash": "773d797eb2ae2368e9ca8f5c2e6f7c24fcd64e7c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:01:17 -0000",
+      "page_url": "https://nyaa.si/download/2163456.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Black Torch - 12 [480p CR WEB-DL AVC AAC][MultiSub][6EAB67DA]",
+      "magnet": "magnet:?xt=urn:btih:ac0345de895e6af1f3e45dcaffb66582d1302225&dn=%5BErai-raws%5D%20Black%20Torch%20-%2012%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B6EAB67DA%5D",
+      "infohash": "ac0345de895e6af1f3e45dcaffb66582d1302225",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:02:14 -0000",
+      "page_url": "https://nyaa.si/download/2163462.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Black Torch - 12 (480p) [63C5AA86].mkv",
+      "magnet": "magnet:?xt=urn:btih:e54e3bf5cba54dc6c7445b902ab0385fb3fedc8f&dn=%5BSubsPlease%5D%20Black%20Torch%20-%2012%20%28480p%29%20%5B63C5AA86%5D.mkv",
+      "infohash": "e54e3bf5cba54dc6c7445b902ab0385fb3fedc8f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 13:00:57 -0000",
+      "page_url": "https://nyaa.si/download/2163454.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

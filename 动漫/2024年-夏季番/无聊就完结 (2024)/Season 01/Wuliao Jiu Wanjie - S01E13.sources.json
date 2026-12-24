@@ -1,1 +1,78 @@
-{"schema":1,"work_id":"d7a2e17fc35b","title":"无聊就完结","year":"2024","tmdb":"258265","path":"动漫/2024年-夏季番/无聊就完结 (2024)","season":1,"episode":13,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 无聊就完结 / DON'T GIVE UP - 13 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240915/2946beb8129eb638bac1874e5839b6d649750b0c.torrent","size":304191904,"pub":"2024-09-15T11:01:08.227","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":13}]}
+{
+  "schema": 1,
+  "work_id": "d7a2e17fc35b",
+  "title": "无聊就完结",
+  "year": "2024",
+  "tmdb": "258265",
+  "path": "动漫/2024年-夏季番/无聊就完结 (2024)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 无聊就完结 / DON'T GIVE UP - 13 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240915/2946beb8129eb638bac1874e5839b6d649750b0c.torrent",
+      "size": 304191904,
+      "pub": "2024-09-15T11:01:08.227",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] DONT GIVE UP S01E13 1080p B-Global WEB-DL AAC2.0 H.265 (Wuliao Jiu Wanjie, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1c5fadf019786132aa8485ca664101d6f7eb5363&dn=%5BToonsHub%5D%20DONT%20GIVE%20UP%20S01E13%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28Wuliao%20Jiu%20Wa",
+      "infohash": "1c5fadf019786132aa8485ca664101d6f7eb5363",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 15 Sep 2024 03:00:52 -0000",
+      "page_url": "https://nyaa.si/download/1873578.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] DONT GIVE UP S01E13 1080p B-Global WEB-DL AAC2.0 H.264 (Wuliao Jiu Wanjie, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ce75941a5a2290cf5e3d8813016a114a1ff914b6&dn=%5BToonsHub%5D%20DONT%20GIVE%20UP%20S01E13%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Wuliao%20Jiu%20Wa",
+      "infohash": "ce75941a5a2290cf5e3d8813016a114a1ff914b6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 15 Sep 2024 03:00:55 -0000",
+      "page_url": "https://nyaa.si/download/1873581.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 13
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

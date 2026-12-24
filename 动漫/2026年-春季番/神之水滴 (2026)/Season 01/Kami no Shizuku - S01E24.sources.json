@@ -1,1 +1,337 @@
-{"schema":1,"work_id":"2fe8e7fd2104","title":"神之水滴","year":"2026","tmdb":"306121","path":"动漫/2026年-春季番/神之水滴 (2026)","season":1,"episode":24,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E24 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260918/2600a4483a0ce843d90baafe4a66ec8c51538334.torrent","size":1073741824,"pub":"2026-09-18T23:33:51.735506","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":24},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 神之雫 / Kami no Shizuku - 24 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260918/767fb0b9e5cec180300165da75e0566d4a67d3c2.torrent","size":1073741824,"pub":"2026-09-18T23:32:57.609831","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":24}]}
+{
+  "schema": 1,
+  "work_id": "2fe8e7fd2104",
+  "title": "神之水滴",
+  "year": "2026",
+  "tmdb": "306121",
+  "path": "动漫/2026年-春季番/神之水滴 (2026)",
+  "season": 1,
+  "episode": 24,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 神之雫 / 神の雫 / Kami no Shizuku S01E24 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260918/2600a4483a0ce843d90baafe4a66ec8c51538334.torrent",
+      "size": 1073741824,
+      "pub": "2026-09-18T23:33:51.735506",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 神之雫 / Kami no Shizuku - 24 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260918/767fb0b9e5cec180300165da75e0566d4a67d3c2.torrent",
+      "size": 1073741824,
+      "pub": "2026-09-18T23:32:57.609831",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kami no Shizuku - 24 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:aa5d6b80cbd7924b7663a6e4fe0343fce00c11f8&dn=%5BASW%5D%20Kami%20no%20Shizuku%20-%2024%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "aa5d6b80cbd7924b7663a6e4fe0343fce00c11f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 16:35:06 -0000",
+      "page_url": "https://nyaa.si/download/2163110.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 24 [1080p CR WEBRip HEVC AAC][MultiSub][4DCF3093]",
+      "magnet": "magnet:?xt=urn:btih:d583e88e63d36c2511139e14a9d6afa8a68726c4&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2024%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B4DCF3093%5D",
+      "infohash": "d583e88e63d36c2511139e14a9d6afa8a68726c4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 21:35:43 -0000",
+      "page_url": "https://nyaa.si/download/2163203.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Kami no Shizuku /  神之雫 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:IMGZLOI5QWRRRKCBM3VS6FRQP4SPR3UB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 18 Sep 2026 23:30:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727307_ANi_Kami_no_Shizuku_-_24_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 24 [1080p CR WEB-DL AVC AAC][MultiSub][BB14311D]",
+      "magnet": "magnet:?xt=urn:btih:7d9ecd3bb9d2cacd0d331db46545668b078d882b&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2024%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BBB14311D%5D",
+      "infohash": "7d9ecd3bb9d2cacd0d331db46545668b078d882b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:31:01 -0000",
+      "page_url": "https://nyaa.si/download/2163006.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] The Drops of God S01E24 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Kami no Shizuku",
+      "magnet": "magnet:?xt=urn:btih:1c17ed06bc7a9850b7027c7b3b49d32693afbeec&dn=%5BAnoZu%5D%20The%20Drops%20of%20God%20S01E24%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20H.264%20%7C%20Kami%20",
+      "infohash": "1c17ed06bc7a9850b7027c7b3b49d32693afbeec",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Oct 2026 15:35:37 -0000",
+      "page_url": "https://nyaa.si/download/2168696.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Drops of God S01E24 1080p CR WEB-DL DUAL AAC2.0 H.264 (Kami no Shizuku, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ecc8569d6618a38eaa61fa765f077a35489a059f&dn=%5BToonsHub%5D%20The%20Drops%20of%20God%20S01E24%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Kami%20no%20Sh",
+      "infohash": "ecc8569d6618a38eaa61fa765f077a35489a059f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Oct 2026 15:34:59 -0000",
+      "page_url": "https://nyaa.si/download/2168695.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Drops of God - S01E24 [English Dub] [CR WEB-DL 1080p H264 AAC] [3D32EE44] (Kami no Shizuku)",
+      "magnet": "magnet:?xt=urn:btih:829d5651ec2f25359a22109afec80e1bbbcc48d0&dn=%5BYameii%5D%20The%20Drops%20of%20God%20-%20S01E24%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B3D3",
+      "infohash": "829d5651ec2f25359a22109afec80e1bbbcc48d0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Oct 2026 15:34:46 -0000",
+      "page_url": "https://nyaa.si/download/2168694.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] The Drops of God S01E24 1080p CR WEB-DL AAC 2.0 H.264 | Kami no Shizuku",
+      "magnet": "magnet:?xt=urn:btih:77e179608ff8d42b6f575321e81dbd9413072b37&dn=%5BAnoZu%5D%20The%20Drops%20of%20God%20S01E24%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Kami%20no%20Shizuku",
+      "infohash": "77e179608ff8d42b6f575321e81dbd9413072b37",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:40:11 -0000",
+      "page_url": "https://nyaa.si/download/2163032.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Drops of God S01E24 1080p CR WEB-DL AAC2.0 H.264 (Kami no Shizuku, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5ecfc232f0f13be1478da41023a6cc8684db5b74&dn=%5BToonsHub%5D%20The%20Drops%20of%20God%20S01E24%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Kami%20no%20Shizuku",
+      "infohash": "5ecfc232f0f13be1478da41023a6cc8684db5b74",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:36:08 -0000",
+      "page_url": "https://nyaa.si/download/2163023.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kami no Shizuku - 24 (1080p) [7B4E0F6F].mkv",
+      "magnet": "magnet:?xt=urn:btih:3ec208f80fe426c486a9346cc62e10b1c227975a&dn=%5BSubsPlease%5D%20Kami%20no%20Shizuku%20-%2024%20%281080p%29%20%5B7B4E0F6F%5D.mkv",
+      "infohash": "3ec208f80fe426c486a9346cc62e10b1c227975a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:31:58 -0000",
+      "page_url": "https://nyaa.si/download/2163014.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 24 [720p CR WEB-DL AVC AAC][MultiSub][59568BF9]",
+      "magnet": "magnet:?xt=urn:btih:6fd512219b9b159c82430feef63991b6a89f00e7&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2024%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B59568BF9%5D",
+      "infohash": "6fd512219b9b159c82430feef63991b6a89f00e7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:31:17 -0000",
+      "page_url": "https://nyaa.si/download/2163008.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Drops of God - S01E24 [English Dub] [CR WEB-DL 720p H264 AAC] [9E2EEF2F] (Kami no Shizuku)",
+      "magnet": "magnet:?xt=urn:btih:936ade45df8439e9b49a6aa70ead0cf662766b14&dn=%5BYameii%5D%20The%20Drops%20of%20God%20-%20S01E24%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B9E2E",
+      "infohash": "936ade45df8439e9b49a6aa70ead0cf662766b14",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Oct 2026 15:33:50 -0000",
+      "page_url": "https://nyaa.si/download/2168693.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kami no Shizuku - 24 (720p) [994EC6B6].mkv",
+      "magnet": "magnet:?xt=urn:btih:8fd0633071034d223ff52c109a025a71f217028e&dn=%5BSubsPlease%5D%20Kami%20no%20Shizuku%20-%2024%20%28720p%29%20%5B994EC6B6%5D.mkv",
+      "infohash": "8fd0633071034d223ff52c109a025a71f217028e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:31:22 -0000",
+      "page_url": "https://nyaa.si/download/2163009.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kami no Shizuku - 24 [480p CR WEB-DL AVC AAC][MultiSub][514F524C]",
+      "magnet": "magnet:?xt=urn:btih:8986261c0184891065e1e07851cff2cc1b271a3b&dn=%5BErai-raws%5D%20Kami%20no%20Shizuku%20-%2024%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B514F524C%5D",
+      "infohash": "8986261c0184891065e1e07851cff2cc1b271a3b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:31:32 -0000",
+      "page_url": "https://nyaa.si/download/2163012.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kami no Shizuku - 24 (480p) [F2130116].mkv",
+      "magnet": "magnet:?xt=urn:btih:d911f4ecbc10a9b03a0ee1047ed52fbaee73df66&dn=%5BSubsPlease%5D%20Kami%20no%20Shizuku%20-%2024%20%28480p%29%20%5BF2130116%5D.mkv",
+      "infohash": "d911f4ecbc10a9b03a0ee1047ed52fbaee73df66",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 18 Sep 2026 15:30:48 -0000",
+      "page_url": "https://nyaa.si/download/2163003.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

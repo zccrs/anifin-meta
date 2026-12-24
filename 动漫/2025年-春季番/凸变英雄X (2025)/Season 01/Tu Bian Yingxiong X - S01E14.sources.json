@@ -1,1 +1,60 @@
-{"schema":1,"work_id":"e556d8a9a505","title":"凸变英雄X","year":"2025","tmdb":"272059","path":"动漫/2025年-春季番/凸变英雄X (2025)","season":1,"episode":14,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 凸变英雄X / To Be Hero X - 14 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250706/8c0a3a7bd46bac261de3e2ddacdb41214cdb0e6a.torrent","size":378431072,"pub":"2025-07-06T08:31:16.357957","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":14}]}
+{
+  "schema": 1,
+  "work_id": "e556d8a9a505",
+  "title": "凸变英雄X",
+  "year": "2025",
+  "tmdb": "272059",
+  "path": "动漫/2025年-春季番/凸变英雄X (2025)",
+  "season": 1,
+  "episode": 14,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 凸变英雄X / To Be Hero X - 14 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250706/8c0a3a7bd46bac261de3e2ddacdb41214cdb0e6a.torrent",
+      "size": 378431072,
+      "pub": "2025-07-06T08:31:16.357957",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 14
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] TO BE HERO X - S01E14 (凸变英雄X; Tu Bian Yingxiong X) (2025) [BILI.WEB-DL 1920x1080 AVC 8bit, AAC 2.0 DUAL-AUD (ZH JA), MULTi (EN TH VI ID)][9C5CDFEB]",
+      "magnet": "magnet:?xt=urn:btih:6e94724ed78dc64a34915ea9a2609a0b22a8427c&dn=%5BGecko%5D%20TO%20BE%20HERO%20X%20-%20S01E14%20%28%E5%87%B8%E5%8F%98%E8%8B%B1%E9%9B%84X%3B%20Tu%20Bian%20Yingxiong%20X%29%20%282025%29%20%5BBILI.WEB-DL%201",
+      "infohash": "6e94724ed78dc64a34915ea9a2609a0b22a8427c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Jul 2025 00:48:29 -0000",
+      "page_url": "https://nyaa.si/download/1989721.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 14
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

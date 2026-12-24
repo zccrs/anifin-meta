@@ -1,1 +1,57 @@
-{"schema":1,"work_id":"814226365742","title":"爱上她的理由","year":"2023","tmdb":"223515","path":"动漫/2023年-春季番/爱上她的理由 (2023)","season":1,"episode":19,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[GJ.Y] 爱上她的理由 / The Girl Downstairs - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230624/ec6c05745763174fd8226185cecff5afbe3aaa02.torrent","size":209987824,"pub":"2023-06-24T12:00:41.642","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"GJ.Y"},"episode":19}]}
+{
+  "schema": 1,
+  "work_id": "814226365742",
+  "title": "爱上她的理由",
+  "year": "2023",
+  "tmdb": "223515",
+  "path": "动漫/2023年-春季番/爱上她的理由 (2023)",
+  "season": 1,
+  "episode": 19,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 爱上她的理由 / The Girl Downstairs - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230624/ec6c05745763174fd8226185cecff5afbe3aaa02.torrent",
+      "size": 209987824,
+      "pub": "2023-06-24T12:00:41.642",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Girl Downstairs S01E19 Li Shiya 1080p BILI WEB-DL AAC2.0 H 264-anotherone (Aishang Ta de Liyou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3f44ef1ef9fcda0dde5e655463d719a26a48b4ba&dn=The%20Girl%20Downstairs%20S01E19%20Li%20Shiya%201080p%20BILI%20WEB-DL%20AAC2.0%20H%20264-anotherone%20%28A",
+      "infohash": "3f44ef1ef9fcda0dde5e655463d719a26a48b4ba",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 27 Jun 2023 14:41:11 -0000",
+      "page_url": "https://nyaa.si/download/1687341.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 19
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,508 @@
-{"schema":1,"work_id":"dfc459b14720","title":"鬼人幻灯抄","year":"2025","tmdb":"","path":"动漫/2025年-冬季番/鬼人幻灯抄 (2025)","season":1,"episode":24,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/338617.torrent","size":290846720,"pub":"Mon, 29 Sep 2025 22:50:51 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":24},{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250930/e8e9ac397a365bf334990774455dca204f5ba1f5.torrent","size":290843520,"pub":"2025-09-30T13:49:30.58","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":24},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"magnet:?xt=urn:btih:5DU2YOL2GZN7GNEZA52EKXOKEBHVXIPV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"e8e9ac397a365bf334990774455dca204f5ba1f5","torrent_url":"","size":1,"pub":"Tue, 30 Sep 2025 13:49:27 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":24}]}
+{
+  "schema": 1,
+  "work_id": "dfc459b14720",
+  "title": "鬼人幻灯抄",
+  "year": "2025",
+  "tmdb": "133154",
+  "path": "动漫/2025年-冬季番/鬼人幻灯抄 (2025)",
+  "season": 1,
+  "episode": 24,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/338617.torrent",
+      "size": 290846720,
+      "pub": "Mon, 29 Sep 2025 22:50:51 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250930/e8e9ac397a365bf334990774455dca204f5ba1f5.torrent",
+      "size": 290843520,
+      "pub": "2025-09-30T13:49:30.58",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:5DU2YOL2GZN7GNEZA52EKXOKEBHVXIPV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "e8e9ac397a365bf334990774455dca204f5ba1f5",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 30 Sep 2025 13:49:27 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 鬼人幻灯抄 / Kijin Gentoushou - 24 (明治篇)[WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:5DU2YOL2GZN7GNEZA52EKXOKEBHVXIPV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 30 Sep 2025 13:49:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704089_LoliHouse_Kijin_Gentoushou_-_24_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Kijin Gentoushou - S01E24 [1080p][END][HEVC x265 10bit][weekly]",
+      "magnet": "magnet:?xt=urn:btih:0c7077874dfab7f95428575d063c5b5cce1777d5&dn=%5BDKB%5D%20Kijin%20Gentoushou%20-%20S01E24%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5Bweekly%5D",
+      "infohash": "0c7077874dfab7f95428575d063c5b5cce1777d5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 30 Sep 2025 05:10:03 -0000",
+      "page_url": "https://nyaa.si/download/2025504.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kijin Gentoushou - 24 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:873f0b6ac56672d086648d3304f21e42422f0fa2&dn=%5BASW%5D%20Kijin%20Gentoushou%20-%2024%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "873f0b6ac56672d086648d3304f21e42422f0fa2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:40:40 -0000",
+      "page_url": "https://nyaa.si/download/2025463.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [1080p ADN WEBRip HEVC AAC][MultiSub][AFF851F9]",
+      "magnet": "magnet:?xt=urn:btih:e8d990d442558f185bcc43c6470e37caa6368d10&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B1080p%20ADN%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BAFF851F9",
+      "infohash": "e8d990d442558f185bcc43c6470e37caa6368d10",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:04:52 -0000",
+      "page_url": "https://nyaa.si/download/2025452.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [1080p HIDIVE WEB-DL AVC AAC][99DD1788]",
+      "magnet": "magnet:?xt=urn:btih:e8b10c6d1e4d0626b0938035bd241f70bf75dd60&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B1080p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B99DD1788%5D",
+      "infohash": "e8b10c6d1e4d0626b0938035bd241f70bf75dd60",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:07:27 -0000",
+      "page_url": "https://nyaa.si/download/2025454.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [1080p ADN WEB-DL AVC AAC][MultiSub][D5B0C5CD]",
+      "magnet": "magnet:?xt=urn:btih:b1c6589f04256978be77f710b99a29d3066afe57&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B1080p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BD5B0C5CD%5D",
+      "infohash": "b1c6589f04256978be77f710b99a29d3066afe57",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:02:04 -0000",
+      "page_url": "https://nyaa.si/download/2025447.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Kijin Gentoushou S01E24 [1080p] [HEVC WEBRip DDP] (Sword of the Demon Hunter)",
+      "magnet": "magnet:?xt=urn:btih:a9d1573a2776a70e43a4f5dc9e735e192001e26f&dn=%5BEMBER%5D%20Kijin%20Gentoushou%20S01E24%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D%20%28Sword%20of%20the%20Demon%20Hu",
+      "infohash": "a9d1573a2776a70e43a4f5dc9e735e192001e26f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 01 Oct 2025 13:17:04 -0000",
+      "page_url": "https://nyaa.si/download/2025804.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Sword of the Demon Hunter Kijin Gentoushou S01E24 1080p BILI WEB-DL AAC2.0 H.265 (Sword of the Demon Hunter: Kijin Gentosho, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1cd308b9cd3808dad95c617722454ad4e8ca0043&dn=%5BToonsHub%5D%20Sword%20of%20the%20Demon%20Hunter%20Kijin%20Gentoushou%20S01E24%201080p%20BILI%20WEB-DL%20A",
+      "infohash": "1cd308b9cd3808dad95c617722454ad4e8ca0043",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 15:01:30 -0000",
+      "page_url": "https://nyaa.si/download/2025348.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Sword of the Demon Hunter S01E24 1080p AMZN WEB-DL DUAL DDP2.0 H 264-VARYG (Kijin Gentoushou, Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:4f23add367145afa78e7a19d84a016ec72a417bd&dn=Sword%20of%20the%20Demon%20Hunter%20S01E24%201080p%20AMZN%20WEB-DL%20DUAL%20DDP2.0%20H%20264-VARYG%20%28Kiji",
+      "infohash": "4f23add367145afa78e7a19d84a016ec72a417bd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Dec 2025 19:05:46 -0000",
+      "page_url": "https://nyaa.si/download/2056261.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Sword of the Demon Hunter S01E24 1080p HIDI WEB-DL DUAL AAC2.0 H 264-VARYG (Kijin Gentoushou, Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:fbf9a696008e069b193d8e8d20aa6196212d4f52&dn=Sword%20of%20the%20Demon%20Hunter%20S01E24%201080p%20HIDI%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VARYG%20%28Kiji",
+      "infohash": "fbf9a696008e069b193d8e8d20aa6196212d4f52",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 17 Dec 2025 17:15:19 -0000",
+      "page_url": "https://nyaa.si/download/2055246.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Sword of the Demon Hunter S01E24 1080p HIDIVE WEB-DL AAC2.0 H.264 (Kijin Gentoushou, Dual-Audio, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:7e41dfb7d0fcdcb9869a8ef2c2b876c09d86934d&dn=%5BToonsHub%5D%20Sword%20of%20the%20Demon%20Hunter%20S01E24%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28Ki",
+      "infohash": "7e41dfb7d0fcdcb9869a8ef2c2b876c09d86934d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 17 Dec 2025 17:09:07 -0000",
+      "page_url": "https://nyaa.si/download/2055242.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Sword of the Demon Hunter S01E24 1080p ADN WEB-DL AAC2.0 H 264-VARYG (Kijin Gentoushou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b1f224a1852d698cdc67b5a3164766d8b4a5cd98&dn=Sword%20of%20the%20Demon%20Hunter%20S01E24%201080p%20ADN%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Kijin%20Gent",
+      "infohash": "b1f224a1852d698cdc67b5a3164766d8b4a5cd98",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 30 Sep 2025 07:54:33 -0000",
+      "page_url": "https://nyaa.si/download/2025512.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Sword of the Demon Hunter S01E24 1080p HIDIVE WEB-DL AAC2.0 H.264 (Kijin Gentoushou, Sword of the Demon Hunter: Kijin Gentosho, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:ded5456c34ddbbd347690f2aacd1ea50c7939c71&dn=%5BToonsHub%5D%20Sword%20of%20the%20Demon%20Hunter%20S01E24%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28Ki",
+      "infohash": "ded5456c34ddbbd347690f2aacd1ea50c7939c71",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 22:00:46 -0000",
+      "page_url": "https://nyaa.si/download/2025464.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlus+] Sword of the Demon Hunter - Kijin Gentosho - S01E24 (ADN WEB-DL 1080p AVC AAC) | Kijin Gentoushou",
+      "magnet": "magnet:?xt=urn:btih:d5bbff31bcc4fea66f9902768757eb3f03e5676d&dn=%5BSubsPlus%2B%5D%20Sword%20of%20the%20Demon%20Hunter%20-%20Kijin%20Gentosho%20-%20S01E24%20%28ADN%20WEB-DL%201080",
+      "infohash": "d5bbff31bcc4fea66f9902768757eb3f03e5676d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:30:52 -0000",
+      "page_url": "https://nyaa.si/download/2025460.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "SubsPlus+"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Sword of the Demon Hunter S01E24 1080p HIDI WEB-DL AAC2.0 H 264-VARYG (Kijin Gentoushou)",
+      "magnet": "magnet:?xt=urn:btih:d5166ce24d36b19da8eb81479251d8f0acbc1a13&dn=Sword%20of%20the%20Demon%20Hunter%20S01E24%201080p%20HIDI%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Kijin%20Gen",
+      "infohash": "d5166ce24d36b19da8eb81479251d8f0acbc1a13",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:16:14 -0000",
+      "page_url": "https://nyaa.si/download/2025457.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kijin Gentoushou - 24 (1080p) [82BAB034].mkv",
+      "magnet": "magnet:?xt=urn:btih:76316c2d0b2f64d54e3a29cf1ef7d0f7aa2b90f8&dn=%5BSubsPlease%5D%20Kijin%20Gentoushou%20-%2024%20%281080p%29%20%5B82BAB034%5D.mkv",
+      "infohash": "76316c2d0b2f64d54e3a29cf1ef7d0f7aa2b90f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:04:58 -0000",
+      "page_url": "https://nyaa.si/download/2025453.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Sword of the Demon Hunter S01E24 Kisah Bidadari Permen Apel Bagian Kedua 1080p BILI WEB-DL AAC2.0 H 264-VARYG (Kijin Gentoushou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4dd23f66ea4d5c9c218b8d56ba635f60ac4f6c4a&dn=Sword%20of%20the%20Demon%20Hunter%20S01E24%20Kisah%20Bidadari%20Permen%20Apel%20Bagian%20Kedua%201080p%20B",
+      "infohash": "4dd23f66ea4d5c9c218b8d56ba635f60ac4f6c4a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 15:01:50 -0000",
+      "page_url": "https://nyaa.si/download/2025352.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [720p HIDIVE WEB-DL AVC AAC][5E2706FF]",
+      "magnet": "magnet:?xt=urn:btih:880ead475f8368319dba39464c50d8a666a03f8c&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B720p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B5E2706FF%5D",
+      "infohash": "880ead475f8368319dba39464c50d8a666a03f8c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:07:39 -0000",
+      "page_url": "https://nyaa.si/download/2025455.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [720p ADN WEB-DL AVC AAC][MultiSub][1726B485]",
+      "magnet": "magnet:?xt=urn:btih:90f5d3e4bca6014dc13cddda68ef2ba47d6ea8af&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B720p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B1726B485%5D",
+      "infohash": "90f5d3e4bca6014dc13cddda68ef2ba47d6ea8af",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:02:06 -0000",
+      "page_url": "https://nyaa.si/download/2025449.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kijin Gentoushou - 24 (720p) [DBFDB541].mkv",
+      "magnet": "magnet:?xt=urn:btih:9665ce24d2d005c9504c8241a09d64b5f3255528&dn=%5BSubsPlease%5D%20Kijin%20Gentoushou%20-%2024%20%28720p%29%20%5BDBFDB541%5D.mkv",
+      "infohash": "9665ce24d2d005c9504c8241a09d64b5f3255528",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:04:16 -0000",
+      "page_url": "https://nyaa.si/download/2025451.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [480p HIDIVE WEB-DL AVC AAC][909CD563]",
+      "magnet": "magnet:?xt=urn:btih:b80836e13da18bc2795580752681d70b2cb7e91b&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B480p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5B909CD563%5D",
+      "infohash": "b80836e13da18bc2795580752681d70b2cb7e91b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:08:00 -0000",
+      "page_url": "https://nyaa.si/download/2025456.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kijin Gentoushou - 24 [480p ADN WEB-DL AVC AAC][MultiSub][A2DAD65B]",
+      "magnet": "magnet:?xt=urn:btih:20bf4ab6ce1e5ff861da536bb68d6a35654dfc86&dn=%5BErai-raws%5D%20Kijin%20Gentoushou%20-%2024%20%5B480p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BA2DAD65B%5D",
+      "infohash": "20bf4ab6ce1e5ff861da536bb68d6a35654dfc86",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:02:05 -0000",
+      "page_url": "https://nyaa.si/download/2025448.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kijin Gentoushou - 24 (480p) [55C8473A].mkv",
+      "magnet": "magnet:?xt=urn:btih:2b9b2d8542a9df2dfa966facab9d04896bd620ad&dn=%5BSubsPlease%5D%20Kijin%20Gentoushou%20-%2024%20%28480p%29%20%5B55C8473A%5D.mkv",
+      "infohash": "2b9b2d8542a9df2dfa966facab9d04896bd620ad",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 29 Sep 2025 21:03:31 -0000",
+      "page_url": "https://nyaa.si/download/2025450.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

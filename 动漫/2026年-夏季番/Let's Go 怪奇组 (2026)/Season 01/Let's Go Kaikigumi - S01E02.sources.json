@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "work_id": "3ace526e3134",
+  "title": "Let's Go 怪奇组",
+  "year": "2026",
+  "tmdb": "302824",
+  "path": "动漫/2026年-夏季番/Let's Go 怪奇组 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 出发吧怪奇组 / レッツゴー怪奇组 / Lets Go Kaikigumi S01E02 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5897e2d5074d14c3a5100004d80c2e4e141afc67&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/07/12 16:34",
+      "page_url": "https://mikanani.me/Home/Episode/5897e2d5074d14c3a5100004d80c2e4e141afc67",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Lets go KAIKIGUMI S01E02 Mystery 2 1080p CR WEB-DL AAC2.0 H 264-VARYG (Let's Go Kaiki-gumi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:faf84bc462804eed361c4a4e1e3f7941e7d80009&dn=Lets%20go%20KAIKIGUMI%20S01E02%20Mystery%202%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Let%27s%20Go%20",
+      "infohash": "faf84bc462804eed361c4a4e1e3f7941e7d80009",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 12 Jul 2026 08:40:11 -0000",
+      "page_url": "https://nyaa.si/download/2131587.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

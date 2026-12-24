@@ -1,1 +1,286 @@
-{"schema":1,"work_id":"0d7b004d67ac","title":"极限之心","year":"2022","tmdb":"157345","path":"动漫/2022年-夏季番/极限之心 (2022)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[NC-Raws] 极限之心 / Extreme Hearts - 09 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20220904/6eb399f8443c3c2bccf0914af2660ead531b527d.torrent","size":1460288896,"pub":"2022-09-04T01:31:32.415","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"NC-Raws"},"episode":9},{"source":"dmhy","season":1,"release_title":"[NC-Raws] 极限之心 / Extreme Hearts - 09 (CR 1920x1080 AVC AAC MKV)","magnet":"magnet:?xt=urn:btih:N2ZZT6CEHQ6CXTHQSFFPEZQOVVJRWUT5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce","infohash":"6eb399f8443c3c2bccf0914af2660ead531b527d","torrent_url":"","size":1,"pub":"Sun, 04 Sep 2022 01:31:33 +0800","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"NC-Raws"},"episode":9},{"source":"nyaa","season":1,"release_title":"[NC-Raws] 极限之心 / Extreme Hearts - 09 (CR 1920x1080 AVC AAC MKV)","magnet":"magnet:?xt=urn:btih:6eb399f8443c3c2bccf0914af2660ead531b527d&dn=%5BNC-Raws%5D%20%E6%9E%81%E9%99%90%E4%B9%8B%E5%BF%83%20/%20Extreme%20Hearts%20-%2009%20%28CR%201920x1080%20AVC%20AAC%20MKV%29","infohash":"6eb399f8443c3c2bccf0914af2660ead531b527d","torrent_url":"","size":0,"pub":"Sat, 03 Sep 2022 17:31:31 -0000","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"NC-Raws"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "0d7b004d67ac",
+  "title": "极限之心",
+  "year": "2022",
+  "tmdb": "157345",
+  "path": "动漫/2022年-夏季番/极限之心 (2022)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[NC-Raws] 极限之心 / Extreme Hearts - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20220904/6eb399f8443c3c2bccf0914af2660ead531b527d.torrent",
+      "size": 1460288896,
+      "pub": "2022-09-04T01:31:32.415",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[NC-Raws] 极限之心 / Extreme Hearts - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:N2ZZT6CEHQ6CXTHQSFFPEZQOVVJRWUT5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "6eb399f8443c3c2bccf0914af2660ead531b527d",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 04 Sep 2022 01:31:33 +0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Extreme Hearts - 09 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:01db3ffdb45eb04f7467c00d28d9e612cd2cc622&dn=%5BASW%5D%20Extreme%20Hearts%20-%2009%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "01db3ffdb45eb04f7467c00d28d9e612cd2cc622",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 18:27:24 -0000",
+      "page_url": "https://nyaa.si/download/1574457.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi]  Extreme Hearts（僅限港澳台地區） - 09 [1080P][Bilibili][WEB-DL][AAC AVC][CHT CHS][MP4]",
+      "magnet": "magnet:?xt=urn:btih:AQ5UJNWEIBZ56Z4TWLGAHDGEECIQAX4J&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 05 Sep 2022 10:43:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/612334_ANi_Extreme_Hearts_-_09_1080P_Bilibili_WEB-DL_AAC_AVC_CHT_CHS_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Extreme Hearts - 09 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:4e677187a7fcb9ecb742e4985882db1e51f066ce&dn=%5BErai-raws%5D%20Extreme%20Hearts%20-%2009%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BS",
+      "infohash": "4e677187a7fcb9ecb742e4985882db1e51f066ce",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 23:59:58 -0000",
+      "page_url": "https://nyaa.si/download/1574586.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Extreme Hearts - 09 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:4bfe040b1c4e8cd5332ae636819dedff2d5a0f9d&dn=%5BErai-raws%5D%20Extreme%20Hearts%20-%2009%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "4bfe040b1c4e8cd5332ae636819dedff2d5a0f9d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:36:12 -0000",
+      "page_url": "https://nyaa.si/download/1574419.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Extreme Hearts - 09 (1080p) [A68C2B50].mkv",
+      "magnet": "magnet:?xt=urn:btih:2859d75973e37d20c1524edcf0dbc72fa68ad54e&dn=%5BSubsPlease%5D%20Extreme%20Hearts%20-%2009%20%281080p%29%20%5BA68C2B50%5D.mkv",
+      "infohash": "2859d75973e37d20c1524edcf0dbc72fa68ad54e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:31:31 -0000",
+      "page_url": "https://nyaa.si/download/1574418.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[YuiSubs] Extreme Hearts - 09  (x265 H.265 1080p)",
+      "magnet": "magnet:?xt=urn:btih:199d0199ee226869985565ddaed961e93bf5ed79&dn=%5BYuiSubs%5D%20Extreme%20Hearts%20-%2009%20%20%28x265%20H.265%201080p%29",
+      "infohash": "199d0199ee226869985565ddaed961e93bf5ed79",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 18:09:41 -0000",
+      "page_url": "https://nyaa.si/download/1574449.torrent",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "YuiSubs"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[NC-Raws] 极限之心 / Extreme Hearts - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:N2ZZT6CEHQ6CXTHQSFFPEZQOVVJRWUT5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 04 Sep 2022 01:31:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/612157_NC-Raws_Extreme_Hearts_-_09_CR_1920x1080_AVC_AAC_MKV.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Extreme Hearts - 09 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:3a61a984058df33aaab2e5662f3e1ae406efbef9&dn=%5BErai-raws%5D%20Extreme%20Hearts%20-%2009%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "3a61a984058df33aaab2e5662f3e1ae406efbef9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:36:37 -0000",
+      "page_url": "https://nyaa.si/download/1574422.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Extreme Hearts - 09 (720p) [13A1F361].mkv",
+      "magnet": "magnet:?xt=urn:btih:321425b05a26a89fecc70c6da114e248f73738eb&dn=%5BSubsPlease%5D%20Extreme%20Hearts%20-%2009%20%28720p%29%20%5B13A1F361%5D.mkv",
+      "infohash": "321425b05a26a89fecc70c6da114e248f73738eb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:31:09 -0000",
+      "page_url": "https://nyaa.si/download/1574416.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Extreme Hearts - 09 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:5f0fc0f4bf6041c1a322855974e39f459a56ccbe&dn=%5BErai-raws%5D%20Extreme%20Hearts%20-%2009%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "5f0fc0f4bf6041c1a322855974e39f459a56ccbe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:36:59 -0000",
+      "page_url": "https://nyaa.si/download/1574424.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Extreme Hearts - 09 (480p) [A7190F70].mkv",
+      "magnet": "magnet:?xt=urn:btih:3746fea62573056f297b45a15f6cfb457ccda11b&dn=%5BSubsPlease%5D%20Extreme%20Hearts%20-%2009%20%28480p%29%20%5BA7190F70%5D.mkv",
+      "infohash": "3746fea62573056f297b45a15f6cfb457ccda11b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:30:55 -0000",
+      "page_url": "https://nyaa.si/download/1574412.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[NC-Raws] 极限之心 / Extreme Hearts - 09 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:MXNG7NMBKKQD3MTFGJZH2AEUPI7VIKRP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 04 Sep 2022 01:31:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/612156_NC-Raws_Extreme_Hearts_-_09_B-Global_3840x2160_HEVC_AAC_MKV.html",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[NC-Raws] 极限之心 / Extreme Hearts - 09 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:65da6fb58152a03db26532727d00947a3f542a2f&dn=%5BNC-Raws%5D%20%E6%9E%81%E9%99%90%E4%B9%8B%E5%BF%83%20/%20Extreme%20Hearts%20-%2009%20%28B-Global%203840x2160%20HEVC%20AAC%20MKV%29",
+      "infohash": "65da6fb58152a03db26532727d00947a3f542a2f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 Sep 2022 17:31:05 -0000",
+      "page_url": "https://nyaa.si/download/1574414.torrent",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "NC-Raws"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

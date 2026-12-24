@@ -1,1 +1,267 @@
-{"schema":1,"work_id":"af03101eee04","title":"格斗实况","year":"2024","tmdb":"246029","path":"动漫/2024年-春季番/格斗实况 (2024)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi] Viral Hit /  格斗实况 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240627/7b11b07cfcab608436db8dadc15df4d607395715.torrent","size":491981376,"pub":"2024-06-27T02:26:50.7","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 格斗实况 / Kenka Dokugaku - 12 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240627/9e8f59d122815904967d75141d26a78b8a5b36ee.torrent","size":1395864320,"pub":"2024-06-27T01:27:56.769","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "af03101eee04",
+  "title": "格斗实况",
+  "year": "2024",
+  "tmdb": "246029",
+  "path": "动漫/2024年-春季番/格斗实况 (2024)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Viral Hit /  格斗实况 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240627/7b11b07cfcab608436db8dadc15df4d607395715.torrent",
+      "size": 491981376,
+      "pub": "2024-06-27T02:26:50.7",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 格斗实况 / Kenka Dokugaku - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240627/9e8f59d122815904967d75141d26a78b8a5b36ee.torrent",
+      "size": 1395864320,
+      "pub": "2024-06-27T01:27:56.769",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kenka Dokugaku - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:98391f3e0ea3836a256311024b19ad249b2316c5&dn=%5BASW%5D%20Kenka%20Dokugaku%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "98391f3e0ea3836a256311024b19ad249b2316c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 18:20:35 -0000",
+      "page_url": "https://nyaa.si/download/1838392.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kenka Dokugaku - 12 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:4f3d1043769cb1e6b85e896804283309492b4fbb&dn=%5BErai-raws%5D%20Kenka%20Dokugaku%20-%2012%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BS",
+      "infohash": "4f3d1043769cb1e6b85e896804283309492b4fbb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 18:47:39 -0000",
+      "page_url": "https://nyaa.si/download/1838403.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Viral Hit - S01E12 v2 [English Dub] [CR WEB-DL 1080p] [BBE7FB66] (Kenka Dokugaku)",
+      "magnet": "magnet:?xt=urn:btih:4f96ee7e1059bc5adcc467686780d6e10fa5f69d&dn=%5BYameii%5D%20Viral%20Hit%20-%20S01E12%20v2%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5BBBE7FB66%5D%20%28Kenka",
+      "infohash": "4f96ee7e1059bc5adcc467686780d6e10fa5f69d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 10 Jul 2024 21:59:31 -0000",
+      "page_url": "https://nyaa.si/download/1843949.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Viral Hit S01E12 Joy 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Kenka Dokugaku, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8d915c93aaf4cdcaf37d721048f86ddbebe2e8b5&dn=Viral%20Hit%20S01E12%20Joy%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264%20DUAL-VARYG%20%28Kenka%20Dokugaku%2C%20Du",
+      "infohash": "8d915c93aaf4cdcaf37d721048f86ddbebe2e8b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 10 Jul 2024 19:41:39 -0000",
+      "page_url": "https://nyaa.si/download/1843921.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Viral Hit S01E12 Joy 1080p CR WEB-DL AAC2.0 H 264-VARYG (Kenka Dokugaku, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:68d685907f7355dbd78ac0c772884b608621c967&dn=Viral%20Hit%20S01E12%20Joy%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Kenka%20Dokugaku%2C%20Multi-S",
+      "infohash": "68d685907f7355dbd78ac0c772884b608621c967",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:31:08 -0000",
+      "page_url": "https://nyaa.si/download/1838380.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kenka Dokugaku - 12 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:f983bc7109e74feacbcdae002b6b05cb01532ab1&dn=%5BErai-raws%5D%20Kenka%20Dokugaku%20-%2012%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "f983bc7109e74feacbcdae002b6b05cb01532ab1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:29:30 -0000",
+      "page_url": "https://nyaa.si/download/1838377.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kenka Dokugaku - 12 (1080p) [7CC7C7D7].mkv",
+      "magnet": "magnet:?xt=urn:btih:942417781022ea3a385bb1da248aff7ba9886ee4&dn=%5BSubsPlease%5D%20Kenka%20Dokugaku%20-%2012%20%281080p%29%20%5B7CC7C7D7%5D.mkv",
+      "infohash": "942417781022ea3a385bb1da248aff7ba9886ee4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:27:46 -0000",
+      "page_url": "https://nyaa.si/download/1838376.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Viral Hit - S01E12 v2 [English Dub] [CR WEB-DL 720p] [D16F62A9] (Kenka Dokugaku)",
+      "magnet": "magnet:?xt=urn:btih:b89890d7d0778e824573e91fc4c37cf4e8116b05&dn=%5BYameii%5D%20Viral%20Hit%20-%20S01E12%20v2%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5BD16F62A9%5D%20%28Kenka%20",
+      "infohash": "b89890d7d0778e824573e91fc4c37cf4e8116b05",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 10 Jul 2024 21:58:46 -0000",
+      "page_url": "https://nyaa.si/download/1843948.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kenka Dokugaku - 12 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:5567f76e50c47912f2442bc9377873a4e1244517&dn=%5BErai-raws%5D%20Kenka%20Dokugaku%20-%2012%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "5567f76e50c47912f2442bc9377873a4e1244517",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:29:47 -0000",
+      "page_url": "https://nyaa.si/download/1838378.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kenka Dokugaku - 12 (720p) [FD1CFC96].mkv",
+      "magnet": "magnet:?xt=urn:btih:84e25c56b3c4559141af390475fcde68b8d33ac6&dn=%5BSubsPlease%5D%20Kenka%20Dokugaku%20-%2012%20%28720p%29%20%5BFD1CFC96%5D.mkv",
+      "infohash": "84e25c56b3c4559141af390475fcde68b8d33ac6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:27:17 -0000",
+      "page_url": "https://nyaa.si/download/1838374.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kenka Dokugaku - 12 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:201d8543f0a23c8b4f5042d06f7ea11ecbb0d29d&dn=%5BErai-raws%5D%20Kenka%20Dokugaku%20-%2012%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "201d8543f0a23c8b4f5042d06f7ea11ecbb0d29d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:30:10 -0000",
+      "page_url": "https://nyaa.si/download/1838379.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kenka Dokugaku - 12 (480p) [9FF191F8].mkv",
+      "magnet": "magnet:?xt=urn:btih:9c21cdd0facf83ef6295449da96a0e87f51e4984&dn=%5BSubsPlease%5D%20Kenka%20Dokugaku%20-%2012%20%28480p%29%20%5B9FF191F8%5D.mkv",
+      "infohash": "9c21cdd0facf83ef6295449da96a0e87f51e4984",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 17:27:08 -0000",
+      "page_url": "https://nyaa.si/download/1838372.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

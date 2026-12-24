@@ -1,1 +1,95 @@
-{"schema":1,"work_id":"7f2065e19756","title":"斗球女弹子","year":"2026","tmdb":"295840","path":"动漫/2026年-夏季番/斗球女弹子 (2026)","season":1,"episode":8,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi] Hono no Tokyujo Dodge Danko /  斗球女弹子 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260824/78ca08886484d9450dbbcdff502a4e0187eb47e0.torrent","size":674863488,"pub":"2026-08-24T23:01:07.731794","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":8},{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 08 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/361871.torrent","size":744645632,"pub":"Fri, 28 Aug 2026 08:01:13 -0700","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":8},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 08 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260828/3605231fab6687aedd87bc069ee84615f0ffdb1b.torrent","size":744593792,"pub":"2026-08-28T23:01:13.377117","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":8}]}
+{
+  "schema": 1,
+  "work_id": "7f2065e19756",
+  "title": "斗球女弹子",
+  "year": "2026",
+  "tmdb": "295840",
+  "path": "动漫/2026年-夏季番/斗球女弹子 (2026)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Hono no Tokyujo Dodge Danko /  斗球女弹子 - 08 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260824/78ca08886484d9450dbbcdff502a4e0187eb47e0.torrent",
+      "size": 674863488,
+      "pub": "2026-08-24T23:01:07.731794",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 8
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 鬥球女彈子 / Honoo no Toukyuujo: Dodge Danko - 08 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/361871.torrent",
+      "size": 744645632,
+      "pub": "Fri, 28 Aug 2026 08:01:13 -0700",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 斗球女弹子 / Honoo no Toukyuujo: Dodge Danko - 08 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260828/3605231fab6687aedd87bc069ee84615f0ffdb1b.torrent",
+      "size": 744593792,
+      "pub": "2026-08-28T23:01:13.377117",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Flaming Dodgeball Girl Danko S01E08 1080p AMZN WEB-DL DDP2.0 H.264 (Honoo no Toukyuujyo Dodge Danko, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7535ccd108941d60165accf912adf1bda860542c&dn=%5BToonsHub%5D%20Flaming%20Dodgeball%20Girl%20Danko%20S01E08%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28H",
+      "infohash": "7535ccd108941d60165accf912adf1bda860542c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 25 Aug 2026 12:42:08 -0000",
+      "page_url": "https://nyaa.si/download/2151282.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

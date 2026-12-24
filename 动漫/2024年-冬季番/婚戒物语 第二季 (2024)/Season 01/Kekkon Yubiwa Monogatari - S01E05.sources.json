@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "work_id": "07be550c27db",
-  "title": "婚戒物语",
+  "title": "婚戒物语 第一季",
   "year": "2024",
-  "tmdb": "",
+  "tmdb": "218493",
   "path": "动漫/2024年-冬季番/婚戒物语 第二季 (2024)",
   "season": 1,
   "episode": 5,
@@ -68,6 +68,37 @@
         "group": "LoliHouse"
       },
       "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 婚戒物语II / Kekkon Yubiwa Monogatari II - 05 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:50cb9b71aa71887117181c52896530019e5025bf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 712759050,
+      "pub": "2025/11/01 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/50cb9b71aa71887117181c52896530019e5025bf",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 5
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

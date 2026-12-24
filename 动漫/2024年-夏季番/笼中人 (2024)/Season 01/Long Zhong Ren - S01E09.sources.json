@@ -1,1 +1,78 @@
-{"schema":1,"work_id":"d20735921725","title":"笼中人","year":"2024","tmdb":"260983","path":"动漫/2024年-夏季番/笼中人 (2024)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 笼中人 / Caged Character - 09 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240924/3b433514281ad49951c30b6890da83e42f200aad.torrent","size":444009024,"pub":"2024-09-24T11:01:26.857","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "d20735921725",
+  "title": "笼中人",
+  "year": "2024",
+  "tmdb": "260983",
+  "path": "动漫/2024年-夏季番/笼中人 (2024)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 笼中人 / Caged Character - 09 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240924/3b433514281ad49951c30b6890da83e42f200aad.torrent",
+      "size": 444009024,
+      "pub": "2024-09-24T11:01:26.857",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] CAGED CHARACTER S01E09 1080p B-Global WEB-DL AAC2.0 H.265 (Long Zhong Ren, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:615be50be758268224ee1d27517561638a0f52bd&dn=%5BToonsHub%5D%20CAGED%20CHARACTER%20S01E09%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28Long%20Zhong",
+      "infohash": "615be50be758268224ee1d27517561638a0f52bd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 Sep 2024 03:01:14 -0000",
+      "page_url": "https://nyaa.si/download/1877196.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] CAGED CHARACTER S01E09 1080p B-Global WEB-DL AAC2.0 H.264 (Long Zhong Ren, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:df77efffb2fabe6d81edcd549c9bb5ef10ae92e2&dn=%5BToonsHub%5D%20CAGED%20CHARACTER%20S01E09%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Long%20Zhong",
+      "infohash": "df77efffb2fabe6d81edcd549c9bb5ef10ae92e2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 24 Sep 2024 03:01:17 -0000",
+      "page_url": "https://nyaa.si/download/1877197.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

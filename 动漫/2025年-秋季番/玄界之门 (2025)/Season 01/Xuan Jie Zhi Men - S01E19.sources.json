@@ -1,1 +1,75 @@
-{"schema":1,"work_id":"2f270a2430e8","title":"玄界之门","year":"2025","tmdb":"301429","path":"动漫/2025年-秋季番/玄界之门 (2025)","season":1,"episode":19,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 玄界之门 / The Gate of Mystical Realm - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/350110.torrent","size":783295488,"pub":"Thu, 19 Mar 2026 19:02:30 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":19},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 玄界之门 / The Gate of Mystical Realm - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260320/7a37065596c78c5eba0e0bd85fd5966ee83f9ac2.torrent","size":783286272,"pub":"2026-03-20T10:00:56.075746","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":19}]}
+{
+  "schema": 1,
+  "work_id": "2f270a2430e8",
+  "title": "玄界之门",
+  "year": "2025",
+  "tmdb": "301429",
+  "path": "动漫/2025年-秋季番/玄界之门 (2025)",
+  "season": 1,
+  "episode": 19,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 玄界之门 / The Gate of Mystical Realm - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/350110.torrent",
+      "size": 783295488,
+      "pub": "Thu, 19 Mar 2026 19:02:30 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 玄界之门 / The Gate of Mystical Realm - 19 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260320/7a37065596c78c5eba0e0bd85fd5966ee83f9ac2.torrent",
+      "size": 783286272,
+      "pub": "2026-03-20T10:00:56.075746",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[FSP DN] The Gate of Mystical Realm - 19 (4K) | 玄界之门",
+      "magnet": "magnet:?xt=urn:btih:43dd53802b4eedb0d3c79692970aba00418bdfc3&dn=%5BFSP%20DN%5D%20The%20Gate%20of%20Mystical%20Realm%20-%2019%20%284K%29%20%7C%20%E7%8E%84%E7%95%8C%E4%B9%8B%E9%97%A8",
+      "infohash": "43dd53802b4eedb0d3c79692970aba00418bdfc3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 18 Mar 2026 17:27:44 -0000",
+      "page_url": "https://nyaa.si/download/2087686.torrent",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "FSP DN"
+      },
+      "episode": 19
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

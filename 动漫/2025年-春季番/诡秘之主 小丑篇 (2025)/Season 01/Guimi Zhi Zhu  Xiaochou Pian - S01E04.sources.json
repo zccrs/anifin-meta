@@ -1,1 +1,58 @@
-{"schema":1,"work_id":"e2676eb962c5","title":"诡秘之主 小丑篇","year":"2025","tmdb":"232230","path":"动漫/2025年-春季番/诡秘之主 小丑篇 (2025)","season":1,"episode":4,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 诡秘之主 小丑篇 / Lord of Mysteries - 04 (CR 1920x816 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250712/60224ae57460a7ba7bda3e22945c92390be91b90.torrent","size":2362232064,"pub":"2025-07-12T11:02:55.299636","score":0,"quality":{"video_codec":"AVC","group":"黒ネズミたち"},"episode":4}]}
+{
+  "schema": 1,
+  "work_id": "e2676eb962c5",
+  "title": "诡秘之主 小丑篇",
+  "year": "2025",
+  "tmdb": "232230",
+  "path": "动漫/2025年-春季番/诡秘之主 小丑篇 (2025)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 诡秘之主 小丑篇 / Lord of Mysteries - 04 (CR 1920x816 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250712/60224ae57460a7ba7bda3e22945c92390be91b90.torrent",
+      "size": 2362232064,
+      "pub": "2025-07-12T11:02:55.299636",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Lord of Mysteries S01E04 [1080p] [HEVC WEBRip] (Guimi Zhi Zhu: Xiaochou Pian)",
+      "magnet": "magnet:?xt=urn:btih:1edd782bfd6cbf748267aa6c8887eaf3f65e70ad&dn=%5BEMBER%5D%20Lord%20of%20Mysteries%20S01E04%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Guimi%20Zhi%20Zhu%3A%20Xiaochou%20",
+      "infohash": "1edd782bfd6cbf748267aa6c8887eaf3f65e70ad",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 08 Aug 2025 17:35:17 -0000",
+      "page_url": "https://nyaa.si/download/2003738.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

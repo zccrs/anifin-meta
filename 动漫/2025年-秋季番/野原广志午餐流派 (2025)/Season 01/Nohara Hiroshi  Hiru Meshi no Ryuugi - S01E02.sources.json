@@ -1,1 +1,96 @@
-{"schema":1,"work_id":"8803556dadb6","title":"野原广志午餐流派","year":"2025","tmdb":"286236","path":"动漫/2025年-秋季番/野原广志午餐流派 (2025)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi] Style of Hiroshi Noharas Lunch /  野原广志 午餐的流派 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251010/0cacb0986e262ac0900c52852c49e7a47b3bbb2d.torrent","size":395208288,"pub":"2025-10-10T23:31:14.648906","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":2},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 野原广志 午餐的流派 / Nohara Hiroshi: Hiru Meshi no Ryuugi - 02 (ABEMA 1920x1080 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251013/876e34a7d59509941b61c26d0515f1a48145e17b.torrent","size":748578432,"pub":"2025-10-13T22:30:34.478783","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "8803556dadb6",
+  "title": "野原广志午餐流派",
+  "year": "2025",
+  "tmdb": "286236",
+  "path": "动漫/2025年-秋季番/野原广志午餐流派 (2025)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Style of Hiroshi Noharas Lunch /  野原广志 午餐的流派 - 02 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251010/0cacb0986e262ac0900c52852c49e7a47b3bbb2d.torrent",
+      "size": 395208288,
+      "pub": "2025-10-10T23:31:14.648906",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 野原广志 午餐的流派 / Nohara Hiroshi: Hiru Meshi no Ryuugi - 02 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251013/876e34a7d59509941b61c26d0515f1a48145e17b.torrent",
+      "size": 748578432,
+      "pub": "2025-10-13T22:30:34.478783",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Style of Hiroshi Noharas LUNCH S01E02 1080p AMZN WEB-DL DDP2.0 H.264 (Nohara Hiroshi: Hiru Meshi no Ryuugi, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:45a80a947c08e856a2ce6740ae000ff638ecf1dd&dn=%5BToonsHub%5D%20Style%20of%20Hiroshi%20Noharas%20LUNCH%20S01E02%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20",
+      "infohash": "45a80a947c08e856a2ce6740ae000ff638ecf1dd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 09 Dec 2025 10:42:25 -0000",
+      "page_url": "https://nyaa.si/download/2051947.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Style of Hiroshi Noharas Lunch S01E02 1080p iQ WEB-DL AAC2.0 H.264 (Nohara Hiroshi: Hiru Meshi no Ryuugi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:35fd1ff17494fbca357a48d77057f25d8fbd1ae3&dn=%5BToonsHub%5D%20Style%20of%20Hiroshi%20Noharas%20Lunch%20S01E02%201080p%20iQ%20WEB-DL%20AAC2.0%20H.264%20%28N",
+      "infohash": "35fd1ff17494fbca357a48d77057f25d8fbd1ae3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 10 Oct 2025 15:41:02 -0000",
+      "page_url": "https://nyaa.si/download/2029339.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

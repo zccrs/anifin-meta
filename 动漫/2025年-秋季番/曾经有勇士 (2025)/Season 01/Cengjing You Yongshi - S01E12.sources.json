@@ -1,1 +1,208 @@
-{"schema":1,"work_id":"f50f4cfbfccc","title":"曾经有勇士","year":"2025","tmdb":"239320","path":"动漫/2025年-秋季番/曾经有勇士 (2025)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 12 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260102/a21019751ea8251f8c775f94f7dec87ac486d30e.torrent","size":306918208,"pub":"2026-01-02T12:00:41.987908","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 12 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/344717.torrent","size":655737856,"pub":"Thu, 01 Jan 2026 20:47:38 -0800","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "f50f4cfbfccc",
+  "title": "曾经有勇士",
+  "year": "2025",
+  "tmdb": "239320",
+  "path": "动漫/2025年-秋季番/曾经有勇士 (2025)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 12 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260102/a21019751ea8251f8c775f94f7dec87ac486d30e.torrent",
+      "size": 306918208,
+      "pub": "2026-01-02T12:00:41.987908",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/344717.torrent",
+      "size": 655737856,
+      "pub": "Thu, 01 Jan 2026 20:47:38 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Cengjing You Yongshi - 12 (CA) [1080p CR WEBRip HEVC AAC][MultiSub][76E4B741]",
+      "magnet": "magnet:?xt=urn:btih:01ec8ce46b4e73fc321c1bf7161e4a8bde8ed69c&dn=%5BErai-raws%5D%20Cengjing%20You%20Yongshi%20-%2012%20%28CA%29%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B",
+      "infohash": "01ec8ce46b4e73fc321c1bf7161e4a8bde8ed69c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 06:42:37 -0000",
+      "page_url": "https://nyaa.si/download/2059831.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Cengjing You Yongshi - 12 (CA) [1080p CR WEB-DL AVC AAC][MultiSub][73DB7B3C]",
+      "magnet": "magnet:?xt=urn:btih:8275877455dcbb3fefe6ed48e7421162a797c4a3&dn=%5BErai-raws%5D%20Cengjing%20You%20Yongshi%20-%2012%20%28CA%29%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B7",
+      "infohash": "8275877455dcbb3fefe6ed48e7421162a797c4a3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:30:49 -0000",
+      "page_url": "https://nyaa.si/download/2059809.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] So Youre Raising a Warrior S01E12 1080p BILI WEB-DL AAC2.0 H.265 (Cengjing You Yongshi, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:9183ccc9c07db15044aa05648e22b2e015e5bb9c&dn=%5BToonsHub%5D%20So%20Youre%20Raising%20a%20Warrior%20S01E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Cen",
+      "infohash": "9183ccc9c07db15044aa05648e22b2e015e5bb9c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:01:06 -0000",
+      "page_url": "https://nyaa.si/download/2059804.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] So You're Raising a Warrior - S01E12 (曾经有勇士; Cengjing You Yongshi) [BILI.WEB-DL 1080P AVC, AAC, SUB][E0C73D27]",
+      "magnet": "magnet:?xt=urn:btih:2e598125d8eaea5c520aa6e41bd28e491a54f616&dn=%5BGecko%5D%20So%20You%27re%20Raising%20a%20Warrior%20-%20S01E12%20%28%E6%9B%BE%E7%BB%8F%E6%9C%89%E5%8B%87%E5%A3%AB%3B%20Cengjing%20You%20Yongshi%29%20%5BBILI",
+      "infohash": "2e598125d8eaea5c520aa6e41bd28e491a54f616",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:03:40 -0000",
+      "page_url": "https://nyaa.si/download/2059806.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "So Youre Raising a Warrior S01E12 Family 1080p CR WEB-DL AAC2.0 H 264-VARYG (Cengjing You Yongshi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2ed897f3adcc0c52b1bacfdbe3bee2003ec9e83f&dn=So%20Youre%20Raising%20a%20Warrior%20S01E12%20Family%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Cen",
+      "infohash": "2ed897f3adcc0c52b1bacfdbe3bee2003ec9e83f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:32:20 -0000",
+      "page_url": "https://nyaa.si/download/2059816.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] So Youre Raising a Warrior S01E12 1080p CR WEB-DL AAC2.0 H.264 (Cengjing You Yongshi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e88b6ff5d437422e0c70b6b97a661ed78b0ae4d4&dn=%5BToonsHub%5D%20So%20Youre%20Raising%20a%20Warrior%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Cengj",
+      "infohash": "e88b6ff5d437422e0c70b6b97a661ed78b0ae4d4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:31:42 -0000",
+      "page_url": "https://nyaa.si/download/2059815.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Cengjing You Yongshi - 12 (CA) [720p CR WEB-DL AVC AAC][MultiSub][CD1149E1]",
+      "magnet": "magnet:?xt=urn:btih:4f75c08ce8bf2f024fb19794d9d0e72ca09f62b8&dn=%5BErai-raws%5D%20Cengjing%20You%20Yongshi%20-%2012%20%28CA%29%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BCD",
+      "infohash": "4f75c08ce8bf2f024fb19794d9d0e72ca09f62b8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:31:00 -0000",
+      "page_url": "https://nyaa.si/download/2059810.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Cengjing You Yongshi - 12 (CA) [480p CR WEB-DL AVC AAC][MultiSub][E1F7BB24]",
+      "magnet": "magnet:?xt=urn:btih:d39dabda2f5c8d01385cc30d073a4afd18ce0667&dn=%5BErai-raws%5D%20Cengjing%20You%20Yongshi%20-%2012%20%28CA%29%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BE1",
+      "infohash": "d39dabda2f5c8d01385cc30d073a4afd18ce0667",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:31:12 -0000",
+      "page_url": "https://nyaa.si/download/2059813.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

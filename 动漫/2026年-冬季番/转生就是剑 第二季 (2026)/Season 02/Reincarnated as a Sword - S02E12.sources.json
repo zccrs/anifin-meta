@@ -1,1 +1,353 @@
-{"schema":1,"work_id":"9bb01ed24a51","title":"转生就是剑 第二季","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/转生就是剑 第二季 (2026)","season":2,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":2,"release_title":"[ANi] Tensei Shitara Ken Deshita S02 /  转生就是剑 第二季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261216/fdcc756a75940b9cc401392341a4e87deafda580.torrent","size":521981120,"pub":"2026-12-16T23:30:55.514386","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":12},{"source":"dmhy","season":2,"release_title":"[ANi] Tensei Shitara Ken Deshita S02 /  轉生就是劍 第二季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"magnet:?xt=urn:btih:7XGHK2TVSQFZZRABHERUDJHIPXVP3JMA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce","infohash":"fdcc756a75940b9cc401392341a4e87deafda580","torrent_url":"","size":1,"pub":"Wed, 16 Dec 2026 23:30:48 +0800","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":12},{"source":"mikan_cn","season":2,"release_title":"[黒ネズミたち] 转生就是剑 第二季 / Tensei shitara Ken deshita II - 12 (B-Global 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261216/7840c22de594390a630fcf6e2b2f5b0da6cb2137.torrent","size":404750336,"pub":"2026-12-16T23:30:45.541639","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "9bb01ed24a51",
+  "title": "转生就是剑 第二季",
+  "year": "2026",
+  "tmdb": "134667",
+  "path": "动漫/2026年-冬季番/转生就是剑 第二季 (2026)",
+  "season": 2,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi] Tensei Shitara Ken Deshita S02 /  转生就是剑 第二季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261216/fdcc756a75940b9cc401392341a4e87deafda580.torrent",
+      "size": 521981120,
+      "pub": "2026-12-16T23:30:55.514386",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[ANi] Tensei Shitara Ken Deshita S02 /  轉生就是劍 第二季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:7XGHK2TVSQFZZRABHERUDJHIPXVP3JMA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce",
+      "infohash": "fdcc756a75940b9cc401392341a4e87deafda580",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 16 Dec 2026 23:30:48 +0800",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 转生就是剑 第二季 / Tensei shitara Ken deshita II - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261216/7840c22de594390a630fcf6e2b2f5b0da6cb2137.torrent",
+      "size": 404750336,
+      "pub": "2026-12-16T23:30:45.541639",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - Tensei shitara Ken deshita - S02E12 [2160p IQ WEB-DL] [Reincarnated as a Sword]",
+      "magnet": "magnet:?xt=urn:btih:fbd4fd2f0108267696a02f7eb20e75f939dd100d&dn=%5BDoomdos%5D%20-%20Tensei%20shitara%20Ken%20deshita%20-%20S02E12%20%5B2160p%20IQ%20WEB-DL%5D%20%5BReincarnated%20",
+      "infohash": "fbd4fd2f0108267696a02f7eb20e75f939dd100d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:36:13 -0000",
+      "page_url": "https://nyaa.si/download/2198071.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Judas] Tensei shitara Ken deshita (Reincarnated as a Sword) - S02E12 [1080p][HEVC x265 10bit][Eng-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:d6f4a3fb1048eb4c2009f019bae1d8ba53cc8427&dn=%5BJudas%5D%20Tensei%20shitara%20Ken%20deshita%20%28Reincarnated%20as%20a%20Sword%29%20-%20S02E12%20%5B1080p%5D%5BHE",
+      "infohash": "d6f4a3fb1048eb4c2009f019bae1d8ba53cc8427",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:59:26 -0000",
+      "page_url": "https://nyaa.si/download/2198083.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi] Tensei Shitara Ken Deshita S02 /  转生就是剑 第二季 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:fdcc756a75940b9cc401392341a4e87deafda580&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 521981132,
+      "pub": "2026/12/16 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/fdcc756a75940b9cc401392341a4e87deafda580",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Reincarnated as a Sword S02E12 1080p BILI WEB-DL AAC2.0 H.265 (Tensei Shitara Ken Deshita, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:fa7ecc737b43184cc33fc27793f7a4f22affa82d&dn=%5BToonsHub%5D%20Reincarnated%20as%20a%20Sword%20S02E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Tensei",
+      "infohash": "fa7ecc737b43184cc33fc27793f7a4f22affa82d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:31:48 -0000",
+      "page_url": "https://nyaa.si/download/2198058.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[NTRX] Reincarnated as a Sword - S02E12 (ADN WEBDL 1080p H.264 AAC 2.0)",
+      "magnet": "magnet:?xt=urn:btih:85c20102b2735deea38c62b41eff99056f49073c&dn=%5BNTRX%5D%20Reincarnated%20as%20a%20Sword%20-%20S02E12%20%28ADN%20WEBDL%201080p%20H.264%20AAC%202.0%29",
+      "infohash": "85c20102b2735deea38c62b41eff99056f49073c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 17 Dec 2026 00:43:12 -0000",
+      "page_url": "https://nyaa.si/download/2198217.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "NTRX"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Reincarnated as a Sword S02E12 1080p ADN WEB-DL AAC2.0 H.264 (Tensei Shitara Ken Deshita, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f92990e3e7568d7bedf2c8884b2936403eb3f454&dn=%5BToonsHub%5D%20Reincarnated%20as%20a%20Sword%20S02E12%201080p%20ADN%20WEB-DL%20AAC2.0%20H.264%20%28Tensei%20",
+      "infohash": "f92990e3e7568d7bedf2c8884b2936403eb3f454",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:52:17 -0000",
+      "page_url": "https://nyaa.si/download/2198079.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[SubsPlus+] Reincarnated as a Sword - S02E12 (ADN WEB-DL 1080p AVC AAC) | Tensei Shitara Ken Deshita",
+      "magnet": "magnet:?xt=urn:btih:0862e7596a94013808f9365676bf272515df7f45&dn=%5BSubsPlus%2B%5D%20Reincarnated%20as%20a%20Sword%20-%20S02E12%20%28ADN%20WEB-DL%201080p%20AVC%20AAC%29%20%7C%20Tensei",
+      "infohash": "0862e7596a94013808f9365676bf272515df7f45",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:46:57 -0000",
+      "page_url": "https://nyaa.si/download/2198077.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "SubsPlus+"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "Reincarnated as a Sword S02E12 Reincarnated as a Sword 12 1080p ADN WEB-DL AAC2.0 H.264-VARYG (Tensei Shitara Ken Deshita 2nd Season, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:053cb01186ee010d3693f45b7cb34391b5f9a5c6&dn=Reincarnated%20as%20a%20Sword%20S02E12%20Reincarnated%20as%20a%20Sword%2012%201080p%20ADN%20WEB-DL%20AAC2.",
+      "infohash": "053cb01186ee010d3693f45b7cb34391b5f9a5c6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:36:48 -0000",
+      "page_url": "https://nyaa.si/download/2198073.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - Tensei shitara Ken deshita - S02E12 [1080p IQ WEB-DL] [Reincarnated as a Sword]",
+      "magnet": "magnet:?xt=urn:btih:4c946394cf8123abf35dcf08eb05b3637a58b909&dn=%5BDoomdos%5D%20-%20Tensei%20shitara%20Ken%20deshita%20-%20S02E12%20%5B1080p%20IQ%20WEB-DL%5D%20%5BReincarnated%20",
+      "infohash": "4c946394cf8123abf35dcf08eb05b3637a58b909",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:33:32 -0000",
+      "page_url": "https://nyaa.si/download/2198068.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Reincarnated as a Sword S02E12 1080p HIDIVE WEB-DL AAC2.0 H.264 (Tensei Shitara Ken Deshita, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:69ad86f7ad2a85954b1c1a2b10d343ea6845cf8f&dn=%5BToonsHub%5D%20Reincarnated%20as%20a%20Sword%20S02E12%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28Tens",
+      "infohash": "69ad86f7ad2a85954b1c1a2b10d343ea6845cf8f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:32:51 -0000",
+      "page_url": "https://nyaa.si/download/2198061.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - Tensei shitara Ken deshita - S02E12 [1080p BILIBILI INTERNATIONAL WEB-DL] [Reincarnated as a Sword]",
+      "magnet": "magnet:?xt=urn:btih:2619327ddaf836b954b5304dc40945475333d6d6&dn=%5BDoomdos%5D%20-%20Tensei%20shitara%20Ken%20deshita%20-%20S02E12%20%5B1080p%20BILIBILI%20INTERNATIONAL%20WE",
+      "infohash": "2619327ddaf836b954b5304dc40945475333d6d6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:32:17 -0000",
+      "page_url": "https://nyaa.si/download/2198059.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "Reincarnated as a Sword S02E12 1080p BILI WEB-DL AAC2.0 H.264-VARYG (Tensei Shitara Ken Deshita 2nd Season, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:081053c46608c5be8483fc6f51e1bf15c9192fdb&dn=Reincarnated%20as%20a%20Sword%20S02E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Tensei%20Shit",
+      "infohash": "081053c46608c5be8483fc6f51e1bf15c9192fdb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 15:31:05 -0000",
+      "page_url": "https://nyaa.si/download/2198054.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 转生就是剑 第二季 / Tensei shitara Ken deshita II - 12 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7840c22de594390a630fcf6e2b2f5b0da6cb2137&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 404750336,
+      "pub": "2026/12/16 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/7840c22de594390a630fcf6e2b2f5b0da6cb2137",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 转生就是剑 第二季 / Tensei shitara Ken deshita II - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:8aaf9b9a09247c64a000c9bc6f74770246752886&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 521981132,
+      "pub": "2026/12/16 23:30",
+      "page_url": "https://mikanani.me/Home/Episode/8aaf9b9a09247c64a000c9bc6f74770246752886",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Ironclad] Tensei Shitara Ken Deshita - S02E12 [WEB.1080p.AV1] | Reincarnated as a Sword (Multi-Subs) (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:e2d77fe65328c7f45751280607a3c97dcf6a0490&dn=%5BIronclad%5D%20Tensei%20Shitara%20Ken%20Deshita%20-%20S02E12%20%5BWEB.1080p.AV1%5D%20%7C%20Reincarnated%20as",
+      "infohash": "e2d77fe65328c7f45751280607a3c97dcf6a0490",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Dec 2026 18:42:17 -0000",
+      "page_url": "https://nyaa.si/download/2198158.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,637 @@
-{"schema":1,"work_id":"3f640c7ba3c3","title":"3年Z班银八老师","year":"2025","tmdb":"222624","path":"动漫/2025年-秋季番/3年Z班银八老师 (2025)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 3年Z班银八老师 / Gintama - 3-nen Z-gumi Ginpachi-sensei  - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251223/964f3323672291e35d6a33de9d307eb2d288cc5c.torrent","size":552651968,"pub":"2025-12-23T22:52:09.692","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 3年Z班银八老师 / Gintama - 3-nen Z-gumi Ginpachi-sensei  - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"magnet:?xt=urn:btih:SZHTGI3HEKI6GXLKGPPJ2MD6WLJIRTC4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"964f3323672291e35d6a33de9d307eb2d288cc5c","torrent_url":"","size":1,"pub":"Tue, 23 Dec 2025 22:52:03 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[绿茶字幕组] 3年Z班银八老师 / Gintama-3 nen Z gumi Ginpachi sensei [12][WebRip][1080p][简日内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260112/3ca0f01b1866db08ac7c18aed17e22a695afc36e.torrent","size":448475968,"pub":"2026-01-12T15:19:00","score":640,"quality":{"resolution":"1080p","media":"WEB-DL","subtitles":"中文","group":"绿茶字幕组"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "3f640c7ba3c3",
+  "title": "3年Z班银八老师",
+  "year": "2025",
+  "tmdb": "222624",
+  "path": "动漫/2025年-秋季番/3年Z班银八老师 (2025)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 3年Z班银八老师 / Gintama - 3-nen Z-gumi Ginpachi-sensei  - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251223/964f3323672291e35d6a33de9d307eb2d288cc5c.torrent",
+      "size": 552651968,
+      "pub": "2025-12-23T22:52:09.692",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 3年Z班银八老师 / Gintama - 3-nen Z-gumi Ginpachi-sensei  - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:SZHTGI3HEKI6GXLKGPPJ2MD6WLJIRTC4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "964f3323672291e35d6a33de9d307eb2d288cc5c",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Dec 2025 22:52:03 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 3年Z班银八老师 / Gintama-3 nen Z gumi Ginpachi sensei [12][WebRip][1080p][简日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260112/3ca0f01b1866db08ac7c18aed17e22a695afc36e.torrent",
+      "size": 448475968,
+      "pub": "2026-01-12T15:19:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 3年Z班银八老师 / Gintama - 3-nen Z-gumi Ginpachi-sensei  - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:SZHTGI3HEKI6GXLKGPPJ2MD6WLJIRTC4&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Dec 2025 22:52:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709677_LoliHouse_3_Z_Gintama_-_3-nen_Z-gumi_Ginpachi-sensei_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] 3-nen Z-gumi Ginpachi-sensei - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:a82bed204784f29548f2191245f6188281242b97&dn=%5BDKB%5D%203-nen%20Z-gumi%20Ginpachi-sensei%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-",
+      "infohash": "a82bed204784f29548f2191245f6188281242b97",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 20:46:19 -0000",
+      "page_url": "https://nyaa.si/download/2057127.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Gintama: 3-nen Z-gumi Ginpachi-sensei (Mr.Ginpachi`s Zany Class) - S01E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:36f7abd8452cd3725a9726c80f911b1ed6df71f1&dn=%5BJudas%5D%20Gintama%3A%203-nen%20Z-gumi%20Ginpachi-sensei%20%28Mr.Ginpachi%60s%20Zany%20Class%29%20-%20S01E1",
+      "infohash": "36f7abd8452cd3725a9726c80f911b1ed6df71f1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 18:21:52 -0000",
+      "page_url": "https://nyaa.si/download/2057084.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Gintama - 3-nen Z-gumi Ginpachi-sensei - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:aa47f5446e3f55ef4eb2253170d3c4a1db43d470&dn=%5BASW%5D%20Gintama%20-%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "aa47f5446e3f55ef4eb2253170d3c4a1db43d470",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:53:51 -0000",
+      "page_url": "https://nyaa.si/download/2057041.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 3年Z班银八老师 / Gintama-3 nen Z gumi Ginpachi sensei [12][WebRip][1080p][繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:MKFYNL3U7UN6RXL2IAY5GSU5RVJMIDML&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 12 Jan 2026 15:19:18 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/710922_3_Z_Gintama-3_nen_Z_gumi_Ginpachi_sensei_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 3年Z班银八老师 / Gintama-3 nen Z gumi Ginpachi sensei [12][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:HSQPAGYYM3NQRLD4DCXNC7RCU2K27Q3O&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 12 Jan 2026 15:19:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/710921_3_Z_Gintama-3_nen_Z_gumi_Ginpachi_sensei_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 3年Z班银八老师 / Gintama-3 nen Z gumi Ginpachi sensei [12][WebRip][1080p][繁简日内封]",
+      "magnet": "magnet:?xt=urn:btih:6HYE634AJBU77WDNPPKT5GRUCISNJ3KS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 12 Jan 2026 15:19:02 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/710920_3_Z_Gintama-3_nen_Z_gumi_Ginpachi_sensei_12_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 3年Z组银八先生 / Gintama： 3-nen Z-gumi Ginpachi-sensei [12][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5UFBPVWC6BVZC36OGJJPFPXDW5LDKNHW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 26 Dec 2025 16:06:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709807_3_Z_Gintama_3-nen_Z-gumi_Ginpachi-sensei_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Gintama: 3-nen Z-gumi Ginpachi-sensei - 12 [1080p CR WEBRip HEVC AAC][MultiSub][13FFE8F8]",
+      "magnet": "magnet:?xt=urn:btih:79347c24990c14aa2f4248d6760bb6e1b83fa2fa&dn=%5BErai-raws%5D%20Gintama%3A%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC",
+      "infohash": "79347c24990c14aa2f4248d6760bb6e1b83fa2fa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 18:55:32 -0000",
+      "page_url": "https://nyaa.si/download/2057091.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 3年Z班銀八老師 / Gintama： 3-nen Z-gumi Ginpachi-sensei [12][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:OZRBBLJ7VBZ62XHSG2OPDODX6YWS6IFE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 26 Dec 2025 16:12:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709808_3_Z_Gintama_3-nen_Z-gumi_Ginpachi-sensei_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 3年Z组银八先生 / Gintama： 3-nen Z-gumi Ginpachi-sensei [12][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7STFFCKJURTS2LEPV7R336255GZTJBPF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 26 Dec 2025 16:13:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709809_3_Z_Gintama_3-nen_Z-gumi_Ginpachi-sensei_12_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 3年Z组银八老师 3-nen Z-gumi Ginpachi-sensei - 12 [Bilibili WEB-DL 1080P AVC 8bit AAC MP4][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7NMPUA6XBGHBGPSN3Z5EDGFKERCOQZNG&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fshubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=wss%3A%2F%2Ftracker.openwebtorrent.com%3A443%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.rer.lol%3A6969%2Fannounce&tr=https%3A%2F%2F3.tracker.eu.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Ftorrent.hificode.in%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.foreverpirates.co%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fwww.all4nothin.net%3A80%2Fannounce.php&tr=https%3A%2F%2Ftr.abir.ga%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.expli.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker1.520.jp%3A443%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.kuroy.me%3A443%2Fannounce&tr=https%3A%2F%2F4.tracker.eu.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.trackerlist.xyz%3A80%2Fannounce&tr=http%3A%2F%2Fipv4.rer.lol%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.jdx3.org%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=https%3A%2F%2F1337.abcvg.info%3A443%2Fannounce&tr=http%3A%2F%2Ftk.greedland.net%3A80%2Fannounce&tr=https%3A%2F%2F2.tracker.eu.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.abiir.top%3A443%2Fannounce&tr=http%3A%2F%2Ftorrentsmd.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.beeimg.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 23 Dec 2025 10:51:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709639_Prejudice-Studio_3_Z_3-nen_Z-gumi_Ginpachi-sensei_-_12_Bilibili_WEB-DL_1080P_AVC_8bit_AAC_MP4.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Gintama: 3-nen Z-gumi Ginpachi-sensei - 12 [1080p CR WEB-DL AVC AAC][MultiSub][A9B2DDB1]",
+      "magnet": "magnet:?xt=urn:btih:cf8a39ec7dbad741bc634aa2db43b3eb0c5be992&dn=%5BErai-raws%5D%20Gintama%3A%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D",
+      "infohash": "cf8a39ec7dbad741bc634aa2db43b3eb0c5be992",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:00:52 -0000",
+      "page_url": "https://nyaa.si/download/2057005.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Gintama - Mr. Ginpachi's Zany Class S01E12 [1080p] [Dual Audio HEVC WEBRip DDP] (3-nen Z-gumi Ginpachi-sensei)",
+      "magnet": "magnet:?xt=urn:btih:5cc0f48c3e37b351fd4ac98d1f5acb16faa45c15&dn=%5BEMBER%5D%20Gintama%20-%20Mr.%20Ginpachi%27s%20Zany%20Class%20S01E12%20%5B1080p%5D%20%5BDual%20Audio%20HEVC%20WEBR",
+      "infohash": "5cc0f48c3e37b351fd4ac98d1f5acb16faa45c15",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 14 Jan 2026 01:44:46 -0000",
+      "page_url": "https://nyaa.si/download/2063905.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] GINTAMA Mr.Ginpachis Zany Class S01E12 1080p BILI WEB-DL AAC2.0 H.265 (3-nen Z-gumi Ginpachi-sensei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:85c98a464f226679ae7bce79c379a6849f61e83b&dn=%5BToonsHub%5D%20GINTAMA%20Mr.Ginpachis%20Zany%20Class%20S01E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265",
+      "infohash": "85c98a464f226679ae7bce79c379a6849f61e83b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:00:58 -0000",
+      "page_url": "https://nyaa.si/download/2057006.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Gintama Mr Ginpachis Zany Class S01E12 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (3-nen Z-gumi Ginpachi-sensei, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e8bc7c20851058e735e6375b757da1914f90830d&dn=Gintama%20Mr%20Ginpachis%20Zany%20Class%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VARYG%20%28",
+      "infohash": "e8bc7c20851058e735e6375b757da1914f90830d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 05 Jan 2026 16:12:46 -0000",
+      "page_url": "https://nyaa.si/download/2060716.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Gintama - Mr. Ginpachi's Zany Class - S01E12 [English Dub] [CR WEB-DL 1080p] [B7269D1D] (Gintama: 3-nen Z-gumi Ginpachi-sensei)",
+      "magnet": "magnet:?xt=urn:btih:a2037950b0df4cd4022a2784e73afa51bc4832d9&dn=%5BYameii%5D%20Gintama%20-%20Mr.%20Ginpachi%27s%20Zany%20Class%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201",
+      "infohash": "a2037950b0df4cd4022a2784e73afa51bc4832d9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 05 Jan 2026 16:03:02 -0000",
+      "page_url": "https://nyaa.si/download/2060714.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Gintama Mr. Ginpachis Zany Class S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (3-nen Z-gumi Ginpachi-sensei, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3000f6dc8f1b97f5fdff5dd1a3d765e9001f9e04&dn=%5BToonsHub%5D%20Gintama%20Mr.%20Ginpachis%20Zany%20Class%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H",
+      "infohash": "3000f6dc8f1b97f5fdff5dd1a3d765e9001f9e04",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 05 Jan 2026 16:02:23 -0000",
+      "page_url": "https://nyaa.si/download/2060713.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] GINTAMA Mr.Ginpachis Zany Class S01E12 1080p HULU WEB-DL AAC2.0 H.264 (3-nen Z-gumi Ginpachi-sensei, Dual-Audio, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:de435f4acef48fe4c8eb4048598ae91543ca55dd&dn=%5BToonsHub%5D%20GINTAMA%20Mr.Ginpachis%20Zany%20Class%20S01E12%201080p%20HULU%20WEB-DL%20AAC2.0%20H.264",
+      "infohash": "de435f4acef48fe4c8eb4048598ae91543ca55dd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 17:34:33 -0000",
+      "page_url": "https://nyaa.si/download/2057075.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Gintama Mr. Ginpachis Zany Class S01E12 1080p CR WEB-DL AAC2.0 H.264 (3-nen Z-gumi Ginpachi-sensei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:73d8c920bae3ffc2543399bea003cd3a65cdd1b0&dn=%5BToonsHub%5D%20Gintama%20Mr.%20Ginpachis%20Zany%20Class%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20",
+      "infohash": "73d8c920bae3ffc2543399bea003cd3a65cdd1b0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:37:10 -0000",
+      "page_url": "https://nyaa.si/download/2057039.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "GINTAMA Mr Ginpachis Zany Class S01E12 1080p BILI WEB-DL AAC2.0 H 264-VARYG (3-nen Z-gumi Ginpachi-sensei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f96ef825de3ee134452ae1f8db30da6ceffd49d4&dn=GINTAMA%20Mr%20Ginpachis%20Zany%20Class%20S01E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%283-n",
+      "infohash": "f96ef825de3ee134452ae1f8db30da6ceffd49d4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:14:05 -0000",
+      "page_url": "https://nyaa.si/download/2057031.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] GINTAMA Mr. Ginpachi's Zany Class S01E12 1080p NF WEB-DL AAC2.0 H.264 (3-nen Z-gumi Ginpachi-sensei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1387b8a68ac0f9dac2d6d7237dc7caac3d60d4aa&dn=%5BToonsHub%5D%20GINTAMA%20Mr.%20Ginpachi%27s%20Zany%20Class%20S01E12%201080p%20NF%20WEB-DL%20AAC2.0%20H.264",
+      "infohash": "1387b8a68ac0f9dac2d6d7237dc7caac3d60d4aa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:11:47 -0000",
+      "page_url": "https://nyaa.si/download/2057028.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "GINTAMA Mr Ginpachis Zany Class S01E12 1080p NF WEB-DL AAC2.0 H 264-VARYG (3-nen Z-gumi Ginpachi-sensei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:111d765bf04f98a46654d5e2c68af961a94f6a27&dn=GINTAMA%20Mr%20Ginpachis%20Zany%20Class%20S01E12%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%283-nen",
+      "infohash": "111d765bf04f98a46654d5e2c68af961a94f6a27",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:02:54 -0000",
+      "page_url": "https://nyaa.si/download/2057018.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Gintama Mr Ginpachis Zany Class S01E12 1080p CR WEB-DL AAC2.0 H 264-VARYG (3-nen Z-gumi Ginpachi-sensei, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:65f04e9c1d808fd94f17d6d144833ebd4c2ae977&dn=Gintama%20Mr%20Ginpachis%20Zany%20Class%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%283-nen",
+      "infohash": "65f04e9c1d808fd94f17d6d144833ebd4c2ae977",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:02:22 -0000",
+      "page_url": "https://nyaa.si/download/2057016.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Gintama - 3-nen Z-gumi Ginpachi-sensei - 12 (1080p) [4A418CEA].mkv",
+      "magnet": "magnet:?xt=urn:btih:363ef31e5db2a6c85903f7b79646818258793350&dn=%5BSubsPlease%5D%20Gintama%20-%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%281080p%29%20%5B4A418CEA%5D.mkv",
+      "infohash": "363ef31e5db2a6c85903f7b79646818258793350",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:01:56 -0000",
+      "page_url": "https://nyaa.si/download/2057014.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Gintama: 3-nen Z-gumi Ginpachi-sensei - 12 [720p CR WEB-DL AVC AAC][MultiSub][1DD9A5A6]",
+      "magnet": "magnet:?xt=urn:btih:e58911d84b5213c8d0aa8d41c00b4074715e83fd&dn=%5BErai-raws%5D%20Gintama%3A%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5B",
+      "infohash": "e58911d84b5213c8d0aa8d41c00b4074715e83fd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:01:08 -0000",
+      "page_url": "https://nyaa.si/download/2057007.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Gintama - Mr. Ginpachi's Zany Class - S01E12 [English Dub] [CR WEB-DL 720p] [1B762FEA] (Gintama: 3-nen Z-gumi Ginpachi-sensei)",
+      "magnet": "magnet:?xt=urn:btih:8559dfa81ccbc9ae254038b52c591ddbf601455b&dn=%5BYameii%5D%20Gintama%20-%20Mr.%20Ginpachi%27s%20Zany%20Class%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%207",
+      "infohash": "8559dfa81ccbc9ae254038b52c591ddbf601455b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 05 Jan 2026 17:40:27 -0000",
+      "page_url": "https://nyaa.si/download/2060730.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Gintama - 3-nen Z-gumi Ginpachi-sensei - 12 (720p) [6DAC78E7].mkv",
+      "magnet": "magnet:?xt=urn:btih:05794079a43e0ce25d6b754076ded5fc2f114445&dn=%5BSubsPlease%5D%20Gintama%20-%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%28720p%29%20%5B6DAC78E7%5D.mkv",
+      "infohash": "05794079a43e0ce25d6b754076ded5fc2f114445",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:01:51 -0000",
+      "page_url": "https://nyaa.si/download/2057011.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Gintama: 3-nen Z-gumi Ginpachi-sensei - 12 [480p CR WEB-DL AVC AAC][MultiSub][AA583987]",
+      "magnet": "magnet:?xt=urn:btih:af786244db7a84b95e453e1b6500c409ec287aea&dn=%5BErai-raws%5D%20Gintama%3A%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5B",
+      "infohash": "af786244db7a84b95e453e1b6500c409ec287aea",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:01:28 -0000",
+      "page_url": "https://nyaa.si/download/2057009.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Gintama - 3-nen Z-gumi Ginpachi-sensei - 12 (480p) [4937CC9B].mkv",
+      "magnet": "magnet:?xt=urn:btih:8acd4093661e86f1b9d91f1afe97182f0fda16df&dn=%5BSubsPlease%5D%20Gintama%20-%203-nen%20Z-gumi%20Ginpachi-sensei%20-%2012%20%28480p%29%20%5B4937CC9B%5D.mkv",
+      "infohash": "8acd4093661e86f1b9d91f1afe97182f0fda16df",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 22 Dec 2025 16:01:50 -0000",
+      "page_url": "https://nyaa.si/download/2057010.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

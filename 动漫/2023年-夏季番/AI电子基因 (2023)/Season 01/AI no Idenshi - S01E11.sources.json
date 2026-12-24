@@ -1,1 +1,377 @@
-{"schema":1,"work_id":"5124428aa1be","title":"AI电子基因","year":"2023","tmdb":"215956","path":"动漫/2023年-夏季番/AI电子基因 (2023)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230925/e6064d8a48dad8b05bfca25f76771a50ece98c5e.torrent","size":432715872,"pub":"2023-09-25T16:14:47.263","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":11},{"source":"acg_rip","season":1,"release_title":"[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/288488.torrent","size":432711680,"pub":"Mon, 25 Sep 2023 01:14:43 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":11},{"source":"dmhy","season":1,"release_title":"[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）","magnet":"magnet:?xt=urn:btih:4YDE3CSI3LMLAW74UJPXM5Y2KDWOTDC6&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"e6064d8a48dad8b05bfca25f76771a50ece98c5e","torrent_url":"","size":1,"pub":"Mon, 25 Sep 2023 16:14:41 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "5124428aa1be",
+  "title": "AI电子基因",
+  "year": "2023",
+  "tmdb": "215956",
+  "path": "动漫/2023年-夏季番/AI电子基因 (2023)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230925/e6064d8a48dad8b05bfca25f76771a50ece98c5e.torrent",
+      "size": 432715872,
+      "pub": "2023-09-25T16:14:47.263",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/288488.torrent",
+      "size": 432711680,
+      "pub": "Mon, 25 Sep 2023 01:14:43 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）",
+      "magnet": "magnet:?xt=urn:btih:4YDE3CSI3LMLAW74UJPXM5Y2KDWOTDC6&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "e6064d8a48dad8b05bfca25f76771a50ece98c5e",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Sep 2023 16:14:41 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] AI 的机因 / The Gene of AI - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]（检索用：AI电子基因）",
+      "magnet": "magnet:?xt=urn:btih:4YDE3CSI3LMLAW74UJPXM5Y2KDWOTDC6&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Sep 2023 16:14:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651987_SweetSub_LoliHouse_AI_The_Gene_of_AI_-_11_WebRip_1080p_HEVC-10bit_AAC_AI.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] AI no Idenshi - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:1361a5487889f8721ada1f9938a674c42892ed31&dn=%5BASW%5D%20AI%20no%20Idenshi%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "1361a5487889f8721ada1f9938a674c42892ed31",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:55:13 -0000",
+      "page_url": "https://nyaa.si/download/1720242.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][AI 的机因][The Gene of AI][11][WebRip][1080P][AVC 8bit][简体内嵌]（检索用：AI电子基因）",
+      "magnet": "magnet:?xt=urn:btih:NRHNNPOJHUNWM6CNDT3KMTCUCCINROCE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Sep 2023 16:14:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651985_SweetSub_AI_The_Gene_of_AI_11_WebRip_1080P_AVC_8bit_AI.html",
+      "score": 670,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Valenciano] AI no Idenshi - 11 [1080p][AV1 10bit][AAC][Multi-Sub] (Weekly).mkv",
+      "magnet": "magnet:?xt=urn:btih:1aa0f2b80b6330fc216b78336b51bee1f1410e22&dn=%5BValenciano%5D%20AI%20no%20Idenshi%20-%2011%20%5B1080p%5D%5BAV1%2010bit%5D%5BAAC%5D%5BMulti-Sub%5D%20%28Weekly%29.mkv",
+      "infohash": "1aa0f2b80b6330fc216b78336b51bee1f1410e22",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 02:14:33 -0000",
+      "page_url": "https://nyaa.si/download/1720331.torrent",
+      "score": 660,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "group": "Valenciano"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] AI 電子基因 / AI no Idenshi - 11 [ViuTV][WEB-DL][1080p][AVC AAC][繁體外掛][MP4+ASS](正式版本)",
+      "magnet": "magnet:?xt=urn:btih:CME2IFZOXM22QSTQBM4KCPT4PRE2JG25&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 23 Sep 2023 04:54:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651779_Skymoon-Raws_AI_AI_no_Idenshi_-_11_ViuTV_WEB-DL_1080p_AVC_AAC_MP4_ASS.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] AI no Idenshi S01E11 [1080p] [HEVC WEBRip] (The Gene of AI)",
+      "magnet": "magnet:?xt=urn:btih:19edac31f9d8e5f97fee63bb5efbd0177d6091d3&dn=%5BEMBER%5D%20AI%20no%20Idenshi%20S01E11%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28The%20Gene%20of%20AI%29",
+      "infohash": "19edac31f9d8e5f97fee63bb5efbd0177d6091d3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 14:13:33 -0000",
+      "page_url": "https://nyaa.si/download/1720479.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] AI no Idenshi - 11 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:7e2932db198e7ac0c73094a7bb2cfd1dfebb9ffc&dn=%5BErai-raws%5D%20AI%20no%20Idenshi%20-%2011%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSP",
+      "infohash": "7e2932db198e7ac0c73094a7bb2cfd1dfebb9ffc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 21:44:03 -0000",
+      "page_url": "https://nyaa.si/download/1720258.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] AI 電子基因 / AI no Idenshi - 11 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:MUGSVV35HUFMRYCKK5RIMSXYSVUNDEQM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 23 Sep 2023 06:56:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651785_Lilith-Raws_AI_AI_no_Idenshi_-_11_Baha_WebDL_1080p_AVC_AAC_CHT.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] AI no Idenshi - 11 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:a234af51353a6ece356cfb71fb345a0bb08651f5&dn=%5BErai-raws%5D%20AI%20no%20Idenshi%20-%2011%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5B",
+      "infohash": "a234af51353a6ece356cfb71fb345a0bb08651f5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:03:53 -0000",
+      "page_url": "https://nyaa.si/download/1720216.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] AI no Idenshi - 11 (1080p) [202A20E2].mkv",
+      "magnet": "magnet:?xt=urn:btih:162aacdc96e452613bf40c3ecd1ec3e04026f16a&dn=%5BSubsPlease%5D%20AI%20no%20Idenshi%20-%2011%20%281080p%29%20%5B202A20E2%5D.mkv",
+      "infohash": "162aacdc96e452613bf40c3ecd1ec3e04026f16a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:01:41 -0000",
+      "page_url": "https://nyaa.si/download/1720215.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] AI 電子基因 / AI no Idenshi - 11 [ViuTV][WEB-RIP][1080p][AVC AAC][CHT][SRT][MKV](先行版本) IPFS服務器種",
+      "magnet": "magnet:?xt=urn:btih:OHQMVG3447Q5FP6W6POXG7ZFKQC6UTIS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 23 Sep 2023 04:42:17 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651778_Skymoon-Raws_AI_AI_no_Idenshi_-_11_ViuTV_WEB-RIP_1080p_AVC_AAC_CHT_SRT_MKV_IPFS.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[New-raws] AI no Idenshi - 11 [1080p] [ENG].mkv",
+      "magnet": "magnet:?xt=urn:btih:24ef26ebb9886ec8f17770e83fd3de838b83ea33&dn=%5BNew-raws%5D%20AI%20no%20Idenshi%20-%2011%20%5B1080p%5D%20%5BENG%5D.mkv",
+      "infohash": "24ef26ebb9886ec8f17770e83fd3de838b83ea33",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 23:30:08 -0000",
+      "page_url": "https://nyaa.si/download/1720293.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "New-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] AI no Idenshi - 11 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:00b502edd3069309fb53039fd2b8b6ae9d0253bb&dn=%5BErai-raws%5D%20AI%20no%20Idenshi%20-%2011%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5BS",
+      "infohash": "00b502edd3069309fb53039fd2b8b6ae9d0253bb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:04:34 -0000",
+      "page_url": "https://nyaa.si/download/1720217.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] AI no Idenshi - 11 (720p) [BC715AF3].mkv",
+      "magnet": "magnet:?xt=urn:btih:b97b442230e59303598cc3c9b69de8647ce39e10&dn=%5BSubsPlease%5D%20AI%20no%20Idenshi%20-%2011%20%28720p%29%20%5BBC715AF3%5D.mkv",
+      "infohash": "b97b442230e59303598cc3c9b69de8647ce39e10",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:01:08 -0000",
+      "page_url": "https://nyaa.si/download/1720214.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] AI no Idenshi - 11 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:4891f53b5c8a9be61c6845715fd42fe920c79706&dn=%5BErai-raws%5D%20AI%20no%20Idenshi%20-%2011%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D%5BS",
+      "infohash": "4891f53b5c8a9be61c6845715fd42fe920c79706",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:04:51 -0000",
+      "page_url": "https://nyaa.si/download/1720218.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] AI no Idenshi - 11 (480p) [E1AE05E5].mkv",
+      "magnet": "magnet:?xt=urn:btih:d78855f8536e95195accd1cd24765268dad0f4f2&dn=%5BSubsPlease%5D%20AI%20no%20Idenshi%20-%2011%20%28480p%29%20%5BE1AE05E5%5D.mkv",
+      "infohash": "d78855f8536e95195accd1cd24765268dad0f4f2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Sep 2023 19:00:52 -0000",
+      "page_url": "https://nyaa.si/download/1720213.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

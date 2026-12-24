@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"5dce8cd15096","title":"阳光马达棒球场！","year":"2025","tmdb":"277222","path":"动漫/2025年-春季番/阳光马达棒球场！ (2025)","season":1,"episode":3,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 阳光马达棒球场！ / Ballpark de Tsukamaete! - 03 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250416/c4267fa4d6cc96911d15dce31cf640a2772093c1.torrent","size":1503238528,"pub":"2025-04-16T00:32:15.131661","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":3}]}
+{
+  "schema": 1,
+  "work_id": "5dce8cd15096",
+  "title": "阳光马达棒球场！",
+  "year": "2025",
+  "tmdb": "277222",
+  "path": "动漫/2025年-春季番/阳光马达棒球场！ (2025)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 阳光马达棒球场！ / Ballpark de Tsukamaete! - 03 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250416/c4267fa4d6cc96911d15dce31cf640a2772093c1.torrent",
+      "size": 1503238528,
+      "pub": "2025-04-16T00:32:15.131661",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Ballpark de Tsukamaete! S01E03 [1080p] [HEVC WEBRip DDP] (Catch Me at the Ballpark!)",
+      "magnet": "magnet:?xt=urn:btih:492a542d4bfe5016be386455fd596a7867776880&dn=%5BEMBER%5D%20Ballpark%20de%20Tsukamaete%21%20S01E03%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D%20%28Catch%20Me%20at%20th",
+      "infohash": "492a542d4bfe5016be386455fd596a7867776880",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Apr 2025 19:57:38 -0000",
+      "page_url": "https://nyaa.si/download/1962767.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

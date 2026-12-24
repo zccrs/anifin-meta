@@ -1,1 +1,527 @@
-{"schema":1,"work_id":"b065997184c8","title":"九龙大众浪漫","year":"2025","tmdb":"274069","path":"动漫/2025年-春季番/九龙大众浪漫 (2025)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250622/b5af50460f63e4073d6cffc60591b7aa6034b50f.torrent","size":341363904,"pub":"2025-06-22T13:38:19.68","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/331361.torrent","size":341363712,"pub":"Sat, 21 Jun 2025 22:38:36 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:WWXVARQPMPSAOPLM77DALENXVJQDJNIP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"b5af50460f63e4073d6cffc60591b7aa6034b50f","torrent_url":"","size":1,"pub":"Sun, 22 Jun 2025 13:38:12 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "b065997184c8",
+  "title": "九龙大众浪漫",
+  "year": "2025",
+  "tmdb": "274069",
+  "path": "动漫/2025年-春季番/九龙大众浪漫 (2025)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250622/b5af50460f63e4073d6cffc60591b7aa6034b50f.torrent",
+      "size": 341363904,
+      "pub": "2025-06-22T13:38:19.68",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/331361.torrent",
+      "size": 341363712,
+      "pub": "Sat, 21 Jun 2025 22:38:36 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:WWXVARQPMPSAOPLM77DALENXVJQDJNIP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "b5af50460f63e4073d6cffc60591b7aa6034b50f",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Jun 2025 13:38:12 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] Kowloon Generic Romance / 九龙大众浪漫 - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:WWXVARQPMPSAOPLM77DALENXVJQDJNIP&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 22 Jun 2025 13:38:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/697654_LoliHouse_Kowloon_Generic_Romance_-_12_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Kowloon Generic Romance - S01E12 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:d0b23527e67f75876e7530e8d03c41d0ce179559&dn=%5BDKB%5D%20Kowloon%20Generic%20Romance%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweek",
+      "infohash": "d0b23527e67f75876e7530e8d03c41d0ce179559",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 16:38:05 -0000",
+      "page_url": "https://nyaa.si/download/1984940.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kowloon Generic Romance - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:20256d29b6873097468ee3ae7333b788f5d008a3&dn=%5BASW%5D%20Kowloon%20Generic%20Romance%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "20256d29b6873097468ee3ae7333b788f5d008a3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 16:33:48 -0000",
+      "page_url": "https://nyaa.si/download/1984934.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Kowloon Generic Romance - S01E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:5ebfc281da1816db2087ae8a25b01ebb2a2b7d56&dn=%5BJudas%5D%20Kowloon%20Generic%20Romance%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28W",
+      "infohash": "5ebfc281da1816db2087ae8a25b01ebb2a2b7d56",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 16:11:27 -0000",
+      "page_url": "https://nyaa.si/download/1984916.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kowloon Generic Romance - 12 [1080p CR WEBRip HEVC AAC][MultiSub][D78D8DF0]",
+      "magnet": "magnet:?xt=urn:btih:1c78940d7bc0a9a637d57e62747cd63a4636cdc1&dn=%5BErai-raws%5D%20Kowloon%20Generic%20Romance%20-%2012%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BD7",
+      "infohash": "1c78940d7bc0a9a637d57e62747cd63a4636cdc1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 17:32:47 -0000",
+      "page_url": "https://nyaa.si/download/1984989.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] KOWLOON GENERIC ROMANCE /  九龍大眾浪漫 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:Q3BHHQ6SMMIXUZDBIETHSXQYEFL7LLMN&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Fbtn-prod.ghostchu-services.top%2Ftracker%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Ftracker%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 21 Jun 2025 23:01:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/697597_ANi_KOWLOON_GENERIC_ROMANCE_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kowloon Generic Romance - 12 [1080p CR WEB-DL AVC AAC][MultiSub][5BD1FAE6]",
+      "magnet": "magnet:?xt=urn:btih:5a2369c1ec784e94882cf9b29a99545f1d6a515e&dn=%5BErai-raws%5D%20Kowloon%20Generic%20Romance%20-%2012%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B5BD",
+      "infohash": "5a2369c1ec784e94882cf9b29a99545f1d6a515e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:32:49 -0000",
+      "page_url": "https://nyaa.si/download/1984881.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Kowloon Generic Romance S01E12 [1080p] [HEVC WEBRip]",
+      "magnet": "magnet:?xt=urn:btih:8e0d72e1683dd0f7badd5d2656b67e1bf948ac43&dn=%5BEMBER%5D%20Kowloon%20Generic%20Romance%20S01E12%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D",
+      "infohash": "8e0d72e1683dd0f7badd5d2656b67e1bf948ac43",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 22 Jun 2025 15:23:39 -0000",
+      "page_url": "https://nyaa.si/download/1985428.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Reza] Kowloon Generic Romance - S01E12 [WEBRip HEVC 1080p AAC]",
+      "magnet": "magnet:?xt=urn:btih:67108dedb7e8e77f8ab96873b37e1737601d3375&dn=%5BReza%5D%20Kowloon%20Generic%20Romance%20-%20S01E12%20%5BWEBRip%20HEVC%201080p%20AAC%5D",
+      "infohash": "67108dedb7e8e77f8ab96873b37e1737601d3375",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 20:46:54 -0000",
+      "page_url": "https://nyaa.si/download/1985068.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Reza"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Kowloon Generic Romance S01E12 1080p B-Global WEB-DL AAC2.0 H.265 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:67402b663c3c41650a35847edd0c7956c70367fc&dn=%5BToonsHub%5D%20Kowloon%20Generic%20Romance%20S01E12%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28Mu",
+      "infohash": "67402b663c3c41650a35847edd0c7956c70367fc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 14:31:03 -0000",
+      "page_url": "https://nyaa.si/download/1984850.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] KOWLOON GENERIC ROMANCE - S01E12 [English Dub] [CR WEB-DL 1080p] [96525F16]",
+      "magnet": "magnet:?xt=urn:btih:ff63631b716379ed251bc59b8ee469ac873f5cd1&dn=%5BYameii%5D%20KOWLOON%20GENERIC%20ROMANCE%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B96525",
+      "infohash": "ff63631b716379ed251bc59b8ee469ac873f5cd1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Jul 2025 22:12:31 -0000",
+      "page_url": "https://nyaa.si/download/1992508.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KOWLOON GENERIC ROMANCE S01E12 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4c00815aef174d107a9291d7b094c99b4726595b&dn=KOWLOON%20GENERIC%20ROMANCE%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VARYG%20%28Dual-Aud",
+      "infohash": "4c00815aef174d107a9291d7b094c99b4726595b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Jul 2025 22:10:19 -0000",
+      "page_url": "https://nyaa.si/download/1992503.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KOWLOON GENERIC ROMANCE S01E12 1080p CR WEB-DL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d52c008b5c638bd9c85d390f719fff95109b9b63&dn=%5BToonsHub%5D%20KOWLOON%20GENERIC%20ROMANCE%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Dual-Aud",
+      "infohash": "d52c008b5c638bd9c85d390f719fff95109b9b63",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Jul 2025 22:07:31 -0000",
+      "page_url": "https://nyaa.si/download/1992501.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KOWLOON GENERIC ROMANCE S01E12 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:fefe7f6961b736c698210e106f2993fd7eb282c5&dn=KOWLOON%20GENERIC%20ROMANCE%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-Subs%29",
+      "infohash": "fefe7f6961b736c698210e106f2993fd7eb282c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:33:54 -0000",
+      "page_url": "https://nyaa.si/download/1984886.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KOWLOON GENERIC ROMANCE S01E12 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:25a7af3dadc56ef87983b3e55a8b4ea28744a658&dn=%5BToonsHub%5D%20KOWLOON%20GENERIC%20ROMANCE%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Su",
+      "infohash": "25a7af3dadc56ef87983b3e55a8b4ea28744a658",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:32:24 -0000",
+      "page_url": "https://nyaa.si/download/1984880.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kowloon Generic Romance - 12 (1080p) [CA7D5F49].mkv",
+      "magnet": "magnet:?xt=urn:btih:02929147d7b6bcc5565a71e98fdff58c87e28fe5&dn=%5BSubsPlease%5D%20Kowloon%20Generic%20Romance%20-%2012%20%281080p%29%20%5BCA7D5F49%5D.mkv",
+      "infohash": "02929147d7b6bcc5565a71e98fdff58c87e28fe5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:32:05 -0000",
+      "page_url": "https://nyaa.si/download/1984878.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Kowloon Generic Romance S01E12 1080p B-Global WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5bfdf16c0fbf37ad7d2ec8be507a88c383e58b98&dn=%5BToonsHub%5D%20Kowloon%20Generic%20Romance%20S01E12%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Mu",
+      "infohash": "5bfdf16c0fbf37ad7d2ec8be507a88c383e58b98",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 14:32:22 -0000",
+      "page_url": "https://nyaa.si/download/1984853.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Ironclad] Kowloon Generic Romance - S01E12 [1080p.AV1] | Kowloon Generic Romance (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:632a08c07a853dcf230f6577f4c6141e10f7d436&dn=%5BIronclad%5D%20Kowloon%20Generic%20Romance%20-%20S01E12%20%5B1080p.AV1%5D%20%7C%20Kowloon%20Generic%20Romanc",
+      "infohash": "632a08c07a853dcf230f6577f4c6141e10f7d436",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 17:54:20 -0000",
+      "page_url": "https://nyaa.si/download/1984994.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[New-raws] Kowloon Generic Romance - 12 [1080p] [Bstation].mkv",
+      "magnet": "magnet:?xt=urn:btih:fcaf995facbca71f44a305876d4873a37843ebc5&dn=%5BNew-raws%5D%20Kowloon%20Generic%20Romance%20-%2012%20%5B1080p%5D%20%5BBstation%5D.mkv",
+      "infohash": "fcaf995facbca71f44a305876d4873a37843ebc5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 14:33:18 -0000",
+      "page_url": "https://nyaa.si/download/1984854.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "New-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kowloon Generic Romance - 12 [720p CR WEB-DL AVC AAC][MultiSub][2BB82C98]",
+      "magnet": "magnet:?xt=urn:btih:0f8cb9c6706df45bba3e955d2fcce7cae3da50c9&dn=%5BErai-raws%5D%20Kowloon%20Generic%20Romance%20-%2012%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B2BB8",
+      "infohash": "0f8cb9c6706df45bba3e955d2fcce7cae3da50c9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:33:04 -0000",
+      "page_url": "https://nyaa.si/download/1984883.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] KOWLOON GENERIC ROMANCE - S01E12 [English Dub] [CR WEB-DL 720p] [BAFE8C67]",
+      "magnet": "magnet:?xt=urn:btih:4857e5779a378cc5b24901addf271c775e7ab9f8&dn=%5BYameii%5D%20KOWLOON%20GENERIC%20ROMANCE%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5BBAFE8C",
+      "infohash": "4857e5779a378cc5b24901addf271c775e7ab9f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Jul 2025 22:12:09 -0000",
+      "page_url": "https://nyaa.si/download/1992507.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kowloon Generic Romance - 12 (720p) [1E643F0C].mkv",
+      "magnet": "magnet:?xt=urn:btih:1594152aa5a7ea699d9d7ee3bad28a48bcd162de&dn=%5BSubsPlease%5D%20Kowloon%20Generic%20Romance%20-%2012%20%28720p%29%20%5B1E643F0C%5D.mkv",
+      "infohash": "1594152aa5a7ea699d9d7ee3bad28a48bcd162de",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:31:38 -0000",
+      "page_url": "https://nyaa.si/download/1984876.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kowloon Generic Romance - 12 [480p CR WEB-DL AVC AAC][MultiSub][75B3B287]",
+      "magnet": "magnet:?xt=urn:btih:066bcfe0e3bcacf3f5c63a2a326832fbe9a5f703&dn=%5BErai-raws%5D%20Kowloon%20Generic%20Romance%20-%2012%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B75B3",
+      "infohash": "066bcfe0e3bcacf3f5c63a2a326832fbe9a5f703",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:34:14 -0000",
+      "page_url": "https://nyaa.si/download/1984887.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kowloon Generic Romance - 12 (480p) [7D0A6E1E].mkv",
+      "magnet": "magnet:?xt=urn:btih:ad94c0640b0052287eff18fc2eab5195607c6a78&dn=%5BSubsPlease%5D%20Kowloon%20Generic%20Romance%20-%2012%20%28480p%29%20%5B7D0A6E1E%5D.mkv",
+      "infohash": "ad94c0640b0052287eff18fc2eab5195607c6a78",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 21 Jun 2025 15:31:33 -0000",
+      "page_url": "https://nyaa.si/download/1984875.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

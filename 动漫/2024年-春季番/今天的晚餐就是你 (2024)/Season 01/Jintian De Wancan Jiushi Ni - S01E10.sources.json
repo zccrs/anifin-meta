@@ -1,1 +1,78 @@
-{"schema":1,"work_id":"d512f5077690","title":"今天的晚餐就是你","year":"2024","tmdb":"250657","path":"动漫/2024年-春季番/今天的晚餐就是你 (2024)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 今天的晚餐就是你 / Mythical Creatures Are My Dinners - 10 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240802/c2932b68106c771b4566796e673750d41e4e6e2b.torrent","size":248795632,"pub":"2024-08-02T11:01:05.194","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "d512f5077690",
+  "title": "今天的晚餐就是你",
+  "year": "2024",
+  "tmdb": "250657",
+  "path": "动漫/2024年-春季番/今天的晚餐就是你 (2024)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 今天的晚餐就是你 / Mythical Creatures Are My Dinners - 10 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240802/c2932b68106c771b4566796e673750d41e4e6e2b.torrent",
+      "size": 248795632,
+      "pub": "2024-08-02T11:01:05.194",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Mythical Creatures Are My Dinners S01E10 1080p B-Global WEB-DL AAC2.0 H.265 (Jintian De Wancan Jiushi Ni, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:1f9906892aa8c0f774167cb1cf91d2ece83d51f4&dn=%5BToonsHub%5D%20Mythical%20Creatures%20Are%20My%20Dinners%20S01E10%201080p%20B-Global%20WEB-DL%20AAC2.0",
+      "infohash": "1f9906892aa8c0f774167cb1cf91d2ece83d51f4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Aug 2024 03:05:59 -0000",
+      "page_url": "https://nyaa.si/download/1853955.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Mythical Creatures Are My Dinners S01E10 1080p B-Global WEB-DL AAC2.0 H.264 (Jintian De Wancan Jiushi Ni, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:0d8f6ad698e44b0d0b685ee865d705b2f85ff68f&dn=%5BToonsHub%5D%20Mythical%20Creatures%20Are%20My%20Dinners%20S01E10%201080p%20B-Global%20WEB-DL%20AAC2.0",
+      "infohash": "0d8f6ad698e44b0d0b685ee865d705b2f85ff68f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Aug 2024 03:06:00 -0000",
+      "page_url": "https://nyaa.si/download/1853956.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

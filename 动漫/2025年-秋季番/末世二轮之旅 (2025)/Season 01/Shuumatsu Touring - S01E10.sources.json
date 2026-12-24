@@ -1,1 +1,425 @@
-{"schema":1,"work_id":"ab6467c1ae3d","title":"末世二轮之旅","year":"2025","tmdb":"283935","path":"动漫/2025年-秋季番/末世二轮之旅 (2025)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 末世二轮之旅 / 终末摩托游 / Shuumatsu Touring - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251207/33c1f1c46262fbc14c157e5851aa35217d758455.torrent","size":960988416,"pub":"2025-12-07T10:07:47.592","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":10},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 末世二轮之旅 / 终末摩托游 / Shuumatsu Touring - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:GPA7DRDCML54CTAVPZMFDKRVEF6XLBCV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"33c1f1c46262fbc14c157e5851aa35217d758455","torrent_url":"","size":1,"pub":"Sun, 07 Dec 2025 10:07:42 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[ANi] Touring After the Apocalypse /  末世二轮之旅 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251207/570b0476c182417c504bee1c9f3e2841c6dcc9b6.torrent","size":531732896,"pub":"2025-12-07T00:01:06.716606","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "ab6467c1ae3d",
+  "title": "末世二轮之旅",
+  "year": "2025",
+  "tmdb": "283935",
+  "path": "动漫/2025年-秋季番/末世二轮之旅 (2025)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 末世二轮之旅 / 终末摩托游 / Shuumatsu Touring - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251207/33c1f1c46262fbc14c157e5851aa35217d758455.torrent",
+      "size": 960988416,
+      "pub": "2025-12-07T10:07:47.592",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 末世二轮之旅 / 终末摩托游 / Shuumatsu Touring - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:GPA7DRDCML54CTAVPZMFDKRVEF6XLBCV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "33c1f1c46262fbc14c157e5851aa35217d758455",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 07 Dec 2025 10:07:42 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Touring After the Apocalypse /  末世二轮之旅 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251207/570b0476c182417c504bee1c9f3e2841c6dcc9b6.torrent",
+      "size": 531732896,
+      "pub": "2025-12-07T00:01:06.716606",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 末世二轮之旅 / 终末摩托游 / Shuumatsu Touring - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:GPA7DRDCML54CTAVPZMFDKRVEF6XLBCV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 07 Dec 2025 10:07:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/708665_LoliHouse_Shuumatsu_Touring_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Shuumatsu Touring - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:2fb9c2622ff5f18a5a11436c1e0aa6268b708de2&dn=%5BASW%5D%20Shuumatsu%20Touring%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "2fb9c2622ff5f18a5a11436c1e0aa6268b708de2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 17:15:29 -0000",
+      "page_url": "https://nyaa.si/download/2050842.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shuumatsu Touring - 10 [1080p CR WEBRip HEVC AAC][MultiSub][4BD9986C]",
+      "magnet": "magnet:?xt=urn:btih:1befe38f93d1ec58c3dfb38ded2c437377f8e7d0&dn=%5BErai-raws%5D%20Shuumatsu%20Touring%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B4BD9986C",
+      "infohash": "1befe38f93d1ec58c3dfb38ded2c437377f8e7d0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 07 Dec 2025 04:10:13 -0000",
+      "page_url": "https://nyaa.si/download/2051089.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shuumatsu Touring - 10 [1080p CR WEB-DL AVC AAC][MultiSub][7346DA60]",
+      "magnet": "magnet:?xt=urn:btih:5a8c39097ac56a5495919c47d37a496e5e277944&dn=%5BErai-raws%5D%20Shuumatsu%20Touring%20-%2010%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B7346DA60%5D",
+      "infohash": "5a8c39097ac56a5495919c47d37a496e5e277944",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:00:59 -0000",
+      "page_url": "https://nyaa.si/download/2050761.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 末世二轮之旅 / Shuumatsu Touring [10][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:YBZDJ3BNZHOXRYO5B7CPXFVVX335X4N7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 24 Dec 2025 15:20:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709710_MingY_Shuumatsu_Touring_10_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 末世二輪之旅 / Shuumatsu Touring [10][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:UUZMA3DRPO7WVXMLBX3AQWKLCMSTSCEO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 24 Dec 2025 15:19:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709709_MingY_Shuumatsu_Touring_10_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 末世二轮之旅 / Shuumatsu Touring [10][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:VRVSZWFBG24GQKWHL52NWDSW5HC5XNST&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 24 Dec 2025 15:19:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709708_MingY_Shuumatsu_Touring_10_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[樱桃花字幕组]末世二轮之旅 Shuumatsu Touring  - 10 [1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:X75DXGLWQYSHFAC3K2PCGFJEDGQ7GURA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ftaciturn-shadow.spb.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ft.213891.xyz%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4.rer.lol%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%3A443%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Faboutbeautifulgallopinghorsesinthegreenpasture.online%3A80%2Fannounce&tr=http%3A%2F%2Ftr.highstar.shop%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.belmult.online%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.dhitechnical.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.pmman.tech%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.uraniumhexafluori.de%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftorrent.tracker.durukanbal.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.tritan.gg%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.zhuqiy.dgj055.icu%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 13 Dec 2025 23:35:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/709124_Shuumatsu_Touring_-_10_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "樱桃花字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Touring After the Apocalypse S01E10 1080p CR WEB-DL AAC2.0 H.264 (Shuumatsu Touring, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:22dc70025763ff3ab451e22ec3dcaca2c647e473&dn=%5BToonsHub%5D%20Touring%20After%20the%20Apocalypse%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Shu",
+      "infohash": "22dc70025763ff3ab451e22ec3dcaca2c647e473",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:03:09 -0000",
+      "page_url": "https://nyaa.si/download/2050772.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Touring After the Apocalypse S01E10 Oarai Oya Nikko 1080p CR WEB-DL AAC2.0 H 264-VARYG (Shuumatsu Touring, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1bbd3cf6ca8ad8760f160c5d604d2d6560322813&dn=Touring%20After%20the%20Apocalypse%20S01E10%20Oarai%20Oya%20Nikko%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264",
+      "infohash": "1bbd3cf6ca8ad8760f160c5d604d2d6560322813",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:02:34 -0000",
+      "page_url": "https://nyaa.si/download/2050771.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Shuumatsu Touring - 10 (1080p) [9382B6BE].mkv",
+      "magnet": "magnet:?xt=urn:btih:d91124ddd0e0470f4ee7290b58f669c7dc45ca12&dn=%5BSubsPlease%5D%20Shuumatsu%20Touring%20-%2010%20%281080p%29%20%5B9382B6BE%5D.mkv",
+      "infohash": "d91124ddd0e0470f4ee7290b58f669c7dc45ca12",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:02:12 -0000",
+      "page_url": "https://nyaa.si/download/2050769.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Shuumatsu Touring - 10 [1080p] [AV1] (Weekly) (Touring After the Apocalypse)",
+      "magnet": "magnet:?xt=urn:btih:87ef89592c94cd79bd7990cddb3dfc98583cb39b&dn=%5Bdenisplay%5D%20Shuumatsu%20Touring%20-%2010%20%5B1080p%5D%20%5BAV1%5D%20%28Weekly%29%20%28Touring%20After%20the%20Apo",
+      "infohash": "87ef89592c94cd79bd7990cddb3dfc98583cb39b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Dec 2025 20:20:06 -0000",
+      "page_url": "https://nyaa.si/download/2054320.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "denisplay"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[shincaps] Shuumatsu Touring - 10 (ANIPLUS 1920x1080 H264 AAC).ts",
+      "magnet": "magnet:?xt=urn:btih:7ac6a9c92fc5af7d3c43cedb1f209c45921bfcc2&dn=%5Bshincaps%5D%20Shuumatsu%20Touring%20-%2010%20%28ANIPLUS%201920x1080%20H264%20AAC%29.ts",
+      "infohash": "7ac6a9c92fc5af7d3c43cedb1f209c45921bfcc2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 07 Dec 2025 15:00:35 -0000",
+      "page_url": "https://nyaa.si/download/2051245.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "shincaps"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shuumatsu Touring - 10 [720p CR WEB-DL AVC AAC][MultiSub][506DB492]",
+      "magnet": "magnet:?xt=urn:btih:eac44adfca90ab626a33a534ac49bf9d973e1841&dn=%5BErai-raws%5D%20Shuumatsu%20Touring%20-%2010%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B506DB492%5D",
+      "infohash": "eac44adfca90ab626a33a534ac49bf9d973e1841",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:01:14 -0000",
+      "page_url": "https://nyaa.si/download/2050763.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Shuumatsu Touring - 10 (720p) [2C125C08].mkv",
+      "magnet": "magnet:?xt=urn:btih:0cf6e9c00ebb637a02746514acaa0fd7c7197439&dn=%5BSubsPlease%5D%20Shuumatsu%20Touring%20-%2010%20%28720p%29%20%5B2C125C08%5D.mkv",
+      "infohash": "0cf6e9c00ebb637a02746514acaa0fd7c7197439",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:02:06 -0000",
+      "page_url": "https://nyaa.si/download/2050768.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Shuumatsu Touring - 10 [720p] [AV1] (Touring After the Apocalypse)",
+      "magnet": "magnet:?xt=urn:btih:9828bc28607b5e929467f433ef480272e83ba603&dn=%5Bdenisplay%5D%20Shuumatsu%20Touring%20-%2010%20%5B720p%5D%20%5BAV1%5D%20%28Touring%20After%20the%20Apocalypse%29",
+      "infohash": "9828bc28607b5e929467f433ef480272e83ba603",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Dec 2025 20:20:03 -0000",
+      "page_url": "https://nyaa.si/download/2054319.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "denisplay"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shuumatsu Touring - 10 [480p CR WEB-DL AVC AAC][MultiSub][069A4EB9]",
+      "magnet": "magnet:?xt=urn:btih:326074bb38ce79fa72c49456e54a80246adedc9a&dn=%5BErai-raws%5D%20Shuumatsu%20Touring%20-%2010%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B069A4EB9%5D",
+      "infohash": "326074bb38ce79fa72c49456e54a80246adedc9a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:01:27 -0000",
+      "page_url": "https://nyaa.si/download/2050765.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Shuumatsu Touring - 10 (480p) [B70F7BA9].mkv",
+      "magnet": "magnet:?xt=urn:btih:a03333de566d207db9238d5ae6e5800440776079&dn=%5BSubsPlease%5D%20Shuumatsu%20Touring%20-%2010%20%28480p%29%20%5BB70F7BA9%5D.mkv",
+      "infohash": "a03333de566d207db9238d5ae6e5800440776079",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 06 Dec 2025 16:02:05 -0000",
+      "page_url": "https://nyaa.si/download/2050767.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Shuumatsu Touring - 10 [480p] [AV1] (Touring After the Apocalypse)",
+      "magnet": "magnet:?xt=urn:btih:24c0d34182a950adb6a58d861e89871cf051d646&dn=%5Bdenisplay%5D%20Shuumatsu%20Touring%20-%2010%20%5B480p%5D%20%5BAV1%5D%20%28Touring%20After%20the%20Apocalypse%29",
+      "infohash": "24c0d34182a950adb6a58d861e89871cf051d646",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Dec 2025 20:20:02 -0000",
+      "page_url": "https://nyaa.si/download/2054318.torrent",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "denisplay"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

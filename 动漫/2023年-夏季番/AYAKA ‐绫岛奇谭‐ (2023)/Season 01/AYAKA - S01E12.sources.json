@@ -1,1 +1,628 @@
-{"schema":1,"work_id":"9a8fb3cf842b","title":"AYAKA ‐绫岛奇谭‐","year":"2023","tmdb":"213233","path":"动漫/2023年-夏季番/AYAKA ‐绫岛奇谭‐ (2023)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] AYAKA ‐绫岛奇谭‐ - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230917/8b023b1f4583bd21554e9be40e69d0c7a544e84a.torrent","size":1029114432,"pub":"2023-09-17T20:04:07.303","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[LoliHouse] AYAKA ‐绫岛奇谭‐ - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"magnet:?xt=urn:btih:RMBDWH2FQO6SCVKOTPSA42OQY6SUJ2CK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"8b023b1f4583bd21554e9be40e69d0c7a544e84a","torrent_url":"","size":1,"pub":"Sun, 17 Sep 2023 20:04:04 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "9a8fb3cf842b",
+  "title": "AYAKA ‐绫岛奇谭‐",
+  "year": "2023",
+  "tmdb": "213233",
+  "path": "动漫/2023年-夏季番/AYAKA ‐绫岛奇谭‐ (2023)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] AYAKA ‐绫岛奇谭‐ - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230917/8b023b1f4583bd21554e9be40e69d0c7a544e84a.torrent",
+      "size": 1029114432,
+      "pub": "2023-09-17T20:04:07.303",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] AYAKA ‐绫岛奇谭‐ - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:RMBDWH2FQO6SCVKOTPSA42OQY6SUJ2CK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "8b023b1f4583bd21554e9be40e69d0c7a544e84a",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Sep 2023 20:04:04 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] AYAKA ‐绫岛奇谭‐ - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:8b023b1f4583bd21554e9be40e69d0c7a544e84a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1029114429,
+      "pub": "2023/09/17 20:04",
+      "page_url": "https://mikanani.me/Home/Episode/8b023b1f4583bd21554e9be40e69d0c7a544e84a",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] AYAKA ‐绫岛奇谭‐ - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:RMBDWH2FQO6SCVKOTPSA42OQY6SUJ2CK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Sep 2023 20:04:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651367_LoliHouse_AYAKA_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Momochi-san Chi no Ayakashi Ouji - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:15536448add333238d6a4b5ac75c2f1b27572a04&dn=%5BASW%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "15536448add333238d6a4b5ac75c2f1b27572a04",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 17:37:04 -0000",
+      "page_url": "https://nyaa.si/download/1793173.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[天月搬运组] AYAKA -绫岛奇谭- / AYAKA - 12 [1080P][简繁日外挂]",
+      "magnet": "magnet:?xt=urn:btih:7048c0aec8059914a9095a5c665ed95c0d0d5b0e&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 352919224,
+      "pub": "2023/09/17 19:06",
+      "page_url": "https://mikanani.me/Home/Episode/7048c0aec8059914a9095a5c665ed95c0d0d5b0e",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬运组"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[天月搬運組] AYAKA -綾島奇譚- / AYAKA - 12 [1080P][簡繁日外掛]",
+      "magnet": "magnet:?xt=urn:btih:OBEMBLWIAWMRJKIJLJOGMXWZLQGQ2WYO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Sep 2023 19:06:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651351_AYAKA_-_-_AYAKA_-_12_1080P.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬運組"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 绫岛 / あやか / AYAKA [12][HEVC AAC][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:5139ae66bb77f9673885f018b853b1faf79af656&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 991428608,
+      "pub": "2023/09/18 18:22",
+      "page_url": "https://mikanani.me/Home/Episode/5139ae66bb77f9673885f018b853b1faf79af656",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 绫岛 / あやか / AYAKA [12][HEVC AAC][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:KE424ZV3O74WOOEF6AMLQU5R7L3ZV5SW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Sep 2023 18:22:18 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651416_Sub_AYAKA_12_HEVC_AAC_1080p.html",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] AYAKA -  AYAKA -绫岛奇谭- - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:6f258357f85de2a0be22cc2079afada3a4921c75&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 898031943,
+      "pub": "2023/09/17 01:04",
+      "page_url": "https://mikanani.me/Home/Episode/6f258357f85de2a0be22cc2079afada3a4921c75",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] AYAKA -  AYAKA -綾島奇譚- - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:N4SYGV7YLXRKBPRCZQQHTL5NUOSJEHDV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Sep 2023 01:04:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651254_ANi_AYAKA_-_AYAKA_-_-_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Momochi-san Chi no Ayakashi Ouji - 12 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:2c516ae1e089f28d42c9fdac3a367844906db397&dn=%5BErai-raws%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitl",
+      "infohash": "2c516ae1e089f28d42c9fdac3a367844906db397",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 21:19:12 -0000",
+      "page_url": "https://nyaa.si/download/1793258.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 绫岛 / あやか / AYAKA [12][AVC AAC][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:fc9576d8f914ea7580959111a0ccfe25d59929e3&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 915018874,
+      "pub": "2023/09/18 18:22",
+      "page_url": "https://mikanani.me/Home/Episode/fc9576d8f914ea7580959111a0ccfe25d59929e3",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 绫岛 / あやか / AYAKA [12][AVC AAC][1080p][繁体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:4cf3d4172d3bf2243e29ba930a277d323500290c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 914358272,
+      "pub": "2023/09/18 18:22",
+      "page_url": "https://mikanani.me/Home/Episode/4cf3d4172d3bf2243e29ba930a277d323500290c",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 綾島 / あやか / AYAKA [12][AVC AAC][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:JTZ5IFZNHPZCIPRJXKJQUJ35GI2QAKIM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Sep 2023 18:22:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651415_Sub_AYAKA_12_AVC_AAC_1080p.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 绫岛 / あやか / AYAKA [12][AVC AAC][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:7SKXNWHZCTVHLAEVSEI2BTH6EXKZSKPD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 18 Sep 2023 18:22:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651414_Sub_AYAKA_12_AVC_AAC_1080p.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Lilith-Raws] AYAKA -绫岛奇谭- / Ayaka - 12 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:003cc232fcd26e943bc771ce48db0554a0aa7a3d&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 897717370,
+      "pub": "2023/09/17 01:21",
+      "page_url": "https://mikanani.me/Home/Episode/003cc232fcd26e943bc771ce48db0554a0aa7a3d",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] AYAKA -綾島奇譚- / Ayaka - 12 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:AA6MEMX42JXJIO6HOHHERWYFKSQKU6R5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 17 Sep 2023 01:21:52 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651255_Lilith-Raws_AYAKA_-_-_Ayaka_-_12_Baha_WebDL_1080p_AVC_AAC_CHT.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Demon Prince of Momochi House - S01E12 [English Dub] [CR WEB-DL 1080p] [FC045F9F] (Momochi-san Chi no Ayakashi Ouji)",
+      "magnet": "magnet:?xt=urn:btih:106916f364f6f99fd811fe3babfa5befa042866b&dn=%5BYameii%5D%20The%20Demon%20Prince%20of%20Momochi%20House%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20108",
+      "infohash": "106916f364f6f99fd811fe3babfa5befa042866b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Apr 2024 21:14:40 -0000",
+      "page_url": "https://nyaa.si/download/1799260.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Demon Prince of Momochi House S01E12 The Light That Crosses Seas 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Momochi-san Chi no Ayakashi Ouji, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1d953bee329ee1da8a2e6c51e4ad97376b3f56ab&dn=The%20Demon%20Prince%20of%20Momochi%20House%20S01E12%20The%20Light%20That%20Crosses%20Seas%201080p%20CR%20WE",
+      "infohash": "1d953bee329ee1da8a2e6c51e4ad97376b3f56ab",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Apr 2024 21:10:22 -0000",
+      "page_url": "https://nyaa.si/download/1799258.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Demon Prince of Momochi House S01E12 The Light That Crosses Seas 1080p CR WEB-DL AAC2.0 H 264-VARYG (Momochi-san Chi no Ayakashi Ouji, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:37c05e9d44c3802984fa04b5dc645536b46a3780&dn=The%20Demon%20Prince%20of%20Momochi%20House%20S01E12%20The%20Light%20That%20Crosses%20Seas%201080p%20CR%20WE",
+      "infohash": "37c05e9d44c3802984fa04b5dc645536b46a3780",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 17:55:46 -0000",
+      "page_url": "https://nyaa.si/download/1793189.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Momochi-san Chi no Ayakashi Ouji - 12 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:1aba02e3a8329ad4e6871037ce20a6126621c7de&dn=%5BErai-raws%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BEN",
+      "infohash": "1aba02e3a8329ad4e6871037ce20a6126621c7de",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 16:35:47 -0000",
+      "page_url": "https://nyaa.si/download/1793143.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Momochi-san Chi no Ayakashi Ouji - 12 (1080p) [82215250].mkv",
+      "magnet": "magnet:?xt=urn:btih:58f6faf2e87c5d4a18fbbc48b1ff97005a4d22f9&dn=%5BSubsPlease%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%281080p%29%20%5B82215250%5D.mkv",
+      "infohash": "58f6faf2e87c5d4a18fbbc48b1ff97005a4d22f9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 16:31:53 -0000",
+      "page_url": "https://nyaa.si/download/1793138.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] AYAKA -绫岛奇谭- - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:45afd874708d0b3d00f9b98effd6bfb30a12ef80&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1449551462,
+      "pub": "2023/09/17 01:31",
+      "page_url": "https://mikanani.me/Home/Episode/45afd874708d0b3d00f9b98effd6bfb30a12ef80",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] AYAKA -绫岛奇谭- - 12 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:de6feacc19606dc0ff456e423a09037d2751e62b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 897885143,
+      "pub": "2023/09/17 01:01",
+      "page_url": "https://mikanani.me/Home/Episode/de6feacc19606dc0ff456e423a09037d2751e62b",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Momochi-san Chi no Ayakashi Ouji - S01E12 - DUAL 1080p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:4a482bfa482244c497b07b13926ba349778b4fed&dn=Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%20S01E12%20-%20DUAL%201080p%20WEB%20x264%20-NanDesuKa%20%28CR%29.",
+      "infohash": "4a482bfa482244c497b07b13926ba349778b4fed",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Apr 2024 21:09:47 -0000",
+      "page_url": "https://nyaa.si/download/1799257.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] The Demon Prince of Momochi House - S01E12 [English Dub] [CR WEB-DL 720p] [A0DF6CE4] (Momochi-san Chi no Ayakashi Ouji)",
+      "magnet": "magnet:?xt=urn:btih:63a511189997e784fe7d03dadf0d221ee88fe0a4&dn=%5BYameii%5D%20The%20Demon%20Prince%20of%20Momochi%20House%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720",
+      "infohash": "63a511189997e784fe7d03dadf0d221ee88fe0a4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Apr 2024 21:13:29 -0000",
+      "page_url": "https://nyaa.si/download/1799259.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Momochi-san Chi no Ayakashi Ouji - 12 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:e71928d8edd0d517057484d940a7cd96579683da&dn=%5BErai-raws%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG",
+      "infohash": "e71928d8edd0d517057484d940a7cd96579683da",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 16:36:09 -0000",
+      "page_url": "https://nyaa.si/download/1793144.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Momochi-san Chi no Ayakashi Ouji - 12 (720p) [FFFD93FB].mkv",
+      "magnet": "magnet:?xt=urn:btih:d5b1e64e85eca3563b1c8c36b48627d6085f44f8&dn=%5BSubsPlease%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%28720p%29%20%5BFFFD93FB%5D.mkv",
+      "infohash": "d5b1e64e85eca3563b1c8c36b48627d6085f44f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 16:31:25 -0000",
+      "page_url": "https://nyaa.si/download/1793135.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Momochi-san Chi no Ayakashi Ouji - S01E12 - DUAL 720p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:06572e7fbe3d3b43ca97f463d34db07ba47850dd&dn=Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%20S01E12%20-%20DUAL%20720p%20WEB%20x264%20-NanDesuKa%20%28CR%29.m",
+      "infohash": "06572e7fbe3d3b43ca97f463d34db07ba47850dd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Apr 2024 21:09:45 -0000",
+      "page_url": "https://nyaa.si/download/1799256.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Momochi-san Chi no Ayakashi Ouji - 12 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:bdec68d6e8cc3c26b4f0c94679180dedd2368c4d&dn=%5BErai-raws%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG",
+      "infohash": "bdec68d6e8cc3c26b4f0c94679180dedd2368c4d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 16:36:30 -0000",
+      "page_url": "https://nyaa.si/download/1793146.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Momochi-san Chi no Ayakashi Ouji - 12 (480p) [B967644C].mkv",
+      "magnet": "magnet:?xt=urn:btih:eaa7d54149105bb43546982a618c6c2c5c30e83a&dn=%5BSubsPlease%5D%20Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%2012%20%28480p%29%20%5BB967644C%5D.mkv",
+      "infohash": "eaa7d54149105bb43546982a618c6c2c5c30e83a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 22 Mar 2024 16:31:18 -0000",
+      "page_url": "https://nyaa.si/download/1793133.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Momochi-san Chi no Ayakashi Ouji - S01E12 - DUAL 480p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:d923a537d359691fecfc03a130118089d929117b&dn=Momochi-san%20Chi%20no%20Ayakashi%20Ouji%20-%20S01E12%20-%20DUAL%20480p%20WEB%20x264%20-NanDesuKa%20%28CR%29.m",
+      "infohash": "d923a537d359691fecfc03a130118089d929117b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 05 Apr 2024 21:09:43 -0000",
+      "page_url": "https://nyaa.si/download/1799255.torrent",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

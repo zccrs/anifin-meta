@@ -1,1 +1,365 @@
-{"schema":1,"work_id":"0f6f33ec7548","title":"忍者神威","year":"2024","tmdb":"202284","path":"动漫/2024年-冬季番/忍者神威 (2024)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"【喵萌奶茶屋】★02月新番★[忍者神威 / Ninja Kamui][10][1080p][简体][招募翻译]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240416/fc46c625ff44ff7e4c6cd4549cec7abedf02e141.torrent","size":398039456,"pub":"2024-04-16T20:21:00","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"喵萌奶茶屋"},"episode":10},{"source":"dmhy","season":1,"release_title":"【喵萌奶茶屋】★02月新番★[忍者神威 / Ninja Kamui][10][1080p][繁體][招募翻譯]","magnet":"magnet:?xt=urn:btih:UNJXDADOT4EFJKH43WD7ECTTVLQXJ7RJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce","infohash":"a35371806e9f0854a8fcdd87f20a73aae174fe29","torrent_url":"","size":1,"pub":"Tue, 16 Apr 2024 20:21:57 +0800","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"喵萌奶茶屋"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 忍者神威 / Ninja Kamui - 10 (ABEMA 1280x720 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240907/fab0eb86f3c5d6abd6228d89c53e4dda83eee06a.torrent","size":374865920,"pub":"2024-09-07T23:31:31.181","score":0,"quality":{"video_codec":"AVC","group":"Up to 21°C"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "0f6f33ec7548",
+  "title": "忍者神威",
+  "year": "2024",
+  "tmdb": "202284",
+  "path": "动漫/2024年-冬季番/忍者神威 (2024)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★02月新番★[忍者神威 / Ninja Kamui][10][1080p][简体][招募翻译]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240416/fc46c625ff44ff7e4c6cd4549cec7abedf02e141.torrent",
+      "size": 398039456,
+      "pub": "2024-04-16T20:21:00",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★02月新番★[忍者神威 / Ninja Kamui][10][1080p][繁體][招募翻譯]",
+      "magnet": "magnet:?xt=urn:btih:UNJXDADOT4EFJKH43WD7ECTTVLQXJ7RJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "a35371806e9f0854a8fcdd87f20a73aae174fe29",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 16 Apr 2024 20:21:57 +0800",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 忍者神威 / Ninja Kamui - 10 (ABEMA 1280x720 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240907/fab0eb86f3c5d6abd6228d89c53e4dda83eee06a.torrent",
+      "size": 374865920,
+      "pub": "2024-09-07T23:31:31.181",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ninja Kamui S01E10 1080p MAX WEB-DL x265 10bit (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:db30a1ff31605fbb512787277272cad0d41d939f&dn=%5BToonsHub%5D%20Ninja%20Kamui%20S01E10%201080p%20MAX%20WEB-DL%20x265%2010bit%20%28Dual-Audio%2C%20Multi-Sub",
+      "infohash": "db30a1ff31605fbb512787277272cad0d41d939f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 08:00:58 -0000",
+      "page_url": "https://nyaa.si/download/1803762.torrent",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Ninja Kamui - S01E10 [1080p][HEVC x265 10bit][Dual-Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:9d6220cebb10805cb18d5745280d78f4f910a590&dn=%5BDKB%5D%20Ninja%20Kamui%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BDual-Audio%5D%5BMulti-Subs%5D%5Bweek",
+      "infohash": "9d6220cebb10805cb18d5745280d78f4f910a590",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 09:20:43 -0000",
+      "page_url": "https://nyaa.si/download/1803844.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★02月新番★[忍者神威 / Ninja Kamui][10][1080p][繁體][招募翻譯]",
+      "magnet": "magnet:?xt=urn:btih:UNJXDADOT4EFJKH43WD7ECTTVLQXJ7RJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 16 Apr 2024 20:21:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/667431_02_Ninja_Kamui_10_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★02月新番★[忍者神威 / Ninja Kamui][10][1080p][简体][招募翻译]",
+      "magnet": "magnet:?xt=urn:btih:7RDMMJP7IT7X4TDM2RKJZ3D2X3PQFYKB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 16 Apr 2024 20:21:47 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/667430_02_Ninja_Kamui_10_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Ninja Kamui S01E10 [1080p] [Dual Audio HEVC WEBRip DD]",
+      "magnet": "magnet:?xt=urn:btih:5e52356d4f8928879afaab2dcc69b2a64b97e7a8&dn=%5BEMBER%5D%20Ninja%20Kamui%20S01E10%20%5B1080p%5D%20%5BDual%20Audio%20HEVC%20WEBRip%20DD%5D",
+      "infohash": "5e52356d4f8928879afaab2dcc69b2a64b97e7a8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 16:37:57 -0000",
+      "page_url": "https://nyaa.si/download/1804116.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ninja Kamui S01E10 1080p AMZN WEB-DL DDP2.0 H 264-VARYG (Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:576dc0aaa943425804e416b5e0f9fb0abd1dba4d&dn=Ninja%20Kamui%20S01E10%201080p%20AMZN%20WEB-DL%20DDP2.0%20H%20264-VARYG%20%28Dual-Audio%29",
+      "infohash": "576dc0aaa943425804e416b5e0f9fb0abd1dba4d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 16 Apr 2024 07:18:04 -0000",
+      "page_url": "https://nyaa.si/download/1804823.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ninja Kamui S01E10 1080p MAX WEB-DL x264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:6c7eba672619fae9623122bb163b54d81b098678&dn=%5BToonsHub%5D%20Ninja%20Kamui%20S01E10%201080p%20MAX%20WEB-DL%20x264%20%28Dual-Audio%2C%20Multi-Subs%29",
+      "infohash": "6c7eba672619fae9623122bb163b54d81b098678",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 07:54:21 -0000",
+      "page_url": "https://nyaa.si/download/1803756.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ninja Kamui S01E10 1080p MAX WEB-DL x264 (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:16136b708f4012c9aa3264402f4667ca92eeb1ee&dn=%5BToonsHub%5D%20Ninja%20Kamui%20S01E10%201080p%20MAX%20WEB-DL%20x264%20%28Multi-Audio%2C%20Multi-Subs%29",
+      "infohash": "16136b708f4012c9aa3264402f4667ca92eeb1ee",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 07:54:17 -0000",
+      "page_url": "https://nyaa.si/download/1803755.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ninja Kamui S01E10 1080p HMAX WEB-DL DD2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:28e4701f97bfaa8d448297bbe439be40631761db&dn=Ninja%20Kamui%20S01E10%201080p%20HMAX%20WEB-DL%20DD2.0%20H%20264-VARYG%20%28Dual-Audio%2C%20Multi-Subs%29",
+      "infohash": "28e4701f97bfaa8d448297bbe439be40631761db",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 07:45:08 -0000",
+      "page_url": "https://nyaa.si/download/1803747.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ninja Kamui S01E10 1080p AS WEB-DL x264 (JPN, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:1d77237b746bcf0a28fff7b697bc37d4eb41c971&dn=%5BToonsHub%5D%20Ninja%20Kamui%20S01E10%201080p%20AS%20WEB-DL%20x264%20%28JPN%2C%20English-Sub%29",
+      "infohash": "1d77237b746bcf0a28fff7b697bc37d4eb41c971",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 07:03:48 -0000",
+      "page_url": "https://nyaa.si/download/1803712.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Vodes] Ninja Kamui - S01E10 (HMAX WEB 1080p HEVC) [Dual-Audio].mkv",
+      "magnet": "magnet:?xt=urn:btih:fb9c33ae13ac518c891a4dd6e85b82139dd8249e&dn=%5BVodes%5D%20Ninja%20Kamui%20-%20S01E10%20%28HMAX%20WEB%201080p%20HEVC%29%20%5BDual-Audio%5D.mkv",
+      "infohash": "fb9c33ae13ac518c891a4dd6e85b82139dd8249e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 15 Apr 2024 21:19:06 -0000",
+      "page_url": "https://nyaa.si/download/1804718.torrent",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Vodes"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ninja Kamui - S01E10 - MULTi 1080p WEB H.264 -NanDesuKa (HMAX).mkv",
+      "magnet": "magnet:?xt=urn:btih:50c57fc2efffb649cbee5441033896764a2e512f&dn=Ninja%20Kamui%20-%20S01E10%20-%20MULTi%201080p%20WEB%20H.264%20-NanDesuKa%20%28HMAX%29.mkv",
+      "infohash": "50c57fc2efffb649cbee5441033896764a2e512f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 07:12:40 -0000",
+      "page_url": "https://nyaa.si/download/1803720.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ninja Kamui - 10 [720p][HEVC][Multiple Subtitle][ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:84d283e2729ecd72cdfeb24d281f922fd69f80f2&dn=%5BErai-raws%5D%20Ninja%20Kamui%20-%2010%20%5B720p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%5BENG%5D%5BPOR-BR%5D%5BSPA-LA",
+      "infohash": "84d283e2729ecd72cdfeb24d281f922fd69f80f2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 16:34:27 -0000",
+      "page_url": "https://nyaa.si/download/1804112.torrent",
+      "score": 225,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ninja Kamui - 10 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:d0ca83971736648c445d95281396feaad22e3fd5&dn=%5BErai-raws%5D%20Ninja%20Kamui%20-%2010%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "d0ca83971736648c445d95281396feaad22e3fd5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 16:33:44 -0000",
+      "page_url": "https://nyaa.si/download/1804110.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ninja Kamui S01E10 720p AS WEB-DL x264 (JPN, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:d182a647b54b29840e92d0d641179af7c227ccdb&dn=%5BToonsHub%5D%20Ninja%20Kamui%20S01E10%20720p%20AS%20WEB-DL%20x264%20%28JPN%2C%20English-Sub%29",
+      "infohash": "d182a647b54b29840e92d0d641179af7c227ccdb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 07:04:04 -0000",
+      "page_url": "https://nyaa.si/download/1803713.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ninja Kamui - 10 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:914180c5dc9610f0d44828c01e861fce9c401f53&dn=%5BErai-raws%5D%20Ninja%20Kamui%20-%2010%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "914180c5dc9610f0d44828c01e861fce9c401f53",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 14 Apr 2024 16:33:45 -0000",
+      "page_url": "https://nyaa.si/download/1804111.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"a067f93c924c","title":"有兽焉 第五季","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/有兽焉 第五季 (2026)","season":5,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":5,"release_title":"[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 10 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260417/490a2768a49051334bb16dfc19355fe29f270c91.torrent","size":143654912,"pub":"2026-04-17T11:00:23.662323","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "a067f93c924c",
+  "title": "有兽焉 第五季",
+  "year": "2026",
+  "tmdb": "139168",
+  "path": "动漫/2026年-冬季番/有兽焉 第五季 (2026)",
+  "season": 5,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 5,
+      "release_title": "[黒ネズミたち] 有兽焉 第五季 / Fabulous Beasts 5th Season - 10 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260417/490a2768a49051334bb16dfc19355fe29f270c91.torrent",
+      "size": 143654912,
+      "pub": "2026-04-17T11:00:23.662323",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 5,
+      "release_title": "[Gecko] Fabulous Beasts - S05E10 (有兽焉; You Shou Yan 5th Season) [BILI.WEB-DL 1080P AVC, AAC, SUB][657CAB3C]",
+      "magnet": "magnet:?xt=urn:btih:081b7491e516851f39f36254aa805769837a75d9&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S05E10%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%205th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "081b7491e516851f39f36254aa805769837a75d9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Apr 2026 14:08:30 -0000",
+      "page_url": "https://nyaa.si/download/2100218.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

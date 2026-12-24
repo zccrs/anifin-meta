@@ -1,1 +1,77 @@
-{"schema":1,"work_id":"fd21d221e83b","title":"女神咖啡厅 第二季","year":"2024","tmdb":"","path":"动漫/2024年-夏季番/女神咖啡厅 第二季 (2024)","season":2,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":2,"release_title":"[Up to 21°C] 女神咖啡厅 第二季 / Megami no Café Terrace 2nd Season - 02 (ABEMA 1920x1080 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240712/8722757792847a148a8d3f9f5d1a4738296f80e6.torrent","size":755352192,"pub":"2024-07-12T00:57:18.39","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":2},{"source":"acg_rip","season":2,"release_title":"[Up to 21°C] 女神咖啡厅 第二季 / Megami no Café Terrace 2nd Season - 02 (ABEMA 1920x1080 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/308069.torrent","size":755349504,"pub":"Thu, 11 Jul 2024 09:57:19 -0700","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "fd21d221e83b",
+  "title": "女神咖啡厅 第二季",
+  "year": "2024",
+  "tmdb": "209707",
+  "path": "动漫/2024年-夏季番/女神咖啡厅 第二季 (2024)",
+  "season": 2,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Up to 21°C] 女神咖啡厅 第二季 / Megami no Café Terrace 2nd Season - 02 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240712/8722757792847a148a8d3f9f5d1a4738296f80e6.torrent",
+      "size": 755352192,
+      "pub": "2024-07-12T00:57:18.39",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 2
+    },
+    {
+      "source": "acg_rip",
+      "season": 2,
+      "release_title": "[Up to 21°C] 女神咖啡厅 第二季 / Megami no Café Terrace 2nd Season - 02 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/308069.torrent",
+      "size": 755349504,
+      "pub": "Thu, 11 Jul 2024 09:57:19 -0700",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[DKB] Megami no Café Terrace - S02E02 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:89bf4db81802c0bb8115fd0c9a428664e2e8fc3d&dn=%5BDKB%5D%20Megami%20no%20Caf%C3%A9%20Terrace%20-%20S02E02%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekl",
+      "infohash": "89bf4db81802c0bb8115fd0c9a428664e2e8fc3d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 11 Jul 2024 19:25:44 -0000",
+      "page_url": "https://nyaa.si/download/1844367.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

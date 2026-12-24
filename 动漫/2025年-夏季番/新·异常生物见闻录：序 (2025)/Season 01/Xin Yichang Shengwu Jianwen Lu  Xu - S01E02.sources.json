@@ -1,1 +1,76 @@
-{"schema":1,"work_id":"2adedcaf5acf","title":"新·异常生物见闻录：序","year":"2025","tmdb":"","path":"动漫/2025年-夏季番/新·异常生物见闻录：序 (2025)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 新·异常生物见闻录：序 / Alien Collections - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250711/edf922ca74f3c8d30b048e65e6dcd9eb2174aa30.torrent","size":190735968,"pub":"2025-07-11T11:29:02.437438","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "2adedcaf5acf",
+  "title": "新·异常生物见闻录：序",
+  "year": "2025",
+  "tmdb": "288404",
+  "path": "动漫/2025年-夏季番/新·异常生物见闻录：序 (2025)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 新·异常生物见闻录：序 / Alien Collections - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250711/edf922ca74f3c8d30b048e65e6dcd9eb2174aa30.torrent",
+      "size": 190735968,
+      "pub": "2025-07-11T11:29:02.437438",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] The New Chronicles of Extraordinary Beings Preface - S01E02 (新·异常生物见闻录：序; Alien Collections; Xin Yichang Shengwu Jianwen Lu: Xu) (2025) [BILI.WEB-DL 1080P HEVC, AAC, SUBBED][4BD20C94]",
+      "magnet": "magnet:?xt=urn:btih:773bec16bf0517b486e85d32096754099abc9f4b&dn=%5BGecko%5D%20The%20New%20Chronicles%20of%20Extraordinary%20Beings%20Preface%20-%20S01E02%20%28%E6%96%B0%C2%B7%E5%BC%82%E5%B8%B8%E7%94%9F%E7%89%A9%E8%A7%81%E9%97%BB%E5%BD%95%EF%BC%9A%E5%BA%8F",
+      "infohash": "773bec16bf0517b486e85d32096754099abc9f4b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 11 Jul 2025 07:00:10 -0000",
+      "page_url": "https://nyaa.si/download/1991665.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The New Chronicles of Extraordinary Beings Preface S01E02 1080p ADN WEB-DL AAC2.0 H 264-VARYG (Xin Yichang Shengwu Jianwen Lu: Xu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:df600f8f18d44c4aca09304db46ac2873609da8b&dn=The%20New%20Chronicles%20of%20Extraordinary%20Beings%20Preface%20S01E02%201080p%20ADN%20WEB-DL%20AAC2.",
+      "infohash": "df600f8f18d44c4aca09304db46ac2873609da8b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 08 Aug 2025 13:58:50 -0000",
+      "page_url": "https://nyaa.si/download/2003586.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

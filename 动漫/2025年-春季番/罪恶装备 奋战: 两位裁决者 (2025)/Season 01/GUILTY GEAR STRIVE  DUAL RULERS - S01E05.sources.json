@@ -1,1 +1,295 @@
-{"schema":1,"work_id":"e5d84d3f01a5","title":"罪恶装备 奋战: 两位裁决者","year":"2025","tmdb":"282666","path":"动漫/2025年-春季番/罪恶装备 奋战: 两位裁决者 (2025)","season":1,"episode":5,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 罪恶装备 奋战: 两位裁决者 / Guilty Gear Strive: Dual Rulers - 05 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250503/4f8df06057c334293c7ac3a4a96f0c108c77e239.torrent","size":1503238528,"pub":"2025-05-03T22:02:46.551164","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":5},{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 罪恶装备 奋战: 两位裁决者 / Guilty Gear Strive: Dual Rulers - 05 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/328119.torrent","size":1468820480,"pub":"Sat, 03 May 2025 07:02:52 -0700","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":5}]}
+{
+  "schema": 1,
+  "work_id": "e5d84d3f01a5",
+  "title": "罪恶装备 奋战: 两位裁决者",
+  "year": "2025",
+  "tmdb": "282666",
+  "path": "动漫/2025年-春季番/罪恶装备 奋战: 两位裁决者 (2025)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 罪恶装备 奋战: 两位裁决者 / Guilty Gear Strive: Dual Rulers - 05 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250503/4f8df06057c334293c7ac3a4a96f0c108c77e239.torrent",
+      "size": 1503238528,
+      "pub": "2025-05-03T22:02:46.551164",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 罪恶装备 奋战: 两位裁决者 / Guilty Gear Strive: Dual Rulers - 05 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/328119.torrent",
+      "size": 1468820480,
+      "pub": "Sat, 03 May 2025 07:02:52 -0700",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Guilty Gear Strive: Dual Rulers - S01E05 [1080p][HEVC  x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:7870193d78b1e190129c25e403b6609fb321c706&dn=%5BDKB%5D%20Guilty%20Gear%20Strive%3A%20Dual%20Rulers%20-%20S01E05%20%5B1080p%5D%5BHEVC%20%20x265%2010bit%5D%5BMulti-S",
+      "infohash": "7870193d78b1e190129c25e403b6609fb321c706",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 16:50:16 -0000",
+      "page_url": "https://nyaa.si/download/1967196.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Guilty Gear Strive: Dual Rulers - S01E05 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:4cb4b2186b1bdc74d5f2f19ebb062714ca732301&dn=%5BJudas%5D%20Guilty%20Gear%20Strive%3A%20Dual%20Rulers%20-%20S01E05%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-",
+      "infohash": "4cb4b2186b1bdc74d5f2f19ebb062714ca732301",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 15:42:51 -0000",
+      "page_url": "https://nyaa.si/download/1967130.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Guilty Gear Strive - Dual Rulers - 05 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:1336dd5e6a757cac8058b01c561a2dce54efb373&dn=%5BASW%5D%20Guilty%20Gear%20Strive%20-%20Dual%20Rulers%20-%2005%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "1336dd5e6a757cac8058b01c561a2dce54efb373",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 15:04:42 -0000",
+      "page_url": "https://nyaa.si/download/1967103.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Guilty Gear Strive: Dual Rulers - 05 [1080p CR WEBRip HEVC EAC3][MultiSub][BB4EBE71]",
+      "magnet": "magnet:?xt=urn:btih:fd1ef36dcc2b6624aa645fbec9d088c76ef751bb&dn=%5BErai-raws%5D%20Guilty%20Gear%20Strive%3A%20Dual%20Rulers%20-%2005%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMul",
+      "infohash": "fd1ef36dcc2b6624aa645fbec9d088c76ef751bb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 04 May 2025 20:14:00 -0000",
+      "page_url": "https://nyaa.si/download/1967778.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Guilty Gear Strive: Dual Rulers - 05 [1080p CR WEB-DL AVC AAC][MultiSub][F863FAAB]",
+      "magnet": "magnet:?xt=urn:btih:5a5c0cb6b07a463b1dd6b7c80cee125725b0e4be&dn=%5BErai-raws%5D%20Guilty%20Gear%20Strive%3A%20Dual%20Rulers%20-%2005%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMulti",
+      "infohash": "5a5c0cb6b07a463b1dd6b7c80cee125725b0e4be",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:02:27 -0000",
+      "page_url": "https://nyaa.si/download/1967071.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "GUILTY GEAR STRIVE DUAL RULERS S01E05 Kings Decision 1080p CR WEB-DL AAC2.0 H 264-VARYG (Guilty Gear Strive: Dual Rulers, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:52c95ca80518dfcad5a1c6464c8b0de33a9e9d8a&dn=GUILTY%20GEAR%20STRIVE%20DUAL%20RULERS%20S01E05%20Kings%20Decision%201080p%20CR%20WEB-DL%20AAC2.0%20H%2026",
+      "infohash": "52c95ca80518dfcad5a1c6464c8b0de33a9e9d8a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:04:43 -0000",
+      "page_url": "https://nyaa.si/download/1967075.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Guilty Gear Strive - Dual Rulers - 05 (1080p) [0A26B47A].mkv",
+      "magnet": "magnet:?xt=urn:btih:9bddead6fed107154717592314645d7878126777&dn=%5BSubsPlease%5D%20Guilty%20Gear%20Strive%20-%20Dual%20Rulers%20-%2005%20%281080p%29%20%5B0A26B47A%5D.mkv",
+      "infohash": "9bddead6fed107154717592314645d7878126777",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:02:53 -0000",
+      "page_url": "https://nyaa.si/download/1967072.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] GUILTY GEAR STRIVE DUAL RULERS S01E05 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3aff376751c6093727027032815899038dd475ac&dn=%5BToonsHub%5D%20GUILTY%20GEAR%20STRIVE%20DUAL%20RULERS%20S01E05%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28M",
+      "infohash": "3aff376751c6093727027032815899038dd475ac",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:01:13 -0000",
+      "page_url": "https://nyaa.si/download/1967064.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Ironclad] GUILTY GEAR STRIVE - DUAL RULERS - S01E05 [1080p.AV1] | Guilty Gear Strive: Dual Rulers (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:161304bfcfafbb336cac821ce3c2119e2ebe5d9d&dn=%5BIronclad%5D%20GUILTY%20GEAR%20STRIVE%20-%20DUAL%20RULERS%20-%20S01E05%20%5B1080p.AV1%5D%20%7C%20Guilty%20Gear%20S",
+      "infohash": "161304bfcfafbb336cac821ce3c2119e2ebe5d9d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 15:18:55 -0000",
+      "page_url": "https://nyaa.si/download/1967110.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Guilty Gear Strive: Dual Rulers - 05 [720p CR WEB-DL AVC AAC][MultiSub][8B23DB34]",
+      "magnet": "magnet:?xt=urn:btih:bd80275bdd23682c25c6c861c43f42e702eaa262&dn=%5BErai-raws%5D%20Guilty%20Gear%20Strive%3A%20Dual%20Rulers%20-%2005%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiS",
+      "infohash": "bd80275bdd23682c25c6c861c43f42e702eaa262",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:02:55 -0000",
+      "page_url": "https://nyaa.si/download/1967073.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Guilty Gear Strive - Dual Rulers - 05 (720p) [5C6D8A21].mkv",
+      "magnet": "magnet:?xt=urn:btih:6a8e1b06079bef7d80783f07ade8c6480db812a8&dn=%5BSubsPlease%5D%20Guilty%20Gear%20Strive%20-%20Dual%20Rulers%20-%2005%20%28720p%29%20%5B5C6D8A21%5D.mkv",
+      "infohash": "6a8e1b06079bef7d80783f07ade8c6480db812a8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:02:22 -0000",
+      "page_url": "https://nyaa.si/download/1967070.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Guilty Gear Strive: Dual Rulers - 05 [480p CR WEB-DL AVC AAC][MultiSub][039ACC94]",
+      "magnet": "magnet:?xt=urn:btih:c47d3e8ffce32502f7e9f0fd7d8178c30245aabf&dn=%5BErai-raws%5D%20Guilty%20Gear%20Strive%3A%20Dual%20Rulers%20-%2005%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiS",
+      "infohash": "c47d3e8ffce32502f7e9f0fd7d8178c30245aabf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:03:12 -0000",
+      "page_url": "https://nyaa.si/download/1967074.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Guilty Gear Strive - Dual Rulers - 05 (480p) [9D790463].mkv",
+      "magnet": "magnet:?xt=urn:btih:23e594e09ac05a014c029283cbc8f0c98a58c01e&dn=%5BSubsPlease%5D%20Guilty%20Gear%20Strive%20-%20Dual%20Rulers%20-%2005%20%28480p%29%20%5B9D790463%5D.mkv",
+      "infohash": "23e594e09ac05a014c029283cbc8f0c98a58c01e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 03 May 2025 14:02:19 -0000",
+      "page_url": "https://nyaa.si/download/1967069.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

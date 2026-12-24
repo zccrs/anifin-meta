@@ -1,1 +1,465 @@
-{"schema":1,"work_id":"c985cabc9be0","title":"画完这个再去死","year":"2026","tmdb":"287028","path":"动漫/2026年-夏季番/画完这个再去死 (2026)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260904/7da6cd13c1d79486da5b4bbb29a6f9f334ca27b5.torrent","size":1395864320,"pub":"2026-09-04T23:39:44.775402","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":9},{"source":"mikan_cn","season":1,"release_title":"[ANi] Kore Kaite Shine /  画完这个再去死 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260904/e89d06777ba2bd58ee9f7d3a10771cbfb984d7ac.torrent","size":432747328,"pub":"2026-09-04T23:36:05.191318","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":9},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 画完这个再去死 / Kore Kaite Shine - 09 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260904/e3dd3bea9eb0086c6a412f06823cbef546904ffc.torrent","size":1073741824,"pub":"2026-09-04T23:37:07.107178","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "c985cabc9be0",
+  "title": "画完这个再去死",
+  "year": "2026",
+  "tmdb": "287028",
+  "path": "动漫/2026年-夏季番/画完这个再去死 (2026)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 画完这个再去死 / これ描いて死ね / Kore Kaite Shine S01E09 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260904/7da6cd13c1d79486da5b4bbb29a6f9f334ca27b5.torrent",
+      "size": 1395864320,
+      "pub": "2026-09-04T23:39:44.775402",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Kore Kaite Shine /  画完这个再去死 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260904/e89d06777ba2bd58ee9f7d3a10771cbfb984d7ac.torrent",
+      "size": 432747328,
+      "pub": "2026-09-04T23:36:05.191318",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 画完这个再去死 / Kore Kaite Shine - 09 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260904/e3dd3bea9eb0086c6a412f06823cbef546904ffc.torrent",
+      "size": 1073741824,
+      "pub": "2026-09-04T23:37:07.107178",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Kore Kaite Shine (Draw This, Then Die!) - S01E09 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:cf1882de461a7a9088a4afd1c3bb7187bb3c9fca&dn=%5BJudas%5D%20Kore%20Kaite%20Shine%20%28Draw%20This%2C%20Then%20Die%21%29%20-%20S01E09%20%5B1080p%5D%5BHEVC%20x265%2010bit",
+      "infohash": "cf1882de461a7a9088a4afd1c3bb7187bb3c9fca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 16:39:29 -0000",
+      "page_url": "https://nyaa.si/download/2156334.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kore Kaite Shine - 09 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:d4dc168da93e0603f359b52072ecee89112af81a&dn=%5BASW%5D%20Kore%20Kaite%20Shine%20-%2009%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "d4dc168da93e0603f359b52072ecee89112af81a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 16:38:52 -0000",
+      "page_url": "https://nyaa.si/download/2156333.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kore Kaite Shine - 09 [1080p CR WEBRip HEVC AAC][MultiSub][AA44659B]",
+      "magnet": "magnet:?xt=urn:btih:d838bdfb8914800177bc65495c22db249575831d&dn=%5BErai-raws%5D%20Kore%20Kaite%20Shine%20-%2009%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BAA44659B%5D",
+      "infohash": "d838bdfb8914800177bc65495c22db249575831d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Sep 2026 21:52:58 -0000",
+      "page_url": "https://nyaa.si/download/2161150.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Kore Kaite Shine /  畫完這個再去死 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:5COQM533UK6VR3U7PU5BA5Y4X64YJV5M&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 04 Sep 2026 23:35:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726325_ANi_Kore_Kaite_Shine_-_09_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kore Kaite Shine - 09 [1080p CR WEB-DL AVC AAC][MultiSub][DD61B9E9]",
+      "magnet": "magnet:?xt=urn:btih:70209ec0b63ef67acd3f11b630295132b82100e1&dn=%5BErai-raws%5D%20Kore%20Kaite%20Shine%20-%2009%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BDD61B9E9%5D",
+      "infohash": "70209ec0b63ef67acd3f11b630295132b82100e1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:41:01 -0000",
+      "page_url": "https://nyaa.si/download/2156265.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / 畫完這個就去死 / Kore Kaite Shine [09][1080p][简繁日内封]",
+      "magnet": "magnet:?xt=urn:btih:VOWADCGODZCY4R6SVDQIIJST3KDF6T4A&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 20 Sep 2026 13:12:57 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727419_MingY_Kore_Kaite_Shine_09_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 畫完這個就去死 / Kore Kaite Shine [09][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:XZT7XIE6XOHTCBNAZ5MGUA7YLCXQRY6S&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 14 Sep 2026 13:11:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727013_MingY_Kore_Kaite_Shine_09_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 9
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[MingY] 画完这个就去死 / Kore Kaite Shine [09][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:O53WNPXOI5TRX2FSAGXGCSVZTV65AU2H&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 14 Sep 2026 13:11:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727012_MingY_Kore_Kaite_Shine_09_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "MingY"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Draw This Then Die S01E09 1080p CR WEB-DL MULTi AAC2.0 H.264 (Kore Kaite Shine, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:13c89501f3c049e94b671a8f15907f5b0bfda973&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E09%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Kore%20Ka",
+      "infohash": "13c89501f3c049e94b671a8f15907f5b0bfda973",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 17:29:03 -0000",
+      "page_url": "https://nyaa.si/download/2156346.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Draw This Then Die S01E09 1080p CR WEB-DL DUAL AAC2.0 H.264 (Kore Kaite Shine, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:83208150deaf2c7f98cdff8dbe0ef2ac9f3559fa&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E09%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Kore%20Kai",
+      "infohash": "83208150deaf2c7f98cdff8dbe0ef2ac9f3559fa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 17:17:17 -0000",
+      "page_url": "https://nyaa.si/download/2156344.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Draw This Then Die S01E09 1080p NF WEB-DL DUAL AAC2.0 H.264 (Kore Kaite Shine, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e4d083395ee508460b2f9ddd762ed86610b53ff0&dn=%5BToonsHub%5D%20Draw%20This%20Then%20Die%20S01E09%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Kore%20Kai",
+      "infohash": "e4d083395ee508460b2f9ddd762ed86610b53ff0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 17:16:36 -0000",
+      "page_url": "https://nyaa.si/download/2156343.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Draw This Then Die S01E09 Surfing the Cyber Seas Draw for Yourself Not for Others 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kore Kaite Shine, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:975485f222400fa96a7470f81a40ef0e666f42fc&dn=Draw%20This%20Then%20Die%20S01E09%20Surfing%20the%20Cyber%20Seas%20Draw%20for%20Yourself%20Not%20for%20Other",
+      "infohash": "975485f222400fa96a7470f81a40ef0e666f42fc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:48:13 -0000",
+      "page_url": "https://nyaa.si/download/2156270.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] Draw This, Then Die! S01E09 1080p CR WEB-DL AAC 2.0 H.264 | Kore Kaite Shine",
+      "magnet": "magnet:?xt=urn:btih:7a37ca9b38c248e3b714333b27a34d7680b620d5&dn=%5BAnoZu%5D%20Draw%20This%2C%20Then%20Die%21%20S01E09%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Kore%20Kaite%20S",
+      "infohash": "7a37ca9b38c248e3b714333b27a34d7680b620d5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:39:45 -0000",
+      "page_url": "https://nyaa.si/download/2156262.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Cattleya] Draw This, Then Die! - S01E09 - Surfing the Cyber Seas Draw for Yourself Not for Others (CR WEB-DL 1080p AAC x264) [E168A464] | Kore Kaite Shine",
+      "magnet": "magnet:?xt=urn:btih:0221b257852328b2d5181e3099a4fd0626d40537&dn=%5BCattleya%5D%20Draw%20This%2C%20Then%20Die%21%20-%20S01E09%20-%20Surfing%20the%20Cyber%20Seas%20Draw%20for%20Yours",
+      "infohash": "0221b257852328b2d5181e3099a4fd0626d40537",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:38:39 -0000",
+      "page_url": "https://nyaa.si/download/2156261.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kore Kaite Shine - 09 (1080p) [239036ED].mkv",
+      "magnet": "magnet:?xt=urn:btih:151c72ac4e32528ef9ba99f464dc251d36a72a3a&dn=%5BSubsPlease%5D%20Kore%20Kaite%20Shine%20-%2009%20%281080p%29%20%5B239036ED%5D.mkv",
+      "infohash": "151c72ac4e32528ef9ba99f464dc251d36a72a3a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:37:03 -0000",
+      "page_url": "https://nyaa.si/download/2156258.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Draw This Then Die S01E09 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Kore Kaite Shine, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:85e4f84096fc93db87bb224ba00c33bd22fedb96&dn=Draw%20This%20Then%20Die%20S01E09%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28Kore%20Kaite%20Sh",
+      "infohash": "85e4f84096fc93db87bb224ba00c33bd22fedb96",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:34:37 -0000",
+      "page_url": "https://nyaa.si/download/2156247.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Draw This Then Die S01E09 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Kore Kaite Shine, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:74dc04a05f62f3349789add52c8cdff098ca3f81&dn=Draw%20This%20Then%20Die%20S01E09%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20%28Kore%20Kaite%20S",
+      "infohash": "74dc04a05f62f3349789add52c8cdff098ca3f81",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:32:52 -0000",
+      "page_url": "https://nyaa.si/download/2156246.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kore Kaite Shine - 09 [720p CR WEB-DL AVC AAC][MultiSub][73301FCA]",
+      "magnet": "magnet:?xt=urn:btih:48e506a0483da41096bc83d01bdc9da421b29af7&dn=%5BErai-raws%5D%20Kore%20Kaite%20Shine%20-%2009%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B73301FCA%5D",
+      "infohash": "48e506a0483da41096bc83d01bdc9da421b29af7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:41:16 -0000",
+      "page_url": "https://nyaa.si/download/2156266.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kore Kaite Shine - 09 (720p) [B823964A].mkv",
+      "magnet": "magnet:?xt=urn:btih:2d43446ea5988df34b3d6f7b248eee173927dfa4&dn=%5BSubsPlease%5D%20Kore%20Kaite%20Shine%20-%2009%20%28720p%29%20%5BB823964A%5D.mkv",
+      "infohash": "2d43446ea5988df34b3d6f7b248eee173927dfa4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:36:19 -0000",
+      "page_url": "https://nyaa.si/download/2156253.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kore Kaite Shine - 09 [480p CR WEB-DL AVC AAC][MultiSub][D4B03AA8]",
+      "magnet": "magnet:?xt=urn:btih:ee98fcb7d6dde328a853cd18394886ecb5209461&dn=%5BErai-raws%5D%20Kore%20Kaite%20Shine%20-%2009%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BD4B03AA8%5D",
+      "infohash": "ee98fcb7d6dde328a853cd18394886ecb5209461",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:41:27 -0000",
+      "page_url": "https://nyaa.si/download/2156267.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kore Kaite Shine - 09 (480p) [6400748E].mkv",
+      "magnet": "magnet:?xt=urn:btih:65ff690d130a115cb179c17f6dd03f5cefa77f7e&dn=%5BSubsPlease%5D%20Kore%20Kaite%20Shine%20-%2009%20%28480p%29%20%5B6400748E%5D.mkv",
+      "infohash": "65ff690d130a115cb179c17f6dd03f5cefa77f7e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Sep 2026 15:35:47 -0000",
+      "page_url": "https://nyaa.si/download/2156251.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

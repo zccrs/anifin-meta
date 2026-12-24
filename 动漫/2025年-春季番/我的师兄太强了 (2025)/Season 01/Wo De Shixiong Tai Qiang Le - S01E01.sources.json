@@ -1,1 +1,78 @@
-{"schema":1,"work_id":"ba6c00254233","title":"我的师兄太强了","year":"2025","tmdb":"287939","path":"动漫/2025年-春季番/我的师兄太强了 (2025)","season":1,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 我的师兄太强了 / My Senior Brother is Too Strong - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250410/e0870b008f64fe70cf49b837e6e434f3dbe54542.torrent","size":413558368,"pub":"2025-04-10T15:22:59.565394","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "ba6c00254233",
+  "title": "我的师兄太强了",
+  "year": "2025",
+  "tmdb": "287939",
+  "path": "动漫/2025年-春季番/我的师兄太强了 (2025)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 我的师兄太强了 / My Senior Brother is Too Strong - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250410/e0870b008f64fe70cf49b837e6e434f3dbe54542.torrent",
+      "size": 413558368,
+      "pub": "2025-04-10T15:22:59.565394",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] My Senior Brother is Too Strong S01E01 1080p B-Global WEB-DL AAC2.0 H.265 (Wo De Shixiong Tai Qiang Le, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:2b0bb1203b1baac0c2ac793661620d51dab07462&dn=%5BToonsHub%5D%20My%20Senior%20Brother%20is%20Too%20Strong%20S01E01%201080p%20B-Global%20WEB-DL%20AAC2.0%20H",
+      "infohash": "2b0bb1203b1baac0c2ac793661620d51dab07462",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 01 Apr 2025 09:13:03 -0000",
+      "page_url": "https://nyaa.si/download/1954597.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] My Senior Brother is Too Strong S01E01 1080p B-Global WEB-DL AAC2.0 H.264 (Wo De Shixiong Tai Qiang Le, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:6b57f2ff1cf40aa8222df6b76b62d1a53c47c25e&dn=%5BToonsHub%5D%20My%20Senior%20Brother%20is%20Too%20Strong%20S01E01%201080p%20B-Global%20WEB-DL%20AAC2.0%20H",
+      "infohash": "6b57f2ff1cf40aa8222df6b76b62d1a53c47c25e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 01 Apr 2025 09:13:08 -0000",
+      "page_url": "https://nyaa.si/download/1954598.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

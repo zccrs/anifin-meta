@@ -1,1 +1,315 @@
-{"schema":1,"work_id":"4ed08c38a8ee","title":"记忆管理局","year":"2026","tmdb":"280564","path":"动漫/2026年-夏季番/记忆管理局 (2026)","season":1,"episode":3,"default_index":0,"sources":[{"source":"nyaa","season":1,"release_title":"[Doomdos] - 记忆管理局 - 第3话 - [4K]","magnet":"magnet:?xt=urn:btih:176c5a7e47a7fc893981577958849114e806b802&dn=%5BDoomdos%5D%20-%20%E8%AE%B0%E5%BF%86%E7%AE%A1%E7%90%86%E5%B1%80%20-%20%E7%AC%AC3%E8%AF%9D%20-%20%5B4K%5D","infohash":"176c5a7e47a7fc893981577958849114e806b802","torrent_url":"","size":0,"pub":"Sun, 02 Aug 2026 04:57:47 -0000","score":1000,"quality":{"resolution":"2160p","group":"Doomdos"},"episode":3},{"source":"mikan_cn","season":1,"release_title":"[Prejudice-Studio] 记忆管理局 False Memory - 03 [Bilibili WEB-DL 1080P AVC 8Bit EAC-3&AAC MKV][简英内嵌 CHS&ENG Sub]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260803/cc2c245ad70018ee8a203ca37782042b9a61f4b2.torrent","size":466616320,"pub":"2026-08-03T15:57:59.055422","score":620,"quality":{"resolution":"1080p","bit_depth":8,"video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Prejudice-Studio"},"episode":3},{"source":"acg_rip","season":1,"release_title":"[Prejudice-Studio] 记忆管理局 The Memory Bureau - 03 [Bilibili WEB-DL 1080P AVC 8Bit AAC MP4][简英内嵌 CHS&ENG Sub]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/359777.torrent","size":443905024,"pub":"Sat, 01 Aug 2026 21:28:33 -0700","score":620,"quality":{"resolution":"1080p","bit_depth":8,"video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Prejudice-Studio"},"episode":3}]}
+{
+  "schema": 1,
+  "work_id": "4ed08c38a8ee",
+  "title": "记忆管理局",
+  "year": "2026",
+  "tmdb": "280564",
+  "path": "动漫/2026年-夏季番/记忆管理局 (2026)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 记忆管理局 - 第3话 - [4K]",
+      "magnet": "magnet:?xt=urn:btih:176c5a7e47a7fc893981577958849114e806b802&dn=%5BDoomdos%5D%20-%20%E8%AE%B0%E5%BF%86%E7%AE%A1%E7%90%86%E5%B1%80%20-%20%E7%AC%AC3%E8%AF%9D%20-%20%5B4K%5D",
+      "infohash": "176c5a7e47a7fc893981577958849114e806b802",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 04:57:47 -0000",
+      "score": 1000,
+      "quality": {
+        "resolution": "2160p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 记忆管理局 False Memory - 03 [Bilibili WEB-DL 1080P AVC 8Bit EAC-3&AAC MKV][简英内嵌 CHS&ENG Sub]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260803/cc2c245ad70018ee8a203ca37782042b9a61f4b2.torrent",
+      "size": 466616320,
+      "pub": "2026-08-03T15:57:59.055422",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 3
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 记忆管理局 The Memory Bureau - 03 [Bilibili WEB-DL 1080P AVC 8Bit AAC MP4][简英内嵌 CHS&ENG Sub]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/359777.torrent",
+      "size": 443905024,
+      "pub": "Sat, 01 Aug 2026 21:28:33 -0700",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] False Memory S01E03 2160p BSITE WEB-DL AAC2.0 HDR10 H.265 (Jiyi Guanli Ju, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ff675519383179be70204dc3638ca4581b1ce1c7&dn=%5BToonsHub%5D%20False%20Memory%20S01E03%202160p%20BSITE%20WEB-DL%20AAC2.0%20HDR10%20H.265%20%28Jiyi%20Guanl",
+      "infohash": "ff675519383179be70204dc3638ca4581b1ce1c7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 12:50:41 -0000",
+      "page_url": "https://nyaa.si/download/2140789.torrent",
+      "score": 1075,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 记忆管理局 False Memory - 03 [Bilibili WEB-DL 1080P AVC 8Bit EAC-3&AAC MKV][简英内嵌 CHS&ENG Sub]",
+      "magnet": "magnet:?xt=urn:btih:ZQWCIWWXAAMO5CRAHSRXPAQEFONGD5FS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 03 Aug 2026 15:58:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/724100_Prejudice-Studio_False_Memory_-_03_Bilibili_WEB-DL_1080P_AVC_8Bit_EAC-3_AAC_MKV_CHS_ENG_Sub.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 3
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 记忆管理局 The Memory Bureau - 03 [Bilibili WEB-DL 1080P AVC 8Bit AAC MP4][简英内嵌 CHS&ENG Sub]",
+      "magnet": "magnet:?xt=urn:btih:3SCZR4ZW4LXZOLZDUUOFP3677W4BUWUI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 02 Aug 2026 12:27:58 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/724020_Prejudice-Studio_The_Memory_Bureau_-_03_Bilibili_WEB-DL_1080P_AVC_8Bit_AAC_MP4_CHS_ENG_Sub.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 记忆管理局 False Memory - 03 [Bilibili WEB-DL 1080P AVC 8Bit EAC-3&AAC MKV][简英内嵌 CHS&ENG Sub]",
+      "magnet": "magnet:?xt=urn:btih:cc2c245ad70018ee8a203ca37782042b9a61f4b2&dn=%5BPrejudice-Studio%5D%20%E8%AE%B0%E5%BF%86%E7%AE%A1%E7%90%86%E5%B1%80%20False%20Memory%20-%2003%20%5BBilibili%20WEB-DL%201080P%20AVC%208Bit%20EAC-3",
+      "infohash": "cc2c245ad70018ee8a203ca37782042b9a61f4b2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 03 Aug 2026 07:57:47 -0000",
+      "page_url": "https://nyaa.si/download/2141222.torrent",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Prejudice-Studio] 记忆管理局 The Memory Bureau - 03 [Bilibili WEB-DL 1080P AVC 8Bit AAC MP4][简英内嵌 CHS&ENG Sub]",
+      "magnet": "magnet:?xt=urn:btih:dc8598f336e2ef972f23a51c57efdffdb81a5a88&dn=%5BPrejudice-Studio%5D%20%E8%AE%B0%E5%BF%86%E7%AE%A1%E7%90%86%E5%B1%80%20The%20Memory%20Bureau%20-%2003%20%5BBilibili%20WEB-DL%201080P%20AVC%208Bit%20",
+      "infohash": "dc8598f336e2ef972f23a51c57efdffdb81a5a88",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 04:16:05 -0000",
+      "page_url": "https://nyaa.si/download/2140580.torrent",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Prejudice-Studio"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] False Memory - S01E03 (记忆管理局; Jiyi Guanli Ju (2026); The Memory Bureau) [BILI.WEB-DL 1080P HEVC, AAC, D-SUB][0F665D26]",
+      "magnet": "magnet:?xt=urn:btih:6b5d0bfdc2c882200161190281d92c7ecd08b277&dn=%5BGecko%5D%20False%20Memory%20-%20S01E03%20%28%E8%AE%B0%E5%BF%86%E7%AE%A1%E7%90%86%E5%B1%80%3B%20Jiyi%20Guanli%20Ju%20%282026%29%3B%20The%20Memory%20Bureau%29%20",
+      "infohash": "6b5d0bfdc2c882200161190281d92c7ecd08b277",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 03 Aug 2026 17:24:34 -0000",
+      "page_url": "https://nyaa.si/download/2141478.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FALSE MEMORY S01E03 1080p BILI WEB-DL AAC2.0 H.265 (Jiyi Guanli Ju, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4d9dc2106e10cfec817769b773282d34eb21e3d2&dn=%5BToonsHub%5D%20FALSE%20MEMORY%20S01E03%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Jiyi%20Guanli%20Ju%2C%20M",
+      "infohash": "4d9dc2106e10cfec817769b773282d34eb21e3d2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 03 Aug 2026 17:24:24 -0000",
+      "page_url": "https://nyaa.si/download/2141477.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsWhen] False Memory (2026) - S01E03 (AMZN WEB-DL 1080p H.264 DDP 2.0) | Jiyi Guanli Ju (2026) | 记忆管理局",
+      "magnet": "magnet:?xt=urn:btih:c72508f81090bb11c298cde445bc3a1bc6257c44&dn=%5BSubsWhen%5D%20False%20Memory%20%282026%29%20-%20S01E03%20%28AMZN%20WEB-DL%201080p%20H.264%20DDP%202.0%29%20%7C%20Jiyi",
+      "infohash": "c72508f81090bb11c298cde445bc3a1bc6257c44",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 01 Sep 2026 14:53:33 -0000",
+      "page_url": "https://nyaa.si/download/2154845.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "SubsWhen"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] False Memory S01E03 1080p AMZN WEB-DL DDP2.0 H.264 (Jiyi Guanli Ju, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:442a58792718b90a4bc7ab43a0c9e9a648e81728&dn=%5BToonsHub%5D%20False%20Memory%20S01E03%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Jiyi%20Guanli%20Ju%2C%20M",
+      "infohash": "442a58792718b90a4bc7ab43a0c9e9a648e81728",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Aug 2026 00:38:06 -0000",
+      "page_url": "https://nyaa.si/download/2145046.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] False Memory S01E03 REPACK 1080p BSITE WEB-DL AAC2.0 H.264 (Jiyi Guanli Ju, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3ddcf3e64e2f968fd2ec84849d1906a2725bde14&dn=%5BToonsHub%5D%20False%20Memory%20S01E03%20REPACK%201080p%20BSITE%20WEB-DL%20AAC2.0%20H.264%20%28Jiyi%20Guan",
+      "infohash": "3ddcf3e64e2f968fd2ec84849d1906a2725bde14",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 11 Aug 2026 14:34:19 -0000",
+      "page_url": "https://nyaa.si/download/2144867.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FALSE MEMORY S01E03 REPACK 1080p BILI WEB-DL AAC2.0 H.264 (Jiyi Guanli Ju, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e5a50a194f47f093a701840e295dfbe6b9adfd8f&dn=%5BToonsHub%5D%20FALSE%20MEMORY%20S01E03%20REPACK%201080p%20BILI%20WEB-DL%20AAC2.0%20H.264%20%28Jiyi%20Guanl",
+      "infohash": "e5a50a194f47f093a701840e295dfbe6b9adfd8f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 03 Aug 2026 17:17:14 -0000",
+      "page_url": "https://nyaa.si/download/2141470.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Doomdos] - 记忆管理局 - 第3话 - [1080p]",
+      "magnet": "magnet:?xt=urn:btih:a3b08b6019fe1902b3db730a7d8d92365973f45e&dn=%5BDoomdos%5D%20-%20%E8%AE%B0%E5%BF%86%E7%AE%A1%E7%90%86%E5%B1%80%20-%20%E7%AC%AC3%E8%AF%9D%20-%20%5B1080p%5D",
+      "infohash": "a3b08b6019fe1902b3db730a7d8d92365973f45e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 04:53:39 -0000",
+      "page_url": "https://nyaa.si/download/2140609.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Doomdos"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"b3d9e3fc84de","title":"元祖！BanG Dream Chan","year":"2025","tmdb":"301747","path":"动漫/2025年-秋季番/元祖！BanG Dream Chan (2025)","season":1,"episode":30,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 元祖！BanG Dream Chan / Ganso! Bandori-chan - 30 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260501/6f15bff2fddcc39fe3393e259f4afa6de13b40da.torrent","size":47395636,"pub":"2026-05-01T01:05:32.512835","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":30}]}
+{
+  "schema": 1,
+  "work_id": "b3d9e3fc84de",
+  "title": "元祖！BanG Dream Chan",
+  "year": "2025",
+  "tmdb": "301747",
+  "path": "动漫/2025年-秋季番/元祖！BanG Dream Chan (2025)",
+  "season": 1,
+  "episode": 30,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 元祖！BanG Dream Chan / Ganso! Bandori-chan - 30 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260501/6f15bff2fddcc39fe3393e259f4afa6de13b40da.torrent",
+      "size": 47395636,
+      "pub": "2026-05-01T01:05:32.512835",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 30
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] GANSO BanG Dream Chan S01E30 1080p AMZN WEB-DL DDP2.0 H.264 (Ganso! Bandori-chan, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:77d689db721183092c374dc9172a448b09c8c651&dn=%5BToonsHub%5D%20GANSO%20BanG%20Dream%20Chan%20S01E30%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Ganso%21%20B",
+      "infohash": "77d689db721183092c374dc9172a448b09c8c651",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 30 Apr 2026 13:04:43 -0000",
+      "page_url": "https://nyaa.si/download/2104515.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 30
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

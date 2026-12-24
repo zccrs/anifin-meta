@@ -1,1 +1,97 @@
-{"schema":1,"work_id":"8a02aa1856ea","title":"驭灵师","year":"2026","tmdb":"280095","path":"动漫/2026年-冬季番/驭灵师 (2026)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 驭灵师 / B.King - 12 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260502/195dafd832260f22117a559489f4ed1bac66951b.torrent","size":506671936,"pub":"2026-05-02T11:00:50.067837","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "8a02aa1856ea",
+  "title": "驭灵师",
+  "year": "2026",
+  "tmdb": "280095",
+  "path": "动漫/2026年-冬季番/驭灵师 (2026)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 驭灵师 / B.King - 12 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260502/195dafd832260f22117a559489f4ed1bac66951b.torrent",
+      "size": 506671936,
+      "pub": "2026-05-02T11:00:50.067837",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] B King S01E12 1080p BILI WEB-DL AAC2.0 H.265 (Yu Ling Shi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c6161a65497d7945f766438b8dd38b1338a57e9a&dn=%5BToonsHub%5D%20B%20King%20S01E12%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Yu%20Ling%20Shi%2C%20Multi-Subs",
+      "infohash": "c6161a65497d7945f766438b8dd38b1338a57e9a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 02 May 2026 03:00:55 -0000",
+      "page_url": "https://nyaa.si/download/2105211.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] B.King - S01E12 (驭灵师; Yu Ling Shi) [BILI.WEB-DL 1080P AVC, AAC, M-SUB][6D2928A2]",
+      "magnet": "magnet:?xt=urn:btih:e5415844a53166ff007d169d8a67710951dd580a&dn=%5BGecko%5D%20B.King%20-%20S01E12%20%28%E9%A9%AD%E7%81%B5%E5%B8%88%3B%20Yu%20Ling%20Shi%29%20%5BBILI.WEB-DL%201080P%20AVC%2C%20AAC%2C%20M-SUB%5D%5B6",
+      "infohash": "e5415844a53166ff007d169d8a67710951dd580a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 02 May 2026 03:04:08 -0000",
+      "page_url": "https://nyaa.si/download/2105213.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] B King S01E12 1080p ADN WEB-DL AAC2.0 H.264 (Yu Ling Shi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:95dc2e46ebf5d5e22e01d53ee33777c91efcadff&dn=%5BToonsHub%5D%20B%20King%20S01E12%201080p%20ADN%20WEB-DL%20AAC2.0%20H.264%20%28Yu%20Ling%20Shi%2C%20Multi-Subs%29",
+      "infohash": "95dc2e46ebf5d5e22e01d53ee33777c91efcadff",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 02 May 2026 03:02:26 -0000",
+      "page_url": "https://nyaa.si/download/2105212.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,382 @@
-{"schema":1,"work_id":"660e37f7453f","title":"其实，我是最强的？","year":"2023","tmdb":"209649","path":"动漫/2023年-夏季番/其实，我是最强的？ (2023)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[天月搬运组] 其实，我是最强的？ / Jitsu wa Ore, Saikyou deshita？ - 11 [1080P][繁体内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230925/7481549a106afe062f4c91629be3e23d17ea82b9.torrent","size":253881216,"pub":"2023-09-25T03:47:52.185","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"天月搬运组"},"episode":11},{"source":"dmhy","season":1,"release_title":"[天月搬運組] 其實，我是最強的？ / Jitsu wa Ore, Saikyou deshita？ - 11 [1080P][繁體內嵌]","magnet":"magnet:?xt=urn:btih:OSAVJGQQNL7AML2MSFRJXY7CHUL6VAVZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce","infohash":"7481549a106afe062f4c91629be3e23d17ea82b9","torrent_url":"","size":1,"pub":"Mon, 25 Sep 2023 03:47:53 +0800","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"天月搬運組"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[ANi] Jitsu wa Ore Saikyō deshita -  其实，我是最强的？ - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230924/a20d8dfebb56e0550ef40230a007e4309517e7e5.torrent","size":459066560,"pub":"2023-09-24T02:02:29.745","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "660e37f7453f",
+  "title": "其实，我是最强的？",
+  "year": "2023",
+  "tmdb": "209649",
+  "path": "动漫/2023年-夏季番/其实，我是最强的？ (2023)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[天月搬运组] 其实，我是最强的？ / Jitsu wa Ore, Saikyou deshita？ - 11 [1080P][繁体内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230925/7481549a106afe062f4c91629be3e23d17ea82b9.torrent",
+      "size": 253881216,
+      "pub": "2023-09-25T03:47:52.185",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬运组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[天月搬運組] 其實，我是最強的？ / Jitsu wa Ore, Saikyou deshita？ - 11 [1080P][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:OSAVJGQQNL7AML2MSFRJXY7CHUL6VAVZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "7481549a106afe062f4c91629be3e23d17ea82b9",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Sep 2023 03:47:53 +0800",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬運組"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Jitsu wa Ore Saikyō deshita -  其实，我是最强的？ - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230924/a20d8dfebb56e0550ef40230a007e4309517e7e5.torrent",
+      "size": 459066560,
+      "pub": "2023-09-24T02:02:29.745",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Jitsu wa Ore, Saikyou Deshita - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:3d2305a32447f47e3c5fc273a9c0698ac8be2ea4&dn=%5BDKB%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20Deshita%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs",
+      "infohash": "3d2305a32447f47e3c5fc273a9c0698ac8be2ea4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 20:42:31 -0000",
+      "page_url": "https://nyaa.si/download/1720649.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Jitsu wa Ore, Saikyou deshita - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:ab985bb1bff574c9e8147f2f292e015c4e5ad717&dn=%5BASW%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "ab985bb1bff574c9e8147f2f292e015c4e5ad717",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 19:26:53 -0000",
+      "page_url": "https://nyaa.si/download/1720632.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[天月搬運組] 其實，我是最強的？ / Jitsu wa Ore, Saikyou deshita？ - 11 [1080P][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:OSAVJGQQNL7AML2MSFRJXY7CHUL6VAVZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fanidex.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.anirena.com%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 25 Sep 2023 03:47:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651975_Jitsu_wa_Ore_Saikyou_deshita_-_11_1080P.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "天月搬運組"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Jitsu wa Ore, Saikyou deshita? S01E11 [1080p] [HEVC WEBRip] (Am I Actually the Strongest?)",
+      "magnet": "magnet:?xt=urn:btih:e2886939dc6f7c416e3a8e5e138636ad66ac1c0a&dn=%5BEMBER%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%3F%20S01E11%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Am%20I%20Actual",
+      "infohash": "e2886939dc6f7c416e3a8e5e138636ad66ac1c0a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 24 Sep 2023 13:54:23 -0000",
+      "page_url": "https://nyaa.si/download/1720905.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Jitsu wa Ore, Saikyou deshita - 11 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:613e59e44b68084ca8a1a6e9d97d6c551aaff570&dn=%5BErai-raws%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20",
+      "infohash": "613e59e44b68084ca8a1a6e9d97d6c551aaff570",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 23:47:48 -0000",
+      "page_url": "https://nyaa.si/download/1720695.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 其實，我是最強的？ / Jitsu wa Ore, Saikyou deshita？ - 11 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "magnet:?xt=urn:btih:4QJP5JACSCRL2DFM5RPPOBLEV46UKISU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.com%3A6869%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 24 Sep 2023 14:15:37 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651890_Lilith-Raws_Jitsu_wa_Ore_Saikyou_deshita_-_11_Baha_WebDL_1080p_AVC_AAC_CHT.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Am I Actually the Strongest - S01E11 [English Dub] [CR WEB-DL 1080p] [0093DBD3] (Jitsu wa Ore, Saikyou Deshita?)",
+      "magnet": "magnet:?xt=urn:btih:1fc79896d4cac8a8dc6fb434b876fb95399c9eb0&dn=%5BYameii%5D%20Am%20I%20Actually%20the%20Strongest%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B0",
+      "infohash": "1fc79896d4cac8a8dc6fb434b876fb95399c9eb0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 07 Oct 2023 21:18:56 -0000",
+      "page_url": "https://nyaa.si/download/1726085.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Jitsu wa Ore, Saikyou deshita - 11 (1080p) [429C8391].mkv",
+      "magnet": "magnet:?xt=urn:btih:9b8f4b2ae640abdc2f374098450dc0d7f6e50be8&dn=%5BSubsPlease%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%281080p%29%20%5B429C8391%5D.mkv",
+      "infohash": "9b8f4b2ae640abdc2f374098450dc0d7f6e50be8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 18:52:41 -0000",
+      "page_url": "https://nyaa.si/download/1720604.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Jitsu wa Ore, Saikyou deshita - 11 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:6a1ee791ea63aec5b9e1d9efdab95c6129054ca3&dn=%5BErai-raws%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5B",
+      "infohash": "6a1ee791ea63aec5b9e1d9efdab95c6129054ca3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 18:46:31 -0000",
+      "page_url": "https://nyaa.si/download/1720594.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[New-raws] Jitsu wa Ore, Saikyou deshita - 11 [1080p] [ENG].mkv",
+      "magnet": "magnet:?xt=urn:btih:3e6d9fc38c351668ec6ac06ff35853f859eaffc2&dn=%5BNew-raws%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%5B1080p%5D%20%5BENG%5D.mkv",
+      "infohash": "3e6d9fc38c351668ec6ac06ff35853f859eaffc2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 23:42:53 -0000",
+      "page_url": "https://nyaa.si/download/1720693.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "New-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[芝士动物朋友]其实，我是最强的？ / Jitsu wa Ore, Saikyou deshita？[11][CR-WebRip][720p+420p8][AVC+AAC][简体内嵌]【新组招募】",
+      "magnet": "magnet:?xt=urn:btih:KHHCOQAW6TTCAPXA7O5VKKWDFENZ3OJ3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 24 Sep 2023 17:55:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651927_Jitsu_wa_Ore_Saikyou_deshita_11_CR-WebRip_720p_420p8_AVC_AAC.html",
+      "score": 270,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "芝士动物朋友"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Am I Actually the Strongest - S01E11 [English Dub] [CR WEB-DL 720p] [86D89462] (Jitsu wa Ore, Saikyou Deshita?)",
+      "magnet": "magnet:?xt=urn:btih:57a7ecb64bbd775fe545e059bce3c200924246df&dn=%5BYameii%5D%20Am%20I%20Actually%20the%20Strongest%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B86",
+      "infohash": "57a7ecb64bbd775fe545e059bce3c200924246df",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 07 Oct 2023 21:23:30 -0000",
+      "page_url": "https://nyaa.si/download/1726086.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Jitsu wa Ore, Saikyou deshita - 11 (720p) [E1CF2986].mkv",
+      "magnet": "magnet:?xt=urn:btih:8f6442b5143942c526903412102571c23f0c02a7&dn=%5BSubsPlease%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%28720p%29%20%5BE1CF2986%5D.mkv",
+      "infohash": "8f6442b5143942c526903412102571c23f0c02a7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 18:52:04 -0000",
+      "page_url": "https://nyaa.si/download/1720602.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Jitsu wa Ore, Saikyou deshita - 11 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:6bfcb605d4a99f69736689a0bf9034ebeef295ad&dn=%5BErai-raws%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BP",
+      "infohash": "6bfcb605d4a99f69736689a0bf9034ebeef295ad",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 18:46:43 -0000",
+      "page_url": "https://nyaa.si/download/1720595.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[芝士动物朋友]其实，我是最强的？ / Jitsu wa Ore, Saikyou deshita？[11][CR-WebRip][990p+420p10][HEVC+OPUS][简繁内封]【新组招募】",
+      "magnet": "magnet:?xt=urn:btih:OC4HETAPGSWMSPSGZ72XB35MCEHYGS64&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 24 Sep 2023 17:49:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/651926_Jitsu_wa_Ore_Saikyou_deshita_11_CR-WebRip_990p_420p10_HEVC_OPUS.html",
+      "score": 165,
+      "quality": {
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "芝士动物朋友"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Jitsu wa Ore, Saikyou deshita - 11 (480p) [6A7A4900].mkv",
+      "magnet": "magnet:?xt=urn:btih:5e285dcf763599ffa3b065e9f6d8f0998167f8b8&dn=%5BSubsPlease%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%28480p%29%20%5B6A7A4900%5D.mkv",
+      "infohash": "5e285dcf763599ffa3b065e9f6d8f0998167f8b8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 18:51:59 -0000",
+      "page_url": "https://nyaa.si/download/1720601.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Jitsu wa Ore, Saikyou deshita - 11 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:0bbddb5784dd9e2c72df72747ab382daf6ada6fb&dn=%5BErai-raws%5D%20Jitsu%20wa%20Ore%2C%20Saikyou%20deshita%20-%2011%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BP",
+      "infohash": "0bbddb5784dd9e2c72df72747ab382daf6ada6fb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 23 Sep 2023 18:47:19 -0000",
+      "page_url": "https://nyaa.si/download/1720596.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,534 @@
-{"schema":1,"work_id":"cdaca9f03ad6","title":"杀手青春","year":"2026","tmdb":"300131","path":"动漫/2026年-春季番/杀手青春 (2026)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260711/7f4a8a3addaf633ab733a03309e4b65b79a06707.torrent","size":717404224,"pub":"2026-07-11T00:57:43.469","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"【喵萌奶茶屋】★04月新番★[杀手青春 / KILL BLUE / Kill Ao][11][1080p][繁日双语]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260710/24247e86c905ca4ead386a618a9b321d3176cbce.torrent","size":482974112,"pub":"2026-07-10T23:07:00","score":640,"quality":{"resolution":"1080p","subtitles":"中文","group":"喵萌奶茶屋"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[ANi] KILL BLUE /  杀手青春 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260620/7f85af795fc3e706db9473291bf1d25b64b12fda.torrent","size":511705088,"pub":"2026-06-20T22:33:50.242728","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "cdaca9f03ad6",
+  "title": "杀手青春",
+  "year": "2026",
+  "tmdb": "300131",
+  "path": "动漫/2026年-春季番/杀手青春 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260711/7f4a8a3addaf633ab733a03309e4b65b79a06707.torrent",
+      "size": 717404224,
+      "pub": "2026-07-11T00:57:43.469",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[杀手青春 / KILL BLUE / Kill Ao][11][1080p][繁日双语]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260710/24247e86c905ca4ead386a618a9b321d3176cbce.torrent",
+      "size": 482974112,
+      "pub": "2026-07-10T23:07:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] KILL BLUE /  杀手青春 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260620/7f85af795fc3e706db9473291bf1d25b64b12fda.torrent",
+      "size": 511705088,
+      "pub": "2026-06-20T22:33:50.242728",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 杀手青春 / KILL BLUE / Kill Ao - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:P5FIUOW5V5RTVNZTUAZQTZFWLN42AZYH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 11 Jul 2026 00:57:41 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/722458_LoliHouse_KILL_BLUE_Kill_Ao_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Kill Ao - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:02a8d516894cccbbb1465a764dd4247dd561f6d1&dn=%5BDKB%5D%20Kill%20Ao%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "02a8d516894cccbbb1465a764dd4247dd561f6d1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 19:09:24 -0000",
+      "page_url": "https://nyaa.si/download/2123879.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kill Ao - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:cdb88bff7bc353311ef8ef59dbee363011581d78&dn=%5BASW%5D%20Kill%20Ao%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "cdb88bff7bc353311ef8ef59dbee363011581d78",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 15:22:34 -0000",
+      "page_url": "https://nyaa.si/download/2123705.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[殺手青春 / KILL BLUE / Kill Ao][11][1080p][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:EQSH5BWJAXFE5LJYNJQYVGZSDUYXNS6O&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Jul 2026 23:07:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/722446_04_KILL_BLUE_Kill_Ao_11_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[杀手青春 / KILL BLUE / Kill Ao][11][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:4CON3NBIOOMWQ4MW2W6GI4GSZXTZFDWY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Jul 2026 23:07:39 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/722445_04_KILL_BLUE_Kill_Ao_11_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kill Ao - 11 [1080p CR WEBRip HEVC AAC][MultiSub][C2BF3669]",
+      "magnet": "magnet:?xt=urn:btih:8a201e24c1f419cd0b7bb14154819d9272f57189&dn=%5BErai-raws%5D%20Kill%20Ao%20-%2011%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BC2BF3669%5D",
+      "infohash": "8a201e24c1f419cd0b7bb14154819d9272f57189",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 15:38:32 -0000",
+      "page_url": "https://nyaa.si/download/2123714.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kill Ao - 11 [1080p CR WEB-DL AVC AAC][MultiSub][3409BFD4]",
+      "magnet": "magnet:?xt=urn:btih:fbbf42c11253e68596bc5dc58f5408f0d519d333&dn=%5BErai-raws%5D%20Kill%20Ao%20-%2011%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B3409BFD4%5D",
+      "infohash": "fbbf42c11253e68596bc5dc58f5408f0d519d333",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:30:58 -0000",
+      "page_url": "https://nyaa.si/download/2123665.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KILL BLUE S01E11 1080p BILI WEB-DL AAC2.0 H.265 (Kill Ao, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ace5021a865272bbc7643dc5771712c0af5061c7&dn=%5BToonsHub%5D%20KILL%20BLUE%20S01E11%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Kill%20Ao%2C%20Multi-Subs%29",
+      "infohash": "ace5021a865272bbc7643dc5771712c0af5061c7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:32:23 -0000",
+      "page_url": "https://nyaa.si/download/2123675.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] KILL BLUE - S01E11 [English Dub] [CR WEB-DL 1080p H264 AAC] [9203EA1D] (Kill Ao)",
+      "magnet": "magnet:?xt=urn:btih:baa525d699699e4d52c85052e6d44b923f7279c8&dn=%5BYameii%5D%20KILL%20BLUE%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20AAC%5D%20%5B9203EA1D%5D%20",
+      "infohash": "baa525d699699e4d52c85052e6d44b923f7279c8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 11 Jul 2026 14:35:23 -0000",
+      "page_url": "https://nyaa.si/download/2131122.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KILL BLUE S01E11 The First Hitman Summit 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Kill Ao, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:39175a4b29f23012d900c512297dfe3404c1ce46&dn=KILL%20BLUE%20S01E11%20The%20First%20Hitman%20Summit%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VARYG",
+      "infohash": "39175a4b29f23012d900c512297dfe3404c1ce46",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 11 Jul 2026 14:32:12 -0000",
+      "page_url": "https://nyaa.si/download/2131119.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KILL BLUE S01E11 The First Hitman Summit 1080p NF DUAL WEB-DL AAC2.0 H 264-VARYG (Kill Ao, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c090c8db21f57848e0b3f871da330dbf8877b0c5&dn=KILL%20BLUE%20S01E11%20The%20First%20Hitman%20Summit%201080p%20NF%20DUAL%20WEB-DL%20AAC2.0%20H%20264-VARYG",
+      "infohash": "c090c8db21f57848e0b3f871da330dbf8877b0c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 09 Jul 2026 14:32:03 -0000",
+      "page_url": "https://nyaa.si/download/2130168.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KILL BLUE S01E11 1080p AMZN WEB-DL MULTi DDP2.0 H.264 (Kill Ao, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:893c99ed7285679c40d60e75f47054b98d7d67ad&dn=%5BToonsHub%5D%20KILL%20BLUE%20S01E11%201080p%20AMZN%20WEB-DL%20MULTi%20DDP2.0%20H.264%20%28Kill%20Ao%2C%20Multi",
+      "infohash": "893c99ed7285679c40d60e75f47054b98d7d67ad",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jul 2026 20:22:01 -0000",
+      "page_url": "https://nyaa.si/download/2129587.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KILL BLUE S01E11 1080p AMZN WEB-DL DUAL DDP2.0 H.264 (Kill Ao, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a83e04b13a6a85f45f68baffe26e3fdd36d594ef&dn=%5BToonsHub%5D%20KILL%20BLUE%20S01E11%201080p%20AMZN%20WEB-DL%20DUAL%20DDP2.0%20H.264%20%28Kill%20Ao%2C%20Dual-A",
+      "infohash": "a83e04b13a6a85f45f68baffe26e3fdd36d594ef",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jul 2026 11:54:59 -0000",
+      "page_url": "https://nyaa.si/download/2129356.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KILL BLUE S01E11 The First Hitman Summit 1080p AMZN WEB-DL DUAL DDP2.0 H 264-VARYG (Kill Ao, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7366caf7fc2c2249c292409220b4c5d3b8333be8&dn=KILL%20BLUE%20S01E11%20The%20First%20Hitman%20Summit%201080p%20AMZN%20WEB-DL%20DUAL%20DDP2.0%20H%20264-VAR",
+      "infohash": "7366caf7fc2c2249c292409220b4c5d3b8333be8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jul 2026 08:30:02 -0000",
+      "page_url": "https://nyaa.si/download/2129314.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KILL BLUE S01E11 The First Hitman Summit 1080p AMZN WEB-DL MULTi DDP2.0 H 264-VARYG (Kill Ao, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:78b7ca178ce3f68df8249a290bb87d53498d9c78&dn=KILL%20BLUE%20S01E11%20The%20First%20Hitman%20Summit%201080p%20AMZN%20WEB-DL%20MULTi%20DDP2.0%20H%20264-VA",
+      "infohash": "78b7ca178ce3f68df8249a290bb87d53498d9c78",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 04 Jul 2026 08:32:40 -0000",
+      "page_url": "https://nyaa.si/download/2127962.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KILL BLUE S01E11 1080p NF WEB-DL AAC2.0 H.264 (Kill Ao, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b5704c3fdebfb9c3d93ffd3e401aba0fd7cfc96c&dn=%5BToonsHub%5D%20KILL%20BLUE%20S01E11%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Kill%20Ao%2C%20Multi-Subs%29",
+      "infohash": "b5704c3fdebfb9c3d93ffd3e401aba0fd7cfc96c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 18:17:38 -0000",
+      "page_url": "https://nyaa.si/download/2123868.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KILL BLUE S01E11 The First Hitman Summit 1080p NF WEB-DL AAC2.0 H 264-VARYG (Kill Ao, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:346d87836619fdde8eebc8053bcd8c4f7334013f&dn=KILL%20BLUE%20S01E11%20The%20First%20Hitman%20Summit%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Kil",
+      "infohash": "346d87836619fdde8eebc8053bcd8c4f7334013f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:32:06 -0000",
+      "page_url": "https://nyaa.si/download/2123673.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kill Ao - 11 (1080p) [CBC70D81].mkv",
+      "magnet": "magnet:?xt=urn:btih:9ebc2907633cb934f7024537bddd15449f892b88&dn=%5BSubsPlease%5D%20Kill%20Ao%20-%2011%20%281080p%29%20%5BCBC70D81%5D.mkv",
+      "infohash": "9ebc2907633cb934f7024537bddd15449f892b88",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:32:01 -0000",
+      "page_url": "https://nyaa.si/download/2123672.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] KILL BLUE S01E11 1080p CR WEB-DL AAC2.0 H.264 (Kill Ao, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:794b975d02390719fa2a323b8d5c30b2b49687c5&dn=%5BToonsHub%5D%20KILL%20BLUE%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Kill%20Ao%2C%20Multi-Subs%29",
+      "infohash": "794b975d02390719fa2a323b8d5c30b2b49687c5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:31:59 -0000",
+      "page_url": "https://nyaa.si/download/2123671.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "KILL BLUE S01E11 1080p CR WEB-DL AAC2.0 H 264-VARYG (Kill Ao, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:20c54cdd28f38cc160131f16f2dcdbbec02e84c1&dn=KILL%20BLUE%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Kill%20Ao%2C%20Multi-Subs%29",
+      "infohash": "20c54cdd28f38cc160131f16f2dcdbbec02e84c1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:31:35 -0000",
+      "page_url": "https://nyaa.si/download/2123668.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kill Ao - 11 [720p CR WEB-DL AVC AAC][MultiSub][B9B71B2E]",
+      "magnet": "magnet:?xt=urn:btih:38a58cf6c8b52eee98f4b2e5fde3e9c24fdd5359&dn=%5BErai-raws%5D%20Kill%20Ao%20-%2011%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BB9B71B2E%5D",
+      "infohash": "38a58cf6c8b52eee98f4b2e5fde3e9c24fdd5359",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:31:06 -0000",
+      "page_url": "https://nyaa.si/download/2123666.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] KILL BLUE - S01E11 [English Dub] [CR WEB-DL 720p H264 AAC] [41D8F067] (Kill Ao)",
+      "magnet": "magnet:?xt=urn:btih:950a136b0de15c51eef18cd7cf545f7823119deb&dn=%5BYameii%5D%20KILL%20BLUE%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20AAC%5D%20%5B41D8F067%5D%20%28",
+      "infohash": "950a136b0de15c51eef18cd7cf545f7823119deb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 11 Jul 2026 14:34:54 -0000",
+      "page_url": "https://nyaa.si/download/2131121.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kill Ao - 11 (720p) [2D978D5F].mkv",
+      "magnet": "magnet:?xt=urn:btih:98e36b90c6105deefc0457b105884d71c696c399&dn=%5BSubsPlease%5D%20Kill%20Ao%20-%2011%20%28720p%29%20%5B2D978D5F%5D.mkv",
+      "infohash": "98e36b90c6105deefc0457b105884d71c696c399",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:32:15 -0000",
+      "page_url": "https://nyaa.si/download/2123674.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kill Ao - 11 [480p CR WEB-DL AVC AAC][MultiSub][412A6B3B]",
+      "magnet": "magnet:?xt=urn:btih:dae9cfaa06e0867ebabf328d05efaa10a5381c08&dn=%5BErai-raws%5D%20Kill%20Ao%20-%2011%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B412A6B3B%5D",
+      "infohash": "dae9cfaa06e0867ebabf328d05efaa10a5381c08",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:31:15 -0000",
+      "page_url": "https://nyaa.si/download/2123667.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kill Ao - 11 (480p) [DE7E1568].mkv",
+      "magnet": "magnet:?xt=urn:btih:4f20416e7dd74034541bfe47825c033e9c74c790&dn=%5BSubsPlease%5D%20Kill%20Ao%20-%2011%20%28480p%29%20%5BDE7E1568%5D.mkv",
+      "infohash": "4f20416e7dd74034541bfe47825c033e9c74c790",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 14:31:52 -0000",
+      "page_url": "https://nyaa.si/download/2123670.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,251 @@
-{"schema":1,"work_id":"af03101eee04","title":"格斗实况","year":"2024","tmdb":"246029","path":"动漫/2024年-春季番/格斗实况 (2024)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi] Viral Hit /  格斗实况 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240606/079078514c8c221a577e7fae61a519233758bacc.torrent","size":395795488,"pub":"2024-06-06T02:26:41.524","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":9},{"source":"mikan_cn","season":1,"release_title":"[Lilith-Raws] 格斗实况 / Kenka Dokugaku - 09 [Baha][WebDL 1080p AVC AAC][CHT]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240609/95cc6839f2c8f72fcbd851802ed5e17b7a021d49.torrent","size":395302656,"pub":"2024-06-09T23:11:42.197","score":550,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"Lilith-Raws"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "af03101eee04",
+  "title": "格斗实况",
+  "year": "2024",
+  "tmdb": "246029",
+  "path": "动漫/2024年-春季番/格斗实况 (2024)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Viral Hit /  格斗实况 - 09 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240606/079078514c8c221a577e7fae61a519233758bacc.torrent",
+      "size": 395795488,
+      "pub": "2024-06-06T02:26:41.524",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 9
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Lilith-Raws] 格斗实况 / Kenka Dokugaku - 09 [Baha][WebDL 1080p AVC AAC][CHT]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240609/95cc6839f2c8f72fcbd851802ed5e17b7a021d49.torrent",
+      "size": 395302656,
+      "pub": "2024-06-09T23:11:42.197",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Lilith-Raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kenka Dokugaku - 09 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:e2fe778f0e74177f9ebb24b21d38e9997a30d97c&dn=%5BASW%5D%20Kenka%20Dokugaku%20-%2009%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "e2fe778f0e74177f9ebb24b21d38e9997a30d97c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Jun 2024 08:44:51 -0000",
+      "page_url": "https://nyaa.si/download/1829616.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kenka Dokugaku - 09 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:d0c94c1c15edfe404603bac14a837f43aba5c80b&dn=%5BErai-raws%5D%20Kenka%20Dokugaku%20-%2009%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BS",
+      "infohash": "d0c94c1c15edfe404603bac14a837f43aba5c80b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 05 Jun 2024 18:59:06 -0000",
+      "page_url": "https://nyaa.si/download/1829433.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Viral Hit - S01E09 [English Dub] [CR WEB-DL 1080p] [33A037F1] (Kenka Dokugaku)",
+      "magnet": "magnet:?xt=urn:btih:21249811313791c35f2612c92270c3017d0615ab&dn=%5BYameii%5D%20Viral%20Hit%20-%20S01E09%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B33A037F1%5D%20%28Kenka%20Do",
+      "infohash": "21249811313791c35f2612c92270c3017d0615ab",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 01:06:26 -0000",
+      "page_url": "https://nyaa.si/download/1838115.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Viral Hit S01E09 Friends 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Kenka Dokugaku, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ae5225843414c97fea81d38d2c87a747d8eb53df&dn=Viral%20Hit%20S01E09%20Friends%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264%20DUAL-VARYG%20%28Kenka%20Dokugaku",
+      "infohash": "ae5225843414c97fea81d38d2c87a747d8eb53df",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 19:38:30 -0000",
+      "page_url": "https://nyaa.si/download/1835683.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kenka Dokugaku - 09 (1080p) [62B25AC1].mkv",
+      "magnet": "magnet:?xt=urn:btih:b2ee5109bb57b06b0654c87ff419be9c11ab0bb3&dn=%5BSubsPlease%5D%20Kenka%20Dokugaku%20-%2009%20%281080p%29%20%5B62B25AC1%5D.mkv",
+      "infohash": "b2ee5109bb57b06b0654c87ff419be9c11ab0bb3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Jun 2024 07:48:40 -0000",
+      "page_url": "https://nyaa.si/download/1829604.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Kenka Dokugaku - S01E09 - DUAL 1080p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:a7e59d3ca473e905803be9eb43259c9dd12bc7c2&dn=Kenka%20Dokugaku%20-%20S01E09%20-%20DUAL%201080p%20WEB%20x264%20-NanDesuKa%20%28CR%29.mkv%20%28Japanese%2C%20Eng",
+      "infohash": "a7e59d3ca473e905803be9eb43259c9dd12bc7c2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 19:36:54 -0000",
+      "page_url": "https://nyaa.si/download/1835681.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Viral Hit - S01E09 [English Dub] [CR WEB-DL 720p] [8A61FA13] (Kenka Dokugaku)",
+      "magnet": "magnet:?xt=urn:btih:5a2b97a9035ca874584089ebb918bd4f592dcfa5&dn=%5BYameii%5D%20Viral%20Hit%20-%20S01E09%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B8A61FA13%5D%20%28Kenka%20Dok",
+      "infohash": "5a2b97a9035ca874584089ebb918bd4f592dcfa5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 26 Jun 2024 00:54:07 -0000",
+      "page_url": "https://nyaa.si/download/1838113.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kenka Dokugaku - 09 (720p) [9B8F3CD6].mkv",
+      "magnet": "magnet:?xt=urn:btih:29c4635724e37c2ce7b07f0932e62acf39c03355&dn=%5BSubsPlease%5D%20Kenka%20Dokugaku%20-%2009%20%28720p%29%20%5B9B8F3CD6%5D.mkv",
+      "infohash": "29c4635724e37c2ce7b07f0932e62acf39c03355",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Jun 2024 07:48:03 -0000",
+      "page_url": "https://nyaa.si/download/1829603.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Kenka Dokugaku - S01E09 - DUAL 720p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:51b503b6cb19d835244dd843186cdcf69543927b&dn=Kenka%20Dokugaku%20-%20S01E09%20-%20DUAL%20720p%20WEB%20x264%20-NanDesuKa%20%28CR%29.mkv%20%28Japanese%2C%20Engl",
+      "infohash": "51b503b6cb19d835244dd843186cdcf69543927b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 19:36:48 -0000",
+      "page_url": "https://nyaa.si/download/1835680.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kenka Dokugaku - 09 (480p) [D172D787].mkv",
+      "magnet": "magnet:?xt=urn:btih:d4514d9e5d5e0ffddbb5fc24b4b0b75a9648adba&dn=%5BSubsPlease%5D%20Kenka%20Dokugaku%20-%2009%20%28480p%29%20%5BD172D787%5D.mkv",
+      "infohash": "d4514d9e5d5e0ffddbb5fc24b4b0b75a9648adba",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 06 Jun 2024 07:47:20 -0000",
+      "page_url": "https://nyaa.si/download/1829602.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Kenka Dokugaku - S01E09 - DUAL 480p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:fbea61aaef4d17a81560114b23d6234da706e2cd&dn=Kenka%20Dokugaku%20-%20S01E09%20-%20DUAL%20480p%20WEB%20x264%20-NanDesuKa%20%28CR%29.mkv%20%28Japanese%2C%20Engl",
+      "infohash": "fbea61aaef4d17a81560114b23d6234da706e2cd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Jun 2024 19:36:47 -0000",
+      "page_url": "https://nyaa.si/download/1835679.torrent",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

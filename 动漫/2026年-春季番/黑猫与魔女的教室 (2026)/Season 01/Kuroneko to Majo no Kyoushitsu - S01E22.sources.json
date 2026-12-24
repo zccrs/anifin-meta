@@ -1,1 +1,397 @@
-{"schema":1,"work_id":"6426bcf4f498","title":"黑猫与魔女的教室","year":"2026","tmdb":"297557","path":"动漫/2026年-春季番/黑猫与魔女的教室 (2026)","season":1,"episode":22,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260907/e962430ef8c228b626378baa50fc73bb50baf0c3.torrent","size":765565312,"pub":"2026-09-07T10:17:00","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":22},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:5FREGDXYYIULMJRXROVFB7DTXNILV4GD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"e962430ef8c228b626378baa50fc73bb50baf0c3","torrent_url":"","size":1,"pub":"Mon, 07 Sep 2026 10:17:14 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":22},{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 黑猫与魔女的教室 / 黒猫と魔女の教室 / Kuroneko to Majo no Kyoushitsu S01E22 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260906/43e5068014cf51fff7c396ca50e84831fdc7c6a2.torrent","size":1503238528,"pub":"2026-09-06T23:03:35.665585","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":22}]}
+{
+  "schema": 1,
+  "work_id": "6426bcf4f498",
+  "title": "黑猫与魔女的教室",
+  "year": "2026",
+  "tmdb": "297557",
+  "path": "动漫/2026年-春季番/黑猫与魔女的教室 (2026)",
+  "season": 1,
+  "episode": 22,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260907/e962430ef8c228b626378baa50fc73bb50baf0c3.torrent",
+      "size": 765565312,
+      "pub": "2026-09-07T10:17:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:5FREGDXYYIULMJRXROVFB7DTXNILV4GD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "e962430ef8c228b626378baa50fc73bb50baf0c3",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 10:17:14 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 22
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 黑猫与魔女的教室 / 黒猫と魔女の教室 / Kuroneko to Majo no Kyoushitsu S01E22 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260906/43e5068014cf51fff7c396ca50e84831fdc7c6a2.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-06T23:03:35.665585",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 黑猫与魔女的教室 / Kuroneko to Majo no Kyoushitsu - 22 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:5FREGDXYYIULMJRXROVFB7DTXNILV4GD&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 10:17:14 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726515_LoliHouse_Kuroneko_to_Majo_no_Kyoushitsu_-_22_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Kuroneko to Majo no Kyoushitsu - S01E22 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:fd35cfea26712b07e76aceb49b1dc3dd305e6671&dn=%5BDKB%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%20S01E22%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Sub",
+      "infohash": "fd35cfea26712b07e76aceb49b1dc3dd305e6671",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 23:13:29 -0000",
+      "page_url": "https://nyaa.si/download/2157654.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Kuroneko to Majo no Kyoushitsu (The Classroom of a Black Cat and a Witch) - S01E22 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:38db58d02f753c9c44e06cb64507dcabccfd7f55&dn=%5BJudas%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20%28The%20Classroom%20of%20a%20Black%20Cat%20and%20a%20Witch",
+      "infohash": "38db58d02f753c9c44e06cb64507dcabccfd7f55",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 17:39:18 -0000",
+      "page_url": "https://nyaa.si/download/2157568.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Kuroneko to Majo no Kyoushitsu - 22 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:5c7accce22924702a749ece1d8857a76c3b95fa1&dn=%5BASW%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "5c7accce22924702a749ece1d8857a76c3b95fa1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 16:14:39 -0000",
+      "page_url": "https://nyaa.si/download/2157526.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kuroneko to Majo no Kyoushitsu - 22 [1080p CR WEBRip HEVC AAC][MultiSub][F0595FBB]",
+      "magnet": "magnet:?xt=urn:btih:d585ac687fb4e10724adad0a9bfeaceb006e455f&dn=%5BErai-raws%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMulti",
+      "infohash": "d585ac687fb4e10724adad0a9bfeaceb006e455f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Sep 2026 21:28:11 -0000",
+      "page_url": "https://nyaa.si/download/2161124.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Kuroneko to Majo no Kyoushitsu /  黑貓與魔女的教室 - 22 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2ZLJYWEXGTKNZRZ4Y3IORTAHHT4N4CCQ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 06 Sep 2026 23:15:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726492_ANi_Kuroneko_to_Majo_no_Kyoushitsu_-_22_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kuroneko to Majo no Kyoushitsu - 22 [1080p CR WEB-DL AVC AAC][MultiSub][8280462E]",
+      "magnet": "magnet:?xt=urn:btih:fbc851c28d527a95ba9b23d423a3c1464dbeca2f&dn=%5BErai-raws%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiS",
+      "infohash": "fbc851c28d527a95ba9b23d423a3c1464dbeca2f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:01:41 -0000",
+      "page_url": "https://nyaa.si/download/2157416.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The Classroom of a Black Cat and a Witch S01E22 Arias Dream 1080p CR WEB-DL AAC2.0 H.264-VARYG (Kuroneko to Majo no Kyoushitsu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e3e73663e4548939bbd7d10d315fa02f93aad6ac&dn=The%20Classroom%20of%20a%20Black%20Cat%20and%20a%20Witch%20S01E22%20Arias%20Dream%201080p%20CR%20WEB-DL%20AAC2",
+      "infohash": "e3e73663e4548939bbd7d10d315fa02f93aad6ac",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:07:03 -0000",
+      "page_url": "https://nyaa.si/download/2157437.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The Classroom of a Black Cat and a Witch S01E22 1080p CR WEB-DL AAC2.0 H.264 (Kuroneko to Majo no Kyoushitsu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8040371d7f9d61667219049087f1acfd777e0238&dn=%5BToonsHub%5D%20The%20Classroom%20of%20a%20Black%20Cat%20and%20a%20Witch%20S01E22%201080p%20CR%20WEB-DL%20AAC2.",
+      "infohash": "8040371d7f9d61667219049087f1acfd777e0238",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:05:02 -0000",
+      "page_url": "https://nyaa.si/download/2157431.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] The Classroom of a Black Cat and a Witch S01E22 1080p CR WEB-DL AAC 2.0 H.264 | Kuroneko to Majo no Kyoushitsu",
+      "magnet": "magnet:?xt=urn:btih:a538f1d10e5cf526099eb8f7b92b2415e315d667&dn=%5BAnoZu%5D%20The%20Classroom%20of%20a%20Black%20Cat%20and%20a%20Witch%20S01E22%201080p%20CR%20WEB-DL%20AAC%202.0%20",
+      "infohash": "a538f1d10e5cf526099eb8f7b92b2415e315d667",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:04:54 -0000",
+      "page_url": "https://nyaa.si/download/2157430.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kuroneko to Majo no Kyoushitsu - 22 (1080p) [A67267F1].mkv",
+      "magnet": "magnet:?xt=urn:btih:1181742edfa2dbf0772d78b95c0272f25d0a5bf3&dn=%5BSubsPlease%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%281080p%29%20%5BA67267F1%5D.mkv",
+      "infohash": "1181742edfa2dbf0772d78b95c0272f25d0a5bf3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:00:51 -0000",
+      "page_url": "https://nyaa.si/download/2157408.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Kuroneko to Majo no Kyoushitsu - 22 [1080p] [AV1] (Weekly) (The Classroom of the Black Cat and a Witch)",
+      "magnet": "magnet:?xt=urn:btih:eee65c2495c6f1201c72429fa44cfea4030ed8a0&dn=%5Bdenisplay%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B1080p%5D%20%5BAV1%5D%20%28Weekly%29%20%28The%20Clas",
+      "infohash": "eee65c2495c6f1201c72429fa44cfea4030ed8a0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 07:46:50 -0000",
+      "page_url": "https://nyaa.si/download/2159037.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "denisplay"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kuroneko to Majo no Kyoushitsu - 22 [720p CR WEB-DL AVC AAC][MultiSub][1979846F]",
+      "magnet": "magnet:?xt=urn:btih:6d82422a52a1ab870e076ac2e4e5208a757b8c23&dn=%5BErai-raws%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSu",
+      "infohash": "6d82422a52a1ab870e076ac2e4e5208a757b8c23",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:02:06 -0000",
+      "page_url": "https://nyaa.si/download/2157422.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Kuroneko to Majo no Kyoushitsu - 22 (720p) [5D9D726E].mkv",
+      "magnet": "magnet:?xt=urn:btih:bcf85bc03b19714028e79cdcb1d16e166d4be8ae&dn=%5BSubsPlease%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%28720p%29%20%5B5D9D726E%5D.mkv",
+      "infohash": "bcf85bc03b19714028e79cdcb1d16e166d4be8ae",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:00:41 -0000",
+      "page_url": "https://nyaa.si/download/2157407.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Kuroneko to Majo no Kyoushitsu - 22 [720p] [AV1] (The Classroom of the Black Cat and a Witch)",
+      "magnet": "magnet:?xt=urn:btih:8733219a10891aebab2da69401b50a2e282ebae1&dn=%5Bdenisplay%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B720p%5D%20%5BAV1%5D%20%28The%20Classroom%20of%20t",
+      "infohash": "8733219a10891aebab2da69401b50a2e282ebae1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 07:46:49 -0000",
+      "page_url": "https://nyaa.si/download/2159036.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "group": "denisplay"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Kuroneko to Majo no Kyoushitsu - 22 [480p CR WEB-DL AVC AAC][MultiSub][7172B1EB]",
+      "magnet": "magnet:?xt=urn:btih:fc873a48ce077e02418f1d0d4ff29c02ff481c2b&dn=%5BErai-raws%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSu",
+      "infohash": "fc873a48ce077e02418f1d0d4ff29c02ff481c2b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 06 Sep 2026 15:02:56 -0000",
+      "page_url": "https://nyaa.si/download/2157425.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 22
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[denisplay] Kuroneko to Majo no Kyoushitsu - 22 [480p] [AV1] (The Classroom of the Black Cat and a Witch)",
+      "magnet": "magnet:?xt=urn:btih:e2b6b01cbda6160ec3bb719a352b0edb035d77f6&dn=%5Bdenisplay%5D%20Kuroneko%20to%20Majo%20no%20Kyoushitsu%20-%2022%20%5B480p%5D%20%5BAV1%5D%20%28The%20Classroom%20of%20t",
+      "infohash": "e2b6b01cbda6160ec3bb719a352b0edb035d77f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 10 Sep 2026 07:46:48 -0000",
+      "page_url": "https://nyaa.si/download/2159035.torrent",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "group": "denisplay"
+      },
+      "episode": 22
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

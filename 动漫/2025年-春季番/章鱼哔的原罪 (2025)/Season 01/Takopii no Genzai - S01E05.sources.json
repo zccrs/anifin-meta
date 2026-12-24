@@ -1,1 +1,588 @@
-{"schema":1,"work_id":"8b3a107f91b2","title":"章鱼哔的原罪","year":"2025","tmdb":"284445","path":"动漫/2025年-春季番/章鱼哔的原罪 (2025)","season":1,"episode":5,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[SweetSub&LoliHouse] 章鱼噼的原罪 / Takopii no Genzai - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕](检索用：章鱼哔的原罪)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250726/0d98cb804d3a7af6ae99e97f25e5d7f9ac5c1ce0.torrent","size":537762176,"pub":"2025-07-26T14:48:15.32","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":5},{"source":"dmhy","season":1,"release_title":"[SweetSub&LoliHouse] 章鱼噼的原罪 / Takopii no Genzai - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕](检索用：章鱼哔的原罪)","magnet":"magnet:?xt=urn:btih:BWMMXACNHJ5PNLUZ5F7SLZOX7GWFYHHA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"0d98cb804d3a7af6ae99e97f25e5d7f9ac5c1ce0","torrent_url":"","size":1,"pub":"Sat, 26 Jul 2025 14:48:08 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":5},{"source":"mikan_cn","season":1,"release_title":"[绿茶字幕组] 章鱼哔的原罪 / Takopii no Genzai [05][WebRip][HEVC_AAC][1080p][简繁日内封](检索用：章鱼噼的原罪)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250802/882578802e3aa9d475ed02b7617b9955db760525.torrent","size":610355136,"pub":"2025-08-02T22:45:42.028","score":665,"quality":{"resolution":"1080p","video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"绿茶字幕组"},"episode":5}]}
+{
+  "schema": 1,
+  "work_id": "8b3a107f91b2",
+  "title": "章鱼哔的原罪",
+  "year": "2025",
+  "tmdb": "284445",
+  "path": "动漫/2025年-春季番/章鱼哔的原罪 (2025)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 章鱼噼的原罪 / Takopii no Genzai - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕](检索用：章鱼哔的原罪)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250726/0d98cb804d3a7af6ae99e97f25e5d7f9ac5c1ce0.torrent",
+      "size": 537762176,
+      "pub": "2025-07-26T14:48:15.32",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 章鱼噼的原罪 / Takopii no Genzai - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕](检索用：章鱼哔的原罪)",
+      "magnet": "magnet:?xt=urn:btih:BWMMXACNHJ5PNLUZ5F7SLZOX7GWFYHHA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "0d98cb804d3a7af6ae99e97f25e5d7f9ac5c1ce0",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 26 Jul 2025 14:48:08 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 章鱼哔的原罪 / Takopii no Genzai [05][WebRip][HEVC_AAC][1080p][简繁日内封](检索用：章鱼噼的原罪)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250802/882578802e3aa9d475ed02b7617b9955db760525.torrent",
+      "size": 610355136,
+      "pub": "2025-08-02T22:45:42.028",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 章鱼噼的原罪 / Takopii no Genzai - 05 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕](检索用：章鱼哔的原罪)",
+      "magnet": "magnet:?xt=urn:btih:BWMMXACNHJ5PNLUZ5F7SLZOX7GWFYHHA&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 26 Jul 2025 14:48:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/699948_SweetSub_LoliHouse_Takopii_no_Genzai_-_05_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Billion Meta Lab] 章鱼噼的原罪 Takopii no Genzai [05][1080P][HEVC-10bit][中日双语内封]",
+      "magnet": "magnet:?xt=urn:btih:ZJNWAC34ALDYCPFZNTTCOPNQNN77SE3E&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.tracker.harry.lu%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 27 Jul 2025 02:12:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/700007_Billion_Meta_Lab_Takopii_no_Genzai_05_1080P_HEVC-10bit.html",
+      "score": 775,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "Billion Meta Lab"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][章魚噼的原罪][Takopii no Genzai][05][WebRip][1080P][AVC 8bit][繁日雙語]（檢索用：章魚嗶的原罪）",
+      "magnet": "magnet:?xt=urn:btih:LEVZVRWV26TBJTT2WP5ASAUWUV4TRVCY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 26 Jul 2025 14:46:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/699946_SweetSub_Takopii_no_Genzai_05_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][章鱼噼的原罪][Takopii no Genzai][05][WebRip][1080P][AVC 8bit][简日双语]（检索用：章鱼哔的原罪）",
+      "magnet": "magnet:?xt=urn:btih:XTDNSFQYUKD2GNPXS6X3AZIPWICTXZIH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 26 Jul 2025 14:46:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/699945_SweetSub_Takopii_no_Genzai_05_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Takopii no Genzai - S01E05 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:6ac25cfbce0eb9cfef06b9b10f4fbf85caed1f79&dn=%5BDKB%5D%20Takopii%20no%20Genzai%20-%20S01E05%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "6ac25cfbce0eb9cfef06b9b10f4fbf85caed1f79",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 17:20:20 -0000",
+      "page_url": "https://nyaa.si/download/1997869.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Takopii no Genzai - 05 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:20c85a0b5ff5c691f4688d1839018950fbd3b2cd&dn=%5BASW%5D%20Takopii%20no%20Genzai%20-%2005%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "20c85a0b5ff5c691f4688d1839018950fbd3b2cd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 16:10:25 -0000",
+      "page_url": "https://nyaa.si/download/1997823.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 章鱼哔的原罪 / Takopii no Genzai [05][WebRip][HEVC_AAC][1080p][简日内嵌](检索用：章鱼噼的原罪)",
+      "magnet": "magnet:?xt=urn:btih:UP3B4HCC2ITSN6BLRRVHDLWLM4W5LNBZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 01 Sep 2025 22:45:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/702339_Takopii_no_Genzai_05_WebRip_HEVC_AAC_1080p.html",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 章鱼哔的原罪 / Takopii no Genzai [05][WebRip][HEVC_AAC][1080p][繁日内嵌](检索用：章鱼噼的原罪)",
+      "magnet": "magnet:?xt=urn:btih:7HCZU5445EFE2UPJJKUVUNNPIEZYBMHI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 01 Sep 2025 22:41:55 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/702337_Takopii_no_Genzai_05_WebRip_HEVC_AAC_1080p.html",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 章鱼哔的原罪 / Takopii no Genzai [05][WebRip][HEVC_AAC][1080p][简繁日内封](检索用：章鱼噼的原罪)",
+      "magnet": "magnet:?xt=urn:btih:RASXRABOHKU5I5PNAK3WC64ZKXNXMBJF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 01 Sep 2025 22:40:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/702336_Takopii_no_Genzai_05_WebRip_HEVC_AAC_1080p.html",
+      "score": 665,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Takopii no Genzai - 05 [1080p CR WEBRip HEVC AAC][MultiSub][1038AF38]",
+      "magnet": "magnet:?xt=urn:btih:2cb18a7c7102926d81806ed8b4319a91bb4fb0ff&dn=%5BErai-raws%5D%20Takopii%20no%20Genzai%20-%2005%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B1038AF38",
+      "infohash": "2cb18a7c7102926d81806ed8b4319a91bb4fb0ff",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 17:22:53 -0000",
+      "page_url": "https://nyaa.si/download/1997875.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Takopii no Genzai - 05 [1080p CR WEB-DL AVC AAC][MultiSub][D245D23E]",
+      "magnet": "magnet:?xt=urn:btih:222fc71a24f82b0baf6322a2d908f23ceaedfcc0&dn=%5BErai-raws%5D%20Takopii%20no%20Genzai%20-%2005%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BD245D23E%5D",
+      "infohash": "222fc71a24f82b0baf6322a2d908f23ceaedfcc0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:20:14 -0000",
+      "page_url": "https://nyaa.si/download/1997768.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Billion Meta Lab] 章魚噼的原罪 Takopii no Genzai [05][1080P][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:5NOPLDG7S2NBIXGTHCBVHXEPDQTHJC3R&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.tracker.harry.lu%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 27 Jul 2025 02:12:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/700006_Billion_Meta_Lab_Takopii_no_Genzai_05_1080P.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "Billion Meta Lab"
+      },
+      "episode": 5
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Billion Meta Lab] 章鱼噼的原罪 Takopii no Genzai [05][1080P][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:IAHSGULEH2OH4EGCJA5MMOSI3E7YRER6&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.bangumi.zip%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.gbitt.info%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.corpscorp.online%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.tracker.harry.lu%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 27 Jul 2025 02:12:12 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/700005_Billion_Meta_Lab_Takopii_no_Genzai_05_1080P.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "Billion Meta Lab"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Reza] Takopis Original Sin - S01E05 [WEBRip HEVC 1080p EAC3] Takopii no Genzai",
+      "magnet": "magnet:?xt=urn:btih:4ae78979589c418728a3eba234dcab445aa07b9c&dn=%5BReza%5D%20Takopis%20Original%20Sin%20-%20S01E05%20%5BWEBRip%20HEVC%201080p%20EAC3%5D%20Takopii%20no%20Genzai",
+      "infohash": "4ae78979589c418728a3eba234dcab445aa07b9c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 31 Jul 2025 23:05:39 -0000",
+      "page_url": "https://nyaa.si/download/2000440.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Reza"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Takopii no Genzai S01E05 [1080p] [HEVC WEBRip] (Takopi's Original Sin)",
+      "magnet": "magnet:?xt=urn:btih:c42752728030c0198872548d820827bbcacd76b9&dn=%5BEMBER%5D%20Takopii%20no%20Genzai%20S01E05%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Takopi%27s%20Original%20Sin%29",
+      "infohash": "c42752728030c0198872548d820827bbcacd76b9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 26 Jul 2025 11:16:51 -0000",
+      "page_url": "https://nyaa.si/download/1998050.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Takopis Original Sin S01E05 To You in 2022 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Takopii no Genzai, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c1b4a5be889b58ca51f133e55daad64e184632dc&dn=Takopis%20Original%20Sin%20S01E05%20To%20You%20in%202022%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VAR",
+      "infohash": "c1b4a5be889b58ca51f133e55daad64e184632dc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 22 Jan 2026 23:08:26 -0000",
+      "page_url": "https://nyaa.si/download/2067772.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Takopis Original Sin S01E05 To You in 2022 1080p AMZN WEB-DL DDP2.0 H 264-VARYG (Takopii no Genzai, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:77040e708968aa987b346e5c5a191cc16dc16a88&dn=Takopis%20Original%20Sin%20S01E05%20To%20You%20in%202022%201080p%20AMZN%20WEB-DL%20DDP2.0%20H%20264-VARYG%20",
+      "infohash": "77040e708968aa987b346e5c5a191cc16dc16a88",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 28 Jul 2025 13:44:45 -0000",
+      "page_url": "https://nyaa.si/download/1999173.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Takopis Original Sin S01E05 To You in 2022 1080p CR WEB-DL AAC2.0 H 264-VARYG (Takopii no Genzai, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4229af1757350f814f3b689bf73bfa86903f01a0&dn=Takopis%20Original%20Sin%20S01E05%20To%20You%20in%202022%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28T",
+      "infohash": "4229af1757350f814f3b689bf73bfa86903f01a0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:18:26 -0000",
+      "page_url": "https://nyaa.si/download/1997765.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Takopis Original Sin S01E05 1080p CR WEB-DL AAC2.0 H.264 (Takopii no Genzai, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ca8e6382b548d658b48f2f9aea20c77bad310038&dn=%5BToonsHub%5D%20Takopis%20Original%20Sin%20S01E05%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Takopii%20no%20",
+      "infohash": "ca8e6382b548d658b48f2f9aea20c77bad310038",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:17:32 -0000",
+      "page_url": "https://nyaa.si/download/1997764.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Takopii no Genzai - 05 (1080p) [311FFAAD].mkv",
+      "magnet": "magnet:?xt=urn:btih:2eeffb7bebcae0433d9de729440f59ff7fc004ca&dn=%5BSubsPlease%5D%20Takopii%20no%20Genzai%20-%2005%20%281080p%29%20%5B311FFAAD%5D.mkv",
+      "infohash": "2eeffb7bebcae0433d9de729440f59ff7fc004ca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:17:12 -0000",
+      "page_url": "https://nyaa.si/download/1997762.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Takopis Original Sin S01E05 1080p NF WEB-DL AAC2.0 H 264-VARYG (Takopii no Genzai, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:042ffb8f962cbb37c3f5b10481db73f0046a3c54&dn=Takopis%20Original%20Sin%20S01E05%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Takopii%20no%20Genza",
+      "infohash": "042ffb8f962cbb37c3f5b10481db73f0046a3c54",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:04:52 -0000",
+      "page_url": "https://nyaa.si/download/1997750.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Takopis Original Sin S01E05 1080p NF WEB-DL AAC2.0 H.264 (Takopii no Genzai, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d0de6b0d0e8575d12965a268edda33e63fd1be47&dn=%5BToonsHub%5D%20Takopis%20Original%20Sin%20S01E05%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Takopii%20no%20",
+      "infohash": "d0de6b0d0e8575d12965a268edda33e63fd1be47",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:02:11 -0000",
+      "page_url": "https://nyaa.si/download/1997739.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Ironclad] Takopii no Genzai - S01E05 [1080p.AV1] | Takopi's Original Sin (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:db7562db85cbcf563651fc274b688b4c355e3ce3&dn=%5BIronclad%5D%20Takopii%20no%20Genzai%20-%20S01E05%20%5B1080p.AV1%5D%20%7C%20Takopi%27s%20Original%20Sin%20%28Weekl",
+      "infohash": "db7562db85cbcf563651fc274b688b4c355e3ce3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 17:00:00 -0000",
+      "page_url": "https://nyaa.si/download/1997861.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Ironclad"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Takopii no Genzai - 05 [720p CR WEB-DL AVC AAC][MultiSub][4BB92378]",
+      "magnet": "magnet:?xt=urn:btih:b1673120c1c7284d7b9a3933f886e1ac68230000&dn=%5BErai-raws%5D%20Takopii%20no%20Genzai%20-%2005%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B4BB92378%5D",
+      "infohash": "b1673120c1c7284d7b9a3933f886e1ac68230000",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:20:50 -0000",
+      "page_url": "https://nyaa.si/download/1997771.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Takopii no Genzai - 05 (720p) [D2960A63].mkv",
+      "magnet": "magnet:?xt=urn:btih:09d21ad5049b99b600a756d24226463beb50c046&dn=%5BSubsPlease%5D%20Takopii%20no%20Genzai%20-%2005%20%28720p%29%20%5BD2960A63%5D.mkv",
+      "infohash": "09d21ad5049b99b600a756d24226463beb50c046",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:16:40 -0000",
+      "page_url": "https://nyaa.si/download/1997760.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Takopii no Genzai - 05 [480p CR WEB-DL AVC AAC][MultiSub][C35DFDFC]",
+      "magnet": "magnet:?xt=urn:btih:309ae0c298b76c44328cd967445c5d3b3821ff0b&dn=%5BErai-raws%5D%20Takopii%20no%20Genzai%20-%2005%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BC35DFDFC%5D",
+      "infohash": "309ae0c298b76c44328cd967445c5d3b3821ff0b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:21:25 -0000",
+      "page_url": "https://nyaa.si/download/1997777.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Takopii no Genzai - 05 (480p) [C0160256].mkv",
+      "magnet": "magnet:?xt=urn:btih:abda22152730d3709e0fd4f2f630ca4d8df93c52&dn=%5BSubsPlease%5D%20Takopii%20no%20Genzai%20-%2005%20%28480p%29%20%5BC0160256%5D.mkv",
+      "infohash": "abda22152730d3709e0fd4f2f630ca4d8df93c52",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Jul 2025 15:16:32 -0000",
+      "page_url": "https://nyaa.si/download/1997759.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

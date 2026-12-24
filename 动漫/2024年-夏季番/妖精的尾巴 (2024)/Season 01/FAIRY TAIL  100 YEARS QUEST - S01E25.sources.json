@@ -1,1 +1,424 @@
-{"schema":1,"work_id":"aa72a075eb65","title":"妖精的尾巴","year":"2024","tmdb":"248947","path":"动漫/2024年-夏季番/妖精的尾巴 (2024)","season":1,"episode":25,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 妖精的尾巴：百年任务 / Fairy Tail: 100-nen Quest - 25 (B-Global 3840x2160 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250105/dcfcb8d9e0efcfe8b2a88ed2d45d63b2b9c9336a.torrent","size":669106816,"pub":"2025-01-05T17:03:12.824","score":25,"quality":{"video_codec":"HEVC","group":"Up to 21°C"},"episode":25}]}
+{
+  "schema": 1,
+  "work_id": "aa72a075eb65",
+  "title": "妖精的尾巴",
+  "year": "2024",
+  "tmdb": "248947",
+  "path": "动漫/2024年-夏季番/妖精的尾巴 (2024)",
+  "season": 1,
+  "episode": 25,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 妖精的尾巴：百年任务 / Fairy Tail: 100-nen Quest - 25 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250105/dcfcb8d9e0efcfe8b2a88ed2d45d63b2b9c9336a.torrent",
+      "size": 669106816,
+      "pub": "2025-01-05T17:03:12.824",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FAIRY TAIL 100 YEARS QUEST S01E25 2160p B-Global WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f993fefc2988660433638a0f50684c70cbd564f8&dn=%5BToonsHub%5D%20FAIRY%20TAIL%20100%20YEARS%20QUEST%20S01E25%202160p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20",
+      "infohash": "f993fefc2988660433638a0f50684c70cbd564f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 09:02:08 -0000",
+      "page_url": "https://nyaa.si/download/1918011.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Fairy Tail - 100 Years Quest - S01E25 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:97141a2df164c44f10e8fd3852bdb990dc07510b&dn=%5BJudas%5D%20Fairy%20Tail%20-%20100%20Years%20Quest%20-%20S01E25%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Sub",
+      "infohash": "97141a2df164c44f10e8fd3852bdb990dc07510b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 16:55:47 -0000",
+      "page_url": "https://nyaa.si/download/1918143.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Fairy Tail - 100 Years Quest - 25 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:3c9ee91c70bde545637eb9b1b29c211c44072052&dn=%5BASW%5D%20Fairy%20Tail%20-%20100%20Years%20Quest%20-%2025%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "3c9ee91c70bde545637eb9b1b29c211c44072052",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:37:37 -0000",
+      "page_url": "https://nyaa.si/download/1918050.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Fairy Tail: 100 Years Quest - 25 [1080p CR WEBRip HEVC EAC3][MultiSub][7AA561A0]",
+      "magnet": "magnet:?xt=urn:btih:0e0f04cb283af3b7280157078eb69600d7ac5fb7&dn=%5BErai-raws%5D%20Fairy%20Tail%3A%20100%20Years%20Quest%20-%2025%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMultiSu",
+      "infohash": "0e0f04cb283af3b7280157078eb69600d7ac5fb7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 10 Jan 2025 01:52:32 -0000",
+      "page_url": "https://nyaa.si/download/1919610.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Fairy Tail: 100 Years Quest - 25 [1080p CR WEB-DL AVC AAC][MultiSub][61AF5110]",
+      "magnet": "magnet:?xt=urn:btih:1888e77088954f3b0647200641d1d9f466dece6f&dn=%5BErai-raws%5D%20Fairy%20Tail%3A%20100%20Years%20Quest%20-%2025%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D",
+      "infohash": "1888e77088954f3b0647200641d1d9f466dece6f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:04:45 -0000",
+      "page_url": "https://nyaa.si/download/1918030.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Fairy Tail: 100-nen Quest S01E25 [1080p] [HEVC WEBRip] (Fairy Tail: 100 Years Quest)",
+      "magnet": "magnet:?xt=urn:btih:7db665871c830a3ae16eb4c87bdd974231f05939&dn=%5BEMBER%5D%20Fairy%20Tail%3A%20100-nen%20Quest%20S01E25%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Fairy%20Tail%3A%20100%20",
+      "infohash": "7db665871c830a3ae16eb4c87bdd974231f05939",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Jan 2025 06:44:12 -0000",
+      "page_url": "https://nyaa.si/download/1918576.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FAIRY TAIL 100 YEARS QUEST S01E25 1080p B-Global WEB-DL AAC2.0 H.265 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2010d959371844a7a2c6aa8648c7a0dd8de05aaa&dn=%5BToonsHub%5D%20FAIRY%20TAIL%20100%20YEARS%20QUEST%20S01E25%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20",
+      "infohash": "2010d959371844a7a2c6aa8648c7a0dd8de05aaa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 09:01:11 -0000",
+      "page_url": "https://nyaa.si/download/1918009.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "FAIRY TAIL 100 YEARS QUEST S01E25 Homecoming 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Fairy Tail: 100-nen Quest, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:73f9deae002aa2b19587bf341fdc78d279d099b2&dn=FAIRY%20TAIL%20100%20YEARS%20QUEST%20S01E25%20Homecoming%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264%20DUAL-V",
+      "infohash": "73f9deae002aa2b19587bf341fdc78d279d099b2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jan 2025 22:16:05 -0000",
+      "page_url": "https://nyaa.si/download/1927026.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Fairy Tail 100 Years Quest - S01E25 [English Dub] [CR WEB-DL 1080p] [5C64D2D0] (Fairy Tail: 100-nen Quest)",
+      "magnet": "magnet:?xt=urn:btih:968a8b28933c3ba7f27ffb508d759933bd1e1033&dn=%5BYameii%5D%20Fairy%20Tail%20100%20Years%20Quest%20-%20S01E25%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B5C",
+      "infohash": "968a8b28933c3ba7f27ffb508d759933bd1e1033",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jan 2025 22:14:16 -0000",
+      "page_url": "https://nyaa.si/download/1927021.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FAIRY TAIL 100 YEARS QUEST S01E25 1080p CR WEB-DL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a562e4c2f9d4a8edfd8a3a51c1e0f4977d16114a&dn=%5BToonsHub%5D%20FAIRY%20TAIL%20100%20YEARS%20QUEST%20S01E25%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Dual-",
+      "infohash": "a562e4c2f9d4a8edfd8a3a51c1e0f4977d16114a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jan 2025 22:12:49 -0000",
+      "page_url": "https://nyaa.si/download/1927019.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "FAIRY TAIL 100 YEARS QUEST S01E25 Homecoming 1080p CR WEB-DL AAC2.0 H 264-VARYG (Fairy Tail: 100-nen Quest, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a89f59d1e6600baa1774debc311373c9e968253e&dn=FAIRY%20TAIL%20100%20YEARS%20QUEST%20S01E25%20Homecoming%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20",
+      "infohash": "a89f59d1e6600baa1774debc311373c9e968253e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:03:30 -0000",
+      "page_url": "https://nyaa.si/download/1918029.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Fairy Tail - 100 Years Quest - 25 (1080p) [08CB790E].mkv",
+      "magnet": "magnet:?xt=urn:btih:728758cdbc9fb8f8e94fb01a490de4d57ae77eb1&dn=%5BSubsPlease%5D%20Fairy%20Tail%20-%20100%20Years%20Quest%20-%2025%20%281080p%29%20%5B08CB790E%5D.mkv",
+      "infohash": "728758cdbc9fb8f8e94fb01a490de4d57ae77eb1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:01:39 -0000",
+      "page_url": "https://nyaa.si/download/1918027.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Fairy Tail 100 Years Quest S01E25 1080p NF WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:463350c4ecdb4feda8b9fd1c71aa97c8bf731cb6&dn=%5BToonsHub%5D%20Fairy%20Tail%20100%20Years%20Quest%20S01E25%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Multi",
+      "infohash": "463350c4ecdb4feda8b9fd1c71aa97c8bf731cb6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 09:03:47 -0000",
+      "page_url": "https://nyaa.si/download/1918013.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Fairy Tail 100 Years Quest S01E25 Homecoming 1080p NF WEB-DL AAC2.0 H 264-VARYG (Fairy Tail: 100-nen Quest, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:57575674032ae547fb805e762ad3178684969289&dn=Fairy%20Tail%20100%20Years%20Quest%20S01E25%20Homecoming%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264-VARYG%20",
+      "infohash": "57575674032ae547fb805e762ad3178684969289",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 09:02:51 -0000",
+      "page_url": "https://nyaa.si/download/1918012.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FAIRY TAIL 100 YEARS QUEST S01E25 1080p B-Global WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:06bc56eaad1b6a5b9f8feeb66454e281e3f8f794&dn=%5BToonsHub%5D%20FAIRY%20TAIL%20100%20YEARS%20QUEST%20S01E25%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20",
+      "infohash": "06bc56eaad1b6a5b9f8feeb66454e281e3f8f794",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 09:01:15 -0000",
+      "page_url": "https://nyaa.si/download/1918010.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Fairy Tail 100 Years Quest S01E25 1080p SHAHID WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ab098f1672c6a516c77b014ce33d4247d48115b6&dn=%5BToonsHub%5D%20Fairy%20Tail%20100%20Years%20Quest%20S01E25%201080p%20SHAHID%20WEB-DL%20AAC2.0%20H.264%20%28M",
+      "infohash": "ab098f1672c6a516c77b014ce33d4247d48115b6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 08:57:14 -0000",
+      "page_url": "https://nyaa.si/download/1918007.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Fairy Tail: 100 Years Quest - 25 [720p CR WEB-DL AVC AAC][MultiSub][6B01D4F9]",
+      "magnet": "magnet:?xt=urn:btih:edefcbfd59e5af36c18403c5fe6d13bc7306a2d4&dn=%5BErai-raws%5D%20Fairy%20Tail%3A%20100%20Years%20Quest%20-%2025%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B",
+      "infohash": "edefcbfd59e5af36c18403c5fe6d13bc7306a2d4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:05:04 -0000",
+      "page_url": "https://nyaa.si/download/1918031.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Fairy Tail 100 Years Quest - S01E25 [English Dub] [CR WEB-DL 720p] [792AA916] (Fairy Tail: 100-nen Quest)",
+      "magnet": "magnet:?xt=urn:btih:b46de7b286bcefa315f4de65112e76db02da53f8&dn=%5BYameii%5D%20Fairy%20Tail%20100%20Years%20Quest%20-%20S01E25%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B792",
+      "infohash": "b46de7b286bcefa315f4de65112e76db02da53f8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jan 2025 22:13:39 -0000",
+      "page_url": "https://nyaa.si/download/1927020.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Fairy Tail - 100 Years Quest - 25 (720p) [3715239B].mkv",
+      "magnet": "magnet:?xt=urn:btih:7001fabdd19f9252abf3781fd1d03b2e4ce15e29&dn=%5BSubsPlease%5D%20Fairy%20Tail%20-%20100%20Years%20Quest%20-%2025%20%28720p%29%20%5B3715239B%5D.mkv",
+      "infohash": "7001fabdd19f9252abf3781fd1d03b2e4ce15e29",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:01:12 -0000",
+      "page_url": "https://nyaa.si/download/1918026.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Fairy Tail: 100 Years Quest - 25 [480p CR WEB-DL AVC AAC][MultiSub][A131D396]",
+      "magnet": "magnet:?xt=urn:btih:bbd4a77268a5cc9a55ff5092ab3c5cdda1594bf9&dn=%5BErai-raws%5D%20Fairy%20Tail%3A%20100%20Years%20Quest%20-%2025%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B",
+      "infohash": "bbd4a77268a5cc9a55ff5092ab3c5cdda1594bf9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:05:23 -0000",
+      "page_url": "https://nyaa.si/download/1918032.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Fairy Tail - 100 Years Quest - 25 (480p) [17EE7C06].mkv",
+      "magnet": "magnet:?xt=urn:btih:baa7846f27391becc604c94bc0f662e0a64ba0d4&dn=%5BSubsPlease%5D%20Fairy%20Tail%20-%20100%20Years%20Quest%20-%2025%20%28480p%29%20%5B17EE7C06%5D.mkv",
+      "infohash": "baa7846f27391becc604c94bc0f662e0a64ba0d4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Jan 2025 10:01:08 -0000",
+      "page_url": "https://nyaa.si/download/1918025.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 25
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

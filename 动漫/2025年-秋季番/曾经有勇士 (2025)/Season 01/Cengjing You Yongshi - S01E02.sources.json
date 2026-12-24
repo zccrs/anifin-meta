@@ -1,1 +1,96 @@
-{"schema":1,"work_id":"f50f4cfbfccc","title":"曾经有勇士","year":"2025","tmdb":"239320","path":"动漫/2025年-秋季番/曾经有勇士 (2025)","season":1,"episode":2,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/340789.torrent","size":302645248,"pub":"Thu, 30 Oct 2025 21:05:49 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251031/1b503fbe387aebec247afac56b06eb3f07e3c985.torrent","size":302619040,"pub":"2025-10-31T12:03:50.633522","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "f50f4cfbfccc",
+  "title": "曾经有勇士",
+  "year": "2025",
+  "tmdb": "239320",
+  "path": "动漫/2025年-秋季番/曾经有勇士 (2025)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/340789.torrent",
+      "size": 302645248,
+      "pub": "Thu, 30 Oct 2025 21:05:49 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251031/1b503fbe387aebec247afac56b06eb3f07e3c985.torrent",
+      "size": 302619040,
+      "pub": "2025-10-31T12:03:50.633522",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] So You're Raising a Warrior - S01E02 (曾经有勇士; Cengjing You Yongshi) [BILI.WEB-DL 1080P AVC, AAC, SUBBED][E41B82EE]",
+      "magnet": "magnet:?xt=urn:btih:a2802b45544f77a4804736561390bba4ca8039c2&dn=%5BGecko%5D%20So%20You%27re%20Raising%20a%20Warrior%20-%20S01E02%20%28%E6%9B%BE%E7%BB%8F%E6%9C%89%E5%8B%87%E5%A3%AB%3B%20Cengjing%20You%20Yongshi%29%20%5BBILI",
+      "infohash": "a2802b45544f77a4804736561390bba4ca8039c2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 31 Oct 2025 09:28:03 -0000",
+      "page_url": "https://nyaa.si/download/2037185.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] So Youre Raising a Warrior S01E02 1080p BILI WEB-DL AAC2.0 H.264 (Cengjing You Yongshi, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:5330f5c8ad5aa20be83c607782593fb489e8f977&dn=%5BToonsHub%5D%20So%20Youre%20Raising%20a%20Warrior%20S01E02%201080p%20BILI%20WEB-DL%20AAC2.0%20H.264%20%28Cen",
+      "infohash": "5330f5c8ad5aa20be83c607782593fb489e8f977",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 31 Oct 2025 12:14:34 -0000",
+      "page_url": "https://nyaa.si/download/2037246.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

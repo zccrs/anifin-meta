@@ -1,1 +1,626 @@
-{"schema":1,"work_id":"1994c3facf48","title":"靠死亡游戏混饭吃。","year":"2026","tmdb":"263330","path":"动漫/2026年-冬季番/靠死亡游戏混饭吃。 (2026)","season":1,"episode":10,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戲為生。 / 死亡遊戯で飯を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/349633.torrent","size":549278720,"pub":"Fri, 13 Mar 2026 04:19:50 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戏为生。 / 死亡游戯で饭を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260313/da3c2467549722634c51ac9ed5119954b479d4f9.torrent","size":549244096,"pub":"2026-03-13T19:18:00","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":10},{"source":"dmhy","season":1,"release_title":"[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戲為生。 / 死亡遊戯で飯を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"magnet:?xt=urn:btih:3I6CIZ2US4RGGTCRVSPNKEMZKS2HTVHZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"da3c2467549722634c51ac9ed5119954b479d4f9","torrent_url":"","size":1,"pub":"Fri, 13 Mar 2026 19:18:22 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"SweetSub&LoliHouse"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "1994c3facf48",
+  "title": "靠死亡游戏混饭吃。",
+  "year": "2026",
+  "tmdb": "263330",
+  "path": "动漫/2026年-冬季番/靠死亡游戏混饭吃。 (2026)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戲為生。 / 死亡遊戯で飯を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/349633.torrent",
+      "size": 549278720,
+      "pub": "Fri, 13 Mar 2026 04:19:50 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戏为生。 / 死亡游戯で饭を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260313/da3c2467549722634c51ac9ed5119954b479d4f9.torrent",
+      "size": 549244096,
+      "pub": "2026-03-13T19:18:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戲為生。 / 死亡遊戯で飯を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:3I6CIZ2US4RGGTCRVSPNKEMZKS2HTVHZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "da3c2467549722634c51ac9ed5119954b479d4f9",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 13 Mar 2026 19:18:22 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub&LoliHouse] 靠死亡游戏混饭吃。 / 以死亡游戲為生。 / 死亡遊戯で飯を食う。 / Shibou Yuugi de Meshi wo Kuu. - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:3I6CIZ2US4RGGTCRVSPNKEMZKS2HTVHZ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 13 Mar 2026 19:18:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/714889_SweetSub_LoliHouse_Shibou_Yuugi_de_Meshi_wo_Kuu_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【TSDM字幕组】[以死亡游戏为生。／靠死亡遊戲混飯吃。][Shibou Yuugi de Meshi wo Kuu][10][HEVC-10bit 1080p AAC][MKV][简繁日内封字幕]死亡遊戯で飯を食う",
+      "magnet": "magnet:?xt=urn:btih:K77ENZKPFOOMPOV3SUEXCAR4XPTCH5MR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 24 Mar 2026 19:29:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715578_TSDM_Shibou_Yuugi_de_Meshi_wo_Kuu_10_HEVC-10bit_1080p_AAC_MKV.html",
+      "score": 775,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "TSDM字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][靠死亡游戏混饭吃。][Shibou Yuugi de Meshi wo Kuu.][10][WebRip][1080P][AVC 8bit][简日双语]（检索用：以死亡游戏为生。）",
+      "magnet": "magnet:?xt=urn:btih:WBW7A3QQACULLBB463K4Z3JXJVZX5QWK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 12 Mar 2026 19:39:11 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/714824_SweetSub_Shibou_Yuugi_de_Meshi_wo_Kuu_10_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[SweetSub][靠死亡遊戲混飯吃。][Shibou Yuugi de Meshi wo Kuu.][10][WebRip][1080P][AVC 8bit][繁日雙語]（检索用：以死亡遊戲為生。）",
+      "magnet": "magnet:?xt=urn:btih:5GCNVSRCGNG4SDAO7ICRE4N3GD3WXFT3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 12 Mar 2026 19:39:01 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/714823_SweetSub_Shibou_Yuugi_de_Meshi_wo_Kuu_10_WebRip_1080P_AVC_8bit.html",
+      "score": 690,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "SweetSub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Shibou Yuugi de Meshi wo Kuu. - S01E10 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:959af5901138ac9fc526d01ee55ad812d95444ba&dn=%5BDKB%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu.%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs",
+      "infohash": "959af5901138ac9fc526d01ee55ad812d95444ba",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 22:08:39 -0000",
+      "page_url": "https://nyaa.si/download/2085178.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Shibou Yuugi de Meshi wo Kuu. - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:0507a485686557fb6f56154bd596ee93cc16eabf&dn=%5BASW%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu.%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "0507a485686557fb6f56154bd596ee93cc16eabf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 16:29:48 -0000",
+      "page_url": "https://nyaa.si/download/2085089.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 靠死亡游戏混饭吃。 / Shibou Yuugi de Meshi wo Kuu [10][WebRip][1080p][简繁日内封](检索用：以死亡游戏为生。）",
+      "magnet": "magnet:?xt=urn:btih:JW3V3JEPOFTVSFN2JFO3X7BL5KQTPRF5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 Mar 2026 21:50:10 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715087_Shibou_Yuugi_de_Meshi_wo_Kuu_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 靠死亡遊戲混飯吃。 / Shibou Yuugi de Meshi wo Kuu [10][WebRip][1080p][繁日內嵌](檢索用：以死亡遊戲為生。）",
+      "magnet": "magnet:?xt=urn:btih:664NBF4NGFHAHA2JXOZAJ4PTZTMKEM2U&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 Mar 2026 21:49:23 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715086_Shibou_Yuugi_de_Meshi_wo_Kuu_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 靠死亡游戏混饭吃。 / Shibou Yuugi de Meshi wo Kuu [10][WebRip][1080p][简日内嵌](检索用：以死亡游戏为生。）",
+      "magnet": "magnet:?xt=urn:btih:T2HGNU67QM4CA4N27RHIZNMC7U2WAO3U&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 16 Mar 2026 21:49:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715085_Shibou_Yuugi_de_Meshi_wo_Kuu_10_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [1080p NF WEBRip HEVC AAC][MultiSub][3FD876B1]",
+      "magnet": "magnet:?xt=urn:btih:b0b4920dee8cb05f01e726a85ddfd457604441f2&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSu",
+      "infohash": "b0b4920dee8cb05f01e726a85ddfd457604441f2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Apr 2026 23:51:55 -0000",
+      "page_url": "https://nyaa.si/download/2094536.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [1080p CR WEBRip HEVC AAC][MultiSub][BAC14B61]",
+      "magnet": "magnet:?xt=urn:btih:52f797a3f2dcbebc46d34294b00d6cfb839ee494&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSu",
+      "infohash": "52f797a3f2dcbebc46d34294b00d6cfb839ee494",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Apr 2026 23:51:38 -0000",
+      "page_url": "https://nyaa.si/download/2094535.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [1080p NF WEB-DL AVC AAC][MultiSub][40AE4467].mkv",
+      "magnet": "magnet:?xt=urn:btih:34112bbc8af2c132684554e8bdc10817d3c29398&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B1080p%20NF%20WEB-DL%20AVC%20AAC%5D%5BMultiSub",
+      "infohash": "34112bbc8af2c132684554e8bdc10817d3c29398",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 17:22:58 -0000",
+      "page_url": "https://nyaa.si/download/2087293.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [1080p CR WEB-DL AVC AAC][MultiSub][1DF274E0]",
+      "magnet": "magnet:?xt=urn:btih:9bec13190280746b744c80adadb8a6b34e8d1f26&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub",
+      "infohash": "9bec13190280746b744c80adadb8a6b34e8d1f26",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:31:01 -0000",
+      "page_url": "https://nyaa.si/download/2085032.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【TSDM字幕组】[靠死亡遊戲混飯吃。][Shibou Yuugi de Meshi wo Kuu][10][BIG5][1080P][MP4][繁日雙語內嵌] 死亡遊戯で飯を食う。",
+      "magnet": "magnet:?xt=urn:btih:ZTWSVO7XRCZJ3REOTRLZNXIBVBWY7YT3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 24 Mar 2026 19:28:42 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715577_TSDM_Shibou_Yuugi_de_Meshi_wo_Kuu_10_BIG5_1080P_MP4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "TSDM字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[樱桃花字幕组]靠死亡游戏混饭吃   Shibou Yuugi de Meshi wo Kuu. - 10[1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:MI5B7A55IAJ57SRGVDEFDOXPIM2XT5SU&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ftaciturn-shadow.spb.ru%3A6969%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.nyacat.pw%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ft.213891.xyz%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Fipv4.rer.lol%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.moeblog.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%3A443%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Faboutbeautifulgallopinghorsesinthegreenpasture.online%3A80%2Fannounce&tr=http%3A%2F%2Ftr.highstar.shop%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.belmult.online%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.dhitechnical.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.pmman.tech%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.uraniumhexafluori.de%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftorrent.tracker.durukanbal.com%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.tritan.gg%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.zhuqiy.dgj055.icu%3A80%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 15 Mar 2026 23:53:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715035_Shibou_Yuugi_de_Meshi_wo_Kuu_-_10_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "樱桃花字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【TSDM字幕组】[以死亡游戏为生。][Shibou Yuugi de Meshi wo Kuu][10][GB][1080P][MP4][简日双语内嵌] 死亡遊戯で飯を食う",
+      "magnet": "magnet:?xt=urn:btih:OOCZZOK6CVGJBSNZITWLD24NJGO4XN25&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 24 Mar 2026 19:28:15 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/715576_TSDM_Shibou_Yuugi_de_Meshi_wo_Kuu_10_GB_1080P_MP4.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "TSDM字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 Goin----1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (Shibou Yuugi de Meshi wo Kuu., Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4a18a0fafc5ff8257675a816a6d6621c35ac400b&dn=SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%20Goin----1080p%20CR%20W",
+      "infohash": "4a18a0fafc5ff8257675a816a6d6621c35ac400b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 16:23:40 -0000",
+      "page_url": "https://nyaa.si/download/2085086.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 Goin----1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Shibou Yuugi de Meshi wo Kuu., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4fb2d582c1b8115d4ec1df38cdb99ce2017f9295&dn=SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%20Goin----1080p%20CR%20W",
+      "infohash": "4fb2d582c1b8115d4ec1df38cdb99ce2017f9295",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:37:45 -0000",
+      "page_url": "https://nyaa.si/download/2085048.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Shibou Yuugi de Meshi wo Kuu. - 10 (1080p) [6CB8E615].mkv",
+      "magnet": "magnet:?xt=urn:btih:96bb4cf5616f72a698c035b077b68506ddce66c0&dn=%5BSubsPlease%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu.%20-%2010%20%281080p%29%20%5B6CB8E615%5D.mkv",
+      "infohash": "96bb4cf5616f72a698c035b077b68506ddce66c0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:32:14 -0000",
+      "page_url": "https://nyaa.si/download/2085042.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 1080p CR WEB-DL DUAL AAC2.0 H.264 (Shibou Yuugi de Meshi wo Kuu., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a695c17f4110dc4ed881ff9baeb99c324fb489e2&dn=%5BToonsHub%5D%20SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%201080p%20C",
+      "infohash": "a695c17f4110dc4ed881ff9baeb99c324fb489e2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:31:50 -0000",
+      "page_url": "https://nyaa.si/download/2085041.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 1080p AMZN WEB-DL DDP2.0 H.264 (Shibou Yuugi de Meshi wo Kuu., Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7b40204720b8bfb6a54ad7a9284f697356c6a1a5&dn=%5BToonsHub%5D%20SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%201080p%20A",
+      "infohash": "7b40204720b8bfb6a54ad7a9284f697356c6a1a5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 14:59:17 -0000",
+      "page_url": "https://nyaa.si/download/2084977.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 1080p NF WEB-DL DUAL AAC2.0 H.264 (Shibou Yuugi de Meshi wo Kuu., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2d9cf3510031da12f04ba7628545ff8dc06767bb&dn=%5BToonsHub%5D%20SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%201080p%20N",
+      "infohash": "2d9cf3510031da12f04ba7628545ff8dc06767bb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 14:57:11 -0000",
+      "page_url": "https://nyaa.si/download/2084975.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 1080p NF WEB-DL MULTi AAC2.0 H 264-VARYG (Shibou Yuugi de Meshi wo Kuu., Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7a3bc7bf7ad450883c975f1caa1f54f17f51b2eb&dn=SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%201080p%20NF%20WEB-DL%20MU",
+      "infohash": "7a3bc7bf7ad450883c975f1caa1f54f17f51b2eb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 14:55:32 -0000",
+      "page_url": "https://nyaa.si/download/2084973.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "SHIBOYUGI Playing Death Games to Put Food on the Table S01E10 1080p NF WEB-DL DUAL AAC2.0 H 264-VARYG (Shibou Yuugi de Meshi wo Kuu., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4cde9de5fa607ea26461b1de40ea50228aa9b885&dn=SHIBOYUGI%20Playing%20Death%20Games%20to%20Put%20Food%20on%20the%20Table%20S01E10%201080p%20NF%20WEB-DL%20DU",
+      "infohash": "4cde9de5fa607ea26461b1de40ea50228aa9b885",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 14:53:02 -0000",
+      "page_url": "https://nyaa.si/download/2084972.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [720p NF WEB-DL AVC AAC][MultiSub][F43CB43F]",
+      "magnet": "magnet:?xt=urn:btih:cd5e669a3ebd81c2552826fbfa2d966cf2cf99ca&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B720p%20NF%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D",
+      "infohash": "cd5e669a3ebd81c2552826fbfa2d966cf2cf99ca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 17 Mar 2026 17:21:37 -0000",
+      "page_url": "https://nyaa.si/download/2087292.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [720p CR WEB-DL AVC AAC][MultiSub][6595DECB]",
+      "magnet": "magnet:?xt=urn:btih:0caeb2dbc63ec5629f5d91650a7d71d314c7d401&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D",
+      "infohash": "0caeb2dbc63ec5629f5d91650a7d71d314c7d401",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:31:10 -0000",
+      "page_url": "https://nyaa.si/download/2085034.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Shibou Yuugi de Meshi wo Kuu. - 10 (720p) [21086563].mkv",
+      "magnet": "magnet:?xt=urn:btih:d81b4708b5359795310a174ed75fd784abeb6e5e&dn=%5BSubsPlease%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu.%20-%2010%20%28720p%29%20%5B21086563%5D.mkv",
+      "infohash": "d81b4708b5359795310a174ed75fd784abeb6e5e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:31:46 -0000",
+      "page_url": "https://nyaa.si/download/2085040.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Shibou Yuugi de Meshi wo Kuu - 10 [480p CR WEB-DL AVC AAC][MultiSub][BCF74F69]",
+      "magnet": "magnet:?xt=urn:btih:264fe6777bb6102363beb1c1d9d6ea108e9ad2aa&dn=%5BErai-raws%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu%20-%2010%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D",
+      "infohash": "264fe6777bb6102363beb1c1d9d6ea108e9ad2aa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:31:18 -0000",
+      "page_url": "https://nyaa.si/download/2085036.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Shibou Yuugi de Meshi wo Kuu. - 10 (480p) [7A6CB864].mkv",
+      "magnet": "magnet:?xt=urn:btih:a55b6853b6e767930e4b74ea04a82c9d8c1ab05b&dn=%5BSubsPlease%5D%20Shibou%20Yuugi%20de%20Meshi%20wo%20Kuu.%20-%2010%20%28480p%29%20%5B7A6CB864%5D.mkv",
+      "infohash": "a55b6853b6e767930e4b74ea04a82c9d8c1ab05b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Mar 2026 15:31:43 -0000",
+      "page_url": "https://nyaa.si/download/2085039.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

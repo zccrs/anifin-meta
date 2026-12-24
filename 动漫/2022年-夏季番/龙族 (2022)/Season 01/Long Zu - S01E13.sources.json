@@ -1,1 +1,58 @@
-{"schema":1,"work_id":"b82bf5c87d63","title":"龙族","year":"2022","tmdb":"107255","path":"动漫/2022年-夏季番/龙族 (2022)","season":1,"episode":13,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi]  龙族II 悼亡者之瞳 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260108/bb971403e942695d4c4e1ac67fba47f68ad47fb0.torrent","size":517157696,"pub":"2026-01-08T01:01:26.989592","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":13}]}
+{
+  "schema": 1,
+  "work_id": "b82bf5c87d63",
+  "title": "龙族 第一季",
+  "year": "2022",
+  "tmdb": "107255",
+  "path": "动漫/2022年-夏季番/龙族 (2022)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  龙族II 悼亡者之瞳 - 13 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260108/bb971403e942695d4c4e1ac67fba47f68ad47fb0.torrent",
+      "size": 517157696,
+      "pub": "2026-01-08T01:01:26.989592",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Dragon Raja-The Blazing Dawn-S01E13 Escape from the Labyrinth 1080p CR WEB-DL AAC2.0 H 264-VARYG (Long Zu, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f9a05cfe363054112648cbe71af52e8ac833b248&dn=Dragon%20Raja-The%20Blazing%20Dawn-S01E13%20Escape%20from%20the%20Labyrinth%201080p%20CR%20WEB-DL%20AA",
+      "infohash": "f9a05cfe363054112648cbe71af52e8ac833b248",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 08 Jun 2024 16:33:49 -0000",
+      "page_url": "https://nyaa.si/download/1830728.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 13
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

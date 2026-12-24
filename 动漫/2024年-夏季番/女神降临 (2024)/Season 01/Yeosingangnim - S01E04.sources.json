@@ -1,1 +1,134 @@
-{"schema":1,"work_id":"122e8be7e2b7","title":"女神降临","year":"2024","tmdb":"239779","path":"动漫/2024年-夏季番/女神降临 (2024)","season":1,"episode":4,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 女神降临 / Yeosin Gangnim - 04 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241003/79418b31e606c8f2f31fcae77a6521cd6efd671a.torrent","size":1170378624,"pub":"2024-10-03T00:59:10.394","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":4},{"source":"acg_rip","season":1,"release_title":"[Up to 21°C] 女神降临（日配版） / Yeosin Gangnim (Japanese Audio) - 04 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/315605.torrent","size":1142205440,"pub":"Fri, 25 Oct 2024 08:03:03 -0700","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":4}]}
+{
+  "schema": 1,
+  "work_id": "122e8be7e2b7",
+  "title": "女神降临",
+  "year": "2024",
+  "tmdb": "239779",
+  "path": "动漫/2024年-夏季番/女神降临 (2024)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 女神降临 / Yeosin Gangnim - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241003/79418b31e606c8f2f31fcae77a6521cd6efd671a.torrent",
+      "size": 1170378624,
+      "pub": "2024-10-03T00:59:10.394",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 4
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[Up to 21°C] 女神降临（日配版） / Yeosin Gangnim (Japanese Audio) - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/315605.torrent",
+      "size": 1142205440,
+      "pub": "Fri, 25 Oct 2024 08:03:03 -0700",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E04 1080p CR WEB-DL AAC2.0 H.264 (Yeosingangnim, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e4005e550d16f47a9878070b5c11fa4835619fda&dn=%5BToonsHub%5D%20True%20Beauty%20S01E04%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Yeosingangnim%2C%20Multi",
+      "infohash": "e4005e550d16f47a9878070b5c11fa4835619fda",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 25 Oct 2024 15:02:55 -0000",
+      "page_url": "https://nyaa.si/download/1890764.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E04 1080p CR WEB-DL AAC2.0 H.264 (Yeosingangnim, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:901090adc12a11e9356e3e08383b6d455505ab39&dn=%5BToonsHub%5D%20True%20Beauty%20S01E04%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Yeosingangnim%2C%20Dual-",
+      "infohash": "901090adc12a11e9356e3e08383b6d455505ab39",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Sep 2024 22:08:54 -0000",
+      "page_url": "https://nyaa.si/download/1872124.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E04 1080p AMZN WEB-DL DDP2.0 H.264 (Yeosingangnim, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a46f987d13f0b792aba147babb1508febab9d348&dn=%5BToonsHub%5D%20True%20Beauty%20S01E04%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Yeosingangnim%2C%20Dua",
+      "infohash": "a46f987d13f0b792aba147babb1508febab9d348",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 11 Sep 2024 17:14:11 -0000",
+      "page_url": "https://nyaa.si/download/1872059.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E04 1080p CR WEB-DL AAC2.0 H.264 (Yeosingangnim, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:061938ae22eedd586b6206248c5931d838627b11&dn=%5BToonsHub%5D%20True%20Beauty%20S01E04%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Yeosingangnim%2C%20Multi",
+      "infohash": "061938ae22eedd586b6206248c5931d838627b11",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 28 Aug 2024 17:00:21 -0000",
+      "page_url": "https://nyaa.si/download/1865860.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

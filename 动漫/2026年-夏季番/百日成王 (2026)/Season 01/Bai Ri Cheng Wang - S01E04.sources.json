@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"fd45727336bf","title":"百日成王","year":"2026","tmdb":"326844","path":"动漫/2026年-夏季番/百日成王 (2026)","season":1,"episode":4,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260703/12b44b05f7953dccacfbd877d77534c8653aeb6c.torrent","size":134008016,"pub":"2026-07-03T12:07:30.055483","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":4}]}
+{
+  "schema": 1,
+  "work_id": "fd45727336bf",
+  "title": "百日成王",
+  "year": "2026",
+  "tmdb": "326844",
+  "path": "动漫/2026年-夏季番/百日成王 (2026)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 04 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260703/12b44b05f7953dccacfbd877d77534c8653aeb6c.torrent",
+      "size": 134008016,
+      "pub": "2026-07-03T12:07:30.055483",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E04 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][472E36B4]",
+      "magnet": "magnet:?xt=urn:btih:592cab2f0154cbca3af3f668ed3cde11a29d6e82&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E04%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "592cab2f0154cbca3af3f668ed3cde11a29d6e82",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 03 Jul 2026 04:07:00 -0000",
+      "page_url": "https://nyaa.si/download/2127572.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

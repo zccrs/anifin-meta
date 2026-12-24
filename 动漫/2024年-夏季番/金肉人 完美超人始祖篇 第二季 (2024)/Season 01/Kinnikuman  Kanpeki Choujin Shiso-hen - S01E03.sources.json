@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "work_id": "d9205153b217",
-  "title": "金肉人 完美超人始祖篇",
+  "title": "金肉人 完美超人始祖篇 第一季",
   "year": "2024",
   "tmdb": "",
   "path": "动漫/2024年-夏季番/金肉人 完美超人始祖篇 第二季 (2024)",
@@ -43,6 +43,35 @@
         "group": "Up to 21°C"
       },
       "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Kinnikuman Perfect Origin Arc S01E03 1080p NF WEB-DL DDP2.0 H.264 (Kinnikuman: Kanpeki Choujin Shiso-hen, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:62d2a241148fd7aa1a40b978d70e6eaaf791c8ed&dn=%5BToonsHub%5D%20Kinnikuman%20Perfect%20Origin%20Arc%20S01E03%201080p%20NF%20WEB-DL%20DDP2.0%20H.264%20%28Ki",
+      "infohash": "62d2a241148fd7aa1a40b978d70e6eaaf791c8ed",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 28 Jul 2024 15:33:32 -0000",
+      "page_url": "https://nyaa.si/download/1852085.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 3
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

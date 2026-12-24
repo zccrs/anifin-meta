@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "work_id": "23cbb95fb684",
+  "title": "GANGLION 神经节",
+  "year": "2025",
+  "tmdb": "299595",
+  "path": "动漫/2025年-秋季番/GANGLION 神经节 (2025)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] GANGLION / Ganglion - 13 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:5e4ba30e0e7875d4ccb6b7ffaae8b44c6c800b54&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 95420416,
+      "pub": "2026/01/13 23:35",
+      "page_url": "https://mikanani.me/Home/Episode/5e4ba30e0e7875d4ccb6b7ffaae8b44c6c800b54",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 13
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[le même] Ganglion - 13 [AT-X 1080p][10AACCC6].mkv",
+      "magnet": "magnet:?xt=urn:btih:b2c94ffbd10139dc54e20015abaf8799d1dfc27a&dn=%5Ble%20m%C3%AAme%5D%20Ganglion%20-%2013%20%5BAT-X%201080p%5D%5B10AACCC6%5D.mkv",
+      "infohash": "b2c94ffbd10139dc54e20015abaf8799d1dfc27a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 09 Jan 2026 17:22:34 -0000",
+      "page_url": "https://nyaa.si/download/2062093.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "le même"
+      },
+      "episode": 13
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,420 @@
-{"schema":1,"work_id":"1a7a8ae34740","title":"落语朱音","year":"2026","tmdb":"297438","path":"动漫/2026年-春季番/落语朱音 (2026)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260919/b283102218fec40b796631a5cc2fb0e87df69e89.torrent","size":557716608,"pub":"2026-09-19T16:21:33.663","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/363534.torrent","size":531875840,"pub":"Sat, 19 Sep 2026 01:21:34 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"magnet:?xt=urn:btih:WKBRAIQY73CAW6LGGGS4YL5Q5B67NHUJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"b283102218fec40b796631a5cc2fb0e87df69e89","torrent_url":"","size":1,"pub":"Sat, 19 Sep 2026 16:21:26 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "1a7a8ae34740",
+  "title": "落语朱音",
+  "year": "2026",
+  "tmdb": "297438",
+  "path": "动漫/2026年-春季番/落语朱音 (2026)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260919/b283102218fec40b796631a5cc2fb0e87df69e89.torrent",
+      "size": 557716608,
+      "pub": "2026-09-19T16:21:33.663",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/363534.torrent",
+      "size": 531875840,
+      "pub": "Sat, 19 Sep 2026 01:21:34 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:WKBRAIQY73CAW6LGGGS4YL5Q5B67NHUJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "b283102218fec40b796631a5cc2fb0e87df69e89",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 19 Sep 2026 16:21:26 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 朱音落语 / 落语朱音 / Akane-banashi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:WKBRAIQY73CAW6LGGGS4YL5Q5B67NHUJ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 19 Sep 2026 16:21:26 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/727344_LoliHouse_Akane-banashi_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Akane-banashi - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:78b64e142b66c16a241abeb4477cc63da9af52ae&dn=%5BDKB%5D%20Akane-banashi%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "78b64e142b66c16a241abeb4477cc63da9af52ae",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 22:08:55 -0000",
+      "page_url": "https://nyaa.si/download/2123912.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Akane-banashi - S01E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:452fcb5b111de6ebf48e018ca0d6e6c9a8f29432&dn=%5BJudas%5D%20Akane-banashi%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "452fcb5b111de6ebf48e018ca0d6e6c9a8f29432",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 16:49:43 -0000",
+      "page_url": "https://nyaa.si/download/2123808.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落語 / 落語朱音 / Akane-banashi][12][1080p][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:SWM36L4RHZ77M7AFW4EAE3H4FJO6SZST&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Aug 2026 02:01:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725931_04_Akane-banashi_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★04月新番★[朱音落语 / 落语朱音 / Akane-banashi][12][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:2CHQLJ7W54MRBSTMADYZBZL6UMZGG7NW&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Aug 2026 02:01:25 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/725930_04_Akane-banashi_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Akane-banashi - 12 (REPACK) [1080p NF WEBRip HEVC AAC][MultiSub][BD8F1D13]",
+      "magnet": "magnet:?xt=urn:btih:04c3331a91895747f4e86faac10b15ae178bc678&dn=%5BErai-raws%5D%20Akane-banashi%20-%2012%20%28REPACK%29%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BBD8",
+      "infohash": "04c3331a91895747f4e86faac10b15ae178bc678",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Jul 2026 17:54:56 -0000",
+      "page_url": "https://nyaa.si/download/2137363.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Akane-banashi - 12 [1080p NF WEBRip HEVC AAC][MultiSub][A0959822]",
+      "magnet": "magnet:?xt=urn:btih:d86ffac31f45ad19d063bc25002c4e0998932cdb&dn=%5BErai-raws%5D%20Akane-banashi%20-%2012%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BA0959822%5D",
+      "infohash": "d86ffac31f45ad19d063bc25002c4e0998932cdb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 16:49:22 -0000",
+      "page_url": "https://nyaa.si/download/2123807.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Akane-banashi - 12 (REPACK) [1080p NF WEB-DL AVC AAC][MultiSub][CE5E41F4]",
+      "magnet": "magnet:?xt=urn:btih:06d88f5de5cde718211e60c997d4ce19e57a6254&dn=%5BErai-raws%5D%20Akane-banashi%20-%2012%20%28REPACK%29%20%5B1080p%20NF%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BCE5E",
+      "infohash": "06d88f5de5cde718211e60c997d4ce19e57a6254",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Jul 2026 16:19:47 -0000",
+      "page_url": "https://nyaa.si/download/2137263.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Akane-banashi - 12 [1080p NF WEB-DL AVC AAC][MultiSub][D3C08CD5]",
+      "magnet": "magnet:?xt=urn:btih:b947a2ecf17477a0c6c0338999a4102e739fbff7&dn=%5BErai-raws%5D%20Akane-banashi%20-%2012%20%5B1080p%20NF%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BD3C08CD5%5D",
+      "infohash": "b947a2ecf17477a0c6c0338999a4102e739fbff7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 15:16:06 -0000",
+      "page_url": "https://nyaa.si/download/2123704.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Akane Banashi S01E12 Graduation REPACK 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Akane-banashi, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ed46a56c43b1f9cf3197b48ab33ff76f49689e2e&dn=Akane%20Banashi%20S01E12%20Graduation%20REPACK%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20",
+      "infohash": "ed46a56c43b1f9cf3197b48ab33ff76f49689e2e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jul 2026 00:02:49 -0000",
+      "page_url": "https://nyaa.si/download/2137478.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Akane Banashi S01E12 Graduation REPACK 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Akane-banashi, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:17c4f9732ab5a9bee3166174d5d294a1742d61a5&dn=Akane%20Banashi%20S01E12%20Graduation%20REPACK%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28",
+      "infohash": "17c4f9732ab5a9bee3166174d5d294a1742d61a5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Jul 2026 00:02:25 -0000",
+      "page_url": "https://nyaa.si/download/2137477.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Akane-Banashi S01E12 1080p NF WEB-DL MULTi AAC2.0 H.264 (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8a4a0acfc2709de3c3d62fa5a5a3675699058cea&dn=%5BToonsHub%5D%20Akane-Banashi%20S01E12%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H.264%20%28Multi-Audio%2C",
+      "infohash": "8a4a0acfc2709de3c3d62fa5a5a3675699058cea",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Jul 2026 16:03:43 -0000",
+      "page_url": "https://nyaa.si/download/2137230.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Akane Banashi S01E12 Graduation 1080p NF WEB-DL MULTi AAC2.0 H.264-VARYG (Akane-banashi, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b5ab581608f7a6580668e085f2a09ba19a3a12a4&dn=Akane%20Banashi%20S01E12%20Graduation%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0%20H.264-VARYG%20%28Akane-",
+      "infohash": "b5ab581608f7a6580668e085f2a09ba19a3a12a4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Jul 2026 16:02:38 -0000",
+      "page_url": "https://nyaa.si/download/2137228.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Akane Banashi S01E12 Graduation 1080p NF WEB-DL DUAL AAC2.0 H.264-VARYG (Akane-banashi, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3885e3bbda133ef781ae749a8a18b33f85013589&dn=Akane%20Banashi%20S01E12%20Graduation%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.264-VARYG%20%28Akane-b",
+      "infohash": "3885e3bbda133ef781ae749a8a18b33f85013589",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Jul 2026 16:01:42 -0000",
+      "page_url": "https://nyaa.si/download/2137223.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Akane-Banashi S01E12 1080p NF WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b124a585b47c5bc7df14a8f2764667e3e99916b4&dn=%5BToonsHub%5D%20Akane-Banashi%20S01E12%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20M",
+      "infohash": "b124a585b47c5bc7df14a8f2764667e3e99916b4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Jul 2026 16:01:21 -0000",
+      "page_url": "https://nyaa.si/download/2137219.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Akane-Banashi S01E12 1080p NF WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9b3254bc76fd521e4a4d9559c38532f4e8b29d1c&dn=%5BToonsHub%5D%20Akane-Banashi%20S01E12%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "9b3254bc76fd521e4a4d9559c38532f4e8b29d1c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 15:04:12 -0000",
+      "page_url": "https://nyaa.si/download/2123694.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Akane Banashi S01E12 1080p NF WEB-DL AAC2.0 H 264-VARYG (Akane-banashi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ee1fbef01952c5cb8fc8288c5b21be4f0bde1ace&dn=Akane%20Banashi%20S01E12%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Akane-banashi%2C%20Multi-Su",
+      "infohash": "ee1fbef01952c5cb8fc8288c5b21be4f0bde1ace",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 20 Jun 2026 15:02:52 -0000",
+      "page_url": "https://nyaa.si/download/2123691.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Half-Baked] Akane-banashi - S01E12 [WEB 1080p HEVC AAC] (Multi-sub) (END)",
+      "magnet": "magnet:?xt=urn:btih:c8b328c5a19c45017414a0b0f2f70a8d34fc87f2&dn=%5BHalf-Baked%5D%20Akane-banashi%20-%20S01E12%20%5BWEB%201080p%20HEVC%20AAC%5D%20%28Multi-sub%29%20%28END%29",
+      "infohash": "c8b328c5a19c45017414a0b0f2f70a8d34fc87f2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 21 Jun 2026 09:17:34 -0000",
+      "page_url": "https://nyaa.si/download/2124091.torrent",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Half-Baked"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

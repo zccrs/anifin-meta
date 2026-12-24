@@ -1,1 +1,58 @@
-{"schema":1,"work_id":"5c50a0293439","title":"一人之下","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/一人之下 (2026)","season":6,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":6,"release_title":"[黒ネズミたち] 一人之下 第6季 / The Outcast 6 - 01 (CR 2600x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260102/543f9a089b85d23e71e68749a09ceb0dbe3be8d4.torrent","size":1181116032,"pub":"2026-01-02T13:30:13.132841","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "5c50a0293439",
+  "title": "一人之下",
+  "year": "2026",
+  "tmdb": "67063",
+  "path": "动漫/2026年-冬季番/一人之下 (2026)",
+  "season": 6,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 6,
+      "release_title": "[黒ネズミたち] 一人之下 第6季 / The Outcast 6 - 01 (CR 2600x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260102/543f9a089b85d23e71e68749a09ceb0dbe3be8d4.torrent",
+      "size": 1181116032,
+      "pub": "2026-01-02T13:30:13.132841",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E01 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, M-SUB][77E022A9]",
+      "magnet": "magnet:?xt=urn:btih:80f016a57b8b5e9c04cd0d505883804593d83d6d&dn=%5BGecko%5D%20Hitori%20No%20Shita%20-%20The%20Outcast%20-%20S06E01%20%28%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%3B%20Yi%20Ren%20Zhi%20Xia%206%3B%20Hitori%20n",
+      "infohash": "80f016a57b8b5e9c04cd0d505883804593d83d6d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 02 Jan 2026 04:33:17 -0000",
+      "page_url": "https://nyaa.si/download/2059817.torrent",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

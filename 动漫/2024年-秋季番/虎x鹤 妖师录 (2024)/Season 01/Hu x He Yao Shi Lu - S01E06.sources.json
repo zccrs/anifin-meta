@@ -1,1 +1,94 @@
-{"schema":1,"work_id":"1c4c5fd20cbf","title":"虎x鹤 妖师录","year":"2024","tmdb":"","path":"动漫/2024年-秋季番/虎x鹤 妖师录 (2024)","season":1,"episode":6,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[Up to 21°C] 虎x鹤妖师录 / Tiger Crane - 06 (B-Global Donghua 2048x870 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/316452.torrent","size":400139264,"pub":"Sun, 03 Nov 2024 18:01:09 -0800","score":25,"quality":{"video_codec":"HEVC","group":"Up to 21°C"},"episode":6},{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 虎x鹤妖师录 / Tiger Crane - 06 (B-Global Donghua 2048x870 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241104/03ca8af3de909235162addb143472e3a7d3031c5.torrent","size":400136608,"pub":"2024-11-04T10:01:09.061","score":25,"quality":{"video_codec":"HEVC","group":"Up to 21°C"},"episode":6}]}
+{
+  "schema": 1,
+  "work_id": "1c4c5fd20cbf",
+  "title": "虎x鹤 妖师录",
+  "year": "2024",
+  "tmdb": "272930",
+  "path": "动漫/2024年-秋季番/虎x鹤 妖师录 (2024)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[Up to 21°C] 虎x鹤妖师录 / Tiger Crane - 06 (B-Global Donghua 2048x870 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/316452.torrent",
+      "size": 400139264,
+      "pub": "Sun, 03 Nov 2024 18:01:09 -0800",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 虎x鹤妖师录 / Tiger Crane - 06 (B-Global Donghua 2048x870 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241104/03ca8af3de909235162addb143472e3a7d3031c5.torrent",
+      "size": 400136608,
+      "pub": "2024-11-04T10:01:09.061",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Tiger Crane S01E06 1080p B-Global WEB-DL AAC2.0 H.265 (Hu x He Yao Shi Lu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:267e481832b62b9c81e6145e6e535b1458df78d9&dn=%5BToonsHub%5D%20Tiger%20Crane%20S01E06%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28Hu%20x%20He%20Yao%20Sh",
+      "infohash": "267e481832b62b9c81e6145e6e535b1458df78d9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 04 Nov 2024 02:00:51 -0000",
+      "page_url": "https://nyaa.si/download/1894968.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Tiger Crane S01E06 1080p B-Global WEB-DL AAC2.0 H.264 (Hu x He Yao Shi Lu, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:28c62aa31226ae28b6106f10ab50b8995b010f90&dn=%5BToonsHub%5D%20Tiger%20Crane%20S01E06%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Hu%20x%20He%20Yao%20Sh",
+      "infohash": "28c62aa31226ae28b6106f10ab50b8995b010f90",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 04 Nov 2024 02:00:55 -0000",
+      "page_url": "https://nyaa.si/download/1894969.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

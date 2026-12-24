@@ -1,1 +1,110 @@
-{"schema":1,"work_id":"9cfff5388ad6","title":"时光代理人 第二季","year":"2023","tmdb":"","path":"动漫/2023年-夏季番/时光代理人 第二季 (2023)","season":2,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":2,"release_title":"[GJ.Y] 时光代理人 第二季 / LINK CLICK Ⅱ - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20230714/067cfb3fe313ceeededcf1ae3a1dc549199fb2ff.torrent","size":225244608,"pub":"2023-07-14T14:46:27.563","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"GJ.Y"},"episode":2},{"source":"acg_rip","season":2,"release_title":"[Up to 21°C] 时光代理人 第二季 / LINK CLICK Ⅱ - 02 (ABEMA 1280x720 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/301960.torrent","size":382008320,"pub":"Sun, 21 Apr 2024 06:30:40 -0700","score":0,"quality":{"video_codec":"AVC","group":"Up to 21°C"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "9cfff5388ad6",
+  "title": "时光代理人 第三季",
+  "year": "2023",
+  "tmdb": "123542",
+  "path": "动漫/2023年-夏季番/时光代理人 第二季 (2023)",
+  "season": 2,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[GJ.Y] 时光代理人 第二季 / LINK CLICK Ⅱ - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20230714/067cfb3fe313ceeededcf1ae3a1dc549199fb2ff.torrent",
+      "size": 225244608,
+      "pub": "2023-07-14T14:46:27.563",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "GJ.Y"
+      },
+      "episode": 2
+    },
+    {
+      "source": "acg_rip",
+      "season": 2,
+      "release_title": "[Up to 21°C] 时光代理人 第二季 / LINK CLICK Ⅱ - 02 (ABEMA 1280x720 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/301960.torrent",
+      "size": 382008320,
+      "pub": "Sun, 21 Apr 2024 06:30:40 -0700",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - 时光代理人 第三季 - 第2话 - [4K BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:5f261ea580b629f1021cae4bd2dc44746c4141f2&dn=%5BDoomdos%5D%20-%20%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA%20%E7%AC%AC%E4%B8%89%E5%AD%A3%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B4K%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "5f261ea580b629f1021cae4bd2dc44746c4141f2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 14 Aug 2026 03:10:28 -0000",
+      "page_url": "https://nyaa.si/download/2145967.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Doomdos] - 时光代理人 第三季 - 第2话 - [1080p BILIBILI COM WEB-DL]",
+      "magnet": "magnet:?xt=urn:btih:bbc072beed5cc54b88437e9548769e50544d351d&dn=%5BDoomdos%5D%20-%20%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA%20%E7%AC%AC%E4%B8%89%E5%AD%A3%20-%20%E7%AC%AC2%E8%AF%9D%20-%20%5B1080p%20BILIBILI%20COM%20WEB-DL%5D",
+      "infohash": "bbc072beed5cc54b88437e9548769e50544d351d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 14 Aug 2026 03:08:23 -0000",
+      "page_url": "https://nyaa.si/download/2145964.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Doomdos"
+      },
+      "episode": 2
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Up to 21°C] 时光代理人 第二季 / LINK CLICK Ⅱ - 02 (ABEMA 1280x720 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:f98bdce623d4e73e512456ded16c74198ce76594&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 382006722,
+      "pub": "2024/04/21 21:30",
+      "page_url": "https://mikanani.me/Home/Episode/f98bdce623d4e73e512456ded16c74198ce76594",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

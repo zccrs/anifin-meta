@@ -1,1 +1,524 @@
-{"schema":1,"work_id":"1f27d220d977","title":"全修。","year":"2025","tmdb":"249882","path":"动漫/2025年-冬季番/全修。 (2025)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 全修。 / ZENSHU - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250319/71551eca9c14f38c2892bc3f836f99bf28d9341f.torrent","size":613616192,"pub":"2025-03-19T13:32:10.163","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":10},{"source":"dmhy","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 全修。 / ZENSHU - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"magnet:?xt=urn:btih:OFKR5SU4CTZYYKESXQ7YG34ZX4UNSNA7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"71551eca9c14f38c2892bc3f836f99bf28d9341f","torrent_url":"","size":1,"pub":"Wed, 19 Mar 2025 13:32:05 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"【喵萌奶茶屋】★01月新番★[全修。 / Zenshuu. / ZENSHU][10][1080p][简日双语]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250316/23b8e442733d7bbf41b92a669059312bbd8439a2.torrent","size":621595840,"pub":"2025-03-16T18:45:00","score":640,"quality":{"resolution":"1080p","subtitles":"中文","group":"喵萌奶茶屋"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "1f27d220d977",
+  "title": "全修。",
+  "year": "2025",
+  "tmdb": "249882",
+  "path": "动漫/2025年-冬季番/全修。 (2025)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 全修。 / ZENSHU - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250319/71551eca9c14f38c2892bc3f836f99bf28d9341f.torrent",
+      "size": 613616192,
+      "pub": "2025-03-19T13:32:10.163",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 全修。 / ZENSHU - 10 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:OFKR5SU4CTZYYKESXQ7YG34ZX4UNSNA7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "71551eca9c14f38c2892bc3f836f99bf28d9341f",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 19 Mar 2025 13:32:05 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[全修。 / Zenshuu. / ZENSHU][10][1080p][简日双语]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250316/23b8e442733d7bbf41b92a669059312bbd8439a2.torrent",
+      "size": 621595840,
+      "pub": "2025-03-16T18:45:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Zenshuu - S01E10 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:10f48c856b08cd771dd4f134625db33e1d8a2f3d&dn=%5BDKB%5D%20Zenshuu%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "10f48c856b08cd771dd4f134625db33e1d8a2f3d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 19:42:33 -0000",
+      "page_url": "https://nyaa.si/download/1946046.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] ZENSHUU - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:84c0e930aebd33bb500564d8c152c952203b763d&dn=%5BJudas%5D%20ZENSHUU%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "84c0e930aebd33bb500564d8c152c952203b763d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 17:14:50 -0000",
+      "page_url": "https://nyaa.si/download/1945976.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Zenshuu - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:4fc2c4c9d7850e9f406970e08ce100b84c5a3ac7&dn=%5BASW%5D%20Zenshuu%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "4fc2c4c9d7850e9f406970e08ce100b84c5a3ac7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 17:06:47 -0000",
+      "page_url": "https://nyaa.si/download/1945974.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[全修。 / Zenshuu. / ZENSHU][10][1080p][繁日雙語]",
+      "magnet": "magnet:?xt=urn:btih:S2WPSPQG43Z5VGHJIHQOBKVAPJBMROW2&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 16 Mar 2025 18:46:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691464_01_Zenshuu_ZENSHU_10_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[全修。 / Zenshuu. / ZENSHU][10][1080p][简日双语]",
+      "magnet": "magnet:?xt=urn:btih:EO4OIQTTHV536QNZFJTJAWJRFO6YIONC&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.ipv6tracker.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 16 Mar 2025 18:45:59 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691463_01_Zenshuu_ZENSHU_10_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 全修。 / Zenshuu. [10][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:XLTRWJBPAVBXTMWCG2AR5QXB24B37NGQ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Mar 2025 23:15:58 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691300_Zenshuu_10_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[黑白字幕组]全修。 / Zenshuu. [10] [webRip] [AVC-8bit 1080P AAC] [繁日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:HRFMGSQYR5NDVSWE6HIBLEPTFALPHYOS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Mar 2025 21:59:05 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691217_Zenshuu_10_webRip_AVC-8bit_1080P_AAC.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "黑白字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[黑白字幕组]全修。 / Zenshuu. [10] [webRip] [AVC-8bit 1080P AAC] [简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:LL5TPTRPFDYMY26JOP6C7YLR6ELQBVJQ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Wed, 12 Mar 2025 21:58:28 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691216_Zenshuu_10_webRip_AVC-8bit_1080P_AAC.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "黑白字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Zenshuu - 10 [1080p CR WEBRip HEVC EAC3][MultiSub][521EE2EE]",
+      "magnet": "magnet:?xt=urn:btih:6b6dc10b9ce55d99a0127e6b2efe68dae15bf35b&dn=%5BErai-raws%5D%20Zenshuu%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub%5D%5B521EE2EE%5D",
+      "infohash": "6b6dc10b9ce55d99a0127e6b2efe68dae15bf35b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 21:32:10 -0000",
+      "page_url": "https://nyaa.si/download/1946094.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 全修。 / Zenshuu. [10][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:JYAHCQBOBB2YI7EGDHF4M2ZAWUNXO47K&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Mar 2025 23:15:29 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691299_Zenshuu_10_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 全修。 / Zenshuu. [10][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:LOSB46X6IKSCPPQFMAEDRFS5BA6XPTEK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 13 Mar 2025 23:13:08 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691298_Zenshuu_10_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Zenshuu - 10 [1080p CR WEB-DL AVC AAC][MultiSub][37BCD057]",
+      "magnet": "magnet:?xt=urn:btih:f3e68b81fdc3cfe123540a89e3a80a767e652069&dn=%5BErai-raws%5D%20Zenshuu%20-%2010%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B37BCD057%5D",
+      "infohash": "f3e68b81fdc3cfe123540a89e3a80a767e652069",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:19:27 -0000",
+      "page_url": "https://nyaa.si/download/1945957.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Zenshuu. S01E10 [1080p] [Dual Audio HEVC WEBRip DDP] (Zenshu)",
+      "magnet": "magnet:?xt=urn:btih:c714a038b3ed7159b9413950af79e08654bf47bd&dn=%5BEMBER%5D%20Zenshuu.%20S01E10%20%5B1080p%5D%20%5BDual%20Audio%20HEVC%20WEBRip%20DDP%5D%20%28Zenshu%29",
+      "infohash": "c714a038b3ed7159b9413950af79e08654bf47bd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 11 Mar 2025 16:14:21 -0000",
+      "page_url": "https://nyaa.si/download/1946659.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "ZENSHU S01E10 CHAOS 1080p CR WEB-DL AAC2.0 H 264 MULTi-VARYG (Zenshuu., Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:98b69e18ddcd9be3b246c82c51ee134a65f45dce&dn=ZENSHU%20S01E10%20CHAOS%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264%20MULTi-VARYG%20%28Zenshuu.%2C%20Multi-Au",
+      "infohash": "98b69e18ddcd9be3b246c82c51ee134a65f45dce",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 18:02:40 -0000",
+      "page_url": "https://nyaa.si/download/1945984.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] ZENSHU S01E10 1080p CR WEB-DL AAC2.0 H.264 (Zenshuu., Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:0fba6df17a809d4b6645e2ddc1ad7e92e14d344d&dn=%5BToonsHub%5D%20ZENSHU%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Zenshuu.%2C%20Multi-Audio%2C%20Mu",
+      "infohash": "0fba6df17a809d4b6645e2ddc1ad7e92e14d344d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:42:41 -0000",
+      "page_url": "https://nyaa.si/download/1945968.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] ZENSHU S01E10 1080p CR WEB-DL AAC2.0 H.264 (Zenshuu., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:953f00ef8d60069d54219fa5279ba6dd95dd2670&dn=%5BToonsHub%5D%20ZENSHU%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Zenshuu.%2C%20Dual-Audio%2C%20Mul",
+      "infohash": "953f00ef8d60069d54219fa5279ba6dd95dd2670",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:25:57 -0000",
+      "page_url": "https://nyaa.si/download/1945963.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] ZENSHU - S01E10 [English Dub] [CR WEB-DL 1080p] [54A66628] (Zenshuu.)",
+      "magnet": "magnet:?xt=urn:btih:7de3a82829730010cc27aa61a57f962c880667b0&dn=%5BYameii%5D%20ZENSHU%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B54A66628%5D%20%28Zenshuu.%29",
+      "infohash": "7de3a82829730010cc27aa61a57f962c880667b0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:20:35 -0000",
+      "page_url": "https://nyaa.si/download/1945962.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Zenshuu - 10 (1080p) [533D9768].mkv",
+      "magnet": "magnet:?xt=urn:btih:f75723531e33e471e102502efa81b31303dfb420&dn=%5BSubsPlease%5D%20Zenshuu%20-%2010%20%281080p%29%20%5B533D9768%5D.mkv",
+      "infohash": "f75723531e33e471e102502efa81b31303dfb420",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:17:50 -0000",
+      "page_url": "https://nyaa.si/download/1945956.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "ZENSHU S01E10 CHAOS 1080p CR WEB-DL AAC2.0 H 264-VARYG (Zenshuu., Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2faf5bd01b94dbed2e9e63cc7cd82c562fa381e4&dn=ZENSHU%20S01E10%20CHAOS%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Zenshuu.%2C%20Dual-Audio%2C%20Mu",
+      "infohash": "2faf5bd01b94dbed2e9e63cc7cd82c562fa381e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:17:26 -0000",
+      "page_url": "https://nyaa.si/download/1945954.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Zenshuu - 10 [720p CR WEB-DL AVC AAC][MultiSub][9398B7C0]",
+      "magnet": "magnet:?xt=urn:btih:af07f232afde6ff50f4411bbd28a7a05e5bb35ed&dn=%5BErai-raws%5D%20Zenshuu%20-%2010%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B9398B7C0%5D",
+      "infohash": "af07f232afde6ff50f4411bbd28a7a05e5bb35ed",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:19:44 -0000",
+      "page_url": "https://nyaa.si/download/1945959.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] ZENSHU - S01E10 [English Dub] [CR WEB-DL 720p] [DFA5DF97] (Zenshuu.)",
+      "magnet": "magnet:?xt=urn:btih:4b2c69459029e81de8de934d915de08d3f9c4bac&dn=%5BYameii%5D%20ZENSHU%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5BDFA5DF97%5D%20%28Zenshuu.%29",
+      "infohash": "4b2c69459029e81de8de934d915de08d3f9c4bac",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:19:41 -0000",
+      "page_url": "https://nyaa.si/download/1945958.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Zenshuu - 10 (720p) [2593C227].mkv",
+      "magnet": "magnet:?xt=urn:btih:76be502789a20c20d9da95b789fcd1bf06eeccc3&dn=%5BSubsPlease%5D%20Zenshuu%20-%2010%20%28720p%29%20%5B2593C227%5D.mkv",
+      "infohash": "76be502789a20c20d9da95b789fcd1bf06eeccc3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:17:17 -0000",
+      "page_url": "https://nyaa.si/download/1945953.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Zenshuu - 10 [480p CR WEB-DL AVC AAC][MultiSub][0AE5E5DA]",
+      "magnet": "magnet:?xt=urn:btih:45c17075df90cc96caf7e102de5d68f8e8990c04&dn=%5BErai-raws%5D%20Zenshuu%20-%2010%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B0AE5E5DA%5D",
+      "infohash": "45c17075df90cc96caf7e102de5d68f8e8990c04",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:20:24 -0000",
+      "page_url": "https://nyaa.si/download/1945960.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Zenshuu - 10 (480p) [5CC1EC28].mkv",
+      "magnet": "magnet:?xt=urn:btih:43e24e0c28206fb61e2b7f7a1e6a5f27c433df86&dn=%5BSubsPlease%5D%20Zenshuu%20-%2010%20%28480p%29%20%5B5CC1EC28%5D.mkv",
+      "infohash": "43e24e0c28206fb61e2b7f7a1e6a5f27c433df86",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 09 Mar 2025 16:17:13 -0000",
+      "page_url": "https://nyaa.si/download/1945952.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,58 @@
-{"schema":1,"work_id":"6ff35440a2e2","title":"将夜","year":"2026","tmdb":"282136","path":"动漫/2026年-春季番/将夜 (2026)","season":1,"episode":19,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 将夜 / Ever Night - 19 (B-Global Donghua 1920x832 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260822/5413a8661270aec97ebbbead7ea8bb374f3b14e3.torrent","size":588880256,"pub":"2026-08-22T12:01:05.783938","score":25,"quality":{"video_codec":"HEVC","group":"黒ネズミたち"},"episode":19}]}
+{
+  "schema": 1,
+  "work_id": "6ff35440a2e2",
+  "title": "将夜",
+  "year": "2026",
+  "tmdb": "282136",
+  "path": "动漫/2026年-春季番/将夜 (2026)",
+  "season": 1,
+  "episode": 19,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 将夜 / Ever Night - 19 (B-Global Donghua 1920x832 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260822/5413a8661270aec97ebbbead7ea8bb374f3b14e3.torrent",
+      "size": 588880256,
+      "pub": "2026-08-22T12:01:05.783938",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 19
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Jiang Ye S01E19 1080p BILI WEB-DL AAC2.0 H.265 (Ever Night, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4b4e69df2af8f9619e7197131dbed06c6f5eedb4&dn=%5BToonsHub%5D%20Jiang%20Ye%20S01E19%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Ever%20Night%2C%20Multi-Sub",
+      "infohash": "4b4e69df2af8f9619e7197131dbed06c6f5eedb4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 22 Aug 2026 04:01:21 -0000",
+      "page_url": "https://nyaa.si/download/2149538.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 19
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

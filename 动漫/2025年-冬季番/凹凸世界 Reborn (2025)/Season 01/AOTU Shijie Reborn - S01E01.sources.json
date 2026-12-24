@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"5c56913a29ca","title":"凹凸世界 Reborn","year":"2025","tmdb":"","path":"动漫/2025年-冬季番/凹凸世界 Reborn (2025)","season":1,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 凹凸世界·新生 / AOTU World Reborn - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260510/18f67e7444efc9572fd8fef4b99c726c374d943f.torrent","size":429916160,"pub":"2026-05-10T14:19:55.957247","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "5c56913a29ca",
+  "title": "凹凸世界 Reborn",
+  "year": "2025",
+  "tmdb": "",
+  "path": "动漫/2025年-冬季番/凹凸世界 Reborn (2025)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 凹凸世界·新生 / AOTU World Reborn - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260510/18f67e7444efc9572fd8fef4b99c726c374d943f.torrent",
+      "size": 429916160,
+      "pub": "2026-05-10T14:19:55.957247",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] AOTU WORLD REBORN - S01E01 (凹凸世界·Reborn; AOTU Shijie Reborn) [BILI.WEB-DL 1080P AVC, AAC, M-SUB][FA3F7A05]",
+      "magnet": "magnet:?xt=urn:btih:581f84b4ed3b548fae29f15a1fe24f308c9f9811&dn=%5BGecko%5D%20AOTU%20WORLD%20REBORN%20-%20S01E01%20%28%E5%87%B9%E5%87%B8%E4%B8%96%E7%95%8C%C2%B7Reborn%3B%20AOTU%20Shijie%20Reborn%29%20%5BBILI.WEB-D",
+      "infohash": "581f84b4ed3b548fae29f15a1fe24f308c9f9811",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 24 Apr 2026 04:37:16 -0000",
+      "page_url": "https://nyaa.si/download/2102091.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

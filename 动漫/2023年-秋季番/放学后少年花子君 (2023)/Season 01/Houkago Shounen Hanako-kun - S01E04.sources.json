@@ -1,1 +1,418 @@
-{"schema":1,"work_id":"377ad4f5e0fb","title":"放学后少年花子君","year":"2023","tmdb":"233408","path":"动漫/2023年-秋季番/放学后少年花子君 (2023)","season":1,"episode":4,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi]  放学后少年花子君 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240925/f33876e2fc6a237dbe47fad677f3a440fe9f8f1c.torrent","size":201955744,"pub":"2024-09-25T18:01:41.51642","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":4},{"source":"mikan_cn","season":1,"release_title":"[GJ.Y] 放学后少年花子君 / Houkago Shounen Hanako-kun - 04 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20231101/55bd8efa36449b374620e164c982281d51fde0bc.torrent","size":621333696,"pub":"2023-11-01T02:00:44.157","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"GJ.Y"},"episode":4}]}
+{
+  "schema": 1,
+  "work_id": "377ad4f5e0fb",
+  "title": "放学后少年花子君 第一季",
+  "year": "2023",
+  "tmdb": "233408",
+  "path": "动漫/2023年-秋季番/放学后少年花子君 (2023)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  放学后少年花子君 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240925/f33876e2fc6a237dbe47fad677f3a440fe9f8f1c.torrent",
+      "size": 201955744,
+      "pub": "2024-09-25T18:01:41.51642",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 放学后少年花子君 / Houkago Shounen Hanako-kun - 04 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20231101/55bd8efa36449b374620e164c982281d51fde0bc.torrent",
+      "size": 621333696,
+      "pub": "2023-11-01T02:00:44.157",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Houkago Shounen Hanako-kun - S01E04 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:d195aceada9fbd19588b767dbe5431dd87d8580b&dn=%5BDKB%5D%20Houkago%20Shounen%20Hanako-kun%20-%20S01E04%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Su",
+      "infohash": "d195aceada9fbd19588b767dbe5431dd87d8580b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 19:12:20 -0000",
+      "page_url": "https://nyaa.si/download/1736828.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Houkago Shounen Hanako-kun - 04 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:b1c0800e3c6b364feb7da603794ece1261a120d9&dn=%5BASW%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "b1c0800e3c6b364feb7da603794ece1261a120d9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 18:28:32 -0000",
+      "page_url": "https://nyaa.si/download/1736804.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Valenciano] Houkago Shounen Hanako-kun - 04 [1080p][AV1 10bit][AAC][Multi-Sub] (Weekly).mkv",
+      "magnet": "magnet:?xt=urn:btih:f1542bb61f8272bb02b1d2468adf4f42a855bb7e&dn=%5BValenciano%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%5B1080p%5D%5BAV1%2010bit%5D%5BAAC%5D%5BMulti-Sub%5D%20",
+      "infohash": "f1542bb61f8272bb02b1d2468adf4f42a855bb7e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 01 Nov 2023 00:41:12 -0000",
+      "page_url": "https://nyaa.si/download/1736895.torrent",
+      "score": 660,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "group": "Valenciano"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【MCE汉化组】[放学后少年花子君][Houkago Shounen Hanako-kun][放课后の花子くん][衍生动画][简体][04][1080P][x264 AAC]",
+      "magnet": "magnet:?xt=urn:btih:bd756c4d9abdce42855b49edd9c98fbaffb83f25&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 316743352,
+      "pub": "2023/11/04 18:51",
+      "page_url": "https://mikanani.me/Home/Episode/bd756c4d9abdce42855b49edd9c98fbaffb83f25",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "MCE汉化组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "【MCE汉化组】[放学后少年花子君][Houkago Shounen Hanako-kun][放课后の花子くん][衍生动画][繁体][04][1080P][x264 AAC]",
+      "magnet": "magnet:?xt=urn:btih:aab1b32d946b0b22feb83d0bf54c84979c5ed8b8&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 316628008,
+      "pub": "2023/11/04 18:51",
+      "page_url": "https://mikanani.me/Home/Episode/aab1b32d946b0b22feb83d0bf54c84979c5ed8b8",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "MCE汉化组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【MCE汉化组】[放學後少年花子君][Houkago Shounen Hanako-kun][放課後の花子くん][衍生動畫][繁體][04][1080P][x264 AAC]",
+      "magnet": "magnet:?xt=urn:btih:VKY3GLMUNMFSF7VYHUF7KTEES6OF5WFY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.kisssub.org%3A2015%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 04 Nov 2023 18:58:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/655518_MCE_Houkago_Shounen_Hanako-kun_04_1080P_x264_AAC.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "MCE汉化组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【MCE汉化组】[放学后少年花子君][Houkago Shounen Hanako-kun][放課後の花子くん][衍生动画][简体][04][1080P][x264 AAC]",
+      "magnet": "magnet:?xt=urn:btih:XV2WYTM2XXHEFBK3JHW5TSMPXL73QPZF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=https%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftracker.kamigami.org%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.kisssub.org%3A2015%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.tfile.me%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 04 Nov 2023 18:56:53 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/655517_MCE_Houkago_Shounen_Hanako-kun_04_1080P_x264_AAC.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "MCE汉化组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  放学后少年花子君 - 04 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:f33876e2fc6a237dbe47fad677f3a440fe9f8f1c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 201955737,
+      "pub": "2024/09/25 18:01",
+      "page_url": "https://mikanani.me/Home/Episode/f33876e2fc6a237dbe47fad677f3a440fe9f8f1c",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun (Zoku-hen) - 04 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:a287c69f80c6227ccb9a209575b605aab648ac7b&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20%28Zoku-hen%29%20-%2004%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Su",
+      "infohash": "a287c69f80c6227ccb9a209575b605aab648ac7b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 28 Oct 2024 20:09:03 -0000",
+      "page_url": "https://nyaa.si/download/1892236.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun (Zoku-hen) - 04 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:741a42e52af9279f8964f3340e342ea0e00ec779&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20%28Zoku-hen%29%20-%2004%20%5B1080p%5D%5BMultiple%20Subtitle",
+      "infohash": "741a42e52af9279f8964f3340e342ea0e00ec779",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 28 Oct 2024 18:01:08 -0000",
+      "page_url": "https://nyaa.si/download/1892191.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] After-school Hanako-kun - S01E04 [English Dub] [CR WEB-DL 1080p] [47A32657] (Houkago Shounen Hanako-kun)",
+      "magnet": "magnet:?xt=urn:btih:aeed5267e46a8b8f3f5cb1fc8641bddc3c24cf15&dn=%5BYameii%5D%20After-school%20Hanako-kun%20-%20S01E04%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B47A32",
+      "infohash": "aeed5267e46a8b8f3f5cb1fc8641bddc3c24cf15",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 14 Nov 2023 21:37:36 -0000",
+      "page_url": "https://nyaa.si/download/1743033.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun - 04 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:759cd7be660e085fcf51daeea32ca9b5da1e7cc4&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR",
+      "infohash": "759cd7be660e085fcf51daeea32ca9b5da1e7cc4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 18:03:04 -0000",
+      "page_url": "https://nyaa.si/download/1736787.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Houkago Shounen Hanako-kun - 04 (1080p) [1B44860D].mkv",
+      "magnet": "magnet:?xt=urn:btih:23df571990cee545827a8ccb035328b87a6e0ba7&dn=%5BSubsPlease%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%281080p%29%20%5B1B44860D%5D.mkv",
+      "infohash": "23df571990cee545827a8ccb035328b87a6e0ba7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 18:00:39 -0000",
+      "page_url": "https://nyaa.si/download/1736783.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 放学后少年花子君 / Houkago Shounen Hanako-kun' - 04 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:1286429244fce0db8a1ece3a1a4e94c025b51caf&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 201714565,
+      "pub": "2024/09/25 17:23",
+      "page_url": "https://mikanani.me/Home/Episode/1286429244fce0db8a1ece3a1a4e94c025b51caf",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[New-raws] Houkago Shounen Hanako-kun - 04 [1080p] [ENG].mkv",
+      "magnet": "magnet:?xt=urn:btih:058b4217abb188fa3eaa2fc4eb6b5b3a57fb6557&dn=%5BNew-raws%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%5B1080p%5D%20%5BENG%5D.mkv",
+      "infohash": "058b4217abb188fa3eaa2fc4eb6b5b3a57fb6557",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 18:24:56 -0000",
+      "page_url": "https://nyaa.si/download/1736798.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "New-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun (Zoku-hen) - 04 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:652b1f8b658fdbe8e3728d8faebcb6cf01c6a60a&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20%28Zoku-hen%29%20-%2004%20%5B720p%5D%5BMultiple%20Subtitle%5D",
+      "infohash": "652b1f8b658fdbe8e3728d8faebcb6cf01c6a60a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 28 Oct 2024 18:01:21 -0000",
+      "page_url": "https://nyaa.si/download/1892193.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] After-school Hanako-kun - S01E04 [English Dub] [CR WEB-DL 720p] [7CEC4F90] (Houkago Shounen Hanako-kun)",
+      "magnet": "magnet:?xt=urn:btih:447d26146bdc6327a8346e734b42ddac88e5382c&dn=%5BYameii%5D%20After-school%20Hanako-kun%20-%20S01E04%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B7CEC4F",
+      "infohash": "447d26146bdc6327a8346e734b42ddac88e5382c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 14 Nov 2023 21:37:20 -0000",
+      "page_url": "https://nyaa.si/download/1743032.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun - 04 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:821be3cb5d3568486a829304894256c08b98b819&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-",
+      "infohash": "821be3cb5d3568486a829304894256c08b98b819",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 18:03:12 -0000",
+      "page_url": "https://nyaa.si/download/1736788.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun (Zoku-hen) - 04 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:551293fc11aa31b5e80405e51cf5973b649bc0cc&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20%28Zoku-hen%29%20-%2004%20%5B480p%5D%5BMultiple%20Subtitle%5D",
+      "infohash": "551293fc11aa31b5e80405e51cf5973b649bc0cc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 28 Oct 2024 18:01:36 -0000",
+      "page_url": "https://nyaa.si/download/1892194.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Houkago Shounen Hanako-kun - 04 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:d81b01a4dd47ba32ea8aa72bb516c23976f9c05e&dn=%5BErai-raws%5D%20Houkago%20Shounen%20Hanako-kun%20-%2004%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-",
+      "infohash": "d81b01a4dd47ba32ea8aa72bb516c23976f9c05e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 31 Oct 2023 18:03:43 -0000",
+      "page_url": "https://nyaa.si/download/1736789.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

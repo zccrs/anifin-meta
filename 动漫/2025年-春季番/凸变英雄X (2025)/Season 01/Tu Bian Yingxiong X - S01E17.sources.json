@@ -1,1 +1,78 @@
-{"schema":1,"work_id":"e556d8a9a505","title":"凸变英雄X","year":"2025","tmdb":"272059","path":"动漫/2025年-春季番/凸变英雄X (2025)","season":1,"episode":17,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 凸变英雄X / To Be Hero X - 17 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250727/a8be3dd8db7086c784de00833ef52ae9ef04450d.torrent","size":337222048,"pub":"2025-07-27T08:31:30.160904","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":17},{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 凸变英雄X / To Be Hero X - 17 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/333784.torrent","size":337179648,"pub":"Sat, 26 Jul 2025 17:31:48 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":17}]}
+{
+  "schema": 1,
+  "work_id": "e556d8a9a505",
+  "title": "凸变英雄X",
+  "year": "2025",
+  "tmdb": "272059",
+  "path": "动漫/2025年-春季番/凸变英雄X (2025)",
+  "season": 1,
+  "episode": 17,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 凸变英雄X / To Be Hero X - 17 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250727/a8be3dd8db7086c784de00833ef52ae9ef04450d.torrent",
+      "size": 337222048,
+      "pub": "2025-07-27T08:31:30.160904",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 17
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 凸变英雄X / To Be Hero X - 17 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/333784.torrent",
+      "size": 337179648,
+      "pub": "Sat, 26 Jul 2025 17:31:48 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 17
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] TO BE HERO X - S01E17 (凸变英雄X; Tu Bian Yingxiong X) (2025) [BILI.WEB-DL 1920x1080 AVC 8bit, AAC 2.0 DUAL-AUD (ZH JA), MULTi (EN TH VI ID)][0C4B4E79]",
+      "magnet": "magnet:?xt=urn:btih:0617da9a532542974bd25d28cc0d062db51ab027&dn=%5BGecko%5D%20TO%20BE%20HERO%20X%20-%20S01E17%20%28%E5%87%B8%E5%8F%98%E8%8B%B1%E9%9B%84X%3B%20Tu%20Bian%20Yingxiong%20X%29%20%282025%29%20%5BBILI.WEB-DL%201",
+      "infohash": "0617da9a532542974bd25d28cc0d062db51ab027",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 27 Jul 2025 04:59:40 -0000",
+      "page_url": "https://nyaa.si/download/1998543.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 17
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

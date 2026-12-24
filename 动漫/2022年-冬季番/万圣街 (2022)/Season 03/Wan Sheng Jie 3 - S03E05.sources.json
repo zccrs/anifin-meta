@@ -3,7 +3,7 @@
   "work_id": "0f2d9e161f9e",
   "title": "万圣街",
   "year": "2022",
-  "tmdb": "",
+  "tmdb": "106402",
   "path": "动漫/2022年-冬季番/万圣街 (2022)",
   "season": 3,
   "episode": 5,
@@ -59,6 +59,36 @@
         "group": "NC-Raws"
       },
       "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 3,
+      "release_title": "[NC-Raws] 万圣街 / All Saints Street - 05 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:e756ba5eb55a219f6ac6b0658a42f02ea756996b&dn=%5BNC-Raws%5D%20%E4%B8%87%E5%9C%A3%E8%A1%97%20/%20All%20Saints%20Street%20-%2005%20%28CR%201920x1080%20AVC%20AAC%20MKV%29",
+      "infohash": "e756ba5eb55a219f6ac6b0658a42f02ea756996b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 09 Dec 2022 17:00:17 -0000",
+      "page_url": "https://nyaa.si/download/1611794.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "NC-Raws"
+      },
+      "episode": 5
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

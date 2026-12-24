@@ -1,1 +1,75 @@
-{"schema":1,"work_id":"f287225d1aa0","title":"邂逅她的少女时代","year":"2024","tmdb":"250656","path":"动漫/2024年-春季番/邂逅她的少女时代 (2024)","season":1,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 邂逅她的少女时代 / Mom, I'm Sorry - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240525/cfe3cbfcb7fe1deed1b7023459173687bd819452.torrent","size":270868160,"pub":"2024-05-25T12:01:25.891","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":1},{"source":"acg_rip","season":1,"release_title":"[Up to 21°C] 邂逅她的少女时代 / Mom, I'm Sorry - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/304569.torrent","size":270865408,"pub":"Fri, 24 May 2024 21:01:26 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "f287225d1aa0",
+  "title": "邂逅她的少女时代",
+  "year": "2024",
+  "tmdb": "250656",
+  "path": "动漫/2024年-春季番/邂逅她的少女时代 (2024)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 邂逅她的少女时代 / Mom, I'm Sorry - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240525/cfe3cbfcb7fe1deed1b7023459173687bd819452.torrent",
+      "size": 270868160,
+      "pub": "2024-05-25T12:01:25.891",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 1
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[Up to 21°C] 邂逅她的少女时代 / Mom, I'm Sorry - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/304569.torrent",
+      "size": 270865408,
+      "pub": "Fri, 24 May 2024 21:01:26 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Mom Im Sorry S01E01 1080p WEB x264 AAC -Tsundere-Raws (VIKI) (Multi-Subs, Xiehou ta de Shaonu Shidai, Mom, I'm Sorry)",
+      "magnet": "magnet:?xt=urn:btih:161524eb6c0c82a95a6b7ea27cd730824a3f9ccd&dn=Mom%20Im%20Sorry%20S01E01%201080p%20WEB%20x264%20AAC%20-Tsundere-Raws%20%28VIKI%29%20%28Multi-Subs%2C%20Xiehou",
+      "infohash": "161524eb6c0c82a95a6b7ea27cd730824a3f9ccd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Jun 2024 08:46:58 -0000",
+      "page_url": "https://nyaa.si/download/1832493.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

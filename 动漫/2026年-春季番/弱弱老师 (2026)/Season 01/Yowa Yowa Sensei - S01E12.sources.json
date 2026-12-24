@@ -1,1 +1,512 @@
-{"schema":1,"work_id":"60f6528ded92","title":"弱弱老师","year":"2026","tmdb":"284447","path":"动漫/2026年-春季番/弱弱老师 (2026)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260628/0be7986ec547bd77430c6f6b18c1ee0cfb1177ad.torrent","size":507301056,"pub":"2026-06-28T00:11:15.513","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/357176.torrent","size":483795968,"pub":"Sat, 27 Jun 2026 09:11:13 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"magnet:?xt=urn:btih:BPTZQ3WFI66XOQYMN5VRRQPOBT5RC55N&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"0be7986ec547bd77430c6f6b18c1ee0cfb1177ad","torrent_url":"","size":1,"pub":"Sun, 28 Jun 2026 00:11:13 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "60f6528ded92",
+  "title": "弱弱老师",
+  "year": "2026",
+  "tmdb": "284447",
+  "path": "动漫/2026年-春季番/弱弱老师 (2026)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260628/0be7986ec547bd77430c6f6b18c1ee0cfb1177ad.torrent",
+      "size": 507301056,
+      "pub": "2026-06-28T00:11:15.513",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/357176.torrent",
+      "size": 483795968,
+      "pub": "Sat, 27 Jun 2026 09:11:13 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:BPTZQ3WFI66XOQYMN5VRRQPOBT5RC55N&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "0be7986ec547bd77430c6f6b18c1ee0cfb1177ad",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 28 Jun 2026 00:11:13 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 弱弱老师 / Yowayowa Sensei - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:BPTZQ3WFI66XOQYMN5VRRQPOBT5RC55N&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 28 Jun 2026 00:11:13 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/721666_LoliHouse_Yowayowa_Sensei_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Yowayowa Sensei [Uncensored] - S01E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:931d4de05dcd0328a8b32e23021259531a71cf4d&dn=%5BJudas%5D%20Yowayowa%20Sensei%20%5BUncensored%5D%20-%20S01E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Sub",
+      "infohash": "931d4de05dcd0328a8b32e23021259531a71cf4d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 30 Aug 2026 17:55:35 -0000",
+      "page_url": "https://nyaa.si/download/2154072.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Yowayowa Sensei - S01E12 [1080p][END][HEVC x265 10bit][weekly]",
+      "magnet": "magnet:?xt=urn:btih:414ebfb2abfac872ee7b3f0638ea8849506dd318&dn=%5BDKB%5D%20Yowayowa%20Sensei%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5Bweekly%5D",
+      "infohash": "414ebfb2abfac872ee7b3f0638ea8849506dd318",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 17:56:11 -0000",
+      "page_url": "https://nyaa.si/download/2126052.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Yowayowa Sensei - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:78489e159aed1563223b3270828426e7b4e53cb4&dn=%5BASW%5D%20Yowayowa%20Sensei%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "78489e159aed1563223b3270828426e7b4e53cb4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:45:54 -0000",
+      "page_url": "https://nyaa.si/download/2125900.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [1080p ADN WEBRip HEVC AAC][MultiSub][B5F0567D]",
+      "magnet": "magnet:?xt=urn:btih:a7e6b44f2e709fea93fbdd6a22610eee1c9c3807&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B1080p%20ADN%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BB5F0567D%5D",
+      "infohash": "a7e6b44f2e709fea93fbdd6a22610eee1c9c3807",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:46:01 -0000",
+      "page_url": "https://nyaa.si/download/2125901.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Yowayowa Sensei /  弱弱老師 - 12 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:IWNK3M2TE7XY7G7423656XT7MMQIPO3X&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 27 Jun 2026 21:01:06 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/721654_ANi_Yowayowa_Sensei_-_12_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [1080p ADN WEB-DL AVC AAC][MultiSub][633320B2]",
+      "magnet": "magnet:?xt=urn:btih:bf5caa800179fd5e0eef885e6cc348f0d6500a06&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B1080p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B633320B2%5D",
+      "infohash": "bf5caa800179fd5e0eef885e6cc348f0d6500a06",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:27 -0000",
+      "page_url": "https://nyaa.si/download/2125876.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [1080p HIDIVE WEB-DL AVC AAC][ECF5FBA7]",
+      "magnet": "magnet:?xt=urn:btih:87fd47d65f7d458b4eabda4596ec1b5afdcb0d0e&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B1080p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5BECF5FBA7%5D",
+      "infohash": "87fd47d65f7d458b4eabda4596ec1b5afdcb0d0e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:25 -0000",
+      "page_url": "https://nyaa.si/download/2125875.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Yowayowa Sensei S01E12 A Weak and Wimpy Jump Rope Tournament 1080p AMZN WEB-DL DUAL DDP2.0 H.264-VARYG (Yowa Yowa Sensei, Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:e8c9ffa6f70cce3661952b06c9603772379fd249&dn=Yowayowa%20Sensei%20S01E12%20A%20Weak%20and%20Wimpy%20Jump%20Rope%20Tournament%201080p%20AMZN%20WEB-DL%20D",
+      "infohash": "e8c9ffa6f70cce3661952b06c9603772379fd249",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 16 Sep 2026 16:23:38 -0000",
+      "page_url": "https://nyaa.si/download/2162255.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Yowayowa Sensei S01E12 A Weak and Wimpy Jump Rope Tournament 1080p HIDI WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:4fab55f8be898c52be86103ec89c13da314fb85c&dn=Yowayowa%20Sensei%20S01E12%20A%20Weak%20and%20Wimpy%20Jump%20Rope%20Tournament%201080p%20HIDI%20WEB-DL%20D",
+      "infohash": "4fab55f8be898c52be86103ec89c13da314fb85c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 09 Sep 2026 17:12:32 -0000",
+      "page_url": "https://nyaa.si/download/2158818.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Yowayowa Sensei S01E12 1080p HIDIVE WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:ab4b6cc4d9790da98c543a6f8375a5712eda5384&dn=%5BToonsHub%5D%20Yowayowa%20Sensei%20S01E12%201080p%20HIDIVE%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Dual-Au",
+      "infohash": "ab4b6cc4d9790da98c543a6f8375a5712eda5384",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 09 Sep 2026 17:01:54 -0000",
+      "page_url": "https://nyaa.si/download/2158805.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Yowayowa Sensei S01E12 A Weak and Wimpy Jump Rope Tournament 1080p ADN WEB-DL AAC2.0 H 264-VARYG (Yowa Yowa Sensei, Multi-Subs, Uncensored)",
+      "magnet": "magnet:?xt=urn:btih:0474052bd9337f868123f396de47b0aacbea1ae5&dn=Yowayowa%20Sensei%20S01E12%20A%20Weak%20and%20Wimpy%20Jump%20Rope%20Tournament%201080p%20ADN%20WEB-DL%20AA",
+      "infohash": "0474052bd9337f868123f396de47b0aacbea1ae5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 14:31:50 -0000",
+      "page_url": "https://nyaa.si/download/2125920.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlus+] Yowayowa Sensei - S01E12 (ADN WEB-DL 1080p AVC AAC) (Uncensored)",
+      "magnet": "magnet:?xt=urn:btih:0a879222d2a8179e985c3b2427b08aaeca07fab9&dn=%5BSubsPlus%2B%5D%20Yowayowa%20Sensei%20-%20S01E12%20%28ADN%20WEB-DL%201080p%20AVC%20AAC%29%20%28Uncensored%29",
+      "infohash": "0a879222d2a8179e985c3b2427b08aaeca07fab9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:42:24 -0000",
+      "page_url": "https://nyaa.si/download/2125895.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "SubsPlus+"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Yowayowa Sensei S01E12 1080p UNCENSORED ADN WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:52ff9d5c01a7286f0929ee311d9a56585c17e6c2&dn=%5BToonsHub%5D%20Yowayowa%20Sensei%20S01E12%201080p%20UNCENSORED%20ADN%20WEB-DL%20AAC2.0%20H.264%20%28Mult",
+      "infohash": "52ff9d5c01a7286f0929ee311d9a56585c17e6c2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:26:04 -0000",
+      "page_url": "https://nyaa.si/download/2125890.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Yowayowa Sensei S01E12 A Weak and Wimpy Jump Rope Tournament 1080p HIDI WEB-DL AAC2.0 H 264-VARYG (Yowa Yowa Sensei)",
+      "magnet": "magnet:?xt=urn:btih:b5310fb7a6ca47dcf56c21e11b21617a2b745041&dn=Yowayowa%20Sensei%20S01E12%20A%20Weak%20and%20Wimpy%20Jump%20Rope%20Tournament%201080p%20HIDI%20WEB-DL%20A",
+      "infohash": "b5310fb7a6ca47dcf56c21e11b21617a2b745041",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:04:45 -0000",
+      "page_url": "https://nyaa.si/download/2125885.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Yowayowa Sensei - 12 (1080p) [7E015805].mkv",
+      "magnet": "magnet:?xt=urn:btih:6f3c876d85c307e344176e3dbb65e48d16c2fed0&dn=%5BSubsPlease%5D%20Yowayowa%20Sensei%20-%2012%20%281080p%29%20%5B7E015805%5D.mkv",
+      "infohash": "6f3c876d85c307e344176e3dbb65e48d16c2fed0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:42 -0000",
+      "page_url": "https://nyaa.si/download/2125881.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Yowayowa Sensei S01E12 1080p HIDIVE WEB-DL AAC2.0 H.264 (English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:676245aa02542c172454e301a9525d885f890bd3&dn=%5BToonsHub%5D%20Yowayowa%20Sensei%20S01E12%201080p%20HIDIVE%20WEB-DL%20AAC2.0%20H.264%20%28English-Sub%29",
+      "infohash": "676245aa02542c172454e301a9525d885f890bd3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:02:52 -0000",
+      "page_url": "https://nyaa.si/download/2125874.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [720p HIDIVE WEB-DL AVC AAC][D2F6654A]",
+      "magnet": "magnet:?xt=urn:btih:248352bc132ca193b9f5fdb5501ad1fb0c686bfa&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B720p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5BD2F6654A%5D",
+      "infohash": "248352bc132ca193b9f5fdb5501ad1fb0c686bfa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:36 -0000",
+      "page_url": "https://nyaa.si/download/2125879.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [720p ADN WEB-DL AVC AAC][MultiSub][1BFF66C6]",
+      "magnet": "magnet:?xt=urn:btih:78430a0c1a46748a309fac29b574cebdfe1645a7&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B720p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B1BFF66C6%5D",
+      "infohash": "78430a0c1a46748a309fac29b574cebdfe1645a7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:29 -0000",
+      "page_url": "https://nyaa.si/download/2125877.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Yowayowa Sensei - 12 (720p) [7ADE1032].mkv",
+      "magnet": "magnet:?xt=urn:btih:d2de6d393ae412ffab38dacaef1362993a9eee3f&dn=%5BSubsPlease%5D%20Yowayowa%20Sensei%20-%2012%20%28720p%29%20%5B7ADE1032%5D.mkv",
+      "infohash": "d2de6d393ae412ffab38dacaef1362993a9eee3f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:40 -0000",
+      "page_url": "https://nyaa.si/download/2125880.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [480p HIDIVE WEB-DL AVC AAC][A6F92F80]",
+      "magnet": "magnet:?xt=urn:btih:7ca711fac552498dea1f4d816ea181f7a47a061d&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B480p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5BA6F92F80%5D",
+      "infohash": "7ca711fac552498dea1f4d816ea181f7a47a061d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:43 -0000",
+      "page_url": "https://nyaa.si/download/2125882.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Yowayowa Sensei - 12 [480p ADN WEB-DL AVC AAC][MultiSub][AEA3C972]",
+      "magnet": "magnet:?xt=urn:btih:0974b6b5e9a5d6e202ffc76f760fc573ca4650b1&dn=%5BErai-raws%5D%20Yowayowa%20Sensei%20-%2012%20%5B480p%20ADN%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BAEA3C972%5D",
+      "infohash": "0974b6b5e9a5d6e202ffc76f760fc573ca4650b1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:31 -0000",
+      "page_url": "https://nyaa.si/download/2125878.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Yowayowa Sensei - 12 (480p) [83F218F2].mkv",
+      "magnet": "magnet:?xt=urn:btih:c619043dfefe0de6f79161d47e4144f34fbd5bf0&dn=%5BSubsPlease%5D%20Yowayowa%20Sensei%20-%2012%20%28480p%29%20%5B83F218F2%5D.mkv",
+      "infohash": "c619043dfefe0de6f79161d47e4144f34fbd5bf0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 27 Jun 2026 13:03:46 -0000",
+      "page_url": "https://nyaa.si/download/2125883.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,75 @@
-{"schema":1,"work_id":"9e265a40df88","title":"明治击剑－1874－","year":"2024","tmdb":"99787","path":"动漫/2024年-冬季番/明治击剑－1874－ (2024)","season":1,"episode":7,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[GJ.Y] 明治击剑－1874－ / Meiji Gekken: 1874 - 07 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/298350.torrent","size":1795113984,"pub":"Sun, 25 Feb 2024 08:01:37 -0800","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"GJ.Y"},"episode":7},{"source":"mikan_cn","season":1,"release_title":"[GJ.Y] 明治击剑－1874－ / Meiji Gekken: 1874 - 07 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240226/23be646f8c9e08dbe65a7c840e032933f3b7b0a2.torrent","size":1793148800,"pub":"2024-02-26T00:01:36.992","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"GJ.Y"},"episode":7}]}
+{
+  "schema": 1,
+  "work_id": "9e265a40df88",
+  "title": "明治击剑－1874－",
+  "year": "2024",
+  "tmdb": "99787",
+  "path": "动漫/2024年-冬季番/明治击剑－1874－ (2024)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[GJ.Y] 明治击剑－1874－ / Meiji Gekken: 1874 - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/298350.torrent",
+      "size": 1795113984,
+      "pub": "Sun, 25 Feb 2024 08:01:37 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 7
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[GJ.Y] 明治击剑－1874－ / Meiji Gekken: 1874 - 07 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240226/23be646f8c9e08dbe65a7c840e032933f3b7b0a2.torrent",
+      "size": 1793148800,
+      "pub": "2024-02-26T00:01:36.992",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "GJ.Y"
+      },
+      "episode": 7
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Meiji Gekken 1874 S01E07 Fateful Bonds 1080p CR WEB-DL AAC2.0 H 264-VARYG (Meiji Gekken: 1874, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e7d70e46bfdade300283adce5c98d6344c56099a&dn=Meiji%20Gekken%201874%20S01E07%20Fateful%20Bonds%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Meiji",
+      "infohash": "e7d70e46bfdade300283adce5c98d6344c56099a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 25 Feb 2024 16:03:10 -0000",
+      "page_url": "https://nyaa.si/download/1782367.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 7
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,351 @@
-{"schema":1,"work_id":"3904b445aa4c","title":"一兆＄游戏","year":"2024","tmdb":"240125","path":"动漫/2024年-秋季番/一兆＄游戏 (2024)","season":1,"episode":24,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi] Trillion Game /  一兆＄游戏 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250321/89c6866d5640f45e08139b0c1f85cf9aa51618d8.torrent","size":417542976,"pub":"2025-03-21T01:00:51.653507","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":24},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 一兆＄游戏 / Trillion Game - 24 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250321/37cf61a02b4f4aa6e48c99eb85a78089761cdd85.torrent","size":1503238528,"pub":"2025-03-21T01:47:05.758174","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":24}]}
+{
+  "schema": 1,
+  "work_id": "3904b445aa4c",
+  "title": "一兆＄游戏",
+  "year": "2024",
+  "tmdb": "240125",
+  "path": "动漫/2024年-秋季番/一兆＄游戏 (2024)",
+  "season": 1,
+  "episode": 24,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Trillion Game /  一兆＄游戏 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250321/89c6866d5640f45e08139b0c1f85cf9aa51618d8.torrent",
+      "size": 417542976,
+      "pub": "2025-03-21T01:00:51.653507",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 一兆＄游戏 / Trillion Game - 24 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250321/37cf61a02b4f4aa6e48c99eb85a78089761cdd85.torrent",
+      "size": 1503238528,
+      "pub": "2025-03-21T01:47:05.758174",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Trillion Game - 24 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:0ca02af77db2a88a9ac324c9b8ffd43035bed2fb&dn=%5BASW%5D%20Trillion%20Game%20-%2024%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "0ca02af77db2a88a9ac324c9b8ffd43035bed2fb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 19:03:11 -0000",
+      "page_url": "https://nyaa.si/download/1950267.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Trillion Game - 24 [1080p CR WEBRip HEVC EAC3][MultiSub][5D26BE9C]",
+      "magnet": "magnet:?xt=urn:btih:cad7bf6407b8214aeb8728a4b2849adadab47b0f&dn=%5BErai-raws%5D%20Trillion%20Game%20-%2024%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub%5D%5B5D26BE9C%5D",
+      "infohash": "cad7bf6407b8214aeb8728a4b2849adadab47b0f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 22:25:18 -0000",
+      "page_url": "https://nyaa.si/download/1950312.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Trillion Game /  一兆＄遊戲 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:RHDIM3KWID2F4CATTMGB7BOPTKSRMGGY&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Fbtn-prod.ghostchu-services.top%2Ftracker%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Ftracker%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 21 Mar 2025 01:01:04 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691755_ANi_Trillion_Game_-_24_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Trillion Game - 24 [1080p CR WEB-DL AVC AAC][MultiSub][82AEBE5D]",
+      "magnet": "magnet:?xt=urn:btih:b0cdf015cdffb4579167600159300704a6a57995&dn=%5BErai-raws%5D%20Trillion%20Game%20-%2024%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B82AEBE5D%5D",
+      "infohash": "b0cdf015cdffb4579167600159300704a6a57995",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:49:05 -0000",
+      "page_url": "https://nyaa.si/download/1950227.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Trillion Game S01E24 [1080p] [HEVC WEBRip DDP]",
+      "magnet": "magnet:?xt=urn:btih:2fb7db58310e421f3938060145bd6d8db1db5bb0&dn=%5BEMBER%5D%20Trillion%20Game%20S01E24%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D",
+      "infohash": "2fb7db58310e421f3938060145bd6d8db1db5bb0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 01 Apr 2025 05:07:50 -0000",
+      "page_url": "https://nyaa.si/download/1954516.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] TRILLION GAME S01E24 REPACK 1080p CR WEB-DL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:92d8e7cb010e47e9a64e8ffbbdbb643c611781bc&dn=%5BToonsHub%5D%20TRILLION%20GAME%20S01E24%20REPACK%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Dual-Audio%2C",
+      "infohash": "92d8e7cb010e47e9a64e8ffbbdbb643c611781bc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 04 Apr 2025 20:20:58 -0000",
+      "page_url": "https://nyaa.si/download/1955785.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Trillion Game (2024) - S01E24 [English Dub] [CR WEB-DL 1080p] [99B2AC85]",
+      "magnet": "magnet:?xt=urn:btih:fb5dc9ffd9b779835d0447a2b7407db0846cc560&dn=%5BYameii%5D%20Trillion%20Game%20%282024%29%20-%20S01E24%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B99B2AC85",
+      "infohash": "fb5dc9ffd9b779835d0447a2b7407db0846cc560",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 03 Apr 2025 21:52:13 -0000",
+      "page_url": "https://nyaa.si/download/1955486.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "TRILLION GAME S01E24 I LOVE NEWS 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:799a41d7fdf88097c43967181a092204d9988354&dn=TRILLION%20GAME%20S01E24%20I%20LOVE%20NEWS%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264%20DUAL-VARYG%20%28Dual-A",
+      "infohash": "799a41d7fdf88097c43967181a092204d9988354",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 03 Apr 2025 21:46:27 -0000",
+      "page_url": "https://nyaa.si/download/1955477.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "TRILLION GAME S01E24 I LOVE NEWS 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:cb92ddb050ebf3e89c900713c9351d2a54ab5f43&dn=TRILLION%20GAME%20S01E24%20I%20LOVE%20NEWS%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-Subs%29",
+      "infohash": "cb92ddb050ebf3e89c900713c9351d2a54ab5f43",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:48:08 -0000",
+      "page_url": "https://nyaa.si/download/1950226.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] TRILLION GAME S01E24 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:366ae2514003b2b156269ed2ec76b2acd8cdbbc5&dn=%5BToonsHub%5D%20TRILLION%20GAME%20S01E24%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "366ae2514003b2b156269ed2ec76b2acd8cdbbc5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:47:28 -0000",
+      "page_url": "https://nyaa.si/download/1950225.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Trillion Game - 24 (1080p) [A1B38DED].mkv",
+      "magnet": "magnet:?xt=urn:btih:6b7439a16a3d804400b9a8b68df18f080e3004f7&dn=%5BSubsPlease%5D%20Trillion%20Game%20-%2024%20%281080p%29%20%5BA1B38DED%5D.mkv",
+      "infohash": "6b7439a16a3d804400b9a8b68df18f080e3004f7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:47:09 -0000",
+      "page_url": "https://nyaa.si/download/1950223.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Trillion Game - 24 [720p CR WEB-DL AVC AAC][MultiSub][EF459CBA]",
+      "magnet": "magnet:?xt=urn:btih:7520edbc4a8cdabd09331cc6484ef16d15e977ca&dn=%5BErai-raws%5D%20Trillion%20Game%20-%2024%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BEF459CBA%5D",
+      "infohash": "7520edbc4a8cdabd09331cc6484ef16d15e977ca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:49:27 -0000",
+      "page_url": "https://nyaa.si/download/1950228.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Trillion Game (2024) - S01E24 [English Dub] [CR WEB-DL 720p] [02C1ACAD]",
+      "magnet": "magnet:?xt=urn:btih:788f5b36706f9db8624f4a4a6ddc03b0af0eb0de&dn=%5BYameii%5D%20Trillion%20Game%20%282024%29%20-%20S01E24%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B02C1ACAD%5D",
+      "infohash": "788f5b36706f9db8624f4a4a6ddc03b0af0eb0de",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 03 Apr 2025 21:51:37 -0000",
+      "page_url": "https://nyaa.si/download/1955485.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Trillion Game - 24 (720p) [F26C354B].mkv",
+      "magnet": "magnet:?xt=urn:btih:709085f2b14f5beab777592a2a6e557d58ba2e3e&dn=%5BSubsPlease%5D%20Trillion%20Game%20-%2024%20%28720p%29%20%5BF26C354B%5D.mkv",
+      "infohash": "709085f2b14f5beab777592a2a6e557d58ba2e3e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:46:37 -0000",
+      "page_url": "https://nyaa.si/download/1950221.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Trillion Game - 24 [480p CR WEB-DL AVC AAC][MultiSub][205A8034]",
+      "magnet": "magnet:?xt=urn:btih:c00ef99eef01ce8570993f5b25ea7eefd11a6cb3&dn=%5BErai-raws%5D%20Trillion%20Game%20-%2024%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B205A8034%5D",
+      "infohash": "c00ef99eef01ce8570993f5b25ea7eefd11a6cb3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:50:05 -0000",
+      "page_url": "https://nyaa.si/download/1950229.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Trillion Game - 24 (480p) [74B97BDD].mkv",
+      "magnet": "magnet:?xt=urn:btih:eaf0a0f48fcc6215ffc3792aae03121638f2f4bc&dn=%5BSubsPlease%5D%20Trillion%20Game%20-%2024%20%28480p%29%20%5B74B97BDD%5D.mkv",
+      "infohash": "eaf0a0f48fcc6215ffc3792aae03121638f2f4bc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 17:46:34 -0000",
+      "page_url": "https://nyaa.si/download/1950220.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 24
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

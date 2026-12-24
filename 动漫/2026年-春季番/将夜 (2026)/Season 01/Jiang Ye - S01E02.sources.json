@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"6ff35440a2e2","title":"将夜","year":"2026","tmdb":"282136","path":"动漫/2026年-春季番/将夜 (2026)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 将夜 / Ever Night - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260425/23a7dfaab0746a86c5fe96990cc15818b568961c.torrent","size":557632704,"pub":"2026-04-25T12:02:31.657423","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "6ff35440a2e2",
+  "title": "将夜",
+  "year": "2026",
+  "tmdb": "282136",
+  "path": "动漫/2026年-春季番/将夜 (2026)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 将夜 / Ever Night - 02 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260425/23a7dfaab0746a86c5fe96990cc15818b568961c.torrent",
+      "size": 557632704,
+      "pub": "2026-04-25T12:02:31.657423",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Jiang Ye S01E02 1080p BILI WEB-DL AAC2.0 H.265 (Ever Night, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:20014a6663c41d06a0138842be9d2c76963d3f35&dn=%5BToonsHub%5D%20Jiang%20Ye%20S01E02%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Ever%20Night%2C%20Multi-Sub",
+      "infohash": "20014a6663c41d06a0138842be9d2c76963d3f35",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 Apr 2026 11:26:52 -0000",
+      "page_url": "https://nyaa.si/download/2102533.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,532 @@
-{"schema":1,"work_id":"2d3c4c6bbd9e","title":"Grow Up Show ～向日葵马戏团～","year":"2026","tmdb":"296101","path":"动漫/2026年-夏季番/Grow Up Show ～向日葵马戏团～ (2026)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] Grow Up Show ～向日葵马戏团～ / 成长秀 向日葵马戏团 / Grow Up Show - Himawari no Circus-dan - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260913/9503b4c5e0d26a132d9a70732bf012d881180e81.torrent","size":670312704,"pub":"2026-09-13T11:19:22.415","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":11},{"source":"dmhy","season":1,"release_title":"[LoliHouse] Grow Up Show ～向日葵马戏团～ / 成长秀 向日葵马戏团 / Grow Up Show - Himawari no Circus-dan - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:SUB3JRPA2JVBGLM2OBZSX4AS3CARQDUB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"9503b4c5e0d26a132d9a70732bf012d881180e81","torrent_url":"","size":1,"pub":"Sun, 13 Sep 2026 11:19:21 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] Grow Up Show ～向日葵马戏团～ / Grow Up Show Himawari no Circus-dan S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260915/4ef9c777f245fef5ca3c37f22a2b2097358f5206.torrent","size":742496640,"pub":"2026-09-15T18:16:12.406796","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "2d3c4c6bbd9e",
+  "title": "Grow Up Show ～向日葵马戏团～",
+  "year": "2026",
+  "tmdb": "296101",
+  "path": "动漫/2026年-夏季番/Grow Up Show ～向日葵马戏团～ (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] Grow Up Show ～向日葵马戏团～ / 成长秀 向日葵马戏团 / Grow Up Show - Himawari no Circus-dan - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260913/9503b4c5e0d26a132d9a70732bf012d881180e81.torrent",
+      "size": 670312704,
+      "pub": "2026-09-13T11:19:22.415",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] Grow Up Show ～向日葵马戏团～ / 成长秀 向日葵马戏团 / Grow Up Show - Himawari no Circus-dan - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:SUB3JRPA2JVBGLM2OBZSX4AS3CARQDUB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "9503b4c5e0d26a132d9a70732bf012d881180e81",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 13 Sep 2026 11:19:21 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] Grow Up Show ～向日葵马戏团～ / Grow Up Show Himawari no Circus-dan S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260915/4ef9c777f245fef5ca3c37f22a2b2097358f5206.torrent",
+      "size": 742496640,
+      "pub": "2026-09-15T18:16:12.406796",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] Grow Up Show ～向日葵马戏团～ / 成长秀 向日葵马戏团 / Grow Up Show - Himawari no Circus-dan - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:9503b4c5e0d26a132d9a70732bf012d881180e81&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 670312693,
+      "pub": "2026/09/13 11:19",
+      "page_url": "https://mikanani.me/Home/Episode/9503b4c5e0d26a132d9a70732bf012d881180e81",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] Grow Up Show ～向日葵马戏团～ / 成长秀 向日葵马戏团 / Grow Up Show - Himawari no Circus-dan - 11 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:SUB3JRPA2JVBGLM2OBZSX4AS3CARQDUB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 13 Sep 2026 11:19:21 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726917_LoliHouse_Grow_Up_Show_Grow_Up_Show_-_Himawari_no_Circus-dan_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Grow Up Show - Himawari no Circus-dan - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:ad8f428a99b802bf959052d29e3f86766c538116&dn=%5BASW%5D%20Grow%20Up%20Show%20-%20Himawari%20no%20Circus-dan%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "ad8f428a99b802bf959052d29e3f86766c538116",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 17:42:52 -0000",
+      "page_url": "https://nyaa.si/download/2160314.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 成长秀～向日葵马戏团～ / グロウアップショウ ～ひまわりのサーカス団～ / Grow Up Show Himawari no Circus-dan S01E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:73b6af2c7c52ab12859c7169eb9402833d15005a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/09/13 00:05",
+      "page_url": "https://mikanani.me/Home/Episode/73b6af2c7c52ab12859c7169eb9402833d15005a",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] Grow Up Show ～向日葵马戏团～ / Grow Up Show Himawari no Circus-dan S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:4ef9c777f245fef5ca3c37f22a2b2097358f5206&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 742496665,
+      "pub": "2026/09/15 18:16",
+      "page_url": "https://mikanani.me/Home/Episode/4ef9c777f245fef5ca3c37f22a2b2097358f5206",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Grow Up Show: Himawari no Circus-dan - 11 [1080p CR WEBRip HEVC AAC][MultiSub][B405D62A]",
+      "magnet": "magnet:?xt=urn:btih:1c8380167fd281a36108430ef9a79899d766725e&dn=%5BErai-raws%5D%20Grow%20Up%20Show%3A%20Himawari%20no%20Circus-dan%20-%2011%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D",
+      "infohash": "1c8380167fd281a36108430ef9a79899d766725e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Sep 2026 20:18:35 -0000",
+      "page_url": "https://nyaa.si/download/2161056.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  Grow Up Show ～向日葵马戏团～ - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:2eca999fae56b0d64ee4fbd950f5444d3ba53532&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 493355008,
+      "pub": "2026/09/13 00:01",
+      "page_url": "https://mikanani.me/Home/Episode/2eca999fae56b0d64ee4fbd950f5444d3ba53532",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi]  Grow Up Show ～向日葵馬戲團～ - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:F3FJTH5OK2YNMTXE7PMVB5KEJU52KNJS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 13 Sep 2026 00:02:16 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726867_ANi_Grow_Up_Show_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Grow Up Show: Himawari no Circus-dan - 11 [1080p CR WEB-DL AVC AAC][MultiSub][60AEDA06]",
+      "magnet": "magnet:?xt=urn:btih:8907dc60880fefe313e5272a4f3c6f38bb5c7fa9&dn=%5BErai-raws%5D%20Grow%20Up%20Show%3A%20Himawari%20no%20Circus-dan%20-%2011%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5B",
+      "infohash": "8907dc60880fefe313e5272a4f3c6f38bb5c7fa9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:05:58 -0000",
+      "page_url": "https://nyaa.si/download/2160144.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Grow Up Show - S01E11 (グロウアップショウ ～ひまわりのサーカス団～; Grow Up Show: Himawari no Circus-dan) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][64104795]",
+      "magnet": "magnet:?xt=urn:btih:52437023d8cb5a41972303b0e67816c5d9baae0f&dn=%5BGecko%5D%20Grow%20Up%20Show%20-%20S01E11%20%28%E3%82%B0%E3%83%AD%E3%82%A6%E3%82%A2%E3%83%83%E3%83%97%E3%82%B7%E3%83%A7%E3%82%A6%20%EF%BD%9E%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E3%82%B5%E3%83%BC%E3%82%AB%E3%82%B9%E5%9B%A3%EF%BD%9E%3B%20Grow%20Up%20Show%3A%20Himawari%20no",
+      "infohash": "52437023d8cb5a41972303b0e67816c5d9baae0f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 15 Sep 2026 13:08:25 -0000",
+      "page_url": "https://nyaa.si/download/2161791.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] GROW UP SHOW -Sunflower Circus- S01E11 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Grow Up Show: Himawari no Circus-dan",
+      "magnet": "magnet:?xt=urn:btih:6fdcb7ab297dca5e41f51d7ddf6642199e2aacbe&dn=%5BAnoZu%5D%20GROW%20UP%20SHOW%20-Sunflower%20Circus-%20S01E11%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.",
+      "infohash": "6fdcb7ab297dca5e41f51d7ddf6642199e2aacbe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:12:06 -0000",
+      "page_url": "https://nyaa.si/download/2160165.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Grow Up Show - Himawari no Circus-dan - 11 (1080p) [C571A56E].mkv",
+      "magnet": "magnet:?xt=urn:btih:ee83ea295dac3fcfde928dcbdcdc5ef4a8194911&dn=%5BSubsPlease%5D%20Grow%20Up%20Show%20-%20Himawari%20no%20Circus-dan%20-%2011%20%281080p%29%20%5BC571A56E%5D.mkv",
+      "infohash": "ee83ea295dac3fcfde928dcbdcdc5ef4a8194911",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:09:43 -0000",
+      "page_url": "https://nyaa.si/download/2160160.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Grow Up Show: Sunflower Circus - S01E11 [English Dub] [CR WEB-DL 1080p H264 AAC] [34CA485C] (Grow Up Show: Himawari no Circus-dan)",
+      "magnet": "magnet:?xt=urn:btih:df3219258c1fc20d75c9a4cf178260597869cec2&dn=%5BYameii%5D%20Grow%20Up%20Show%3A%20Sunflower%20Circus%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20",
+      "infohash": "df3219258c1fc20d75c9a4cf178260597869cec2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:09:13 -0000",
+      "page_url": "https://nyaa.si/download/2160155.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Cattleya] GROW UP SHOW -Sunflower Circus- - S01E11 - For Whose Sake Is This Unfulfilled Dream (CR WEB-DL 1080p AAC x264) [8C88BFD8] | Grow Up Show: Himawari no Circus-dan",
+      "magnet": "magnet:?xt=urn:btih:8705614c367ac596ac059de4e8cc56282deb970e&dn=%5BCattleya%5D%20GROW%20UP%20SHOW%20-Sunflower%20Circus-%20-%20S01E11%20-%20For%20Whose%20Sake%20Is%20This%20Unf",
+      "infohash": "8705614c367ac596ac059de4e8cc56282deb970e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:05:42 -0000",
+      "page_url": "https://nyaa.si/download/2160143.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Grow Up Show Sunflower Circus S01E11 1080p CR WEB-DL DUAL AAC2.0 H.264 (Grow Up Show ~Himawari no Circus-dan~, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:36c1dae65a73890601fc14a7dd25cabcf61da8c9&dn=%5BToonsHub%5D%20Grow%20Up%20Show%20Sunflower%20Circus%20S01E11%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.26",
+      "infohash": "36c1dae65a73890601fc14a7dd25cabcf61da8c9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:04:14 -0000",
+      "page_url": "https://nyaa.si/download/2160136.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Grow Up Show S01E11 For Whose Sake Is This Unfulfilled Dream 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Grow Up Show: Himawari no Circus-dan, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f4d31547afb284988c36d1c1a1d4c09ae11f3ba9&dn=Grow%20Up%20Show%20S01E11%20For%20Whose%20Sake%20Is%20This%20Unfulfilled%20Dream%201080p%20CR%20WEB-DL%20DUA",
+      "infohash": "f4d31547afb284988c36d1c1a1d4c09ae11f3ba9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:03:55 -0000",
+      "page_url": "https://nyaa.si/download/2160133.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Grow Up Show ～向日葵马戏团～ / Grow Up Show: Himawari no Circus-dan - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:37fe72b7cdb129012963e00da645be7640b041a7&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1395864371,
+      "pub": "2026/09/13 00:01",
+      "page_url": "https://mikanani.me/Home/Episode/37fe72b7cdb129012963e00da645be7640b041a7",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Grow Up Show ～向日葵马戏团～ / Grow Up Show: Himawari no Circus-dan - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:6c74d4947623d5d1c745d610978c068311b15b67&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 493355008,
+      "pub": "2026/09/13 00:01",
+      "page_url": "https://mikanani.me/Home/Episode/6c74d4947623d5d1c745d610978c068311b15b67",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Grow Up Show: Himawari no Circus-dan - 11 [720p CR WEB-DL AVC AAC][MultiSub][4BEF6427]",
+      "magnet": "magnet:?xt=urn:btih:ebf62ff2997e9bcd9b595579c997934733cb4ffe&dn=%5BErai-raws%5D%20Grow%20Up%20Show%3A%20Himawari%20no%20Circus-dan%20-%2011%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BM",
+      "infohash": "ebf62ff2997e9bcd9b595579c997934733cb4ffe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:06:09 -0000",
+      "page_url": "https://nyaa.si/download/2160145.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Grow Up Show - Himawari no Circus-dan - 11 (720p) [57D41EE7].mkv",
+      "magnet": "magnet:?xt=urn:btih:f68d504c632d799c73220ed5c7e2df1a24763f91&dn=%5BSubsPlease%5D%20Grow%20Up%20Show%20-%20Himawari%20no%20Circus-dan%20-%2011%20%28720p%29%20%5B57D41EE7%5D.mkv",
+      "infohash": "f68d504c632d799c73220ed5c7e2df1a24763f91",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:07:50 -0000",
+      "page_url": "https://nyaa.si/download/2160151.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Grow Up Show: Sunflower Circus - S01E11 [English Dub] [CR WEB-DL 720p H264 AAC] [DA975278] (Grow Up Show: Himawari no Circus-dan)",
+      "magnet": "magnet:?xt=urn:btih:dde34ace924657417f394107d55c57586e31c648&dn=%5BYameii%5D%20Grow%20Up%20Show%3A%20Sunflower%20Circus%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H",
+      "infohash": "dde34ace924657417f394107d55c57586e31c648",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:07:15 -0000",
+      "page_url": "https://nyaa.si/download/2160148.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Grow Up Show: Himawari no Circus-dan - 11 [480p CR WEB-DL AVC AAC][MultiSub][66899B98]",
+      "magnet": "magnet:?xt=urn:btih:445d713ecbc7128f4a25bed367028eb66665f8e4&dn=%5BErai-raws%5D%20Grow%20Up%20Show%3A%20Himawari%20no%20Circus-dan%20-%2011%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BM",
+      "infohash": "445d713ecbc7128f4a25bed367028eb66665f8e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:06:17 -0000",
+      "page_url": "https://nyaa.si/download/2160146.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Grow Up Show - Himawari no Circus-dan - 11 (480p) [A8638C0F].mkv",
+      "magnet": "magnet:?xt=urn:btih:090ab5dbe685ad26d703543863219fa1c452a990&dn=%5BSubsPlease%5D%20Grow%20Up%20Show%20-%20Himawari%20no%20Circus-dan%20-%2011%20%28480p%29%20%5BA8638C0F%5D.mkv",
+      "infohash": "090ab5dbe685ad26d703543863219fa1c452a990",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 12 Sep 2026 16:08:04 -0000",
+      "page_url": "https://nyaa.si/download/2160152.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Grow Up Show ～向日葵马戏团～ / Grow Up Show: Himawari no Circus-dan - 11 (ABEMA 1280x720 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:7bddb7006903bbb5427d54ef89e43c132d411731&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 384407961,
+      "pub": "2026/09/12 23:31",
+      "page_url": "https://mikanani.me/Home/Episode/7bddb7006903bbb5427d54ef89e43c132d411731",
+      "score": 0,
+      "quality": {
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,78 @@
-{"schema":1,"work_id":"a4e7eedce0c2","title":"神选","year":"2024","tmdb":"","path":"动漫/2024年-秋季番/神选 (2024)","season":2,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":2,"release_title":"[AnimeRep] 神选 第二季 / Kamierabi Season 2- 01 [1080p][简中内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241003/02092ff635944bbedf5de9f8d8bc7464ba08c723.torrent","size":502687328,"pub":"2024-10-03T13:18:00","score":620,"quality":{"resolution":"1080p","subtitles":"中文","group":"AnimeRep"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "a4e7eedce0c2",
+  "title": "神选 第二季",
+  "year": "2024",
+  "tmdb": "222798",
+  "path": "动漫/2024年-秋季番/神选 (2024)",
+  "season": 2,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[AnimeRep] 神选 第二季 / Kamierabi Season 2- 01 [1080p][简中内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241003/02092ff635944bbedf5de9f8d8bc7464ba08c723.torrent",
+      "size": 502687328,
+      "pub": "2024-10-03T13:18:00",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "AnimeRep"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] KamiErabi GOD.app S02E01 1080p AMZN WEB-DL DDP2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9debfd9f884cc564175eef4094a7dbe9001780c0&dn=%5BToonsHub%5D%20KamiErabi%20GOD.app%20S02E01%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "9debfd9f884cc564175eef4094a7dbe9001780c0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Oct 2024 17:44:14 -0000",
+      "page_url": "https://nyaa.si/download/1880002.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] KamiErabi GOD.app S02E01 1080p CR WEB-DL AAC1.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f293f67b62ef72a241b97a016155636254250ef8&dn=%5BToonsHub%5D%20KamiErabi%20GOD.app%20S02E01%201080p%20CR%20WEB-DL%20AAC1.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "f293f67b62ef72a241b97a016155636254250ef8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Oct 2024 17:26:51 -0000",
+      "page_url": "https://nyaa.si/download/1879988.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

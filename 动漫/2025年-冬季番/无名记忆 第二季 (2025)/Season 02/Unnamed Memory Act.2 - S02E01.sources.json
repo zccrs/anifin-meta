@@ -1,1 +1,83 @@
-{"schema":1,"work_id":"97ab3323b0a2","title":"无名记忆 第二季","year":"2025","tmdb":"","path":"动漫/2025年-冬季番/无名记忆 第二季 (2025)","season":2,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":2,"release_title":"[Strange-Raw] 无名记忆 第二季 / Unnamed Memory S02 [01] [Bilibili] [WEB-DL] [1080P AVC-8Bits AAC 2.0] [简日内嵌字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250111/4ea83c593434d36ff74a80e764e615068cc25a25.torrent","size":270532608,"pub":"2025-01-11T19:30:00","score":640,"quality":{"resolution":"1080p","bit_depth":8,"video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Strange-Raw"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "97ab3323b0a2",
+  "title": "无名记忆 第二季",
+  "year": "2025",
+  "tmdb": "216272",
+  "path": "动漫/2025年-冬季番/无名记忆 第二季 (2025)",
+  "season": 2,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Strange-Raw] 无名记忆 第二季 / Unnamed Memory S02 [01] [Bilibili] [WEB-DL] [1080P AVC-8Bits AAC 2.0] [简日内嵌字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250111/4ea83c593434d36ff74a80e764e615068cc25a25.torrent",
+      "size": 270532608,
+      "pub": "2025-01-11T19:30:00",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Strange-Raw"
+      },
+      "episode": 1
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Strange-Raw] 无名记忆 第二季 / Unnamed Memory S02 [01] [Bilibili] [WEB-DL] [1080P AVC-8Bits AAC 2.0] [简日内嵌字幕]",
+      "magnet": "magnet:?xt=urn:btih:4ea83c593434d36ff74a80e764e615068cc25a25&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 270532608,
+      "pub": "2025/01/11 19:30",
+      "page_url": "https://mikanani.me/Home/Episode/4ea83c593434d36ff74a80e764e615068cc25a25",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 8,
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Strange-Raw"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[EMBER] Unnamed Memory S02E01 [1080p] [HEVC WEBRip DDP] (Unnamed Memory Act.2)",
+      "magnet": "magnet:?xt=urn:btih:6c4084dbf1f3d9ef8d12fa331f5274d4f76ca1d1&dn=%5BEMBER%5D%20Unnamed%20Memory%20S02E01%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D%20%28Unnamed%20Memory%20Act.2%29",
+      "infohash": "6c4084dbf1f3d9ef8d12fa331f5274d4f76ca1d1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 09 Jan 2025 20:37:20 -0000",
+      "page_url": "https://nyaa.si/download/1919538.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

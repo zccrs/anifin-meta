@@ -1,1 +1,416 @@
-{"schema":1,"work_id":"50d7083ffa49","title":"悲喜渔生","year":"2024","tmdb":"260689","path":"动漫/2024年-秋季番/悲喜渔生 (2024)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 悲喜渔生 / Negative Positive Angler - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241206/f20ba6f665732219d71ef470c99cafabb85d232c.torrent","size":307106944,"pub":"2024-12-06T00:25:49.191","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":10},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 悲喜渔生 / Negative Positive Angler - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:6IF2N5TFOMRBTVY66RYMTHFPVO4F2IZM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce","infohash":"f20ba6f665732219d71ef470c99cafabb85d232c","torrent_url":"","size":1,"pub":"Fri, 06 Dec 2024 00:25:44 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[离谱Sub] 悲喜渔生 / ネガポジアングラー / NegaPosi Angler [10][HEVC AAC][1080p][简繁日内封][招募翻校]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241214/d725c4491cbd476ca03cf5e7914a3c1979347cc5.torrent","size":278313056,"pub":"2024-12-14T14:00:17.891","score":615,"quality":{"resolution":"1080p","video_codec":"HEVC","subtitles":"中文","group":"离谱Sub"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "50d7083ffa49",
+  "title": "悲喜渔生",
+  "year": "2024",
+  "tmdb": "260689",
+  "path": "动漫/2024年-秋季番/悲喜渔生 (2024)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 悲喜渔生 / Negative Positive Angler - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241206/f20ba6f665732219d71ef470c99cafabb85d232c.torrent",
+      "size": 307106944,
+      "pub": "2024-12-06T00:25:49.191",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 悲喜渔生 / Negative Positive Angler - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6IF2N5TFOMRBTVY66RYMTHFPVO4F2IZM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "f20ba6f665732219d71ef470c99cafabb85d232c",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 06 Dec 2024 00:25:44 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[离谱Sub] 悲喜渔生 / ネガポジアングラー / NegaPosi Angler [10][HEVC AAC][1080p][简繁日内封][招募翻校]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241214/d725c4491cbd476ca03cf5e7914a3c1979347cc5.torrent",
+      "size": 278313056,
+      "pub": "2024-12-14T14:00:17.891",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 悲喜渔生 / Negative Positive Angler - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:6IF2N5TFOMRBTVY66RYMTHFPVO4F2IZM&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 06 Dec 2024 00:25:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/684516_LoliHouse_Negative_Positive_Angler_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] NegaPosi Angler - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:b45d614989317182b232cc781b3f33fbd1c725f9&dn=%5BASW%5D%20NegaPosi%20Angler%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "b45d614989317182b232cc781b3f33fbd1c725f9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 15:11:47 -0000",
+      "page_url": "https://nyaa.si/download/1907943.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] NegaPosi Angler - 10 [1080p CR WEBRip HEVC EAC3][MultiSub][E9190F77]",
+      "magnet": "magnet:?xt=urn:btih:d766394353036fd94b7ded3d4fc0e7983bc38ef4&dn=%5BErai-raws%5D%20NegaPosi%20Angler%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub%5D%5BE9190F77%5D",
+      "infohash": "d766394353036fd94b7ded3d4fc0e7983bc38ef4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 17:00:18 -0000",
+      "page_url": "https://nyaa.si/download/1908011.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 悲喜渔生 / ネガポジアングラー / NegaPosi Angler [10][HEVC AAC][1080p][简繁日内封][招募翻校]",
+      "magnet": "magnet:?xt=urn:btih:24S4ISI4XVDWZIB46XTZCSR4DF4TI7GF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Dec 2024 14:00:38 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/685062_Sub_NegaPosi_Angler_10_HEVC_AAC_1080p.html",
+      "score": 615,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] NegaPosi Angler - 10 [1080p CR WEB-DL AVC AAC][MultiSub][BB117CDA]",
+      "magnet": "magnet:?xt=urn:btih:fcd2763611bd5f832ac8464e33daef0bfff3371e&dn=%5BErai-raws%5D%20NegaPosi%20Angler%20-%2010%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BBB117CDA%5D",
+      "infohash": "fcd2763611bd5f832ac8464e33daef0bfff3371e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:35:05 -0000",
+      "page_url": "https://nyaa.si/download/1907915.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 悲喜渔生 / ネガポジアングラー / NegaPosi Angler [10][AVC AAC][1080p][繁日內嵌][招募翻校]",
+      "magnet": "magnet:?xt=urn:btih:W2FBAWB4MW7K567JOU3YQ2THMOCD7WMH&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Dec 2024 14:00:33 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/685061_Sub_NegaPosi_Angler_10_AVC_AAC_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[离谱Sub] 悲喜渔生 / ネガポジアングラー / NegaPosi Angler [10][AVC AAC][1080p][简日内嵌][招募翻校]",
+      "magnet": "magnet:?xt=urn:btih:7HOIF656X2XOFTKZ3AKMQEYDCFDLESOC&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sat, 14 Dec 2024 14:00:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/685060_Sub_NegaPosi_Angler_10_AVC_AAC_1080p.html",
+      "score": 590,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "subtitles": "中文",
+        "group": "离谱Sub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] NegaPosi Angler S01E10 [1080p] [HEVC WEBRip] (Negative Positive Angler)",
+      "magnet": "magnet:?xt=urn:btih:6f200d7ea21e359928726df0c5ff71d1e83c85e6&dn=%5BEMBER%5D%20NegaPosi%20Angler%20S01E10%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Negative%20Positive%20Angler%29",
+      "infohash": "6f200d7ea21e359928726df0c5ff71d1e83c85e6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 07 Dec 2024 09:24:48 -0000",
+      "page_url": "https://nyaa.si/download/1908641.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Negative Positive Angler S01E10 1080p B-Global WEB-DL AAC2.0 H.265 (NegaPosi Angler, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:27585ecc6bcd5b2b771c8f937d388b2c7d46765d&dn=%5BToonsHub%5D%20Negative%20Positive%20Angler%20S01E10%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28N",
+      "infohash": "27585ecc6bcd5b2b771c8f937d388b2c7d46765d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 13:42:22 -0000",
+      "page_url": "https://nyaa.si/download/1907883.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] NegaPosi Angler - 10 (1080p) [792CA921].mkv",
+      "magnet": "magnet:?xt=urn:btih:06b00abe7574d6bbfc6087e80e150d0c1e966871&dn=%5BSubsPlease%5D%20NegaPosi%20Angler%20-%2010%20%281080p%29%20%5B792CA921%5D.mkv",
+      "infohash": "06b00abe7574d6bbfc6087e80e150d0c1e966871",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:34:09 -0000",
+      "page_url": "https://nyaa.si/download/1907914.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Negative Positive Angler S01E10 Tsunehiro and Takaaki 1080p CR WEB-DL AAC2.0 H 264-VARYG (NegaPosi Angler, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a84c1087d485689c7520fb8a0c56dcf169601324&dn=Negative%20Positive%20Angler%20S01E10%20Tsunehiro%20and%20Takaaki%201080p%20CR%20WEB-DL%20AAC2.0%20H%202",
+      "infohash": "a84c1087d485689c7520fb8a0c56dcf169601324",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:32:32 -0000",
+      "page_url": "https://nyaa.si/download/1907912.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Negative Positive Angler S01E10 1080p CR WEB-DL AAC2.0 H.264 (NegaPosi Angler, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:cc122ff81f11b0eed69fddba63e7392505fa36e4&dn=%5BToonsHub%5D%20Negative%20Positive%20Angler%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28NegaPos",
+      "infohash": "cc122ff81f11b0eed69fddba63e7392505fa36e4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:31:47 -0000",
+      "page_url": "https://nyaa.si/download/1907908.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Negative Positive Angler S01E10 1080p B-Global WEB-DL AAC2.0 H.264 (NegaPosi Angler, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d9cc633843738cb2965f12ea5dfe15033cfb8ad1&dn=%5BToonsHub%5D%20Negative%20Positive%20Angler%20S01E10%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28N",
+      "infohash": "d9cc633843738cb2965f12ea5dfe15033cfb8ad1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 13:42:23 -0000",
+      "page_url": "https://nyaa.si/download/1907884.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Negative Positive Angler S01E10 Tsunehiro and Takaaki 1080p BILI WEB-DL AAC2.0 H 264-VARYG (NegaPosi Angler, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e965fa53b7c19910b46b1c508866e91fdcbcf490&dn=Negative%20Positive%20Angler%20S01E10%20Tsunehiro%20and%20Takaaki%201080p%20BILI%20WEB-DL%20AAC2.0%20H",
+      "infohash": "e965fa53b7c19910b46b1c508866e91fdcbcf490",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 13:01:40 -0000",
+      "page_url": "https://nyaa.si/download/1907863.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] NegaPosi Angler - 10 [720p CR WEB-DL AVC AAC][MultiSub][49D52B06]",
+      "magnet": "magnet:?xt=urn:btih:89184376971fa0b119660fa3b1c9874607d3d2a1&dn=%5BErai-raws%5D%20NegaPosi%20Angler%20-%2010%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B49D52B06%5D",
+      "infohash": "89184376971fa0b119660fa3b1c9874607d3d2a1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:35:30 -0000",
+      "page_url": "https://nyaa.si/download/1907916.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] NegaPosi Angler - 10 (720p) [6788D6BB].mkv",
+      "magnet": "magnet:?xt=urn:btih:c4a4a633a298195bcfc8d7230cd7b9d09db606cb&dn=%5BSubsPlease%5D%20NegaPosi%20Angler%20-%2010%20%28720p%29%20%5B6788D6BB%5D.mkv",
+      "infohash": "c4a4a633a298195bcfc8d7230cd7b9d09db606cb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:33:27 -0000",
+      "page_url": "https://nyaa.si/download/1907913.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] NegaPosi Angler - 10 [480p CR WEB-DL AVC AAC][MultiSub][8B3268C1]",
+      "magnet": "magnet:?xt=urn:btih:fc4dcada121862493214e024b35f64b9e73bf671&dn=%5BErai-raws%5D%20NegaPosi%20Angler%20-%2010%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B8B3268C1%5D",
+      "infohash": "fc4dcada121862493214e024b35f64b9e73bf671",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:35:46 -0000",
+      "page_url": "https://nyaa.si/download/1907918.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] NegaPosi Angler - 10 (480p) [867E4FDD].mkv",
+      "magnet": "magnet:?xt=urn:btih:e4dcfe66dde7ee34f64c8f0e60e6e2146fa22ec4&dn=%5BSubsPlease%5D%20NegaPosi%20Angler%20-%2010%20%28480p%29%20%5B867E4FDD%5D.mkv",
+      "infohash": "e4dcfe66dde7ee34f64c8f0e60e6e2146fa22ec4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 05 Dec 2024 14:32:14 -0000",
+      "page_url": "https://nyaa.si/download/1907911.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

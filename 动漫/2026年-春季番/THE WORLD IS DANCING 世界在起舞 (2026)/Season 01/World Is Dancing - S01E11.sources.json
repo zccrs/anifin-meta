@@ -1,1 +1,394 @@
-{"schema":1,"work_id":"3a1575798409","title":"THE WORLD IS DANCING 世界在起舞","year":"2026","tmdb":"312020","path":"动漫/2026年-春季番/THE WORLD IS DANCING 世界在起舞 (2026)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260908/4a081be4058a82a6653a034dda79d550abf27621.torrent","size":726034048,"pub":"2026-09-08T18:11:02.235841","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[ANi]  THE WORLD IS DANCING 世界在起舞 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260907/8389cf5fdc6c4bdb862a0cb33e3fdfec1bc5c2f2.torrent","size":438095040,"pub":"2026-09-07T21:30:52.369825","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 11 (ABEMA 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260911/b9f202f8dbaaefdffd1295b789c18c3c50e0b367.torrent","size":745222976,"pub":"2026-09-11T21:00:57.474865","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "3a1575798409",
+  "title": "THE WORLD IS DANCING 世界在起舞",
+  "year": "2026",
+  "tmdb": "312020",
+  "path": "动漫/2026年-春季番/THE WORLD IS DANCING 世界在起舞 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260908/4a081be4058a82a6653a034dda79d550abf27621.torrent",
+      "size": 726034048,
+      "pub": "2026-09-08T18:11:02.235841",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  THE WORLD IS DANCING 世界在起舞 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260907/8389cf5fdc6c4bdb862a0cb33e3fdfec1bc5c2f2.torrent",
+      "size": 438095040,
+      "pub": "2026-09-07T21:30:52.369825",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260911/b9f202f8dbaaefdffd1295b789c18c3c50e0b367.torrent",
+      "size": 745222976,
+      "pub": "2026-09-11T21:00:57.474865",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] World Is Dancing - S01E11 [1080p][HEVC x265 10bit][weekly]",
+      "magnet": "magnet:?xt=urn:btih:77abd109b9d854616ab09f22bc3a529c49d02456&dn=%5BDKB%5D%20World%20Is%20Dancing%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5Bweekly%5D",
+      "infohash": "77abd109b9d854616ab09f22bc3a529c49d02456",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 17:38:10 -0000",
+      "page_url": "https://nyaa.si/download/2158024.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] World Is Dancing - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:72addb4f845353e3d20a1b2f66ee6ad4266d0f57&dn=%5BASW%5D%20World%20Is%20Dancing%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "72addb4f845353e3d20a1b2f66ee6ad4266d0f57",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 14:27:00 -0000",
+      "page_url": "https://nyaa.si/download/2157890.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] THE WORLD IS DANCING 世界在起舞 / ワールド イズ ダンシング / World Is Dancing S01E11 [CATCHPLAY WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:4a081be4058a82a6653a034dda79d550abf27621&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 726034022,
+      "pub": "2026/09/08 18:11",
+      "page_url": "https://mikanani.me/Home/Episode/4a081be4058a82a6653a034dda79d550abf27621",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi]  THE WORLD IS DANCING 世界在起舞 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:8389cf5fdc6c4bdb862a0cb33e3fdfec1bc5c2f2&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438095052,
+      "pub": "2026/09/07 21:30",
+      "page_url": "https://mikanani.me/Home/Episode/8389cf5fdc6c4bdb862a0cb33e3fdfec1bc5c2f2",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi]  THE WORLD IS DANCING 世界在起舞 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:QOE46X64NRF5XBRKBSZT4P675QN4LQXS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.ghostchu-services.top%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 21:30:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726541_ANi_THE_WORLD_IS_DANCING_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E11 The Moon Before Its Full 1080p HIDI WEB-DL DUAL AAC2.0 H.264-VARYG (Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:5852b8329ec09ea8b9da72516452355410f5628a&dn=The%20World%20Is%20Dancing%20S01E11%20The%20Moon%20Before%20Its%20Full%201080p%20HIDI%20WEB-DL%20DUAL%20AAC2",
+      "infohash": "5852b8329ec09ea8b9da72516452355410f5628a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 19 Nov 2026 11:39:14 -0000",
+      "page_url": "https://nyaa.si/download/2187873.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The World Is Dancing S01E11 1080p HIDIVE WEB-DL DUAL AAC2.0 H.264 (Dual-Audio, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:4295dc4cad76a5f12ea14d4e6c70ba1f61c5838e&dn=%5BToonsHub%5D%20The%20World%20Is%20Dancing%20S01E11%201080p%20HIDIVE%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28Du",
+      "infohash": "4295dc4cad76a5f12ea14d4e6c70ba1f61c5838e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 04 Nov 2026 17:02:54 -0000",
+      "page_url": "https://nyaa.si/download/2182474.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E11 1080p AMZN WEB-DL DUAL DDP2.0 H.264-VARYG (Dual-Audio)",
+      "magnet": "magnet:?xt=urn:btih:fe7ec4c97a4885f0a39e8254f90bf7f0d48220b5&dn=The%20World%20Is%20Dancing%20S01E11%201080p%20AMZN%20WEB-DL%20DUAL%20DDP2.0%20H.264-VARYG%20%28Dual-Audi",
+      "infohash": "fe7ec4c97a4885f0a39e8254f90bf7f0d48220b5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 04 Nov 2026 17:02:32 -0000",
+      "page_url": "https://nyaa.si/download/2182471.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] The World Is Dancing - S01E11 (ワールド イズ ダンシング; World Is Dancing) [CTHP.WEB-DL 1080P AVC, AAC, D-SUB][706F7B55]",
+      "magnet": "magnet:?xt=urn:btih:932ae7491db391ba004f822b1e47d35e2282a19e&dn=%5BGecko%5D%20The%20World%20Is%20Dancing%20-%20S01E11%20%28%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%20%E3%82%A4%E3%82%BA%20%E3%83%80%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0%3B%20World%20Is%20Dancing%29%20%5BCTHP.WE",
+      "infohash": "932ae7491db391ba004f822b1e47d35e2282a19e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 08 Sep 2026 12:52:40 -0000",
+      "page_url": "https://nyaa.si/download/2158286.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] The World is Dancing S01E11 1080p ADN WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:25661195a1a0db094ab2c45962c6b9a416bfa557&dn=%5BToonsHub%5D%20The%20World%20is%20Dancing%20S01E11%201080p%20ADN%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs",
+      "infohash": "25661195a1a0db094ab2c45962c6b9a416bfa557",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 18:32:25 -0000",
+      "page_url": "https://nyaa.si/download/2158034.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlus+] The World Is Dancing - S01E11 (ADN WEB-DL 1080p AVC AAC) | World Is Dancing",
+      "magnet": "magnet:?xt=urn:btih:4ea2f3dc54457fcd15b95908e116282ec72ae1cb&dn=%5BSubsPlus%2B%5D%20The%20World%20Is%20Dancing%20-%20S01E11%20%28ADN%20WEB-DL%201080p%20AVC%20AAC%29%20%7C%20World%20Is%20",
+      "infohash": "4ea2f3dc54457fcd15b95908e116282ec72ae1cb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 13:46:08 -0000",
+      "page_url": "https://nyaa.si/download/2157873.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "SubsPlus+"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E11 The Moon Before Its Full 1080p HIDI WEB-DL AAC2.0 H.264-VARYG",
+      "magnet": "magnet:?xt=urn:btih:630b55d2cf30d233bd7393205201b2970ef2a164&dn=The%20World%20Is%20Dancing%20S01E11%20The%20Moon%20Before%20Its%20Full%201080p%20HIDI%20WEB-DL%20AAC2.0%20H.",
+      "infohash": "630b55d2cf30d233bd7393205201b2970ef2a164",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 13:45:49 -0000",
+      "page_url": "https://nyaa.si/download/2157872.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "The World Is Dancing S01E11 The Moon Before Its Full 1080p AMZN WEB-DL DDP2.0 H.264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:808b5a9c710b9b5e9dcfaef32f2795ac3ac97ee6&dn=The%20World%20Is%20Dancing%20S01E11%20The%20Moon%20Before%20Its%20Full%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.",
+      "infohash": "808b5a9c710b9b5e9dcfaef32f2795ac3ac97ee6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 13:44:23 -0000",
+      "page_url": "https://nyaa.si/download/2157871.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] World Is Dancing - 11 (1080p) [621C0BBA].mkv",
+      "magnet": "magnet:?xt=urn:btih:b7b0b53ecfbebf7bc2bbeb7c24b8f67a51dc9dd8&dn=%5BSubsPlease%5D%20World%20Is%20Dancing%20-%2011%20%281080p%29%20%5B621C0BBA%5D.mkv",
+      "infohash": "b7b0b53ecfbebf7bc2bbeb7c24b8f67a51dc9dd8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 13:33:27 -0000",
+      "page_url": "https://nyaa.si/download/2157863.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 11 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:b9f202f8dbaaefdffd1295b789c18c3c50e0b367&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 745222963,
+      "pub": "2026/09/11 21:00",
+      "page_url": "https://mikanani.me/Home/Episode/b9f202f8dbaaefdffd1295b789c18c3c50e0b367",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] THE WORLD IS DANCING 世界在起舞 / World Is Dancing - 11 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:7ef8cda81f1cdfcc45f381f183f8f9088d312717&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 438095052,
+      "pub": "2026/09/07 21:30",
+      "page_url": "https://mikanani.me/Home/Episode/7ef8cda81f1cdfcc45f381f183f8f9088d312717",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] World Is Dancing - 11 [480p HIDIVE WEB-DL AVC AAC][D9157868]",
+      "magnet": "magnet:?xt=urn:btih:b8cbb98741d3c7bf5af5baaca41981688d914f71&dn=%5BErai-raws%5D%20World%20Is%20Dancing%20-%2011%20%5B480p%20HIDIVE%20WEB-DL%20AVC%20AAC%5D%5BD9157868%5D",
+      "infohash": "b8cbb98741d3c7bf5af5baaca41981688d914f71",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 07 Sep 2026 13:34:07 -0000",
+      "page_url": "https://nyaa.si/download/2157866.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

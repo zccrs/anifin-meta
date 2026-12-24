@@ -1,1 +1,93 @@
-{"schema":1,"work_id":"dc256cc3998a","title":"皎洁迎宵之月","year":"2026","tmdb":"287591","path":"动漫/2026年-冬季番/皎洁迎宵之月 (2026)","season":1,"episode":6,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 06 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260215/5cdfd36251f7f70b84812375f27c77bca2bed908.torrent","size":874092928,"pub":"2026-02-15T16:02:33.070234","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":6}]}
+{
+  "schema": 1,
+  "work_id": "dc256cc3998a",
+  "title": "皎洁迎宵之月",
+  "year": "2026",
+  "tmdb": "287591",
+  "path": "动漫/2026年-冬季番/皎洁迎宵之月 (2026)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 06 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260215/5cdfd36251f7f70b84812375f27c77bca2bed908.torrent",
+      "size": 874092928,
+      "pub": "2026-02-15T16:02:33.070234",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "In the Clear Moonlit Dusk S01E06 Im Just Jealous Is All 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Uruwashi no Yoi no Tsuki, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a482c24e7f6f9c9db3a160afa7ce8aff51b1f2d1&dn=In%20the%20Clear%20Moonlit%20Dusk%20S01E06%20Im%20Just%20Jealous%20Is%20All%201080p%20CR%20WEB-DL%20DUAL%20AAC",
+      "infohash": "a482c24e7f6f9c9db3a160afa7ce8aff51b1f2d1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 01 Mar 2026 08:33:35 -0000",
+      "page_url": "https://nyaa.si/download/2081287.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] In the Clear Moonlit Dusk - S01E06 [English Dub] [CR WEB-DL 1080p H264 AAC] [AF312630] (Uruwashi no Yoi no Tsuki)",
+      "magnet": "magnet:?xt=urn:btih:f20ea86e4d439fcf28c8292e0482894314285f7d&dn=%5BYameii%5D%20In%20the%20Clear%20Moonlit%20Dusk%20-%20S01E06%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20",
+      "infohash": "f20ea86e4d439fcf28c8292e0482894314285f7d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 01 Mar 2026 08:09:52 -0000",
+      "page_url": "https://nyaa.si/download/2081271.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] In the Clear Moonlit Dusk - S01E06 [English Dub] [CR WEB-DL 720p H264 AAC] [8D491C7D] (Uruwashi no Yoi no Tsuki)",
+      "magnet": "magnet:?xt=urn:btih:8c00f2316de64c2a08bf1bfc5bb32f9b07921efd&dn=%5BYameii%5D%20In%20the%20Clear%20Moonlit%20Dusk%20-%20S01E06%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20A",
+      "infohash": "8c00f2316de64c2a08bf1bfc5bb32f9b07921efd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 01 Mar 2026 08:10:43 -0000",
+      "page_url": "https://nyaa.si/download/2081272.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

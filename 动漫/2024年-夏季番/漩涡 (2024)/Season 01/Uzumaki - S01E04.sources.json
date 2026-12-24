@@ -1,1 +1,332 @@
-{"schema":1,"work_id":"1cf0268f9f12","title":"漩涡","year":"2024","tmdb":"93241","path":"动漫/2024年-夏季番/漩涡 (2024)","season":1,"episode":4,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[北宇治字幕组] 漩涡 / Uzumaki [04][WebRip][HEVC_AAC][简日内嵌]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/316380.torrent","size":1224185856,"pub":"Sun, 03 Nov 2024 06:44:24 -0800","score":215,"quality":{"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"北宇治字幕组"},"episode":4},{"source":"mikan_cn","season":1,"release_title":"[北宇治字幕组] 漩涡 / Uzumaki [04][WebRip][HEVC_AAC][繁日内嵌]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241103/314be03679c5180fb04da88e5da181984e7c7312.torrent","size":1224065664,"pub":"2024-11-03T22:44:29.037","score":215,"quality":{"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"北宇治字幕组"},"episode":4}]}
+{
+  "schema": 1,
+  "work_id": "1cf0268f9f12",
+  "title": "漩涡",
+  "year": "2024",
+  "tmdb": "93241",
+  "path": "动漫/2024年-夏季番/漩涡 (2024)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[北宇治字幕组] 漩涡 / Uzumaki [04][WebRip][HEVC_AAC][简日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/316380.torrent",
+      "size": 1224185856,
+      "pub": "Sun, 03 Nov 2024 06:44:24 -0800",
+      "score": 215,
+      "quality": {
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[北宇治字幕组] 漩涡 / Uzumaki [04][WebRip][HEVC_AAC][繁日内嵌]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241103/314be03679c5180fb04da88e5da181984e7c7312.torrent",
+      "size": 1224065664,
+      "pub": "2024-11-03T22:44:29.037",
+      "score": 215,
+      "quality": {
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "北宇治字幕组"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Uzumaki S01E04 1080p MAX WEB-DL DDP2.0 H.265 10bit (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9e6fc7b7be5b7c41f4150a9dee378f50033742a7&dn=%5BToonsHub%5D%20Uzumaki%20S01E04%201080p%20MAX%20WEB-DL%20DDP2.0%20H.265%2010bit%20%28Dual-Audio%2C%20Multi",
+      "infohash": "9e6fc7b7be5b7c41f4150a9dee378f50033742a7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 06:23:30 -0000",
+      "page_url": "https://nyaa.si/download/1888458.torrent",
+      "score": 735,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Uzumaki - S01E04 [1080p][END][HEVC x265 10bit][Dual-Audio][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:eda0374ca2b65e303e2d7f5d5920397fb6d215f9&dn=%5BDKB%5D%20Uzumaki%20-%20S01E04%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BDual-Audio%5D%5BMulti-Subs%5D%5Bwee",
+      "infohash": "eda0374ca2b65e303e2d7f5d5920397fb6d215f9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 19:36:59 -0000",
+      "page_url": "https://nyaa.si/download/1888866.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Uzumaki: Spiral into Horror S01E04 [1080p] [Dual Audio HEVC WEBRip DDP]",
+      "magnet": "magnet:?xt=urn:btih:daaf188f98344b58b91cf8453d83ade554573de8&dn=%5BEMBER%5D%20Uzumaki%3A%20Spiral%20into%20Horror%20S01E04%20%5B1080p%5D%20%5BDual%20Audio%20HEVC%20WEBRip%20DDP%5D",
+      "infohash": "daaf188f98344b58b91cf8453d83ade554573de8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 22 Oct 2024 04:20:17 -0000",
+      "page_url": "https://nyaa.si/download/1889417.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uzumaki - 04 [1080p][HEVC][Multiple Subtitle][ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:79cd64e724a56730ddd11361711ba90e324b1ef3&dn=%5BErai-raws%5D%20Uzumaki%20-%2004%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "79cd64e724a56730ddd11361711ba90e324b1ef3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 17:58:50 -0000",
+      "page_url": "https://nyaa.si/download/1888806.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uzumaki - 04 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:9ad476be94c0bc5f4dcf3b14f0b48bd415dcb754&dn=%5BErai-raws%5D%20Uzumaki%20-%2004%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "9ad476be94c0bc5f4dcf3b14f0b48bd415dcb754",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 14:29:50 -0000",
+      "page_url": "https://nyaa.si/download/1888644.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Uzumaki S01E04 1080p AMZN WEB-DL DDP2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4cc1c36dd60c7ef31dea904154fc9aa8f1d6ebac&dn=Uzumaki%20S01E04%201080p%20AMZN%20WEB-DL%20DDP2.0%20H%20264-VARYG%20%28Dual-Audio%2C%20Multi-Subs%29",
+      "infohash": "4cc1c36dd60c7ef31dea904154fc9aa8f1d6ebac",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 13:43:45 -0000",
+      "page_url": "https://nyaa.si/download/1888617.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Uzumaki S01E04 1080p AMZN WEB-DL DDP2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4a6965f96185a7c3c86a23a0f4858931336536a1&dn=%5BToonsHub%5D%20Uzumaki%20S01E04%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "4a6965f96185a7c3c86a23a0f4858931336536a1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 08:01:52 -0000",
+      "page_url": "https://nyaa.si/download/1888484.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Uzumaki S01E04 1080p MAX WEB-DL DDP2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:a4282892991db56b13388372149fdd76e239d800&dn=%5BToonsHub%5D%20Uzumaki%20S01E04%201080p%20MAX%20WEB-DL%20DDP2.0%20H.264%20%28Dual-Audio%2C%20Multi-Subs%29",
+      "infohash": "a4282892991db56b13388372149fdd76e239d800",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 06:25:05 -0000",
+      "page_url": "https://nyaa.si/download/1888459.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Uzumaki S01E04 1080p MAX WEB-DL DDP2.0 H.264 (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:31d4cff7a4a425e5c1d507b2bda1ce015cd02051&dn=%5BToonsHub%5D%20Uzumaki%20S01E04%201080p%20MAX%20WEB-DL%20DDP2.0%20H.264%20%28Multi-Audio%2C%20Multi-Subs",
+      "infohash": "31d4cff7a4a425e5c1d507b2bda1ce015cd02051",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 06:22:29 -0000",
+      "page_url": "https://nyaa.si/download/1888457.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Uzumaki S01E04 1080p AS WEB-DL AAC2.0 H.264 (English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:33c5d89075a17185c487c34ec2d23065e91fc1c6&dn=%5BToonsHub%5D%20Uzumaki%20S01E04%201080p%20AS%20WEB-DL%20AAC2.0%20H.264%20%28English-Sub%29",
+      "infohash": "33c5d89075a17185c487c34ec2d23065e91fc1c6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 06:20:19 -0000",
+      "page_url": "https://nyaa.si/download/1888456.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Uzumaki S01E04 1080p MAX WEB-DL DDP2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:6854680d626486f6604ad89a6c5966fa15891a0c&dn=Uzumaki%20S01E04%201080p%20MAX%20WEB-DL%20DDP2.0%20H%20264-VARYG%20%28Dual-Audio%2C%20Multi-Subs%29",
+      "infohash": "6854680d626486f6604ad89a6c5966fa15891a0c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 04:34:32 -0000",
+      "page_url": "https://nyaa.si/download/1888446.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Uzumaki S01E04 1080p MAX WEB-DL DDP2.0 H 264 MULTi-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5c97dbfcd0fe82e1cee20e71d0d70fb5d8c8dfe6&dn=Uzumaki%20S01E04%201080p%20MAX%20WEB-DL%20DDP2.0%20H%20264%20MULTi-VARYG%20%28Dual-Audio%2C%20Multi-Subs",
+      "infohash": "5c97dbfcd0fe82e1cee20e71d0d70fb5d8c8dfe6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 04:33:38 -0000",
+      "page_url": "https://nyaa.si/download/1888445.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uzumaki - 04 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:c107e6fa717cda792e53c4b0e5e0c2f2a90dc76b&dn=%5BErai-raws%5D%20Uzumaki%20-%2004%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "c107e6fa717cda792e53c4b0e5e0c2f2a90dc76b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 14:29:50 -0000",
+      "page_url": "https://nyaa.si/download/1888645.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Uzumaki S01E04 720p MAX WEB-DL DDP2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:19c1a523b9fa053525d86bec17c3c427403e1a0f&dn=%5BToonsHub%5D%20Uzumaki%20S01E04%20720p%20MAX%20WEB-DL%20DDP2.0%20H.264%20%28Dual-Audio%2C%20Multi-Subs%29",
+      "infohash": "19c1a523b9fa053525d86bec17c3c427403e1a0f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 04:32:05 -0000",
+      "page_url": "https://nyaa.si/download/1888444.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 4
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uzumaki - 04 [540p][Multiple Subtitle] [ENG][POR-BR][SPA-LA]",
+      "magnet": "magnet:?xt=urn:btih:bb9be4bdbeace628dc872f023f50e9d0b2599b50&dn=%5BErai-raws%5D%20Uzumaki%20-%2004%20%5B540p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSPA-LA%5D",
+      "infohash": "bb9be4bdbeace628dc872f023f50e9d0b2599b50",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 20 Oct 2024 14:29:52 -0000",
+      "page_url": "https://nyaa.si/download/1888646.torrent",
+      "score": 50,
+      "quality": {
+        "group": "Erai-raws"
+      },
+      "episode": 4
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,76 @@
-{"schema":1,"work_id":"b3d9e3fc84de","title":"元祖！BanG Dream Chan","year":"2025","tmdb":"301747","path":"动漫/2025年-秋季番/元祖！BanG Dream Chan (2025)","season":1,"episode":9,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 元祖！BanG Dream Chan / Ganso! Bandori-chan - 09 (ABEMA 1920x1080 AVC AAC MP4)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251128/05ef3222f4d3cea3da0cb4876fc5f67ee3429e78.torrent","size":47605352,"pub":"2025-11-28T00:35:12.923786","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":9}]}
+{
+  "schema": 1,
+  "work_id": "b3d9e3fc84de",
+  "title": "元祖！BanG Dream Chan",
+  "year": "2025",
+  "tmdb": "301747",
+  "path": "动漫/2025年-秋季番/元祖！BanG Dream Chan (2025)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 元祖！BanG Dream Chan / Ganso! Bandori-chan - 09 (ABEMA 1920x1080 AVC AAC MP4)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251128/05ef3222f4d3cea3da0cb4876fc5f67ee3429e78.torrent",
+      "size": 47605352,
+      "pub": "2025-11-28T00:35:12.923786",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "GANSO BanG Dream Chan S01E09 1080p AMZN WEB-DL DDP2.0 H 264-VARYG (Ganso! Bandori-chan, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:779087de04c2d36aebaf6e815971137f67cdd519&dn=GANSO%20BanG%20Dream%20Chan%20S01E09%201080p%20AMZN%20WEB-DL%20DDP2.0%20H%20264-VARYG%20%28Ganso%21%20Bandor",
+      "infohash": "779087de04c2d36aebaf6e815971137f67cdd519",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 01 Jan 2026 17:27:48 -0000",
+      "page_url": "https://nyaa.si/download/2059707.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 9
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] GANSO BanG Dream Chan S01E09 1080p AMZN WEB-DL DDP2.0 H.264 (Ganso! Bandori-chan, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8f1effc0bfd470779133b1e7a1790c919dfbe61d&dn=%5BToonsHub%5D%20GANSO%20BanG%20Dream%20Chan%20S01E09%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28Ganso%21%20B",
+      "infohash": "8f1effc0bfd470779133b1e7a1790c919dfbe61d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 27 Nov 2025 13:03:37 -0000",
+      "page_url": "https://nyaa.si/download/2047282.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 9
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

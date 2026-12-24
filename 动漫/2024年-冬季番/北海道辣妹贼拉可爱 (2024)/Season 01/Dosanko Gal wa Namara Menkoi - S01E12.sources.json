@@ -1,1 +1,529 @@
-{"schema":1,"work_id":"18badab5b49a","title":"北海道辣妹贼拉可爱","year":"2024","tmdb":"213181","path":"动漫/2024年-冬季番/北海道辣妹贼拉可爱 (2024)","season":1,"episode":12,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/300682.torrent","size":386109440,"pub":"Fri, 05 Apr 2024 07:24:26 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240405/8365869a6736e9c428f4b097a5a44798df203e1f.torrent","size":386106656,"pub":"2024-04-05T22:24:26.941","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12},{"source":"dmhy","season":1,"release_title":"[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]","magnet":"magnet:?xt=urn:btih:QNSYNGTHG3U4IKHUWCL2LJCHTDPSAPQ7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"8365869a6736e9c428f4b097a5a44798df203e1f","torrent_url":"","size":1,"pub":"Fri, 05 Apr 2024 22:24:49 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"喵萌奶茶屋&LoliHouse"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "18badab5b49a",
+  "title": "北海道辣妹贼拉可爱",
+  "year": "2024",
+  "tmdb": "213181",
+  "path": "动漫/2024年-冬季番/北海道辣妹贼拉可爱 (2024)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/300682.torrent",
+      "size": 386109440,
+      "pub": "Fri, 05 Apr 2024 07:24:26 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240405/8365869a6736e9c428f4b097a5a44798df203e1f.torrent",
+      "size": 386106656,
+      "pub": "2024-04-05T22:24:26.941",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:QNSYNGTHG3U4IKHUWCL2LJCHTDPSAPQ7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "8365869a6736e9c428f4b097a5a44798df203e1f",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 05 Apr 2024 22:24:49 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[喵萌奶茶屋&LoliHouse] 北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi - 12 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:QNSYNGTHG3U4IKHUWCL2LJCHTDPSAPQ7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 05 Apr 2024 22:24:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/666195_LoliHouse_Dosanko_Gal_wa_Namara_Menkoi_-_12_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋&LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Dosanko Gal wa Namara Menkoi - S01E12 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:05c8b40fe528180a947d7bc7c548e5de15135cec&dn=%5BDKB%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%20S01E12%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-",
+      "infohash": "05c8b40fe528180a947d7bc7c548e5de15135cec",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 19:24:35 -0000",
+      "page_url": "https://nyaa.si/download/1794691.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Dosanko Gal wa Namara Menkoi - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:ba22ef1e10ad4d677e2c7a086e28c1bd987129a3&dn=%5BASW%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "ba22ef1e10ad4d677e2c7a086e28c1bd987129a3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 17:46:08 -0000",
+      "page_url": "https://nyaa.si/download/1794657.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[北海道辣妹贼拉可爱 / Dosanko Gal wa Namara Menkoi][12][1080p][简日双语][招募翻译时轴]",
+      "magnet": "magnet:?xt=urn:btih:MPTWTSV6KWM2VMKZEUJG7AL4CRHPIVKI&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 04 Apr 2024 20:15:50 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/666108_01_Dosanko_Gal_wa_Namara_Menkoi_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【喵萌奶茶屋】★01月新番★[北海道辣妹金古錐 / Dosanko Gal wa Namara Menkoi][12][1080p][繁日雙語][招募翻譯時軸]",
+      "magnet": "magnet:?xt=urn:btih:36L4MN3NVHAJX6OQ6DYCI4PR3YQYM2RL&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopenbittorrent.com%3A80%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.cyber-hub.net%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 04 Apr 2024 20:15:51 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/666109_01_Dosanko_Gal_wa_Namara_Menkoi_12_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "喵萌奶茶屋"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[爱恋&漫猫字幕社][1月新番][北海道辣妹贼拉可爱][Dosanko Gal wa Namara Menkoi][12][1080p][MP4][GB][简中]",
+      "magnet": "magnet:?xt=urn:btih:QXMWII7VAZHULZDKXZMARPJWXJ3B65FO&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Mar 2024 19:28:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/665646_1_Dosanko_Gal_wa_Namara_Menkoi_12_1080p_MP4_GB.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "爱恋&漫猫字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Dosanko Gal wa Namara Menkoi S01E12 [1080p] [HEVC WEBRip] (Hokkaido Gals Are Super Adorable!)",
+      "magnet": "magnet:?xt=urn:btih:7ef7c9c450bcca81a1946a50221d241d7ef2097d&dn=%5BEMBER%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20S01E12%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Hokkaido%20Gals",
+      "infohash": "7ef7c9c450bcca81a1946a50221d241d7ef2097d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 26 Mar 2024 07:24:34 -0000",
+      "page_url": "https://nyaa.si/download/1794906.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Dosanko Gal wa Namara Menkoi - 12 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:c24d944b5c2f59fcda343d7728ea95e9c261e2ae&dn=%5BErai-raws%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5B",
+      "infohash": "c24d944b5c2f59fcda343d7728ea95e9c261e2ae",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 19:47:39 -0000",
+      "page_url": "https://nyaa.si/download/1794699.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[愛戀&漫貓字幕社][1月新番][北海道辣妹金古錐][Dosanko Gal wa Namara Menkoi][12][1080p][MP4][BIG5][繁中]",
+      "magnet": "magnet:?xt=urn:btih:FJQNJ3ICMSRI3T4F3AENFWKG2DQ5BBJ7&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Mar 2024 19:28:32 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/665645_1_Dosanko_Gal_wa_Namara_Menkoi_12_1080p_MP4_BIG5.html",
+      "score": 570,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "愛戀&漫貓字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Hokkaido Gals Are Super Adorable! - S01E12 [English Dub] [CR WEB-DL 1080p] [E6112EC5] (Dosanko Gal wa Namara Menkoi)",
+      "magnet": "magnet:?xt=urn:btih:bc7f5f06f4c05ad6df7d1c9b236beb24a3925ae0&dn=%5BYameii%5D%20Hokkaido%20Gals%20Are%20Super%20Adorable%21%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20108",
+      "infohash": "bc7f5f06f4c05ad6df7d1c9b236beb24a3925ae0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 08 Apr 2024 20:44:05 -0000",
+      "page_url": "https://nyaa.si/download/1800992.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Hokkaido Gals Are Super Adorable S01E12 Life Without You Feels Super Off 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Dosanko Gal wa Namara Menkoi, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5e6c084e085d0422d5f0eef4f06a462eb7ee91bc&dn=Hokkaido%20Gals%20Are%20Super%20Adorable%20S01E12%20Life%20Without%20You%20Feels%20Super%20Off%201080p%20C",
+      "infohash": "5e6c084e085d0422d5f0eef4f06a462eb7ee91bc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 08 Apr 2024 20:42:16 -0000",
+      "page_url": "https://nyaa.si/download/1800990.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Hokkaido Gals Are Super Adorable S01E12 Life Without You Feels Super Off 1080p CR WEB-DL AAC2.0 H 264-VARYG (Dosanko Gal wa Namara Menkoi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c3097fff9f95795f16e468e16166b4ea8c43cd49&dn=Hokkaido%20Gals%20Are%20Super%20Adorable%20S01E12%20Life%20Without%20You%20Feels%20Super%20Off%201080p%20C",
+      "infohash": "c3097fff9f95795f16e468e16166b4ea8c43cd49",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 16:51:06 -0000",
+      "page_url": "https://nyaa.si/download/1794627.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Dosanko Gal wa Namara Menkoi - 12 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:a0d7554d3e0b3e57a85796089aa21fcc4e71e78a&dn=%5BErai-raws%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BP",
+      "infohash": "a0d7554d3e0b3e57a85796089aa21fcc4e71e78a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 16:47:43 -0000",
+      "page_url": "https://nyaa.si/download/1794622.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Dosanko Gal wa Namara Menkoi - 12 (1080p) [8ECA6907].mkv",
+      "magnet": "magnet:?xt=urn:btih:e62304fde910caaf1badc85fee55620bb4380171&dn=%5BSubsPlease%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%281080p%29%20%5B8ECA6907%5D.mkv",
+      "infohash": "e62304fde910caaf1badc85fee55620bb4380171",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 16:46:44 -0000",
+      "page_url": "https://nyaa.si/download/1794617.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Dosanko Gal wa Namara Menkoi - S01E12 - DUAL 1080p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:17712ac9a533cabd3bb521980fcfde1e9675e17c&dn=Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%20S01E12%20-%20DUAL%201080p%20WEB%20x264%20-NanDesuKa%20%28CR%29.mkv%20",
+      "infohash": "17712ac9a533cabd3bb521980fcfde1e9675e17c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 08 Apr 2024 20:39:14 -0000",
+      "page_url": "https://nyaa.si/download/1800988.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SanKyuu] Dosanko Gal wa Namara Menkoi S01E12 [WEB 1080p AV1 AAC][Multi-Sub] (Hokkaido Gals Are Super Adorable!)",
+      "magnet": "magnet:?xt=urn:btih:4ce0ba1a1c559915aa79d4bf19efffb90ea02da3&dn=%5BSanKyuu%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20S01E12%20%5BWEB%201080p%20AV1%20AAC%5D%5BMulti-Sub%5D%20%28Ho",
+      "infohash": "4ce0ba1a1c559915aa79d4bf19efffb90ea02da3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 23:30:32 -0000",
+      "page_url": "https://nyaa.si/download/1794754.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SanKyuu"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[爱恋&漫猫字幕社][1月新番][北海道辣妹贼拉可爱][Dosanko Gal wa Namara Menkoi][12][720p][MP4][GB][简中]",
+      "magnet": "magnet:?xt=urn:btih:AJ2ROISRBBEBKP5CBXCANB4BTOTI2TGV&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Mar 2024 19:28:27 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/665644_1_Dosanko_Gal_wa_Namara_Menkoi_12_720p_MP4_GB.html",
+      "score": 270,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "爱恋&漫猫字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[愛戀&漫貓字幕社][1月新番][北海道辣妹金古錐][Dosanko Gal wa Namara Menkoi][12][720p][MP4][BIG5][繁中]",
+      "magnet": "magnet:?xt=urn:btih:3LKDTYTHEDWE4W622KSUEQLSHF7HFTCB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 28 Mar 2024 19:28:22 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/665643_1_Dosanko_Gal_wa_Namara_Menkoi_12_720p_MP4_BIG5.html",
+      "score": 220,
+      "quality": {
+        "resolution": "720p",
+        "subtitles": "中文",
+        "group": "愛戀&漫貓字幕社"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Hokkaido Gals Are Super Adorable! - S01E12 [English Dub] [CR WEB-DL 720p] [A8EE17C1] (Dosanko Gal wa Namara Menkoi)",
+      "magnet": "magnet:?xt=urn:btih:573ad500b6b403ce802762788cfb66ec091635c0&dn=%5BYameii%5D%20Hokkaido%20Gals%20Are%20Super%20Adorable%21%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720",
+      "infohash": "573ad500b6b403ce802762788cfb66ec091635c0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 08 Apr 2024 20:43:08 -0000",
+      "page_url": "https://nyaa.si/download/1800991.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Dosanko Gal wa Namara Menkoi - 12 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:b0b7c1d74ba554fe8c4fa8b61d2cc21527a90ba5&dn=%5BErai-raws%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPO",
+      "infohash": "b0b7c1d74ba554fe8c4fa8b61d2cc21527a90ba5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 16:48:00 -0000",
+      "page_url": "https://nyaa.si/download/1794623.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Dosanko Gal wa Namara Menkoi - 12 (720p) [D4E2366A].mkv",
+      "magnet": "magnet:?xt=urn:btih:0aa2d1d48223d38137f37d7913558233c3481f06&dn=%5BSubsPlease%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%28720p%29%20%5BD4E2366A%5D.mkv",
+      "infohash": "0aa2d1d48223d38137f37d7913558233c3481f06",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 16:46:26 -0000",
+      "page_url": "https://nyaa.si/download/1794615.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Dosanko Gal wa Namara Menkoi - S01E12 - DUAL 720p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:2786791c5cf5cc297fb6989f021edfab12c9ce64&dn=Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%20S01E12%20-%20DUAL%20720p%20WEB%20x264%20-NanDesuKa%20%28CR%29.mkv%20%28",
+      "infohash": "2786791c5cf5cc297fb6989f021edfab12c9ce64",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 08 Apr 2024 20:37:54 -0000",
+      "page_url": "https://nyaa.si/download/1800987.torrent",
+      "score": 150,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Dosanko Gal wa Namara Menkoi - 12 (480p) [58FA67AE].mkv",
+      "magnet": "magnet:?xt=urn:btih:daba4156140f683392732ee5912950f9008f63c0&dn=%5BSubsPlease%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%28480p%29%20%5B58FA67AE%5D.mkv",
+      "infohash": "daba4156140f683392732ee5912950f9008f63c0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 26 Mar 2024 01:22:05 -0000",
+      "page_url": "https://nyaa.si/download/1794841.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Dosanko Gal wa Namara Menkoi - 12 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:b1c1c5a3ad9326eb6c875f10126cb7f52abc3cc6&dn=%5BErai-raws%5D%20Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%2012%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPO",
+      "infohash": "b1c1c5a3ad9326eb6c875f10126cb7f52abc3cc6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 25 Mar 2024 16:48:31 -0000",
+      "page_url": "https://nyaa.si/download/1794624.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Dosanko Gal wa Namara Menkoi - S01E12 - DUAL 480p WEB x264 -NanDesuKa (CR).mkv (Japanese, English Dubs)",
+      "magnet": "magnet:?xt=urn:btih:1874184b9a9aebfcf7e4f011f4b5fdeecf6f54cc&dn=Dosanko%20Gal%20wa%20Namara%20Menkoi%20-%20S01E12%20-%20DUAL%20480p%20WEB%20x264%20-NanDesuKa%20%28CR%29.mkv%20%28",
+      "infohash": "1874184b9a9aebfcf7e4f011f4b5fdeecf6f54cc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 08 Apr 2024 20:37:53 -0000",
+      "page_url": "https://nyaa.si/download/1800986.torrent",
+      "score": 30,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,77 @@
-{"schema":1,"work_id":"a0dda9d2a868","title":"有兽焉 第六季","year":"2026","tmdb":"","path":"动漫/2026年-夏季番/有兽焉 第六季 (2026)","season":6,"episode":3,"default_index":0,"sources":[{"source":"mikan_cn","season":6,"release_title":"[黒ネズミたち] 有兽焉 第六季 / Fabulous Beasts 6th Season - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260813/191092c0b4bf58c9aeff08f68483c9ace15cf76b.torrent","size":144703488,"pub":"2026-08-13T13:14:00.449131","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":3},{"source":"acg_rip","season":6,"release_title":"[黒ネズミたち] 有兽焉 第六季 / Fabulous Beasts 6th Season - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/360680.torrent","size":144673792,"pub":"Wed, 12 Aug 2026 22:13:59 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":3}]}
+{
+  "schema": 1,
+  "work_id": "a0dda9d2a868",
+  "title": "有兽焉 第六季",
+  "year": "2026",
+  "tmdb": "139168",
+  "path": "动漫/2026年-夏季番/有兽焉 第六季 (2026)",
+  "season": 6,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 6,
+      "release_title": "[黒ネズミたち] 有兽焉 第六季 / Fabulous Beasts 6th Season - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260813/191092c0b4bf58c9aeff08f68483c9ace15cf76b.torrent",
+      "size": 144703488,
+      "pub": "2026-08-13T13:14:00.449131",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "acg_rip",
+      "season": 6,
+      "release_title": "[黒ネズミたち] 有兽焉 第六季 / Fabulous Beasts 6th Season - 03 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/360680.torrent",
+      "size": 144673792,
+      "pub": "Wed, 12 Aug 2026 22:13:59 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Fabulous Beasts - S06E03 (有兽焉; You Shou Yan 6th Season) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][D0A74A94]",
+      "magnet": "magnet:?xt=urn:btih:158e8f65d4e862efa72710c6c3f0c6421838abe6&dn=%5BGecko%5D%20Fabulous%20Beasts%20-%20S06E03%20%28%E6%9C%89%E5%85%BD%E7%84%89%3B%20You%20Shou%20Yan%206th%20Season%29%20%5BBILI.WEB-DL%20108",
+      "infohash": "158e8f65d4e862efa72710c6c3f0c6421838abe6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 12 Aug 2026 18:43:12 -0000",
+      "page_url": "https://nyaa.si/download/2145419.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,510 @@
-{"schema":1,"work_id":"c4622643f9e2","title":"穹庐下的魔女","year":"2026","tmdb":"288971","path":"动漫/2026年-夏季番/穹庐下的魔女 (2026)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260907/0fc94753be02c5807ab6ce9dba439792683b1190.torrent","size":703416256,"pub":"2026-09-07T22:16:36.248","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"绿茶字幕组&LoliHouse"},"episode":11},{"source":"acg_rip","season":1,"release_title":"[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/362664.torrent","size":670832640,"pub":"Mon, 07 Sep 2026 07:16:36 -0700","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"绿茶字幕组&LoliHouse"},"episode":11},{"source":"dmhy","season":1,"release_title":"[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]","magnet":"magnet:?xt=urn:btih:B7EUOU56ALCYA6VWZ2O3UQ4XSJUDWEMQ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"0fc94753be02c5807ab6ce9dba439792683b1190","torrent_url":"","size":1,"pub":"Mon, 07 Sep 2026 22:16:35 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"绿茶字幕组&LoliHouse"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "c4622643f9e2",
+  "title": "穹庐下的魔女",
+  "year": "2026",
+  "tmdb": "288971",
+  "path": "动漫/2026年-夏季番/穹庐下的魔女 (2026)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260907/0fc94753be02c5807ab6ce9dba439792683b1190.torrent",
+      "size": 703416256,
+      "pub": "2026-09-07T22:16:36.248",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/362664.torrent",
+      "size": 670832640,
+      "pub": "Mon, 07 Sep 2026 07:16:36 -0700",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:B7EUOU56ALCYA6VWZ2O3UQ4XSJUDWEMQ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "0fc94753be02c5807ab6ce9dba439792683b1190",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 22:16:35 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组&LoliHouse] 穹庐下的魔女 / Tenmaku no Jaadugar - 11 [WebRip 1080p HEVC-10bit AAC][简繁日内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:B7EUOU56ALCYA6VWZ2O3UQ4XSJUDWEMQ&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 07 Sep 2026 22:16:35 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726545_LoliHouse_Tenmaku_no_Jaadugar_-_11_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组&LoliHouse"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Tenmaku no Jaadugar - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:0e19a1571436c85f9fc2226f90a506870bdfc10e&dn=%5BASW%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "0e19a1571436c85f9fc2226f90a506870bdfc10e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 18:07:45 -0000",
+      "page_url": "https://nyaa.si/download/2156917.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[绿茶字幕组] 穹庐下的魔女 / Tenmaku no Jaadugar [11][WebRip][1080p][简日内嵌]",
+      "magnet": "magnet:?xt=urn:btih:HEKPET2UA5UH25IEY5WFYCRD2GB3TFQ3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 08 Sep 2026 17:19:09 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726577_Tenmaku_no_Jaadugar_11_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "绿茶字幕组"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[綠茶字幕組] 穹廬下的魔女 / Tenmaku no Jaadugar [11][WebRip][1080p][繁日內嵌]",
+      "magnet": "magnet:?xt=urn:btih:KLX5FHRBTSATJXARDGBMOSOLNN5AGY6R&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A6868%2Fannounce&tr=http%3A%2F%2Ftracker.ktxp.com%3A7070%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2F61.154.116.205%3A8000%2Fannounce&tr=http%3A%2F%2Fbt.rghost.net%3A80%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Ftracker.btcake.com%2Fannounce&tr=http%3A%2F%2Fbtfile.sdo.com%3A6961%2Fannounce&tr=http%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker3.torrentino.com%2Fannounce&tr=http%3A%2F%2Ftracker2.torrentino.com%2Fannounce&tr=http%3A%2F%2Fpubt.net%3A2710%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fbt.sc-ol.com%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nekomi.cn%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.moeking.me%3A443%2Fannounce&tr=https%3A%2F%2Ftorrents.tmtime.dev%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Tue, 08 Sep 2026 17:19:00 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/726576_Tenmaku_no_Jaadugar_11_WebRip_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "綠茶字幕組"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tenmaku no Jaadugar - 11 [1080p CR WEBRip HEVC AAC][MultiSub][A9AD438A]",
+      "magnet": "magnet:?xt=urn:btih:17b2e49f5c9ebedbd5db38b41ace0d1d2dce4942&dn=%5BErai-raws%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BA9AD43",
+      "infohash": "17b2e49f5c9ebedbd5db38b41ace0d1d2dce4942",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Sep 2026 20:35:12 -0000",
+      "page_url": "https://nyaa.si/download/2161074.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tenmaku no Jaadugar - 11 [1080p CR WEB-DL AVC AAC][MultiSub][DE2D03AE]",
+      "magnet": "magnet:?xt=urn:btih:b7be7ad4a54cadf5ec86113d0bf4c9268c919915&dn=%5BErai-raws%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BDE2D03A",
+      "infohash": "b7be7ad4a54cadf5ec86113d0bf4c9268c919915",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:01:18 -0000",
+      "page_url": "https://nyaa.si/download/2156766.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Jaadugar A Witch in Mongolia S01E11 1080p CR WEB-DL MULTi AAC2.0 H.264 (Tenmaku no Jaadugar, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b234e439f64f50503c5f7ee526f1ee37c246f649&dn=%5BToonsHub%5D%20Jaadugar%20A%20Witch%20in%20Mongolia%20S01E11%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0%20H.26",
+      "infohash": "b234e439f64f50503c5f7ee526f1ee37c246f649",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 24 Oct 2026 16:07:15 -0000",
+      "page_url": "https://nyaa.si/download/2178123.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] Jaadugar: A Witch in Mongolia S01E11 1080p CR WEB-DL Dual-Audio DDP 2.0 H.264 | Tenmaku no Jaadugar",
+      "magnet": "magnet:?xt=urn:btih:a0f4cf66d0f45c713388410613c41d2f70ce3296&dn=%5BAnoZu%5D%20Jaadugar%3A%20A%20Witch%20in%20Mongolia%20S01E11%201080p%20CR%20WEB-DL%20Dual-Audio%20DDP%202.0%20",
+      "infohash": "a0f4cf66d0f45c713388410613c41d2f70ce3296",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:13:44 -0000",
+      "page_url": "https://nyaa.si/download/2163588.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Jaadugar: A Witch in Mongolia - S01E11 [English Dub] [CR WEB-DL 1080p H264 AAC] [B2F86A6C] (Tenmaku no Jaadugar)",
+      "magnet": "magnet:?xt=urn:btih:e30c819bf583b65ee51a0a9f5110d684b0c04c6a&dn=%5BYameii%5D%20Jaadugar%3A%20A%20Witch%20in%20Mongolia%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H",
+      "infohash": "e30c819bf583b65ee51a0a9f5110d684b0c04c6a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:07:56 -0000",
+      "page_url": "https://nyaa.si/download/2163583.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Jaadugar A Witch in Mongolia S01E11 An Ungraceful Stone 1080p CR WEB-DL DUAL AAC2.0 H.264-VARYG (Tenmaku no Jaadugar, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:fddd6afa1c0f240a041ebbf0387fe2055fe1aa31&dn=Jaadugar%20A%20Witch%20in%20Mongolia%20S01E11%20An%20Ungraceful%20Stone%201080p%20CR%20WEB-DL%20DUAL%20AAC",
+      "infohash": "fddd6afa1c0f240a041ebbf0387fe2055fe1aa31",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:06:42 -0000",
+      "page_url": "https://nyaa.si/download/2163580.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Jaadugar A Witch in Mongolia S01E11 1080p CR WEB-DL DUAL AAC2.0 H.264 (Tenmaku no Jaadugar, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:48291d3fd609ae207fb3d3f5e967697e3476895b&dn=%5BToonsHub%5D%20Jaadugar%20A%20Witch%20in%20Mongolia%20S01E11%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264",
+      "infohash": "48291d3fd609ae207fb3d3f5e967697e3476895b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:04:50 -0000",
+      "page_url": "https://nyaa.si/download/2163571.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Jaadugar A Witch in Mongolia S01E11 An Ungraceful Stone 1080p CR WEB-DL AAC2.0 H.264-VARYG (Tenmaku no Jaadugar, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9f37f50a0825b91905df6f47ca6962429fc22ce8&dn=Jaadugar%20A%20Witch%20in%20Mongolia%20S01E11%20An%20Ungraceful%20Stone%201080p%20CR%20WEB-DL%20AAC2.0%20H",
+      "infohash": "9f37f50a0825b91905df6f47ca6962429fc22ce8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:16:41 -0000",
+      "page_url": "https://nyaa.si/download/2156814.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] Jaadugar: A Witch in Mongolia S01E11 1080p CR WEB-DL AAC 2.0 H.264 | Tenmaku no Jaadugar",
+      "magnet": "magnet:?xt=urn:btih:80691a587055874966de12cdf5f4b3bc153bc799&dn=%5BAnoZu%5D%20Jaadugar%3A%20A%20Witch%20in%20Mongolia%20S01E11%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Ten",
+      "infohash": "80691a587055874966de12cdf5f4b3bc153bc799",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:05:43 -0000",
+      "page_url": "https://nyaa.si/download/2156789.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Jaadugar A Witch in Mongolia S01E11 1080p CR WEB-DL AAC2.0 H.264 (Tenmaku no Jaadugar, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1bab967e7c55869bab429d0e6ab86ef11357c79d&dn=%5BToonsHub%5D%20Jaadugar%20A%20Witch%20in%20Mongolia%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Ten",
+      "infohash": "1bab967e7c55869bab429d0e6ab86ef11357c79d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:04:22 -0000",
+      "page_url": "https://nyaa.si/download/2156784.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tenmaku no Jaadugar - 11 (1080p) [AD8E32AB].mkv",
+      "magnet": "magnet:?xt=urn:btih:2fc7949dc9eb70db0aade3d26749b44c91de126b&dn=%5BSubsPlease%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%281080p%29%20%5BAD8E32AB%5D.mkv",
+      "infohash": "2fc7949dc9eb70db0aade3d26749b44c91de126b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:04:22 -0000",
+      "page_url": "https://nyaa.si/download/2156783.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Cattleya] Jaadugar: A Witch in Mongolia - S01E11 - An Ungraceful Stone (CR WEB-DL 1080p AAC x264) [61647D4D] | Tenmaku no Jaadugar",
+      "magnet": "magnet:?xt=urn:btih:7ecc0bb81fc36d9e7c142d0420ce36128ea9ad8f&dn=%5BCattleya%5D%20Jaadugar%3A%20A%20Witch%20in%20Mongolia%20-%20S01E11%20-%20An%20Ungraceful%20Stone%20%28CR%20WEB-",
+      "infohash": "7ecc0bb81fc36d9e7c142d0420ce36128ea9ad8f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:03:04 -0000",
+      "page_url": "https://nyaa.si/download/2156776.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Cattleya"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[shincaps] Tenmaku no Jaadugar - 11 (ANIPLUS 1920x1080 H264 AAC).ts",
+      "magnet": "magnet:?xt=urn:btih:527a82132a0e6feff98d3416842ea5750a0a437d&dn=%5Bshincaps%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%28ANIPLUS%201920x1080%20H264%20AAC%29.ts",
+      "infohash": "527a82132a0e6feff98d3416842ea5750a0a437d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 17:00:54 -0000",
+      "page_url": "https://nyaa.si/download/2156841.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "shincaps"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tenmaku no Jaadugar - 11 [720p CR WEB-DL AVC AAC][MultiSub][61166F43]",
+      "magnet": "magnet:?xt=urn:btih:253a451846f420ae167848a2a0a04699a2c4d5ea&dn=%5BErai-raws%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B61166F43",
+      "infohash": "253a451846f420ae167848a2a0a04699a2c4d5ea",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:02:03 -0000",
+      "page_url": "https://nyaa.si/download/2156771.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Jaadugar: A Witch in Mongolia - S01E11 [English Dub] [CR WEB-DL 720p H264 AAC] [737B52F9] (Tenmaku no Jaadugar)",
+      "magnet": "magnet:?xt=urn:btih:4544df12e64537b39b13a46c69addd1b5e5c9776&dn=%5BYameii%5D%20Jaadugar%3A%20A%20Witch%20in%20Mongolia%20-%20S01E11%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H2",
+      "infohash": "4544df12e64537b39b13a46c69addd1b5e5c9776",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 19 Sep 2026 16:06:08 -0000",
+      "page_url": "https://nyaa.si/download/2163576.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tenmaku no Jaadugar - 11 (720p) [7D8F4729].mkv",
+      "magnet": "magnet:?xt=urn:btih:3cf0654f88eaa54c4f6ef457c59beb24e3a2057a&dn=%5BSubsPlease%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%28720p%29%20%5B7D8F4729%5D.mkv",
+      "infohash": "3cf0654f88eaa54c4f6ef457c59beb24e3a2057a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:03:29 -0000",
+      "page_url": "https://nyaa.si/download/2156777.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tenmaku no Jaadugar - 11 [480p CR WEB-DL AVC AAC][MultiSub][6F07191C]",
+      "magnet": "magnet:?xt=urn:btih:bea1f8b042f999c878a2aa48a3185e37bc243478&dn=%5BErai-raws%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B6F07191C",
+      "infohash": "bea1f8b042f999c878a2aa48a3185e37bc243478",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:02:35 -0000",
+      "page_url": "https://nyaa.si/download/2156775.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tenmaku no Jaadugar - 11 (480p) [DBA91E3D].mkv",
+      "magnet": "magnet:?xt=urn:btih:3672d6396e861a31aeb3fc9e52c5465d306a519a&dn=%5BSubsPlease%5D%20Tenmaku%20no%20Jaadugar%20-%2011%20%28480p%29%20%5BDBA91E3D%5D.mkv",
+      "infohash": "3672d6396e861a31aeb3fc9e52c5465d306a519a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 05 Sep 2026 16:01:49 -0000",
+      "page_url": "https://nyaa.si/download/2156770.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Jaadugar A Witch in Mongolia S01E11 An Ungraceful Stone 900p CR WEB-DL MULTi AAC2.0 H.264-VARYG (Tenmaku no Jaadugar, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c8049e34a9673ba89d67589c62b5f35efbe3f05d&dn=Jaadugar%20A%20Witch%20in%20Mongolia%20S01E11%20An%20Ungraceful%20Stone%20900p%20CR%20WEB-DL%20MULTi%20AAC",
+      "infohash": "c8049e34a9673ba89d67589c62b5f35efbe3f05d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 24 Oct 2026 16:31:19 -0000",
+      "page_url": "https://nyaa.si/download/2178141.torrent",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

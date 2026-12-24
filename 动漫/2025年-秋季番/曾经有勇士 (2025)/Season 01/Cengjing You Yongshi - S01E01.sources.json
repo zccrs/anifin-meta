@@ -1,1 +1,77 @@
-{"schema":1,"work_id":"f50f4cfbfccc","title":"曾经有勇士","year":"2025","tmdb":"239320","path":"动漫/2025年-秋季番/曾经有勇士 (2025)","season":1,"episode":1,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251031/0c68f6c8fe6a82ce14309840e46333d75544d1dd.torrent","size":289616704,"pub":"2025-10-31T12:00:38.57694","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":1},{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/340788.torrent","size":289604608,"pub":"Thu, 30 Oct 2025 21:02:36 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":1}]}
+{
+  "schema": 1,
+  "work_id": "f50f4cfbfccc",
+  "title": "曾经有勇士",
+  "year": "2025",
+  "tmdb": "239320",
+  "path": "动漫/2025年-秋季番/曾经有勇士 (2025)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251031/0c68f6c8fe6a82ce14309840e46333d75544d1dd.torrent",
+      "size": 289616704,
+      "pub": "2025-10-31T12:00:38.57694",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 曾经有勇士 / So You're Raising a Warrior - 01 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/340788.torrent",
+      "size": 289604608,
+      "pub": "Thu, 30 Oct 2025 21:02:36 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] So You're Raising a Warrior - S01E01 (曾经有勇士; Cengjing You Yongshi) [BILI.WEB-DL 1080P AVC, AAC, SUBBED][1C766CC7]",
+      "magnet": "magnet:?xt=urn:btih:6b5ed09b819e1a4e6e2a404d2282e12a4c33bc7d&dn=%5BGecko%5D%20So%20You%27re%20Raising%20a%20Warrior%20-%20S01E01%20%28%E6%9B%BE%E7%BB%8F%E6%9C%89%E5%8B%87%E5%A3%AB%3B%20Cengjing%20You%20Yongshi%29%20%5BBILI",
+      "infohash": "6b5ed09b819e1a4e6e2a404d2282e12a4c33bc7d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 31 Oct 2025 09:25:31 -0000",
+      "page_url": "https://nyaa.si/download/2037184.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 1
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

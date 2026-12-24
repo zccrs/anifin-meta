@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "work_id": "3ace526e3134",
+  "title": "Let's Go 怪奇组",
+  "year": "2026",
+  "tmdb": "302824",
+  "path": "动漫/2026年-夏季番/Let's Go 怪奇组 (2026)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 出发吧怪奇组 / レッツゴー怪奇组 / Lets Go Kaikigumi S01E05 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:f3df195467277ce82b912e73eee8b8b213d5b245&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2026/08/02 16:34",
+      "page_url": "https://mikanani.me/Home/Episode/f3df195467277ce82b912e73eee8b8b213d5b245",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Lets go KAIKIGUMI S01E05 Mystery 5 1080p CR WEB-DL AAC2.0 H.264-VARYG (Let's Go Kaiki-gumi, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:484ca49cb9d51f61c47ff042dae89a113cde9102&dn=Lets%20go%20KAIKIGUMI%20S01E05%20Mystery%205%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Let%27s%20Go%20",
+      "infohash": "484ca49cb9d51f61c47ff042dae89a113cde9102",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Aug 2026 08:34:26 -0000",
+      "page_url": "https://nyaa.si/download/2140709.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 5
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] Let's Go 怪奇组 / Let's Go Kaiki-gumi - 05 (ABEMA 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:c93f999ba686d33c310747173c631a6acf9b502c&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 748054118,
+      "pub": "2026/08/07 01:00",
+      "page_url": "https://mikanani.me/Home/Episode/c93f999ba686d33c310747173c631a6acf9b502c",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

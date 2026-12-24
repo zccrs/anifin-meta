@@ -1,1 +1,196 @@
-{"schema":1,"work_id":"04aec04d8caf","title":"与妖为邻","year":"2024","tmdb":"196287","path":"动漫/2024年-春季番/与妖为邻 (2024)","season":1,"episode":8,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 与妖为邻 / Tonari no Youkai-san - 08 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240526/521ad563b496935738356dbeb4a05a45ceb8edc6.torrent","size":1449551488,"pub":"2024-05-26T02:46:27.465","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":8}]}
+{
+  "schema": 1,
+  "work_id": "04aec04d8caf",
+  "title": "与妖为邻",
+  "year": "2024",
+  "tmdb": "196287",
+  "path": "动漫/2024年-春季番/与妖为邻 (2024)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 与妖为邻 / Tonari no Youkai-san - 08 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240526/521ad563b496935738356dbeb4a05a45ceb8edc6.torrent",
+      "size": 1449551488,
+      "pub": "2024-05-26T02:46:27.465",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Tonari no Youkai-san - 08 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:4a88f67a3577184abbf9186e64759351aaa880b1&dn=%5BASW%5D%20Tonari%20no%20Youkai-san%20-%2008%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "4a88f67a3577184abbf9186e64759351aaa880b1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 19:40:43 -0000",
+      "page_url": "https://nyaa.si/download/1824340.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tonari no Youkai-san - 08 [1080p][HEVC][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:7a011e9e48c31f2ac0afe20f3b235097328d43a4&dn=%5BErai-raws%5D%20Tonari%20no%20Youkai-san%20-%2008%20%5B1080p%5D%5BHEVC%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR",
+      "infohash": "7a011e9e48c31f2ac0afe20f3b235097328d43a4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 23:43:22 -0000",
+      "page_url": "https://nyaa.si/download/1824403.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tonari no Youkai-san - 08 [1080p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:c92ad6480bc34c0bd5c3aea58a5a9baf21194844&dn=%5BErai-raws%5D%20Tonari%20no%20Youkai-san%20-%2008%20%5B1080p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BS",
+      "infohash": "c92ad6480bc34c0bd5c3aea58a5a9baf21194844",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:51:01 -0000",
+      "page_url": "https://nyaa.si/download/1824318.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Tonari no Yokai-san S01E08 1080p CR WEB-DL AAC2.0 H 264-VARYG (Tonari no Youkai-san, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:78afc8b989f54ff75bd49e070443a3133b2fe2cb&dn=Tonari%20no%20Yokai-san%20S01E08%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Tonari%20no%20Youkai-",
+      "infohash": "78afc8b989f54ff75bd49e070443a3133b2fe2cb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:50:49 -0000",
+      "page_url": "https://nyaa.si/download/1824317.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tonari no Youkai-san - 08 (1080p) [BE07F433].mkv",
+      "magnet": "magnet:?xt=urn:btih:b386f7201a571f188cc0385beddedbb38c1e9cc8&dn=%5BSubsPlease%5D%20Tonari%20no%20Youkai-san%20-%2008%20%281080p%29%20%5BBE07F433%5D.mkv",
+      "infohash": "b386f7201a571f188cc0385beddedbb38c1e9cc8",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:46:38 -0000",
+      "page_url": "https://nyaa.si/download/1824314.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tonari no Youkai-san - 08 [720p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:0e5b341e2acae6e40e644fc3f2f4769bf5a0429f&dn=%5BErai-raws%5D%20Tonari%20no%20Youkai-san%20-%2008%20%5B720p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSP",
+      "infohash": "0e5b341e2acae6e40e644fc3f2f4769bf5a0429f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:51:49 -0000",
+      "page_url": "https://nyaa.si/download/1824319.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tonari no Youkai-san - 08 (720p) [DDB328BF].mkv",
+      "magnet": "magnet:?xt=urn:btih:d6cc78c8d1146ba33946bdd6000dfe5f9d821dc9&dn=%5BSubsPlease%5D%20Tonari%20no%20Youkai-san%20-%2008%20%28720p%29%20%5BDDB328BF%5D.mkv",
+      "infohash": "d6cc78c8d1146ba33946bdd6000dfe5f9d821dc9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:46:10 -0000",
+      "page_url": "https://nyaa.si/download/1824310.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Tonari no Youkai-san - 08 [480p][Multiple Subtitle] [ENG][POR-BR][SPA-LA][SPA][ARA][FRE][GER][ITA][RUS]",
+      "magnet": "magnet:?xt=urn:btih:66adef9c6fd5baee29e2fddf9003ca14461fdd5a&dn=%5BErai-raws%5D%20Tonari%20no%20Youkai-san%20-%2008%20%5B480p%5D%5BMultiple%20Subtitle%5D%20%5BENG%5D%5BPOR-BR%5D%5BSP",
+      "infohash": "66adef9c6fd5baee29e2fddf9003ca14461fdd5a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:52:18 -0000",
+      "page_url": "https://nyaa.si/download/1824320.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "Erai-raws"
+      },
+      "episode": 8
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Tonari no Youkai-san - 08 (480p) [4C1AC5E9].mkv",
+      "magnet": "magnet:?xt=urn:btih:53dddc739a39bd7a3c48f6102be53afc48aa052e&dn=%5BSubsPlease%5D%20Tonari%20no%20Youkai-san%20-%2008%20%28480p%29%20%5B4C1AC5E9%5D.mkv",
+      "infohash": "53dddc739a39bd7a3c48f6102be53afc48aa052e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 25 May 2024 18:46:10 -0000",
+      "page_url": "https://nyaa.si/download/1824309.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 8
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

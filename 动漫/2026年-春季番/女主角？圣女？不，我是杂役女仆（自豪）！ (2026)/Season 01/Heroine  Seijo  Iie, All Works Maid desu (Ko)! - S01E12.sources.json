@@ -1,1 +1,81 @@
-{"schema":1,"work_id":"b00efa2df226","title":"女主角？圣女？不，我是杂役女仆（自豪）！","year":"2026","tmdb":"286346","path":"动漫/2026年-春季番/女主角？圣女？不，我是杂役女仆（自豪）！ (2026)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 女主角？圣女？不，我是杂役女仆（自豪）！ / Heroine? Seijo? Iie, All Works Maid Desu (Hokori)! - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260910/c23e18b0624e4da0639cea1f04de15bd10ba395c.torrent","size":652801472,"pub":"2026-09-10T21:57:41.89","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":12},{"source":"mikan_cn","season":1,"release_title":"[Nix-Raws] 女主角？圣女？不，我是杂役女仆（自豪）！ / Heroine Seijo Iie All Works Maid desu Ko S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260909/d5dc71718146f56642813abe1e1371f3f1f7a365.torrent","size":1503238528,"pub":"2026-09-09T22:35:00.560712","score":640,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","subtitles":"中文","group":"Nix-Raws"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "b00efa2df226",
+  "title": "女主角？圣女？不，我是杂役女仆（自豪）！",
+  "year": "2026",
+  "tmdb": "286346",
+  "path": "动漫/2026年-春季番/女主角？圣女？不，我是杂役女仆（自豪）！ (2026)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 女主角？圣女？不，我是杂役女仆（自豪）！ / Heroine? Seijo? Iie, All Works Maid Desu (Hokori)! - 12 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260910/c23e18b0624e4da0639cea1f04de15bd10ba395c.torrent",
+      "size": 652801472,
+      "pub": "2026-09-10T21:57:41.89",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 12
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Nix-Raws] 女主角？圣女？不，我是杂役女仆（自豪）！ / Heroine Seijo Iie All Works Maid desu Ko S01E12 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260909/d5dc71718146f56642813abe1e1371f3f1f7a365.torrent",
+      "size": 1503238528,
+      "pub": "2026-09-09T22:35:00.560712",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Heroine Saint No Im an All-Works Maid And Proud of It S01E12 1080p CR WEB-DL AAC2.0 H.264 (Heroine? Seijo? Iie, All Works Maid desu (Ko)!, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:0f5affc983f2c09013bfa8b620d9ec07fcc8a956&dn=%5BToonsHub%5D%20Heroine%20Saint%20No%20Im%20an%20All-Works%20Maid%20And%20Proud%20of%20It%20S01E12%201080p%20CR",
+      "infohash": "0f5affc983f2c09013bfa8b620d9ec07fcc8a956",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 09 Sep 2026 14:34:40 -0000",
+      "page_url": "https://nyaa.si/download/2158679.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,1 +1,388 @@
-{"schema":1,"work_id":"279eb1df12f4","title":"香格里拉·开拓异境 第二季","year":"2024","tmdb":"","path":"动漫/2024年-秋季番/香格里拉·开拓异境 第二季 (2024)","season":2,"episode":24,"default_index":0,"sources":[{"source":"acg_rip","season":2,"release_title":"[黒ネズミたち] 香格里拉·开拓异境～粪作猎手挑战神作～ 第二季 / Shangri-La Frontier 2nd Season - 24 (B-Global 3840x2160 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/325529.torrent","size":1548343296,"pub":"Sun, 23 Mar 2025 01:37:24 -0700","score":25,"quality":{"video_codec":"HEVC","group":"黒ネズミたち"},"episode":24},{"source":"mikan_cn","season":2,"release_title":"[黒ネズミたち] 香格里拉·开拓异境～粪作猎手挑战神作～ 第二季 / Shangri-La Frontier 2nd Season - 24 (B-Global 3840x2160 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250323/ef2ee49eb5b740398394d8455a19f339a2c8cb8b.torrent","size":1503238528,"pub":"2025-03-23T16:37:18.091019","score":25,"quality":{"video_codec":"HEVC","group":"黒ネズミたち"},"episode":24}]}
+{
+  "schema": 1,
+  "work_id": "279eb1df12f4",
+  "title": "香格里拉·开拓异境 第二季",
+  "year": "2024",
+  "tmdb": "",
+  "path": "动漫/2024年-秋季番/香格里拉·开拓异境 第二季 (2024)",
+  "season": 2,
+  "episode": 24,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 香格里拉·开拓异境～粪作猎手挑战神作～ 第二季 / Shangri-La Frontier 2nd Season - 24 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/325529.torrent",
+      "size": 1548343296,
+      "pub": "Sun, 23 Mar 2025 01:37:24 -0700",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 香格里拉·开拓异境～粪作猎手挑战神作～ 第二季 / Shangri-La Frontier 2nd Season - 24 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250323/ef2ee49eb5b740398394d8455a19f339a2c8cb8b.torrent",
+      "size": 1503238528,
+      "pub": "2025-03-23T16:37:18.091019",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Shangri-La Frontier S02E24 2160p B-Global WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:497804eb7c4228e86393f26f04b64ebe20197076&dn=%5BToonsHub%5D%20Shangri-La%20Frontier%20S02E24%202160p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Multi-",
+      "infohash": "497804eb7c4228e86393f26f04b64ebe20197076",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 08:39:35 -0000",
+      "page_url": "https://nyaa.si/download/1951287.torrent",
+      "score": 1050,
+      "quality": {
+        "resolution": "2160p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[DKB] Shangri-La Frontier - S02E24 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:f3da3c5b67e08afbda1e4e8a1f111053471f04c1&dn=%5BDKB%5D%20Shangri-La%20Frontier%20-%20S02E24%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "f3da3c5b67e08afbda1e4e8a1f111053471f04c1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 11:24:24 -0000",
+      "page_url": "https://nyaa.si/download/1951357.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Judas] Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su (Shangri-La Frontier: Crappy Game Hunter Challenges God-Tier Game) - S02E24 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:9ed2e8d0b528a8c6538e69c7b88dbf0129e07598&dn=%5BJudas%5D%20Shangri-La%20Frontier%3A%20Kusoge%20Hunter%2C%20Kamige%20ni%20Idoman%20to%20su%20%28Shangri-La%20F",
+      "infohash": "9ed2e8d0b528a8c6538e69c7b88dbf0129e07598",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 10:49:39 -0000",
+      "page_url": "https://nyaa.si/download/1951351.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[ANi]  香格里拉・开拓异境～粪作猎手挑战神作～ 第二季 - 24 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:891deb88e6caf406366e1420cc87c2cdfd17da88&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 922642022,
+      "pub": "2025/03/23 16:31",
+      "page_url": "https://mikanani.me/Home/Episode/891deb88e6caf406366e1420cc87c2cdfd17da88",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Shangri-La Frontier S02E24 1080p B-Global WEB-DL AAC2.0 H.265 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3ddae3c07af37b7662cdd0a66884e20ae3991b4b&dn=%5BToonsHub%5D%20Shangri-La%20Frontier%20S02E24%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28Multi-",
+      "infohash": "3ddae3c07af37b7662cdd0a66884e20ae3991b4b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 08:35:04 -0000",
+      "page_url": "https://nyaa.si/download/1951284.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[Skymoon-Raws] 香格里拉·开拓异境～粪作猎手挑战神作～第2季 / Shangri-La Frontier 2nd Season - 24 [ViuTV][WEB-DL][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:e96eb8d199c7cacf7c52f43b4cd76aea0d9a0b0a&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 573256499,
+      "pub": "2025/03/24 00:34",
+      "page_url": "https://mikanani.me/Home/Episode/e96eb8d199c7cacf7c52f43b4cd76aea0d9a0b0a",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "dmhy",
+      "season": 2,
+      "release_title": "[Skymoon-Raws] 香格里拉·開拓異境～糞作獵手挑戰神作～第2季 / Shangri-La Frontier 2nd Season - 24 [ViuTV][WEB-DL][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:5FXLRUMZY7FM67CS6Q5UZV3K5IGZUCYK&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 24 Mar 2025 00:34:54 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691946_Skymoon-Raws_2_Shangri-La_Frontier_2nd_Season_-_24_ViuTV_WEB-DL_1080p_AVC_AAC.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Yameii] Shangri-La Frontier - S02E24 [English Dub] [CR WEB-DL 1080p] [910C18B7] (Shangri-La Frontier: Kusogee Hunter, Kamige ni Idoman to Su Season 2 | S2)",
+      "magnet": "magnet:?xt=urn:btih:ab4b8c81b5f646cc7e0b52a88ab2f24f8fd8c855&dn=%5BYameii%5D%20Shangri-La%20Frontier%20-%20S02E24%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B910C18B7%5D",
+      "infohash": "ab4b8c81b5f646cc7e0b52a88ab2f24f8fd8c855",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Apr 2025 19:26:05 -0000",
+      "page_url": "https://nyaa.si/download/1959571.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "Shangri La Frontier S02E24 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:5e8135a98dbb5e2176fe445a72cb49512d3b0718&dn=Shangri%20La%20Frontier%20S02E24%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H%20264-VARYG%20%28Shangri-La%20F",
+      "infohash": "5e8135a98dbb5e2176fe445a72cb49512d3b0718",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Apr 2025 19:21:10 -0000",
+      "page_url": "https://nyaa.si/download/1959567.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Shangri-La Frontier S02E24 1080p CR WEB-DL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:f0e3c360b11000ccf41561ab908958b0ad6e7ced&dn=%5BToonsHub%5D%20Shangri-La%20Frontier%20S02E24%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20",
+      "infohash": "f0e3c360b11000ccf41561ab908958b0ad6e7ced",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Apr 2025 19:20:21 -0000",
+      "page_url": "https://nyaa.si/download/1959565.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Shangri-La Frontier S02E24 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:4d7ca26c136e24e7b4ea8d5443a55c302a2e1e88&dn=%5BToonsHub%5D%20Shangri-La%20Frontier%20S02E24%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "4d7ca26c136e24e7b4ea8d5443a55c302a2e1e88",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 09:32:39 -0000",
+      "page_url": "https://nyaa.si/download/1951330.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "Shangri La Frontier S02E24 1080p CR WEB-DL AAC2.0 H 264-VARYG (Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:b0cbe874f9793fbde15eebd3f4aa17382081f7f6&dn=Shangri%20La%20Frontier%20S02E24%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Shangri-La%20Fronti",
+      "infohash": "b0cbe874f9793fbde15eebd3f4aa17382081f7f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 09:31:44 -0000",
+      "page_url": "https://nyaa.si/download/1951326.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "Shangri La Frontier S02E24 1080p NF WEB-DL AAC2.0 H 264-VARYG (Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 2nd Season, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:cdffce720d3eb53af7d3f402921e11af266370ee&dn=Shangri%20La%20Frontier%20S02E24%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Shangri-La%20Fronti",
+      "infohash": "cdffce720d3eb53af7d3f402921e11af266370ee",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 09:02:24 -0000",
+      "page_url": "https://nyaa.si/download/1951301.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Shangri-La Frontier S02E24 1080p NF WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:95952b627ab63deea915cfaae192cd9d86d1e6b9&dn=%5BToonsHub%5D%20Shangri-La%20Frontier%20S02E24%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "95952b627ab63deea915cfaae192cd9d86d1e6b9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 08:35:32 -0000",
+      "page_url": "https://nyaa.si/download/1951286.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[ToonsHub] Shangri-La Frontier S02E24 1080p B-Global WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8e9d195e04eca0d39fb1f9af911bf556ea66220a&dn=%5BToonsHub%5D%20Shangri-La%20Frontier%20S02E24%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Multi-",
+      "infohash": "8e9d195e04eca0d39fb1f9af911bf556ea66220a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 23 Mar 2025 08:35:04 -0000",
+      "page_url": "https://nyaa.si/download/1951285.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 香格里拉・开拓异境～粪作猎手挑战神作～ 第二季 / Shangri-La Frontier 2nd Season - 24 (Baha 1920x1080 AVC AAC MP4)",
+      "magnet": "magnet:?xt=urn:btih:a2b74254232c327269ed16ab4206a2a6a90e5074&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 921908019,
+      "pub": "2025/03/23 16:31",
+      "page_url": "https://mikanani.me/Home/Episode/a2b74254232c327269ed16ab4206a2a6a90e5074",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Yameii] Shangri-La Frontier - S02E24 [English Dub] [CR WEB-DL 720p] [1E7C6C75] (Shangri-La Frontier: Kusogee Hunter, Kamige ni Idoman to Su Season 2 | S2)",
+      "magnet": "magnet:?xt=urn:btih:d9ca82cd8047a36822fbd497c2832985f6bb0b1c&dn=%5BYameii%5D%20Shangri-La%20Frontier%20-%20S02E24%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B1E7C6C75%5D%20",
+      "infohash": "d9ca82cd8047a36822fbd497c2832985f6bb0b1c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 13 Apr 2025 19:25:27 -0000",
+      "page_url": "https://nyaa.si/download/1959570.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 24
+    },
+    {
+      "source": "mikan_cn",
+      "season": 2,
+      "release_title": "[黒ネズミたち] 香格里拉·开拓异境～粪作猎手挑战神作～ 第二季 / Shangri-La Frontier 2nd Season - 24 (B-Global 3840x2160 HEVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:ef2ee49eb5b740398394d8455a19f339a2c8cb8b&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1503238553,
+      "pub": "2025/03/23 16:37",
+      "page_url": "https://mikanani.me/Home/Episode/ef2ee49eb5b740398394d8455a19f339a2c8cb8b",
+      "score": 25,
+      "quality": {
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 24
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

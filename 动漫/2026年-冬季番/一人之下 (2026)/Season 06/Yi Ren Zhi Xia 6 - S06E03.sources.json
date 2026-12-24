@@ -1,1 +1,76 @@
-{"schema":1,"work_id":"5c50a0293439","title":"一人之下","year":"2026","tmdb":"","path":"动漫/2026年-冬季番/一人之下 (2026)","season":6,"episode":3,"default_index":0,"sources":[{"source":"mikan_cn","season":6,"release_title":"[黒ネズミたち] 一人之下 第6季 / The Outcast 6 - 03 (CR 2600x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260117/e60cb1759581743cf27ff176579966c549496caf.torrent","size":1288490240,"pub":"2026-01-17T06:59:12.568061","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":3},{"source":"acg_rip","season":6,"release_title":"[黒ネズミたち] 一人之下 第6季 / The Outcast 6 - 03 (CR 2600x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/345566.torrent","size":1240865792,"pub":"Fri, 16 Jan 2026 15:01:03 -0800","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":3}]}
+{
+  "schema": 1,
+  "work_id": "5c50a0293439",
+  "title": "一人之下",
+  "year": "2026",
+  "tmdb": "67063",
+  "path": "动漫/2026年-冬季番/一人之下 (2026)",
+  "season": 6,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 6,
+      "release_title": "[黒ネズミたち] 一人之下 第6季 / The Outcast 6 - 03 (CR 2600x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260117/e60cb1759581743cf27ff176579966c549496caf.torrent",
+      "size": 1288490240,
+      "pub": "2026-01-17T06:59:12.568061",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "acg_rip",
+      "season": 6,
+      "release_title": "[黒ネズミたち] 一人之下 第6季 / The Outcast 6 - 03 (CR 2600x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/345566.torrent",
+      "size": 1240865792,
+      "pub": "Fri, 16 Jan 2026 15:01:03 -0800",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 3
+    },
+    {
+      "source": "nyaa",
+      "season": 6,
+      "release_title": "[Gecko] Hitori No Shita - The Outcast - S06E03 (一人之下; Yi Ren Zhi Xia 6; Hitori no Shita) [WETV.WEB-DL 1920x798 AVC, AAC, M-SUB][A3A6485C]",
+      "magnet": "magnet:?xt=urn:btih:99f7e2f37eb320792a2442842f9e401018e6155e&dn=%5BGecko%5D%20Hitori%20No%20Shita%20-%20The%20Outcast%20-%20S06E03%20%28%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%3B%20Yi%20Ren%20Zhi%20Xia%206%3B%20Hitori%20n",
+      "infohash": "99f7e2f37eb320792a2442842f9e401018e6155e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 09 Jan 2026 03:02:17 -0000",
+      "page_url": "https://nyaa.si/download/2061960.torrent",
+      "score": 50,
+      "quality": {
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 3
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

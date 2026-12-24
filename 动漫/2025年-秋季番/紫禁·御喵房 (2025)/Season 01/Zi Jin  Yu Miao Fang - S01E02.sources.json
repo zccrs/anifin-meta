@@ -1,1 +1,96 @@
-{"schema":1,"work_id":"d7f9330942c6","title":"紫禁·御喵房","year":"2025","tmdb":"306296","path":"动漫/2025年-秋季番/紫禁·御喵房 (2025)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 紫禁·御喵房 / Paws & Palaces - 02 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20261010/753668dc0d678f8f252cf8c384b3309a25cee825.torrent","size":743335552,"pub":"2026-10-10T19:31:55.382118","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "d7f9330942c6",
+  "title": "紫禁·御喵房",
+  "year": "2025",
+  "tmdb": "306296",
+  "path": "动漫/2025年-秋季番/紫禁·御喵房 (2025)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 紫禁·御喵房 / Paws & Palaces - 02 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20261010/753668dc0d678f8f252cf8c384b3309a25cee825.torrent",
+      "size": 743335552,
+      "pub": "2026-10-10T19:31:55.382118",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Paw and Palaces S01E02 Separating Truth From Lies 1080p CR WEB-DL AAC2.0 H.264-VARYG (Zi Jin: Yu Miao Fang, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7c07e87dfe16c463199beeadcba2873c5367426e&dn=Paw%20and%20Palaces%20S01E02%20Separating%20Truth%20From%20Lies%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-V",
+      "infohash": "7c07e87dfe16c463199beeadcba2873c5367426e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 10 Oct 2026 11:40:12 -0000",
+      "page_url": "https://nyaa.si/download/2171947.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Paws and Palaces S01E02 1080p CR WEB-DL AAC2.0 H.264 (Zi Jin: Yu Miao Fang, Multi-Subs, Japanese Dub)",
+      "magnet": "magnet:?xt=urn:btih:b1446ac50be35196f03f68912ffab51a234db212&dn=%5BToonsHub%5D%20Paws%20and%20Palaces%20S01E02%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Zi%20Jin%3A%20Yu%20Miao",
+      "infohash": "b1446ac50be35196f03f68912ffab51a234db212",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 10 Oct 2026 11:33:13 -0000",
+      "page_url": "https://nyaa.si/download/2171941.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Paws and Palaces S01E02 1080p CR WEB-DL AAC2.0 H.264 (Zi Jin: Yu Miao Fang, Multi-Subs, Chinese Audio)",
+      "magnet": "magnet:?xt=urn:btih:96cab8382c6640ba6c309024270ac48c3b151028&dn=%5BToonsHub%5D%20Paws%20and%20Palaces%20S01E02%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Zi%20Jin%3A%20Yu%20Miao",
+      "infohash": "96cab8382c6640ba6c309024270ac48c3b151028",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sat, 10 Oct 2026 11:32:44 -0000",
+      "page_url": "https://nyaa.si/download/2171940.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

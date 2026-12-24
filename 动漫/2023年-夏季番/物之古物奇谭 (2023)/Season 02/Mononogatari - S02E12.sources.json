@@ -60,6 +60,55 @@
         "group": "猎户不鸽压制"
       },
       "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[Judas] Mononogatari - S02E12 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:70e84a621a256a28d8d9dea9335a0913b760647e&dn=%5BJudas%5D%20Mononogatari%20-%20S02E12%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "70e84a621a256a28d8d9dea9335a0913b760647e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 18 Sep 2023 17:52:53 -0000",
+      "page_url": "https://nyaa.si/download/1718694.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[EMBER] Mononogatari S02E12 [1080p] [HEVC WEBRip] (Malevolent Spirits: Mononogatari)",
+      "magnet": "magnet:?xt=urn:btih:7de49565ddc2bcb15a600b8f14698e704bc12bfa&dn=%5BEMBER%5D%20Mononogatari%20S02E12%20%5B1080p%5D%20%5BHEVC%20WEBRip%5D%20%28Malevolent%20Spirits%3A%20Mononogat",
+      "infohash": "7de49565ddc2bcb15a600b8f14698e704bc12bfa",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 19 Sep 2023 02:45:36 -0000",
+      "page_url": "https://nyaa.si/download/1718824.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 12
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

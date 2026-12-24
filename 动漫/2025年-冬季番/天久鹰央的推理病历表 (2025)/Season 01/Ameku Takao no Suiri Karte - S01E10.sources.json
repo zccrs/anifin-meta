@@ -1,1 +1,488 @@
-{"schema":1,"work_id":"d6dc28252c8a","title":"天久鹰央的推理病历表","year":"2025","tmdb":"250994","path":"动漫/2025年-冬季番/天久鹰央的推理病历表 (2025)","season":1,"episode":10,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[悠哈璃羽字幕社&LoliHouse] 天久鹰央的推理病历表 / Ameku Takao's Detective Karte - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250330/4f2d5760c6068e462fae2386ac0703c078c8cfae.torrent","size":434110464,"pub":"2025-03-30T14:08:35.677","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"悠哈璃羽字幕社&LoliHouse"},"episode":10},{"source":"dmhy","season":1,"release_title":"[悠哈璃羽字幕社&LoliHouse] 天久鹰央的推理病历表 / Ameku Takao's Detective Karte - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]","magnet":"magnet:?xt=urn:btih:J4WVOYGGA2HEML5OEODKYBYDYB4MRT5O&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce","infohash":"4f2d5760c6068e462fae2386ac0703c078c8cfae","torrent_url":"","size":1,"pub":"Sun, 30 Mar 2025 14:08:30 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"悠哈璃羽字幕社&LoliHouse"},"episode":10},{"source":"mikan_cn","season":1,"release_title":"[ANi] Ameku MD Doctor Detective /  天久鹰央的推理病历表 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250320/bc249fdccd4d3beb07c31fdbf620986f87fb33a2.torrent","size":283849536,"pub":"2025-03-20T01:00:46.995699","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":10}]}
+{
+  "schema": 1,
+  "work_id": "d6dc28252c8a",
+  "title": "天久鹰央的推理病历表",
+  "year": "2025",
+  "tmdb": "250994",
+  "path": "动漫/2025年-冬季番/天久鹰央的推理病历表 (2025)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[悠哈璃羽字幕社&LoliHouse] 天久鹰央的推理病历表 / Ameku Takao's Detective Karte - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250330/4f2d5760c6068e462fae2386ac0703c078c8cfae.torrent",
+      "size": 434110464,
+      "pub": "2025-03-30T14:08:35.677",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "悠哈璃羽字幕社&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[悠哈璃羽字幕社&LoliHouse] 天久鹰央的推理病历表 / Ameku Takao's Detective Karte - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:J4WVOYGGA2HEML5OEODKYBYDYB4MRT5O&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "4f2d5760c6068e462fae2386ac0703c078c8cfae",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Mar 2025 14:08:30 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "悠哈璃羽字幕社&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Ameku MD Doctor Detective /  天久鹰央的推理病历表 - 10 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250320/bc249fdccd4d3beb07c31fdbf620986f87fb33a2.torrent",
+      "size": 283849536,
+      "pub": "2025-03-20T01:00:46.995699",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[悠哈璃羽字幕社&LoliHouse] 天久鹰央的推理病历表 / Ameku Takao's Detective Karte - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:J4WVOYGGA2HEML5OEODKYBYDYB4MRT5O&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Mar 2025 14:08:30 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/692339_LoliHouse_Ameku_Takao_s_Detective_Karte_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "悠哈璃羽字幕社&LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 天久鹰央的推理病历表 / Ameku Takao's Detective Karte - 10 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕]",
+      "magnet": "magnet:?xt=urn:btih:UGQFOMFFZ72PKSTHZLLE2NLOLEA5B4AB&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fshare.hkg-fansub.info%3A80%2Fannounce.php&tr=http%3A%2F%2Ftracker.sbsub.com%3A2710%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Thu, 20 Mar 2025 23:03:24 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691746_LoliHouse_Ameku_Takao_s_Detective_Karte_-_10_WebRip_1080p_HEVC-10bit_AAC.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Ameku Takao no Suiri Karte - S01E10 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:33f18a3497028881e6faadb5f301350809cfae04&dn=%5BDKB%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%20S01E10%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bw",
+      "infohash": "33f18a3497028881e6faadb5f301350809cfae04",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 19:36:47 -0000",
+      "page_url": "https://nyaa.si/download/1949870.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Ameku Takao no Suiri Karte - 10 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:50dd62a8a85de16027c0de8943bdcdd783ceca67&dn=%5BASW%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "50dd62a8a85de16027c0de8943bdcdd783ceca67",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:45:06 -0000",
+      "page_url": "https://nyaa.si/download/1949826.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Ameku Takao no Suiri Karte (Ameku M.D.: Doctor Detective) - S01E10 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:1a1f1d89701d66d0df1f502573c0921ca341405a&dn=%5BJudas%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20%28Ameku%20M.D.%3A%20Doctor%20Detective%29%20-%20S01E10%20%5B1080",
+      "infohash": "1a1f1d89701d66d0df1f502573c0921ca341405a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:37:57 -0000",
+      "page_url": "https://nyaa.si/download/1949825.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ameku Takao no Suiri Karte - 10 [1080p CR WEBRip HEVC EAC3][MultiSub][4440950A]",
+      "magnet": "magnet:?xt=urn:btih:5d6811b276234ad2534177c2dbf8bc248f6ea6f4&dn=%5BErai-raws%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub",
+      "infohash": "5d6811b276234ad2534177c2dbf8bc248f6ea6f4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 20 Mar 2025 02:18:34 -0000",
+      "page_url": "https://nyaa.si/download/1949923.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ameku Takao no Suiri Karte - 10 [1080p CR WEB-DL AVC AAC][MultiSub][779E4AA4]",
+      "magnet": "magnet:?xt=urn:btih:60188a0f76fdea1560404e4d1588b3cd65b05b27&dn=%5BErai-raws%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B",
+      "infohash": "60188a0f76fdea1560404e4d1588b3cd65b05b27",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:01:37 -0000",
+      "page_url": "https://nyaa.si/download/1949789.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Ameku Takao no Suiri Karte S01E10 [1080p] [HEVC WEBRip DDP] (Ameku M.D.: Doctor Detective)",
+      "magnet": "magnet:?xt=urn:btih:991ab85e71faaf70092d31ba51fe67a143052256&dn=%5BEMBER%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20S01E10%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D%20%28Ameku%20M.D.%3A",
+      "infohash": "991ab85e71faaf70092d31ba51fe67a143052256",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 24 Mar 2025 15:48:59 -0000",
+      "page_url": "https://nyaa.si/download/1951807.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Ameku M.D. - Doctor Detective - S01E10 [English Dub] [CR WEB-DL 1080p] [72464CA4] (Ameku Takao no Suiri Karte)",
+      "magnet": "magnet:?xt=urn:btih:5c163098b3c366c7191ec986576e549ed6fd33ff&dn=%5BYameii%5D%20Ameku%20M.D.%20-%20Doctor%20Detective%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20",
+      "infohash": "5c163098b3c366c7191ec986576e549ed6fd33ff",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Apr 2025 20:40:24 -0000",
+      "page_url": "https://nyaa.si/download/1955105.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ameku M D Doctor Detective S01E10 1080p CR WEB-DL AAC2.0 H 264 DUAL-VARYG (Ameku Takao no Suiri Karte, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:419c5ff74a39cf2f7d6a6c702ed99d298773317a&dn=Ameku%20M%20D%20Doctor%20Detective%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264%20DUAL-VARYG%20%28Ameku",
+      "infohash": "419c5ff74a39cf2f7d6a6c702ed99d298773317a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Apr 2025 20:36:29 -0000",
+      "page_url": "https://nyaa.si/download/1955102.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ameku M.D. Doctor Detective S01E10 1080p CR WEB-DL AAC2.0 H.264 (Ameku Takao no Suiri Karte, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2caca40ded44d7018b5e67d3251f986467f5fa99&dn=%5BToonsHub%5D%20Ameku%20M.D.%20Doctor%20Detective%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Amek",
+      "infohash": "2caca40ded44d7018b5e67d3251f986467f5fa99",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Apr 2025 20:34:02 -0000",
+      "page_url": "https://nyaa.si/download/1955101.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Ameku M D Doctor Detective S01E10 Drowning in a Dry Room Part 1 1080p CR WEB-DL AAC2.0 H 264-VARYG (Ameku Takao no Suiri Karte, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:d7f8b1c00d11af2e4303daa1d008ba8214fdc738&dn=Ameku%20M%20D%20Doctor%20Detective%20S01E10%20Drowning%20in%20a%20Dry%20Room%20Part%201%201080p%20CR%20WEB-DL%20",
+      "infohash": "d7f8b1c00d11af2e4303daa1d008ba8214fdc738",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:02:29 -0000",
+      "page_url": "https://nyaa.si/download/1949795.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ameku M.D. Doctor Detective S01E10 1080p LFTL WEB-DL AAC2.0 H.264 (Ameku Takao no Suiri Karte, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:fcf02f2890f97ef6ffbf9def008ffc8c25ad2038&dn=%5BToonsHub%5D%20Ameku%20M.D.%20Doctor%20Detective%20S01E10%201080p%20LFTL%20WEB-DL%20AAC2.0%20H.264%20%28Am",
+      "infohash": "fcf02f2890f97ef6ffbf9def008ffc8c25ad2038",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:02:15 -0000",
+      "page_url": "https://nyaa.si/download/1949794.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Ameku Takao no Suiri Karte - 10 (1080p) [CAF065C7].mkv",
+      "magnet": "magnet:?xt=urn:btih:b788d2d9c5f74dc4832a6c48677ed438cd7f8230&dn=%5BSubsPlease%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%281080p%29%20%5BCAF065C7%5D.mkv",
+      "infohash": "b788d2d9c5f74dc4832a6c48677ed438cd7f8230",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:02:03 -0000",
+      "page_url": "https://nyaa.si/download/1949792.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Ameku M.D. Doctor Detective S01E10 1080p CR WEB-DL AAC2.0 H.264 (Ameku Takao no Suiri Karte, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:65875d87afd95fa00a9c526ac2a771f3285460bd&dn=%5BToonsHub%5D%20Ameku%20M.D.%20Doctor%20Detective%20S01E10%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Amek",
+      "infohash": "65875d87afd95fa00a9c526ac2a771f3285460bd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:01:29 -0000",
+      "page_url": "https://nyaa.si/download/1949785.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[天久鹰央的推理病历表_Ameku Takao no Suiri Karte][10][1080p][CHS]",
+      "magnet": "magnet:?xt=urn:btih:RETKZ2VANHPDXSXG7IQSDOA5WSZ5K3BE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%3A80%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.cn%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Mar 2025 13:30:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/692337_Ameku_Takao_no_Suiri_Karte_10_1080p_CHS.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 10
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "【悠哈璃羽字幕社】[天久鷹央的推理病歷表_Ameku Takao no Suiri Karte][10][1080p][CHT]",
+      "magnet": "magnet:?xt=urn:btih:N27C6BULQCJHREYTTJUTUPD72G74SVRF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2F1337.abcvg.info%3A80%2Fannounce&tr=http%3A%2F%2Fipv6.1337.cx%3A6969%2Fannounce&tr=http%3A%2F%2Fipv6.govt.hu%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Ft.overflow.biz%3A6969%2Fannounce&tr=http%3A%2F%2Ft.publictracker.xyz%3A6969%2Fannounce&tr=http%3A%2F%2Ftr.cili001.com%3A8070%2Fannounce&tr=http%3A%2F%2Ftracker.ipv6tracker.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.k.vu%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%3A80%2Fannounce&tr=https%3A%2F%2Fcarbon-bonsai-621.appspot.com%3A443%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.babico.name.tr%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.imgoingto.icu%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.cf%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%3A443%2Fannounce&tr=https%3A%2F%2Ftrackme.theom.nz%3A443%2Fannounce&tr=https%3A%2F%2Fopentracker.i2p.rocks%3A443%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.cn%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.skyts.net%3A6969%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=https%3A%2F%2Ftr.ready4.icu%3A443%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 30 Mar 2025 13:31:03 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/692338_Ameku_Takao_no_Suiri_Karte_10_1080p_CHT.html",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "group": "悠哈璃羽字幕社"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ameku Takao no Suiri Karte - 10 [720p CR WEB-DL AVC AAC][MultiSub][FB132610]",
+      "magnet": "magnet:?xt=urn:btih:dd0c19ad25c16d354cabd79c1ceab04555e55958&dn=%5BErai-raws%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BF",
+      "infohash": "dd0c19ad25c16d354cabd79c1ceab04555e55958",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:01:55 -0000",
+      "page_url": "https://nyaa.si/download/1949790.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] Ameku M.D. - Doctor Detective - S01E10 [English Dub] [CR WEB-DL 720p] [49A78443] (Ameku Takao no Suiri Karte)",
+      "magnet": "magnet:?xt=urn:btih:9635d9481e4be1a0748161b4084976eb0a2d7f87&dn=%5BYameii%5D%20Ameku%20M.D.%20-%20Doctor%20Detective%20-%20S01E10%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5B",
+      "infohash": "9635d9481e4be1a0748161b4084976eb0a2d7f87",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 02 Apr 2025 20:39:29 -0000",
+      "page_url": "https://nyaa.si/download/1955104.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Ameku Takao no Suiri Karte - 10 (720p) [D5DC48A9].mkv",
+      "magnet": "magnet:?xt=urn:btih:0f3b8f5b89023c10ecca255681c065b8499890fd&dn=%5BSubsPlease%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%28720p%29%20%5BD5DC48A9%5D.mkv",
+      "infohash": "0f3b8f5b89023c10ecca255681c065b8499890fd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:01:33 -0000",
+      "page_url": "https://nyaa.si/download/1949787.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Ameku Takao no Suiri Karte - 10 [480p CR WEB-DL AVC AAC][MultiSub][47B15095]",
+      "magnet": "magnet:?xt=urn:btih:65ffb2e7a924740065299864a622a0fd8382842f&dn=%5BErai-raws%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B4",
+      "infohash": "65ffb2e7a924740065299864a622a0fd8382842f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:02:15 -0000",
+      "page_url": "https://nyaa.si/download/1949793.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 10
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Ameku Takao no Suiri Karte - 10 (480p) [69E01DA5].mkv",
+      "magnet": "magnet:?xt=urn:btih:0c5ef527979269dd3841d7c14e0e9f6eb762c43d&dn=%5BSubsPlease%5D%20Ameku%20Takao%20no%20Suiri%20Karte%20-%2010%20%28480p%29%20%5B69E01DA5%5D.mkv",
+      "infohash": "0c5ef527979269dd3841d7c14e0e9f6eb762c43d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 19 Mar 2025 17:01:30 -0000",
+      "page_url": "https://nyaa.si/download/1949786.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 10
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

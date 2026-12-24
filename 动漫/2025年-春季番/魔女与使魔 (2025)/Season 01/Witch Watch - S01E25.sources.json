@@ -1,1 +1,721 @@
-{"schema":1,"work_id":"80c804a152a7","title":"魔女与使魔","year":"2025","tmdb":"261868","path":"动漫/2025年-春季番/魔女与使魔 (2025)","season":1,"episode":25,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[LoliHouse] 魔女与使魔 / 魔女守护者 / Witch Watch / ウィッチウォッチ - 25 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251006/37c56cce2edfd30842316830f39f61b76413c59b.torrent","size":581435392,"pub":"2025-10-06T17:05:00","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":25},{"source":"dmhy","season":1,"release_title":"[LoliHouse] 魔女与使魔 / 魔女守護者 / Witch Watch / ウィッチウォッチ - 25 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]","magnet":"magnet:?xt=urn:btih:G7CWZTRO37JQQQRRNAYPHH3BW5SBHRM3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce","infohash":"37c56cce2edfd30842316830f39f61b76413c59b","torrent_url":"","size":1,"pub":"Mon, 06 Oct 2025 17:05:44 +0800","score":875,"quality":{"resolution":"1080p","bit_depth":10,"video_codec":"HEVC","media":"WEB-DL","subtitles":"中文","group":"LoliHouse"},"episode":25},{"source":"mikan_cn","season":1,"release_title":"[桜都字幕组] 魔女与使魔 / Witch Watch [25][1080p][简繁内封]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20251010/aa9e7ae0804763d4aadaf90df2bbcc0250cd28a5.torrent","size":487954848,"pub":"2025-10-10T15:29:48.038","score":640,"quality":{"resolution":"1080p","subtitles":"中文","group":"桜都字幕组"},"episode":25}]}
+{
+  "schema": 1,
+  "work_id": "80c804a152a7",
+  "title": "魔女与使魔",
+  "year": "2025",
+  "tmdb": "261868",
+  "path": "动漫/2025年-春季番/魔女与使魔 (2025)",
+  "season": 1,
+  "episode": 25,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔女与使魔 / 魔女守护者 / Witch Watch / ウィッチウォッチ - 25 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251006/37c56cce2edfd30842316830f39f61b76413c59b.torrent",
+      "size": 581435392,
+      "pub": "2025-10-06T17:05:00",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔女与使魔 / 魔女守護者 / Witch Watch / ウィッチウォッチ - 25 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:G7CWZTRO37JQQQRRNAYPHH3BW5SBHRM3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "37c56cce2edfd30842316830f39f61b76413c59b",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 06 Oct 2025 17:05:44 +0800",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 25
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔女与使魔 / Witch Watch [25][1080p][简繁内封]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20251010/aa9e7ae0804763d4aadaf90df2bbcc0250cd28a5.torrent",
+      "size": 487954848,
+      "pub": "2025-10-10T15:29:48.038",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[LoliHouse] 魔女与使魔 / 魔女守護者 / Witch Watch / ウィッチウォッチ - 25 [WebRip 1080p HEVC-10bit AAC][简繁内封字幕][END]",
+      "magnet": "magnet:?xt=urn:btih:G7CWZTRO37JQQQRRNAYPHH3BW5SBHRM3&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=https%3A%2F%2Ftracker.nanoha.org%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Mon, 06 Oct 2025 17:05:44 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704483_LoliHouse_Witch_Watch_-_25_WebRip_1080p_HEVC-10bit_AAC_END.html",
+      "score": 875,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "LoliHouse"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] Witch Watch - S01E25 [1080p][END][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:1a2e6f7703ea6e8c89a371194ecc85fe195f2132&dn=%5BDKB%5D%20Witch%20Watch%20-%20S01E25%20%5B1080p%5D%5BEND%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "1a2e6f7703ea6e8c89a371194ecc85fe195f2132",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 15:03:04 -0000",
+      "page_url": "https://nyaa.si/download/2027581.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Witch Watch - 25 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:bb87b74a4aba17839f01daac8f3e191172827fbc&dn=%5BASW%5D%20Witch%20Watch%20-%2025%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "bb87b74a4aba17839f01daac8f3e191172827fbc",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:59:27 -0000",
+      "page_url": "https://nyaa.si/download/2027565.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] Witch Watch - S01E25 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:a7bde041bbaaaa02207ea445811893d3b0d7c439&dn=%5BJudas%5D%20Witch%20Watch%20-%20S01E25%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "a7bde041bbaaaa02207ea445811893d3b0d7c439",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:56:07 -0000",
+      "page_url": "https://nyaa.si/download/2027564.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔女与使魔 / Witch Watch [25][1080p][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:VKPHVYEAI5R5JKW27EG7FO6MAJIM2KFF&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Oct 2025 15:29:48 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704743_Witch_Watch_25_1080p.html",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [1080p NF WEBRip HEVC AAC][MultiSub][E5C50EE6]",
+      "magnet": "magnet:?xt=urn:btih:10459ffa8a50805c2ca899fefb09dc085d588afb&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B1080p%20NF%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BE5C50EE6%5D",
+      "infohash": "10459ffa8a50805c2ca899fefb09dc085d588afb",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 08 Oct 2025 11:00:28 -0000",
+      "page_url": "https://nyaa.si/download/2028629.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [1080p CR WEBRip HEVC AAC][MultiSub][CD6D580C]",
+      "magnet": "magnet:?xt=urn:btih:02e908696b46384810441c073c40df131c6e1681&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5BCD6D580C%5D",
+      "infohash": "02e908696b46384810441c073c40df131c6e1681",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Oct 2025 01:12:56 -0000",
+      "page_url": "https://nyaa.si/download/2028165.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕组] 魔女与使魔 / Witch Watch [25][1080p][简体内嵌]",
+      "magnet": "magnet:?xt=urn:btih:2H5UGEWRMG3NDKRZSY6XVDWM2QNDLGPT&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Oct 2025 15:28:46 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704741_Witch_Watch_25_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕组"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[桜都字幕組] 魔女守護者 / Witch Watch [25][1080p][繁體內嵌]",
+      "magnet": "magnet:?xt=urn:btih:CLTOG7YT56EDH7BZ3EUGUUTTQSCPR7VE&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftracker.sakurato.art%3A23334%2Fannounce&tr=http%3A%2F%2Ftracker.sakurato.art%3A23333%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Fsukebei.tracker.wf%3A8888%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=https%3A%2F%2Fopen.acgnxtracker.com%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 10 Oct 2025 15:29:07 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704742_Witch_Watch_25_1080p.html",
+      "score": 620,
+      "quality": {
+        "resolution": "1080p",
+        "subtitles": "中文",
+        "group": "桜都字幕組"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Witch Watch /  WITCH WATCH 魔女守護者 - 25 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:F3TGRWS5BOALXKCE3CRGYNT6EXX27AQR&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Fbtn-prod.ghostchu-services.top%2Ftracker%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Ftracker%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 05 Oct 2025 16:31:20 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704406_ANi_Witch_Watch_WITCH_WATCH_-_25_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [1080p NF WEB-DL AVC AAC][MultiSub][73B8FD6C]",
+      "magnet": "magnet:?xt=urn:btih:c94d8d107e545b2ea031eed29f43079c9ec0e15c&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B1080p%20NF%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B73B8FD6C%5D",
+      "infohash": "c94d8d107e545b2ea031eed29f43079c9ec0e15c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Oct 2025 01:32:09 -0000",
+      "page_url": "https://nyaa.si/download/2028171.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [1080p CR WEB-DL AVC AAC][MultiSub][FE9F9C95]",
+      "magnet": "magnet:?xt=urn:btih:49ca8c33f6c5fc566e74f3f4f6307a13c1006f7d&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BFE9F9C95%5D",
+      "infohash": "49ca8c33f6c5fc566e74f3f4f6307a13c1006f7d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:08:23 -0000",
+      "page_url": "https://nyaa.si/download/2027534.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Witch Watch S01E25 [1080p] [HEVC WEBRip DDP]",
+      "magnet": "magnet:?xt=urn:btih:52bf3f2adf8946f893070a92fa09934b6d798b5c&dn=%5BEMBER%5D%20Witch%20Watch%20S01E25%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D",
+      "infohash": "52bf3f2adf8946f893070a92fa09934b6d798b5c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 06 Oct 2025 13:10:38 -0000",
+      "page_url": "https://nyaa.si/download/2027932.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] WITCH WATCH S01E25 1080p BILI WEB-DL AAC2.0 H.265 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:10892d6b2cdfe6251aec0eade96077e299f6e376&dn=%5BToonsHub%5D%20WITCH%20WATCH%20S01E25%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Multi-Subs%29",
+      "infohash": "10892d6b2cdfe6251aec0eade96077e299f6e376",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 08:31:29 -0000",
+      "page_url": "https://nyaa.si/download/2027389.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[Skymoon-Raws] 魔女守護者 / Witch Watch - 25 [ViuTV][WEB-DL][CHT][1080p][AVC AAC]",
+      "magnet": "magnet:?xt=urn:btih:RGN64YIKCUBMIYHTZZZNGZG5C5ZU45J5&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Sun, 05 Oct 2025 23:43:36 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/704447_Skymoon-Raws_Witch_Watch_-_25_ViuTV_WEB-DL_CHT_1080p_AVC_AAC.html",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Skymoon-Raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p NF WEB-DL MULTi AAC2.0 H 264-VARYG (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7f9f4f35f29a42ed1a9184ae40706dbe1ad23a03&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20NF%20WEB-DL%20MULTi%20AAC2.0",
+      "infohash": "7f9f4f35f29a42ed1a9184ae40706dbe1ad23a03",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 10 Nov 2025 12:59:32 -0000",
+      "page_url": "https://nyaa.si/download/2041205.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p CR WEB-DL MULTi AAC2.0 H 264-VARYG (Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:730d416e7fc3107fe572378a111011fa72b00e1f&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20CR%20WEB-DL%20MULTi%20AAC2.0",
+      "infohash": "730d416e7fc3107fe572378a111011fa72b00e1f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Mon, 10 Nov 2025 12:59:13 -0000",
+      "page_url": "https://nyaa.si/download/2041202.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p NF WEB-DL DUAL AAC2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1dec675b4ad89969660208fc457842bf36571b16&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20",
+      "infohash": "1dec675b4ad89969660208fc457842bf36571b16",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 02 Nov 2025 09:34:24 -0000",
+      "page_url": "https://nyaa.si/download/2038138.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] WITCH WATCH - S01E25 v2 [English Dub] [CR WEB-DL 1080p] [3ACC1255]",
+      "magnet": "magnet:?xt=urn:btih:7c890e35798a2a26f5f5500d99fc6494ccb85cc9&dn=%5BYameii%5D%20WITCH%20WATCH%20-%20S01E25%20v2%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%5D%20%5B3ACC1255%5D",
+      "infohash": "7c890e35798a2a26f5f5500d99fc6494ccb85cc9",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Oct 2025 22:46:22 -0000",
+      "page_url": "https://nyaa.si/download/2035871.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p NF WEB-DL DUAL AAC2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:dc231e0e474b564112942d160038f1ad400dea45&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20NF%20WEB-DL%20DUAL%20AAC2.0%20",
+      "infohash": "dc231e0e474b564112942d160038f1ad400dea45",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Oct 2025 09:34:26 -0000",
+      "page_url": "https://nyaa.si/download/2035525.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ffce9d78bcd2ec92ad12051643b362c245df49e5&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20",
+      "infohash": "ffce9d78bcd2ec92ad12051643b362c245df49e5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Oct 2025 08:49:06 -0000",
+      "page_url": "https://nyaa.si/download/2035515.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] WITCH WATCH S01E25 1080p CR WEB-DL AAC2.0 H.264 (Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1299ed28d906b3a711c68843a0fe66c095682fbe&dn=%5BToonsHub%5D%20WITCH%20WATCH%20S01E25%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Dual-Audio%2C%20Multi-Su",
+      "infohash": "1299ed28d906b3a711c68843a0fe66c095682fbe",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Oct 2025 08:32:02 -0000",
+      "page_url": "https://nyaa.si/download/2035511.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8462674d70e50acc473f2e971514320ff397d04f&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264",
+      "infohash": "8462674d70e50acc473f2e971514320ff397d04f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 15:02:46 -0000",
+      "page_url": "https://nyaa.si/download/2027580.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] WITCH WATCH S01E25 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3d4e56ae389ababedfbd4ec209c1ecb174c2de87&dn=%5BToonsHub%5D%20WITCH%20WATCH%20S01E25%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "3d4e56ae389ababedfbd4ec209c1ecb174c2de87",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:10:10 -0000",
+      "page_url": "https://nyaa.si/download/2027538.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Witch Watch - 25 (1080p) [6888A646].mkv",
+      "magnet": "magnet:?xt=urn:btih:52c96c332503e34ecff7593731ad2048b33f7bda&dn=%5BSubsPlease%5D%20Witch%20Watch%20-%2025%20%281080p%29%20%5B6888A646%5D.mkv",
+      "infohash": "52c96c332503e34ecff7593731ad2048b33f7bda",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:05:44 -0000",
+      "page_url": "https://nyaa.si/download/2027532.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 1080p AMZN WEB-DL DDP2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:c6ddd11a8c0a2b2304bbbeede85c07139941f683&dn=WITCH%20WATCH%20S01E25%201080p%20AMZN%20WEB-DL%20DDP2.0%20H%20264-VARYG%20%28Multi-Subs%29",
+      "infohash": "c6ddd11a8c0a2b2304bbbeede85c07139941f683",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 09:13:36 -0000",
+      "page_url": "https://nyaa.si/download/2027416.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "WITCH WATCH S01E25 Freshman Witch and Her Familiars 1080p NF WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2fe85c3dd88e02c39dcb5ce18f61b207656fbaa1&dn=WITCH%20WATCH%20S01E25%20Freshman%20Witch%20and%20Her%20Familiars%201080p%20NF%20WEB-DL%20AAC2.0%20H%20264",
+      "infohash": "2fe85c3dd88e02c39dcb5ce18f61b207656fbaa1",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 09:07:45 -0000",
+      "page_url": "https://nyaa.si/download/2027413.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] WITCH WATCH S01E25 1080p AMZN WEB-DL DDP2.0 H.264 (English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:9822cc7cc3420ad7323b3c61763d419d582b6480&dn=%5BToonsHub%5D%20WITCH%20WATCH%20S01E25%201080p%20AMZN%20WEB-DL%20DDP2.0%20H.264%20%28English-Sub%29",
+      "infohash": "9822cc7cc3420ad7323b3c61763d419d582b6480",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 08:32:24 -0000",
+      "page_url": "https://nyaa.si/download/2027393.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] WITCH WATCH S01E25 1080p NF WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:ac914837ae3ba2369b2d0c674c5e0933494533a0&dn=%5BToonsHub%5D%20WITCH%20WATCH%20S01E25%201080p%20NF%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "ac914837ae3ba2369b2d0c674c5e0933494533a0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 08:31:52 -0000",
+      "page_url": "https://nyaa.si/download/2027391.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [720p NF WEB-DL AVC AAC][MultiSub][2036ABE9]",
+      "magnet": "magnet:?xt=urn:btih:82d7535a8c05a5121eae70b2e6c096be4e6bfd77&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B720p%20NF%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B2036ABE9%5D",
+      "infohash": "82d7535a8c05a5121eae70b2e6c096be4e6bfd77",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 07 Oct 2025 01:32:10 -0000",
+      "page_url": "https://nyaa.si/download/2028172.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [720p CR WEB-DL AVC AAC][MultiSub][777FFFE5]",
+      "magnet": "magnet:?xt=urn:btih:73d0b2fe3a05c867ba2301be75fb896eb7012c91&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B777FFFE5%5D",
+      "infohash": "73d0b2fe3a05c867ba2301be75fb896eb7012c91",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:08:39 -0000",
+      "page_url": "https://nyaa.si/download/2027535.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] WITCH WATCH - S01E25 v2 [English Dub] [CR WEB-DL 720p] [A1F68CDA]",
+      "magnet": "magnet:?xt=urn:btih:2e54b8eab9e83668847ee19689e93490fc52b5ee&dn=%5BYameii%5D%20WITCH%20WATCH%20-%20S01E25%20v2%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%5D%20%5BA1F68CDA%5D",
+      "infohash": "2e54b8eab9e83668847ee19689e93490fc52b5ee",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 26 Oct 2025 22:46:09 -0000",
+      "page_url": "https://nyaa.si/download/2035870.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Witch Watch - 25 (720p) [C8C8C05E].mkv",
+      "magnet": "magnet:?xt=urn:btih:1d6793580f75ba92f0869b70e763e8b5a97fd879&dn=%5BSubsPlease%5D%20Witch%20Watch%20-%2025%20%28720p%29%20%5BC8C8C05E%5D.mkv",
+      "infohash": "1d6793580f75ba92f0869b70e763e8b5a97fd879",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:05:28 -0000",
+      "page_url": "https://nyaa.si/download/2027530.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Witch Watch - 25 [480p CR WEB-DL AVC AAC][MultiSub][0D1E1D0E]",
+      "magnet": "magnet:?xt=urn:btih:85aeb46af9680d45f4d2be97100bb466ccef664a&dn=%5BErai-raws%5D%20Witch%20Watch%20-%2025%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B0D1E1D0E%5D",
+      "infohash": "85aeb46af9680d45f4d2be97100bb466ccef664a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:08:53 -0000",
+      "page_url": "https://nyaa.si/download/2027536.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 25
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Witch Watch - 25 (480p) [EC546E1D].mkv",
+      "magnet": "magnet:?xt=urn:btih:5106b7f9e511dc7838bae68f62e3f5c283583289&dn=%5BSubsPlease%5D%20Witch%20Watch%20-%2025%20%28480p%29%20%5BEC546E1D%5D.mkv",
+      "infohash": "5106b7f9e511dc7838bae68f62e3f5c283583289",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Oct 2025 14:05:11 -0000",
+      "page_url": "https://nyaa.si/download/2027529.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 25
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

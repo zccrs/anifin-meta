@@ -1,1 +1,115 @@
-{"schema":1,"work_id":"122e8be7e2b7","title":"女神降临","year":"2024","tmdb":"239779","path":"动漫/2024年-夏季番/女神降临 (2024)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 女神降临（日配版） / Yeosin Gangnim (Japanese Audio) - 12 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20241221/6c58706ec2a87552017871fb90002e22efb17cc7.torrent","size":1116691456,"pub":"2024-12-21T00:02:55.34","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":12},{"source":"acg_rip","season":1,"release_title":"[Up to 21°C] 女神降临 / Yeosin Gangnim - 12 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/315495.torrent","size":1115166720,"pub":"Wed, 23 Oct 2024 09:31:08 -0700","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"Up to 21°C"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "122e8be7e2b7",
+  "title": "女神降临",
+  "year": "2024",
+  "tmdb": "239779",
+  "path": "动漫/2024年-夏季番/女神降临 (2024)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 女神降临（日配版） / Yeosin Gangnim (Japanese Audio) - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20241221/6c58706ec2a87552017871fb90002e22efb17cc7.torrent",
+      "size": 1116691456,
+      "pub": "2024-12-21T00:02:55.34",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 12
+    },
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[Up to 21°C] 女神降临 / Yeosin Gangnim - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/315495.torrent",
+      "size": 1115166720,
+      "pub": "Wed, 23 Oct 2024 09:31:08 -0700",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E12 1080p CR WEB-DL AAC2.0 H.264 (Yeosingangnim, Multi-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:1cd9a49a85b3176813a91d25604f4a608e742fe6&dn=%5BToonsHub%5D%20True%20Beauty%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Yeosingangnim%2C%20Multi",
+      "infohash": "1cd9a49a85b3176813a91d25604f4a608e742fe6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 20 Dec 2024 16:02:26 -0000",
+      "page_url": "https://nyaa.si/download/1913598.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E12 1080p CR WEB-DL AAC2.0 H.264 (Yeosingangnim, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:6e06df9d7574ea7b9c8dfab9f95d8d5f6b7d7a98&dn=%5BToonsHub%5D%20True%20Beauty%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Yeosingangnim%2C%20Dual-",
+      "infohash": "6e06df9d7574ea7b9c8dfab9f95d8d5f6b7d7a98",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 06 Nov 2024 23:50:37 -0000",
+      "page_url": "https://nyaa.si/download/1896109.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] True Beauty S01E12 1080p CR WEB-DL AAC2.0 H.264 (Yeosingangnim, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:8fa18d8b151622f92f74ef03e2cac839274cdcc0&dn=%5BToonsHub%5D%20True%20Beauty%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Yeosingangnim%2C%20Multi",
+      "infohash": "8fa18d8b151622f92f74ef03e2cac839274cdcc0",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 23 Oct 2024 16:30:52 -0000",
+      "page_url": "https://nyaa.si/download/1890034.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

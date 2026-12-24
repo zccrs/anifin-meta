@@ -1,1 +1,317 @@
-{"schema":1,"work_id":"a807fb0e93d1","title":"魔农传记","year":"2025","tmdb":"257609","path":"动漫/2025年-冬季番/魔农传记 (2025)","season":1,"episode":11,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[ANi] Farmagia /  FARMAGIA 魔农传记 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250321/56666b46356bd1b39f0769188a66ae8d236f7ef2.torrent","size":519359680,"pub":"2025-03-21T22:31:27.500284","score":600,"quality":{"resolution":"1080p","video_codec":"AVC","media":"WEB-DL","group":"ANi"},"episode":11},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] FARMAGIA 魔农传记 / Farmagia - 11 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250321/494a2b8edbf6f9f2335ae9ed9718153aec6abbd0.torrent","size":1503238528,"pub":"2025-03-21T22:32:54.115318","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":11}]}
+{
+  "schema": 1,
+  "work_id": "a807fb0e93d1",
+  "title": "魔农传记",
+  "year": "2025",
+  "tmdb": "257609",
+  "path": "动漫/2025年-冬季番/魔农传记 (2025)",
+  "season": 1,
+  "episode": 11,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[ANi] Farmagia /  FARMAGIA 魔农传记 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250321/56666b46356bd1b39f0769188a66ae8d236f7ef2.torrent",
+      "size": 519359680,
+      "pub": "2025-03-21T22:31:27.500284",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] FARMAGIA 魔农传记 / Farmagia - 11 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250321/494a2b8edbf6f9f2335ae9ed9718153aec6abbd0.torrent",
+      "size": 1503238528,
+      "pub": "2025-03-21T22:32:54.115318",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[DKB] FARMAGIA - S01E11 [1080p][HEVC x265 10bit][Multi-Subs][weekly]",
+      "magnet": "magnet:?xt=urn:btih:54a52a76db02b0d2d456848eba5e81075438e263&dn=%5BDKB%5D%20FARMAGIA%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%5Bweekly%5D",
+      "infohash": "54a52a76db02b0d2d456848eba5e81075438e263",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 17:57:55 -0000",
+      "page_url": "https://nyaa.si/download/1950619.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "DKB"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Farmagia - 11 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:c1c679cb11e401a257e1e44cf5c7ef9f4f4ecdc5&dn=%5BASW%5D%20Farmagia%20-%2011%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "c1c679cb11e401a257e1e44cf5c7ef9f4f4ecdc5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 16:07:27 -0000",
+      "page_url": "https://nyaa.si/download/1950542.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Judas] FARMAGIA - S01E11 [1080p][HEVC x265 10bit][Multi-Subs] (Weekly)",
+      "magnet": "magnet:?xt=urn:btih:d386479ecbd9342168dfbde3797099a27bc5f9b3&dn=%5BJudas%5D%20FARMAGIA%20-%20S01E11%20%5B1080p%5D%5BHEVC%20x265%2010bit%5D%5BMulti-Subs%5D%20%28Weekly%29",
+      "infohash": "d386479ecbd9342168dfbde3797099a27bc5f9b3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 15:48:25 -0000",
+      "page_url": "https://nyaa.si/download/1950524.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "Judas"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Farmagia - 11 [1080p CR WEBRip HEVC EAC3][MultiSub][9E909CBE]",
+      "magnet": "magnet:?xt=urn:btih:53222b569b052eb8b76beceba9ed931cc0c67ae6&dn=%5BErai-raws%5D%20Farmagia%20-%2011%20%5B1080p%20CR%20WEBRip%20HEVC%20EAC3%5D%5BMultiSub%5D%5B9E909CBE%5D",
+      "infohash": "53222b569b052eb8b76beceba9ed931cc0c67ae6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 18:40:43 -0000",
+      "page_url": "https://nyaa.si/download/1950625.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "dmhy",
+      "season": 1,
+      "release_title": "[ANi] Farmagia /  FARMAGIA 魔農傳記 - 11 [1080P][Baha][WEB-DL][AAC AVC][CHT][MP4]",
+      "magnet": "magnet:?xt=urn:btih:KZTGWRRVNPI3HHYHNEMIUZVORURW67XS&dn=&tr=http%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=udp%3A%2F%2F104.143.10.61%3A8000%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=http%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.prq.to%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=https%3A%2F%2Ft-115.rhcloud.com%2Fonly_for_ylbud&tr=http%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker1.itzmx.com%3A8080%2Fannounce&tr=udp%3A%2F%2Ftracker2.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker3.itzmx.com%3A6961%2Fannounce&tr=udp%3A%2F%2Ftracker4.itzmx.com%3A2710%2Fannounce&tr=http%3A%2F%2Ftr.bangumi.moe%3A6969%2Fannounce&tr=http%3A%2F%2Ft.nyaatracker.com%2Fannounce&tr=http%3A%2F%2Fopen.nyaatorrents.info%3A6544%2Fannounce&tr=http%3A%2F%2Ft2.popgo.org%3A7456%2Fannonce&tr=http%3A%2F%2Fshare.camoe.cn%3A8080%2Fannounce&tr=http%3A%2F%2Fopentracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Ftracker.acgnx.se%2Fannounce&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=https%3A%2F%2Ftr.bangumi.moe%3A9696%2Fannounce&tr=http%3A%2F%2Ft.acg.rip%3A6699%2Fannounce&tr=https%3A%2F%2Fbtn-prod.ghostchu-services.top%2Ftracker%2Fannounce&tr=https%3A%2F%2Fsparkle.ghostchu-services.top%2Ftracker%2Fannounce",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 1,
+      "pub": "Fri, 21 Mar 2025 22:33:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/691805_ANi_Farmagia_FARMAGIA_-_11_1080P_Baha_WEB-DL_AAC_AVC_CHT_MP4.html",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ANi"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Farmagia - 11 [1080p CR WEB-DL AVC AAC][MultiSub][A1FE39E3]",
+      "magnet": "magnet:?xt=urn:btih:c447a223db80fc5e23b097e8887817999bf76eb2&dn=%5BErai-raws%5D%20Farmagia%20-%2011%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BA1FE39E3%5D",
+      "infohash": "c447a223db80fc5e23b097e8887817999bf76eb2",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:33:05 -0000",
+      "page_url": "https://nyaa.si/download/1950489.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[EMBER] Farmagia S01E11 [1080p] [HEVC WEBRip DDP]",
+      "magnet": "magnet:?xt=urn:btih:09c799dd850a1cc55d1264acfb28f402f4265efd&dn=%5BEMBER%5D%20Farmagia%20S01E11%20%5B1080p%5D%20%5BHEVC%20WEBRip%20DDP%5D",
+      "infohash": "09c799dd850a1cc55d1264acfb28f402f4265efd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Tue, 01 Apr 2025 05:08:48 -0000",
+      "page_url": "https://nyaa.si/download/1954538.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "EMBER"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "FARMAGIA S01E11 A Brothers Path 1080p CR WEB-DL AAC2.0 H 264-VARYG (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:9594a557ce096caba9c849e079f97c5691b4c22d&dn=FARMAGIA%20S01E11%20A%20Brothers%20Path%201080p%20CR%20WEB-DL%20AAC2.0%20H%20264-VARYG%20%28Multi-Subs%29",
+      "infohash": "9594a557ce096caba9c849e079f97c5691b4c22d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:33:15 -0000",
+      "page_url": "https://nyaa.si/download/1950490.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Farmagia - 11 (1080p) [B7E5F9CD].mkv",
+      "magnet": "magnet:?xt=urn:btih:3cd5444790f47f7dea5427b451c6ed326ad08651&dn=%5BSubsPlease%5D%20Farmagia%20-%2011%20%281080p%29%20%5BB7E5F9CD%5D.mkv",
+      "infohash": "3cd5444790f47f7dea5427b451c6ed326ad08651",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:32:14 -0000",
+      "page_url": "https://nyaa.si/download/1950485.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] FARMAGIA S01E11 1080p CR WEB-DL AAC2.0 H.264 (Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:2356b1b177942a992d34b565aa89692f34c2da27&dn=%5BToonsHub%5D%20FARMAGIA%20S01E11%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Multi-Subs%29",
+      "infohash": "2356b1b177942a992d34b565aa89692f34c2da27",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:31:53 -0000",
+      "page_url": "https://nyaa.si/download/1950483.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Farmagia - 11 [720p CR WEB-DL AVC AAC][MultiSub][27455BD2]",
+      "magnet": "magnet:?xt=urn:btih:72578f68aaaaced63f0f5a9d507f47a23996972d&dn=%5BErai-raws%5D%20Farmagia%20-%2011%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B27455BD2%5D",
+      "infohash": "72578f68aaaaced63f0f5a9d507f47a23996972d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:33:25 -0000",
+      "page_url": "https://nyaa.si/download/1950491.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Farmagia - 11 (720p) [721B30E0].mkv",
+      "magnet": "magnet:?xt=urn:btih:82bd434245eb652593f84ba64fdd68f4ccc35cca&dn=%5BSubsPlease%5D%20Farmagia%20-%2011%20%28720p%29%20%5B721B30E0%5D.mkv",
+      "infohash": "82bd434245eb652593f84ba64fdd68f4ccc35cca",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:31:44 -0000",
+      "page_url": "https://nyaa.si/download/1950481.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Farmagia - 11 [480p CR WEB-DL AVC AAC][MultiSub][7820BDA9]",
+      "magnet": "magnet:?xt=urn:btih:9586a58fd7116f8a1eb0a4947aa012022e11b3f6&dn=%5BErai-raws%5D%20Farmagia%20-%2011%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B7820BDA9%5D",
+      "infohash": "9586a58fd7116f8a1eb0a4947aa012022e11b3f6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:33:39 -0000",
+      "page_url": "https://nyaa.si/download/1950492.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 11
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Farmagia - 11 (480p) [2C9F32FC].mkv",
+      "magnet": "magnet:?xt=urn:btih:38c612b46ef3c84bab29b589ce1f816f652d898d&dn=%5BSubsPlease%5D%20Farmagia%20-%2011%20%28480p%29%20%5B2C9F32FC%5D.mkv",
+      "infohash": "38c612b46ef3c84bab29b589ce1f816f652d898d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Mar 2025 14:31:43 -0000",
+      "page_url": "https://nyaa.si/download/1950480.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 11
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

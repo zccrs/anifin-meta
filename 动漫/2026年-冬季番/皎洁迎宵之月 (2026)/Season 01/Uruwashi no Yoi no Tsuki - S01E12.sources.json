@@ -1,1 +1,294 @@
-{"schema":1,"work_id":"dc256cc3998a","title":"皎洁迎宵之月","year":"2026","tmdb":"287591","path":"动漫/2026年-冬季番/皎洁迎宵之月 (2026)","season":1,"episode":12,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 12 (CR 1920x1080 AVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260329/233dc6623d4cec16f9ad8d17c9dfe2e44c51726f.torrent","size":828060480,"pub":"2026-03-29T16:03:14.429741","score":500,"quality":{"resolution":"1080p","video_codec":"AVC","group":"黒ネズミたち"},"episode":12}]}
+{
+  "schema": 1,
+  "work_id": "dc256cc3998a",
+  "title": "皎洁迎宵之月",
+  "year": "2026",
+  "tmdb": "287591",
+  "path": "动漫/2026年-冬季番/皎洁迎宵之月 (2026)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 皎洁深宵之月 / Uruwashi no Yoi no Tsuki - 12 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260329/233dc6623d4cec16f9ad8d17c9dfe2e44c51726f.torrent",
+      "size": 828060480,
+      "pub": "2026-03-29T16:03:14.429741",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Uruwashi no Yoi no Tsuki - 12 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:2f8e9081f1267cdf69e54f5ce5ed027372a6b3b6&dn=%5BASW%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "2f8e9081f1267cdf69e54f5ce5ed027372a6b3b6",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 12:36:27 -0000",
+      "page_url": "https://nyaa.si/download/2091441.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uruwashi no Yoi no Tsuki - 12 [1080p CR WEBRip HEVC AAC][MultiSub][9C72F7E3]",
+      "magnet": "magnet:?xt=urn:btih:7488f570a71fbaf3ccfec3f74d3a13994f06142e&dn=%5BErai-raws%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B9",
+      "infohash": "7488f570a71fbaf3ccfec3f74d3a13994f06142e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 05 Apr 2026 23:02:36 -0000",
+      "page_url": "https://nyaa.si/download/2094470.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uruwashi no Yoi no Tsuki - 12 [1080p CR WEB-DL AVC AAC][MultiSub][2BE22DC6]",
+      "magnet": "magnet:?xt=urn:btih:b2c2c4543faa1952347f12b88131cb6063b5f1c7&dn=%5BErai-raws%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B2B",
+      "infohash": "b2c2c4543faa1952347f12b88131cb6063b5f1c7",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:00:48 -0000",
+      "page_url": "https://nyaa.si/download/2091367.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] In the Clear Moonlit Dusk - S01E12 [English Dub] [CR WEB-DL 1080p H264 AAC] [A947AA5B] (Uruwashi no Yoi no Tsuki)",
+      "magnet": "magnet:?xt=urn:btih:88562a0179e4368f6a02500ff48107f751e7f12e&dn=%5BYameii%5D%20In%20the%20Clear%20Moonlit%20Dusk%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%201080p%20H264%20",
+      "infohash": "88562a0179e4368f6a02500ff48107f751e7f12e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 12 Apr 2026 08:10:58 -0000",
+      "page_url": "https://nyaa.si/download/2097144.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "In the Clear Moonlit Dusk S01E12 In the Clear Moonlit Dusk 1080p CR WEB-DL DUAL AAC2.0 H 264-VARYG (Uruwashi no Yoi no Tsuki, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:57131fa00a6d711b1492a83c64c68ab0e0502649&dn=In%20the%20Clear%20Moonlit%20Dusk%20S01E12%20In%20the%20Clear%20Moonlit%20Dusk%201080p%20CR%20WEB-DL%20DUAL%20",
+      "infohash": "57131fa00a6d711b1492a83c64c68ab0e0502649",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 12 Apr 2026 08:03:32 -0000",
+      "page_url": "https://nyaa.si/download/2097140.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] In the Clear Moonlit Dusk S01E12 1080p CR WEB-DL DUAL AAC2.0 H.264 (Uruwashi no Yoi no Tsuki, Dual-Audio, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:800e5e5048a97d0ae5c4e9bebef83bd06b5e3848&dn=%5BToonsHub%5D%20In%20the%20Clear%20Moonlit%20Dusk%20S01E12%201080p%20CR%20WEB-DL%20DUAL%20AAC2.0%20H.264%20%28U",
+      "infohash": "800e5e5048a97d0ae5c4e9bebef83bd06b5e3848",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 12 Apr 2026 08:02:15 -0000",
+      "page_url": "https://nyaa.si/download/2097134.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Uruwashi no Yoi no Tsuki - 12 (1080p) [9249D20C].mkv",
+      "magnet": "magnet:?xt=urn:btih:318adafdaae8acf28012eb89c10b55e94d32f610&dn=%5BSubsPlease%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%281080p%29%20%5B9249D20C%5D.mkv",
+      "infohash": "318adafdaae8acf28012eb89c10b55e94d32f610",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:04:07 -0000",
+      "page_url": "https://nyaa.si/download/2091384.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "In the Clear Moonlit Dusk S01E12 In the Clear Moonlit Dusk 1080p CR WEB-DL AAC2.0 H 264-VARYG (Uruwashi no Yoi no Tsuki, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:60abe5fd19151d0c1b00173faa9fafaeb1211a89&dn=In%20the%20Clear%20Moonlit%20Dusk%20S01E12%20In%20the%20Clear%20Moonlit%20Dusk%201080p%20CR%20WEB-DL%20AAC2.",
+      "infohash": "60abe5fd19151d0c1b00173faa9fafaeb1211a89",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:03:36 -0000",
+      "page_url": "https://nyaa.si/download/2091380.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] In the Clear Moonlit Dusk S01E12 1080p CR WEB-DL AAC2.0 H.264 (Uruwashi no Yoi no Tsuki, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e81fbc24c32cf55efdea991b9bfc9a04abbb3bee&dn=%5BToonsHub%5D%20In%20the%20Clear%20Moonlit%20Dusk%20S01E12%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Uruwas",
+      "infohash": "e81fbc24c32cf55efdea991b9bfc9a04abbb3bee",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:02:03 -0000",
+      "page_url": "https://nyaa.si/download/2091371.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uruwashi no Yoi no Tsuki - 12 [720p CR WEB-DL AVC AAC][MultiSub][F7068DCB]",
+      "magnet": "magnet:?xt=urn:btih:2811f499208714bc8f3314c4c549af3e211748a4&dn=%5BErai-raws%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BF70",
+      "infohash": "2811f499208714bc8f3314c4c549af3e211748a4",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:00:57 -0000",
+      "page_url": "https://nyaa.si/download/2091368.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Yameii] In the Clear Moonlit Dusk - S01E12 [English Dub] [CR WEB-DL 720p H264 AAC] [9226CC5C] (Uruwashi no Yoi no Tsuki)",
+      "magnet": "magnet:?xt=urn:btih:b8cb2b0c23ced9753decc4b5f55104baca79a916&dn=%5BYameii%5D%20In%20the%20Clear%20Moonlit%20Dusk%20-%20S01E12%20%5BEnglish%20Dub%5D%20%5BCR%20WEB-DL%20720p%20H264%20A",
+      "infohash": "b8cb2b0c23ced9753decc4b5f55104baca79a916",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 12 Apr 2026 08:09:49 -0000",
+      "page_url": "https://nyaa.si/download/2097143.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "media": "WEB-DL",
+        "group": "Yameii"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Uruwashi no Yoi no Tsuki - 12 (720p) [0364D6AE].mkv",
+      "magnet": "magnet:?xt=urn:btih:9b52b27a13792560d0cf140b770f23d39419b240&dn=%5BSubsPlease%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%28720p%29%20%5B0364D6AE%5D.mkv",
+      "infohash": "9b52b27a13792560d0cf140b770f23d39419b240",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:02:24 -0000",
+      "page_url": "https://nyaa.si/download/2091376.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Uruwashi no Yoi no Tsuki - 12 [480p CR WEB-DL AVC AAC][MultiSub][33ABA9AA]",
+      "magnet": "magnet:?xt=urn:btih:b36e867ac11369f800cc3a15ee2df13c0e2b2a22&dn=%5BErai-raws%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B33A",
+      "infohash": "b36e867ac11369f800cc3a15ee2df13c0e2b2a22",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:01:05 -0000",
+      "page_url": "https://nyaa.si/download/2091369.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 12
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Uruwashi no Yoi no Tsuki - 12 (480p) [6EAA44BD].mkv",
+      "magnet": "magnet:?xt=urn:btih:85b97ff7c36e213c8fa45d9b90ed42f1c511600f&dn=%5BSubsPlease%5D%20Uruwashi%20no%20Yoi%20no%20Tsuki%20-%2012%20%28480p%29%20%5B6EAA44BD%5D.mkv",
+      "infohash": "85b97ff7c36e213c8fa45d9b90ed42f1c511600f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 29 Mar 2026 08:02:23 -0000",
+      "page_url": "https://nyaa.si/download/2091375.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 12
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

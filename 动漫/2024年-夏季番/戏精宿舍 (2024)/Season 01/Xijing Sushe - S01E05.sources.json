@@ -1,1 +1,59 @@
-{"schema":1,"work_id":"6d37eb8ffdec","title":"戏精宿舍","year":"2024","tmdb":"262295","path":"动漫/2024年-夏季番/戏精宿舍 (2024)","season":1,"episode":5,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 戏精宿舍 / Roommates - 05 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240919/33681a65042a50e0f5c8f4a17c07c5e3443a903a.torrent","size":218900720,"pub":"2024-09-19T10:01:25.428","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":5}]}
+{
+  "schema": 1,
+  "work_id": "6d37eb8ffdec",
+  "title": "戏精宿舍",
+  "year": "2024",
+  "tmdb": "262295",
+  "path": "动漫/2024年-夏季番/戏精宿舍 (2024)",
+  "season": 1,
+  "episode": 5,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 戏精宿舍 / Roommates - 05 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240919/33681a65042a50e0f5c8f4a17c07c5e3443a903a.torrent",
+      "size": 218900720,
+      "pub": "2024-09-19T10:01:25.428",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 5
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Roommates S01E05 1080p B-Global WEB-DL AAC2.0 H.264 (Xijing Sushe, English-Sub)",
+      "magnet": "magnet:?xt=urn:btih:a65e287c711caceec0a3d63c0f7a2d74ad97cedd&dn=%5BToonsHub%5D%20Roommates%20S01E05%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Xijing%20Sushe%2C%20En",
+      "infohash": "a65e287c711caceec0a3d63c0f7a2d74ad97cedd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 26 Sep 2024 11:49:41 -0000",
+      "page_url": "https://nyaa.si/download/1877836.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 5
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

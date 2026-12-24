@@ -3,7 +3,7 @@
   "work_id": "4869019c29da",
   "title": "群马酱",
   "year": "2023",
-  "tmdb": "",
+  "tmdb": "133306",
   "path": "动漫/2023年-春季番/群马酱 (2023)",
   "season": 2,
   "episode": 1,
@@ -59,6 +59,36 @@
         "group": "神楽坂 まひろ"
       },
       "episode": 1
+    },
+    {
+      "source": "nyaa",
+      "season": 2,
+      "release_title": "[神楽坂 まひろ] 群马酱 / Gunma-chan - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:d389b627f0d5d21f4cade6802ba7b34ea6b841a5&dn=%5B%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E3%81%BE%E3%81%B2%E3%82%8D%5D%20%E7%BE%A4%E9%A9%AC%E9%85%B1%20/%20Gunma-chan%20-%2001%20%28CR%201920x1080%20AVC%20AAC%20MKV%29",
+      "infohash": "d389b627f0d5d21f4cade6802ba7b34ea6b841a5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Sun, 19 Feb 2023 18:09:21 -0000",
+      "page_url": "https://nyaa.si/download/1639766.torrent",
+      "score": 500,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "group": "神楽坂 まひろ"
+      },
+      "episode": 1
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

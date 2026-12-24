@@ -1,1 +1,241 @@
-{"schema":1,"work_id":"107410a2e7af","title":"为你着迷","year":"2025","tmdb":"274548","path":"动漫/2025年-夏季番/为你着迷 (2025)","season":1,"episode":2,"default_index":0,"sources":[{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 为你着迷 / Muchuu sa, Kimi ni. - 02 (B-Global 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20250828/da31bec06c199477a13b0e18319a372778f30417.torrent","size":252601952,"pub":"2025-08-28T20:31:16.213386","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":2}]}
+{
+  "schema": 1,
+  "work_id": "107410a2e7af",
+  "title": "为你着迷",
+  "year": "2025",
+  "tmdb": "274548",
+  "path": "动漫/2025年-夏季番/为你着迷 (2025)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 为你着迷 / Muchuu sa, Kimi ni. - 02 (B-Global 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20250828/da31bec06c199477a13b0e18319a372778f30417.torrent",
+      "size": 252601952,
+      "pub": "2025-08-28T20:31:16.213386",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Muchuu sa, Kimi ni. - 02 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:45acd327cc18aff5e256100d142ec201b8516d93&dn=%5BASW%5D%20Muchuu%20sa%2C%20Kimi%20ni.%20-%2002%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "45acd327cc18aff5e256100d142ec201b8516d93",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 14:03:32 -0000",
+      "page_url": "https://nyaa.si/download/2012148.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Muchuu sa, Kimi ni - 02 [1080p CR WEBRip HEVC AAC][MultiSub][3F97221C]",
+      "magnet": "magnet:?xt=urn:btih:18bf8ff6dd2f693b84d0748fbfba98316c130723&dn=%5BErai-raws%5D%20Muchuu%20sa%2C%20Kimi%20ni%20-%2002%20%5B1080p%20CR%20WEBRip%20HEVC%20AAC%5D%5BMultiSub%5D%5B3F97221",
+      "infohash": "18bf8ff6dd2f693b84d0748fbfba98316c130723",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 14:44:35 -0000",
+      "page_url": "https://nyaa.si/download/2012174.torrent",
+      "score": 625,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Muchuu sa, Kimi ni - 02 [1080p CR WEB-DL AVC AAC][MultiSub][AF11C2DA]",
+      "magnet": "magnet:?xt=urn:btih:229ce05cdac1c11546e57a32a2d601799d1d61cf&dn=%5BErai-raws%5D%20Muchuu%20sa%2C%20Kimi%20ni%20-%2002%20%5B1080p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BAF11C2DA",
+      "infohash": "229ce05cdac1c11546e57a32a2d601799d1d61cf",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:06:04 -0000",
+      "page_url": "https://nyaa.si/download/2012120.torrent",
+      "score": 600,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Captivated by You S01E02 1080p BILI WEB-DL AAC2.0 H.265 (Muchuu sa, Kimi ni., Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:e66549936a4ebc9edb0162f924724237e600414c&dn=%5BToonsHub%5D%20Captivated%20by%20You%20S01E02%201080p%20BILI%20WEB-DL%20AAC2.0%20H.265%20%28Muchuu%20sa%2C%20K",
+      "infohash": "e66549936a4ebc9edb0162f924724237e600414c",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 12:31:27 -0000",
+      "page_url": "https://nyaa.si/download/2012108.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Muchuu sa, Kimi ni. - 02 (1080p) [04F5E418].mkv",
+      "magnet": "magnet:?xt=urn:btih:6403923795e035ebe6298c37971d249be3ba4b71&dn=%5BSubsPlease%5D%20Muchuu%20sa%2C%20Kimi%20ni.%20-%2002%20%281080p%29%20%5B04F5E418%5D.mkv",
+      "infohash": "6403923795e035ebe6298c37971d249be3ba4b71",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:04:05 -0000",
+      "page_url": "https://nyaa.si/download/2012119.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Captivated By You S01E02 1080p CR WEB-DL AAC2.0 H.264 (Muchuu sa, Kimi ni., Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:6c15bffee0fd8a11ddeb90ab49fae61d3dbae53e&dn=%5BToonsHub%5D%20Captivated%20By%20You%20S01E02%201080p%20CR%20WEB-DL%20AAC2.0%20H.264%20%28Muchuu%20sa%2C%20Kim",
+      "infohash": "6c15bffee0fd8a11ddeb90ab49fae61d3dbae53e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:01:44 -0000",
+      "page_url": "https://nyaa.si/download/2012113.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Captivated By You S01E02 Would You Be My Friend The Artist 1080p CR WEB-DL AAC2.0 H 264-VARYG (Muchuu sa, Kimi ni., Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:3b5fb6dd83edce6fab97141767120e40f991e7ae&dn=Captivated%20By%20You%20S01E02%20Would%20You%20Be%20My%20Friend%20The%20Artist%201080p%20CR%20WEB-DL%20AAC2.",
+      "infohash": "3b5fb6dd83edce6fab97141767120e40f991e7ae",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:01:41 -0000",
+      "page_url": "https://nyaa.si/download/2012112.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "media": "WEB-DL"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Muchuu sa, Kimi ni - 02 [720p CR WEB-DL AVC AAC][MultiSub][ABA0A6DC]",
+      "magnet": "magnet:?xt=urn:btih:bf047e4c2979167e52c6e44fa6f3f3a18303a4fd&dn=%5BErai-raws%5D%20Muchuu%20sa%2C%20Kimi%20ni%20-%2002%20%5B720p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5BABA0A6DC%5D",
+      "infohash": "bf047e4c2979167e52c6e44fa6f3f3a18303a4fd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:06:17 -0000",
+      "page_url": "https://nyaa.si/download/2012121.torrent",
+      "score": 250,
+      "quality": {
+        "resolution": "720p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Muchuu sa, Kimi ni. - 02 (720p) [DF7BDF95].mkv",
+      "magnet": "magnet:?xt=urn:btih:0c473be4386b0abe02fdcba6a7a48f73fca42012&dn=%5BSubsPlease%5D%20Muchuu%20sa%2C%20Kimi%20ni.%20-%2002%20%28720p%29%20%5BDF7BDF95%5D.mkv",
+      "infohash": "0c473be4386b0abe02fdcba6a7a48f73fca42012",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:03:30 -0000",
+      "page_url": "https://nyaa.si/download/2012117.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Erai-raws] Muchuu sa, Kimi ni - 02 [480p CR WEB-DL AVC AAC][MultiSub][36A247BA]",
+      "magnet": "magnet:?xt=urn:btih:fe19330d3bd7f9568aa7416d00aee3ce54c60744&dn=%5BErai-raws%5D%20Muchuu%20sa%2C%20Kimi%20ni%20-%2002%20%5B480p%20CR%20WEB-DL%20AVC%20AAC%5D%5BMultiSub%5D%5B36A247BA%5D",
+      "infohash": "fe19330d3bd7f9568aa7416d00aee3ce54c60744",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:06:26 -0000",
+      "page_url": "https://nyaa.si/download/2012122.torrent",
+      "score": 130,
+      "quality": {
+        "resolution": "480p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "Erai-raws"
+      },
+      "episode": 2
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Muchuu sa, Kimi ni. - 02 (480p) [198F46BD].mkv",
+      "magnet": "magnet:?xt=urn:btih:98b13c50a5ee526244cf4eedbd1c8b30426ab369&dn=%5BSubsPlease%5D%20Muchuu%20sa%2C%20Kimi%20ni.%20-%2002%20%28480p%29%20%5B198F46BD%5D.mkv",
+      "infohash": "98b13c50a5ee526244cf4eedbd1c8b30426ab369",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Thu, 28 Aug 2025 13:01:56 -0000",
+      "page_url": "https://nyaa.si/download/2012114.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 2
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

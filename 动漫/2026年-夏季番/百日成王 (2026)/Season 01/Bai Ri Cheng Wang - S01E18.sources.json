@@ -1,1 +1,184 @@
-{"schema":1,"work_id":"fd45727336bf","title":"百日成王","year":"2026","tmdb":"326844","path":"动漫/2026年-夏季番/百日成王 (2026)","season":1,"episode":18,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 18 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/361277.torrent","size":159431680,"pub":"Thu, 20 Aug 2026 21:00:31 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":18},{"source":"mikan_cn","season":1,"release_title":"[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 18 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20260821/ebff4bf3fc068d24e8f183f610d862fa4f9a37a1.torrent","size":159383552,"pub":"2026-08-21T12:00:32.572108","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"黒ネズミたち"},"episode":18}]}
+{
+  "schema": 1,
+  "work_id": "fd45727336bf",
+  "title": "百日成王",
+  "year": "2026",
+  "tmdb": "326844",
+  "path": "动漫/2026年-夏季番/百日成王 (2026)",
+  "season": 1,
+  "episode": 18,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 18 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/361277.torrent",
+      "size": 159431680,
+      "pub": "Thu, 20 Aug 2026 21:00:31 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 18
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[黒ネズミたち] 百日成王 / Crowned in a Hundred Days - 18 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20260821/ebff4bf3fc068d24e8f183f610d862fa4f9a37a1.torrent",
+      "size": 159383552,
+      "pub": "2026-08-21T12:00:32.572108",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "黒ネズミたち"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ASW] Bai Ri Cheng Wang - 18 [1080p HEVC x265 10Bit][AAC]",
+      "magnet": "magnet:?xt=urn:btih:7f2c4e36dc595109b4f15a67b15bc22fcd07ae1b&dn=%5BASW%5D%20Bai%20Ri%20Cheng%20Wang%20-%2018%20%5B1080p%20HEVC%20x265%2010Bit%5D%5BAAC%5D",
+      "infohash": "7f2c4e36dc595109b4f15a67b15bc22fcd07ae1b",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:26:42 -0000",
+      "page_url": "https://nyaa.si/download/2149189.torrent",
+      "score": 685,
+      "quality": {
+        "resolution": "1080p",
+        "bit_depth": 10,
+        "video_codec": "HEVC",
+        "group": "ASW"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[Gecko] Crowned in a Hundred Days - S01E18 (百日成王; Bai Ri Cheng Wang) [BILI.WEB-DL 1080P HEVC, AAC, M-SUB][01008386]",
+      "magnet": "magnet:?xt=urn:btih:962aaeb54c3a0ae288802e658be7dde13afb34d5&dn=%5BGecko%5D%20Crowned%20in%20a%20Hundred%20Days%20-%20S01E18%20%28%E7%99%BE%E6%97%A5%E6%88%90%E7%8E%8B%3B%20Bai%20Ri%20Cheng%20Wang%29%20%5BBILI.WEB-D",
+      "infohash": "962aaeb54c3a0ae288802e658be7dde13afb34d5",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:01:55 -0000",
+      "page_url": "https://nyaa.si/download/2149181.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "Gecko"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[AnoZu] Crowned in a Hundred Days S01E18 1080p CR WEB-DL AAC 2.0 H.264 | Bai Ri Cheng Wang",
+      "magnet": "magnet:?xt=urn:btih:b1b2b5e251809ddb571052c6d80d8023f54303a3&dn=%5BAnoZu%5D%20Crowned%20in%20a%20Hundred%20Days%20S01E18%201080p%20CR%20WEB-DL%20AAC%202.0%20H.264%20%7C%20Bai%20Ri%20",
+      "infohash": "b1b2b5e251809ddb571052c6d80d8023f54303a3",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:03:31 -0000",
+      "page_url": "https://nyaa.si/download/2149184.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "AnoZu"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "Crowned in a Hundred Days S01E18 1080p CR WEB-DL AAC2.0 H.264-VARYG (Bai Ri Cheng Wang, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:7f872c84f5a365e21a7ac2dc75504c639321e227&dn=Crowned%20in%20a%20Hundred%20Days%20S01E18%201080p%20CR%20WEB-DL%20AAC2.0%20H.264-VARYG%20%28Bai%20Ri%20Chen",
+      "infohash": "7f872c84f5a365e21a7ac2dc75504c639321e227",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:03:05 -0000",
+      "page_url": "https://nyaa.si/download/2149183.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bai Ri Cheng Wang - 18 (1080p) [CE3E3F9B].mkv",
+      "magnet": "magnet:?xt=urn:btih:7fe0775bf6072e02d821a327a17966035987cbbd&dn=%5BSubsPlease%5D%20Bai%20Ri%20Cheng%20Wang%20-%2018%20%281080p%29%20%5BCE3E3F9B%5D.mkv",
+      "infohash": "7fe0775bf6072e02d821a327a17966035987cbbd",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:00:58 -0000",
+      "page_url": "https://nyaa.si/download/2149180.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "group": "SubsPlease"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bai Ri Cheng Wang - 18 (720p) [F6B2E0E3].mkv",
+      "magnet": "magnet:?xt=urn:btih:f2a78138eb6e9b88caccd74d0c9bb3dc1c01770e&dn=%5BSubsPlease%5D%20Bai%20Ri%20Cheng%20Wang%20-%2018%20%28720p%29%20%5BF6B2E0E3%5D.mkv",
+      "infohash": "f2a78138eb6e9b88caccd74d0c9bb3dc1c01770e",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:00:42 -0000",
+      "page_url": "https://nyaa.si/download/2149174.torrent",
+      "score": 200,
+      "quality": {
+        "resolution": "720p",
+        "group": "SubsPlease"
+      },
+      "episode": 18
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[SubsPlease] Bai Ri Cheng Wang - 18 (480p) [9B3BDA80].mkv",
+      "magnet": "magnet:?xt=urn:btih:330408f05c27097537cac3fda486125498b7fe7f&dn=%5BSubsPlease%5D%20Bai%20Ri%20Cheng%20Wang%20-%2018%20%28480p%29%20%5B9B3BDA80%5D.mkv",
+      "infohash": "330408f05c27097537cac3fda486125498b7fe7f",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Fri, 21 Aug 2026 04:00:28 -0000",
+      "page_url": "https://nyaa.si/download/2149172.torrent",
+      "score": 80,
+      "quality": {
+        "resolution": "480p",
+        "group": "SubsPlease"
+      },
+      "episode": 18
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

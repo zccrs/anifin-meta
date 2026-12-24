@@ -1,1 +1,96 @@
-{"schema":1,"work_id":"c2ec4bf0b6ea","title":"怪想售","year":"2024","tmdb":"260840","path":"动漫/2024年-夏季番/怪想售 (2024)","season":1,"episode":6,"default_index":0,"sources":[{"source":"acg_rip","season":1,"release_title":"[Up to 21°C] 怪想售 / Whimsical Wish - 06 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://acg.rip/t/311935.torrent","size":375582720,"pub":"Tue, 03 Sep 2024 20:02:16 -0700","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":6},{"source":"mikan_cn","season":1,"release_title":"[Up to 21°C] 怪想售 / Whimsical Wish - 06 (B-Global Donghua 1920x1080 HEVC AAC MKV)","magnet":"","infohash":"","torrent_url":"https://mikanime.tv/Download/20240904/01aabc0f5a22f5f6f4457d3f9d181eccfdb71048.torrent","size":375578944,"pub":"2024-09-04T11:02:15.553","score":525,"quality":{"resolution":"1080p","video_codec":"HEVC","group":"Up to 21°C"},"episode":6}]}
+{
+  "schema": 1,
+  "work_id": "c2ec4bf0b6ea",
+  "title": "怪想售",
+  "year": "2024",
+  "tmdb": "260840",
+  "path": "动漫/2024年-夏季番/怪想售 (2024)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "acg_rip",
+      "season": 1,
+      "release_title": "[Up to 21°C] 怪想售 / Whimsical Wish - 06 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://acg.rip/t/311935.torrent",
+      "size": 375582720,
+      "pub": "Tue, 03 Sep 2024 20:02:16 -0700",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 6
+    },
+    {
+      "source": "mikan_cn",
+      "season": 1,
+      "release_title": "[Up to 21°C] 怪想售 / Whimsical Wish - 06 (B-Global Donghua 1920x1080 HEVC AAC MKV)",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "https://mikanime.tv/Download/20240904/01aabc0f5a22f5f6f4457d3f9d181eccfdb71048.torrent",
+      "size": 375578944,
+      "pub": "2024-09-04T11:02:15.553",
+      "score": 525,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "group": "Up to 21°C"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Whimsical Wish S01E06 1080p B-Global WEB-DL AAC2.0 H.265 (Guai Xiang Shou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:cf82baa9003c39ebe8e4e924ff26611b8297239a&dn=%5BToonsHub%5D%20Whimsical%20Wish%20S01E06%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.265%20%28Guai%20Xiang%20",
+      "infohash": "cf82baa9003c39ebe8e4e924ff26611b8297239a",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 04 Sep 2024 03:03:30 -0000",
+      "page_url": "https://nyaa.si/download/1868900.torrent",
+      "score": 575,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "HEVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 6
+    },
+    {
+      "source": "nyaa",
+      "season": 1,
+      "release_title": "[ToonsHub] Whimsical Wish S01E06 1080p B-Global WEB-DL AAC2.0 H.264 (Guai Xiang Shou, Multi-Subs)",
+      "magnet": "magnet:?xt=urn:btih:aa274c0fedf1a9d4cd6ba9a0b4eda83c8bf9ce4d&dn=%5BToonsHub%5D%20Whimsical%20Wish%20S01E06%201080p%20B-Global%20WEB-DL%20AAC2.0%20H.264%20%28Guai%20Xiang%20",
+      "infohash": "aa274c0fedf1a9d4cd6ba9a0b4eda83c8bf9ce4d",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "Wed, 04 Sep 2024 03:03:57 -0000",
+      "page_url": "https://nyaa.si/download/1868906.torrent",
+      "score": 550,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "group": "ToonsHub"
+      },
+      "episode": 6
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "mikan_cn",
+      "nyaa"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
