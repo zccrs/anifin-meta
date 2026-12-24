@@ -453,31 +453,49 @@ def _mikan_entries(html_text):
     return out
 
 
-def _pick_mikan_entry(entries, aliases):
-    wanted = {normalized(a) for a in aliases if normalized(a)}
-    want_keys = set()
-    for a in aliases:
-        m = release_season(a)
-        base = re.sub(r"[～〜~][^～〜~]*[～〜~]", " ", str(a))
-        base = re.sub(r"第\s*[0-9一二三四五六七八九十百]+\s*[季期部]", " ", base)
-        base = re.sub(r"\b(?:Season|Part|S)\s*\d+\b", " ", base, flags=re.I)
-        base = re.sub(r"\s+", "", base).lower()
-        if base:
-            want_keys.add((base, m))
-    for e in entries:
-        if normalized(e["title"]) in wanted:
-            return e
-    for e in entries:
-        t = e["title"]
-        m = release_season(t)
-        base = re.sub(r"[～〜~][^～〜~]*[～〜~]", " ", t)
-        base = re.sub(r"第\s*[0-9一二三四五六七八九十百]+\s*[季期部]", " ", base)
-        base = re.sub(r"\b(?:Season|Part|S)\s*\d+\b", " ", base, flags=re.I)
-        base = re.sub(r"\s+", "", base).lower()
-        if (base, m) in want_keys:
-            return e
-    return entries[0] if entries else None
+def _title_key_parts(title):
+    t = str(title or "")
+    m = re.search(r"第\s*([0-9一二三四五六七八九十]+)\s*[季期]", t)
+    sn = _cn_num(m.group(1)) if m else None
+    if sn is None:
+        m = re.search(r"[ⅡⅢⅣⅤⅥ]", t)
+        if m:
+            sn = {"Ⅱ": 2, "Ⅲ": 3, "Ⅳ": 4, "Ⅴ": 5, "Ⅵ": 6}[m.group(0)]
+    if sn is None:
+        m = re.search(r"\b(?:Season|S)\s*(\d{1,2})\b", t, re.I)
+        if m:
+            sn = int(m.group(1))
+    part = 1
+    mp = re.search(r"第\s*(\d+)\s*部分|Part\s*(\d+)", t, re.I)
+    if mp:
+        part = int(mp.group(1) or mp.group(2) or 1)
+    return sn, part
 
+
+def _pick_mikan_entry(entries, aliases):
+    if not entries:
+        return None
+    wanted = {normalized(a) for a in aliases if normalized(a)}
+    want_parts = {_title_key_parts(a) for a in aliases}
+    specific_parts = {p for p in want_parts if p[0] is not None and p[1] > 1}
+    best, best_score = None, -1
+    for e in entries:
+        ep = _title_key_parts(e["title"])
+        score = 0
+        if ep in want_parts and ep[0] is not None:
+            score += 100
+        if specific_parts and ep in specific_parts:
+            score += 50
+        if normalized(e["title"]) in wanted:
+            score += 30
+        base_e = normalized(re.sub(r"[ⅡⅢⅣⅤⅥ]", "", e["title"]))
+        for a in aliases:
+            na = normalized(re.sub(r"[ⅡⅢⅣⅤⅥ]", "", a))
+            if na and (na in base_e or base_e in na):
+                score += 5 + min(len(na), 10)
+        if score > best_score:
+            best, best_score = e, score
+    return best if best_score >= 50 else None
 
 def _mikan_bangumi_items(aliases):
     """Port Ani-RSS Mikan lookup: search HTML -> /Home/Bangumi/<id> -> all subgroup rows/magnets."""
