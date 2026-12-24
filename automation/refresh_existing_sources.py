@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""Refresh existing per-episode `.sources.json` sidecars with the upgraded collector.
+
+Unlike video_sources.py --all (missing sidecars only), this rescan works that
+already have sidecars: collect from Mikan bangumi page / AnimeGarden / AniBT /
+DMHY / Nyaa and MERGE new candidates into existing lists (never delete old).
+"""
+import argparse
+import concurrent.futures
+import gzip
+import json
+import os
+import re
+from pathlib import Path
+
+import meta_core as MC
+import video_sources as V
+
+LOCK = "/home/abc/.hermes/state/refill_video_sources.lock"
+
+
+def merge_sources(old, new):
+    seen = set()
+    merged = []
+    for s in list(old or []) + list(new or []):
+        if not isinstance(s, dict):
+            continue
+        ident = (s.get("infohash") or s.get("magnet") or s.get("torrent_url")
+                 or s.get("release_title"))
+        if ident in seen:
+            continue
+        seen.add(ident)
+        merged.append(s)
+    # 保留旧默认项在前，其余按质量分/大小排序（旧项顺序稳定）
+    old_ids = []
+    for s in old or []:
+        if isinstance(s, dict):
+            old_ids.append(s.get("infohash") or s.get("magnet") or s.get("torrent_url")
+                            or s.get("release_title"))
+    old_pos = {k: i for i, k in enumerate(old_ids)}
+    merged.sort(key=lambda s: (0 if (s.get("infohash") or s.get("magnet")
+                                      or s.get("torrent_url") or s.get("release_title")) in old_pos else 1,
+                               -int(s.get("score") or 0), -int(s.get("size") or 0)))
+    return merged
+
+
+def refresh_one(root, work, dry_run=False):
+    files, _existing = V.episode_files(root)
+    targets = {}
+    for (path, sn, ep), paths in files.items():
+        if path == work.get("path") and len(paths) == 1:
+            targets[(sn, ep)] = paths[0]
+    if not targets:
+        return {"id": work.get("id"), "title": work.get("title"), "added": 0, "files": 0, "skipped": True}
+    all_missing = {k: k for k in targets}
+    found, errors = V.collect_work(root, work, all_missing)
+    writes = {}
+    added_total = 0
+    changed = 0
+    for key, rel in targets.items():
+        fp = root / rel
+        old = []
+        default_index = 0
+        if fp.is_file():
+            try:
+                obj0 = json.loads(fp.read_text(encoding="utf-8"))
+                old = obj0.get("sources") or []
+                default_index = int(obj0.get("default_index") or 0)
+            except Exception:
+                old = []
+        new = found.get(key) or []
+        merged = merge_sources(old, new)
+        added = len(merged) - len(old)
+        if added <= 0 and len(merged) == len(old):
+            continue
+        added_total += max(0, added)
+        changed += 1
+        if not dry_run:
+            obj = V.source_document(work, key[0], key[1], merged)
+            obj["default_index"] = default_index
+            writes[rel] = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
+    if writes and not dry_run:
+        MC.apply_writes(root, writes)
+    return {"id": work.get("id"), "title": work.get("title"), "added": added_total,
+            "files": changed, "errors": errors}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", default="builtin_meta")
+    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--year-min", type=int, default=0)
+    ap.add_argument("--apply", action="store_true")
+    args = ap.parse_args()
+    root = Path(args.root).resolve()
+    lockf = open(LOCK, "w") if args.apply else None
+    if lockf:
+        import fcntl
+        try:
+            fcntl.flock(lockf.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            print("LOCKED: refill/fresh process is running", flush=True)
+            return 2
+    catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()).decode("utf-8"))
+    works = []
+    for w in catalog.get("works") or []:
+        try:
+            if args.year_min and int(str(w.get("year") or "0")[:4]) < args.year_min:
+                continue
+        except ValueError:
+            pass
+        p = root / str(w.get("path") or "")
+        if p.is_dir() and any(p.glob("**/*.sources.json")):
+            works.append(w)
+    if args.limit:
+        works = works[:args.limit]
+    print(f"refresh existing works={len(works)} workers={args.workers} apply={args.apply}", flush=True)
+    done = added = changed = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futs = {pool.submit(refresh_one, root, w, not args.apply): w for w in works}
+        for fut in concurrent.futures.as_completed(futs):
+            done += 1
+            try:
+                r = fut.result()
+            except Exception as e:
+                print(f"ERR {futs[fut].get('id')}: {type(e).__name__}: {str(e)[:120]}", flush=True)
+                continue
+            added += int(r.get("added") or 0)
+            changed += int(r.get("files") or 0)
+            if r.get("files"):
+                print(f"[{done}/{len(works)}] {r.get('title')} +{r.get('added')} ({r.get('files')} files) total_added={added}", flush=True)
+            elif done % 25 == 0 or done == len(works):
+                print(f"[{done}/{len(works)}] progress total_added={added} changed_files={changed}", flush=True)
+    print(f"DONE works={done} added_candidates={added} changed_files={changed} apply={args.apply}", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
