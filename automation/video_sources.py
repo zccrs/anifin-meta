@@ -558,7 +558,15 @@ def _mikan_bangumi_items(aliases, year=None):
             # 无职转生 2 期 只列到 10 集），但站内搜索能搜到 11-13 集。
             # 用同一组搜索别名补全并按磁力去重，避免同一字幕组只有 10 集。
             seen = {(it.get("torrent") or it.get("link") or it.get("title")) for it in out}
-            for q in [a for a in aliases if a][:3]:
+            _queries, _seenq = [], set()
+            for _a in aliases:
+                if not _a:
+                    continue
+                for _q in (_a, re.sub(r"第\s*([0-9一二三四五六七八九十]+)\s*季",
+                                       lambda m: str(_cn_num(m.group(1))) + "期", _a)):
+                    if _q and _q not in _seenq:
+                        _seenq.add(_q); _queries.append(_q)
+            for q in _queries[:6]:
                 try:
                     sp = _mikan_html_items(base, q)
                 except Exception:
@@ -573,7 +581,7 @@ def _mikan_bangumi_items(aliases, year=None):
                     key = magnet or title
                     if not title or not magnet or key in seen:
                         continue
-                    if not matches_title(title, aliases):
+                    if not matches_title(title, aliases + _queries):
                         continue
                     seen.add(key)
                     size_m = re.search(r">\s*(\d+(?:\.\d+)?)\s*([KMGT]B)\s*<", row, re.I)
