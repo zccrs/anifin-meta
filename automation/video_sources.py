@@ -868,8 +868,15 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
             })
         remaining = set(missing) - set(found)
         retry_hours = float(os.environ.get("ANIFIN_SOURCE_RETRY_HOURS") or "168")
-        delay = 6 * 3600 if errors else int(retry_hours * 3600)
+        prev_attempts = int((entries.get(wid) or {}).get("attempts") or 0)
+        attempts = 0 if found else prev_attempts + 1
+        if not found and not errors and attempts >= 3:
+            # 连续 3 次明确无公开候选：拉长退避，避免每 15 分钟空转刷屏
+            delay = 7 * 24 * 3600
+        else:
+            delay = 6 * 3600 if errors else int(retry_hours * 3600)
         entries[wid] = {"last_attempt": now, "retry_after": now + delay,
+                        "attempts": attempts,
                         "missing": sorted([list(x) for x in remaining]), "errors": errors}
         print(f"{wid}: found {len(found)}/{len(missing)}, errors={','.join(errors) or 'none'}", flush=True)
     if prov_entries:
