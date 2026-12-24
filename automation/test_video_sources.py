@@ -244,3 +244,49 @@ class SourcesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SourceHttpRegressionTests(unittest.TestCase):
+    def test_anime_garden_uses_get_with_subject(self):
+        class _Resp:
+            def read(self):
+                return json.dumps({"resources": [
+                    {"title": "Example - 01 [1080p]", "magnet": "magnet:?xt=urn:btih:abc",
+                     "size": 123, "createdAt": "2023-07-02T00:00:00Z", "fansub": {"name": "G"}}
+                ]}).encode()
+        with mock.patch("urllib.request.urlopen", return_value=_Resp()) as op:
+            items = vs._anime_garden_items("373247")
+        req = op.call_args[0][0]
+        self.assertEqual(req.get_method(), "GET")
+        self.assertIn("subject=373247", req.full_url)
+        self.assertIn("pageSize=200", req.full_url)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["subgroup"], "G")
+
+    def test_mikan_bangumi_supplements_missing_episode_via_search(self):
+        def search_html(base, query):
+            if query == "无职转生 第二季":
+                return '<a href="/Home/Bangumi/3060">无职转生 第二季 ～到了异世界就拿出真本事～</a>'
+            return ('<table><tr><td><a class="magnet-link-wrap">'
+                    '[喵萌奶茶屋&LoliHouse] 无职转生 第二季 - 11 [1080p]</a>'
+                    '<a href="/Home/Episode/def">链接</a>'
+                    '<span>2023/09/24</span>'
+                    '<button data-clipboard-text="magnet:?xt=urn:btih:bbb"></button>'
+                    '</td></tr></table>')
+        page = ('<a class="subgroup-name" data-anchor="#370">喵萌奶茶屋&LoliHouse</a>'
+                '<h2 id="370"></h2><tbody><tr>'
+                '<a class="magnet-link-wrap">[喵萌奶茶屋&LoliHouse] 无职转生 第二季 - 01 [1080p]</a>'
+                '<a href="/Home/Episode/abc">链接</a><span>2023/07/16</span>'
+                '<button data-clipboard-text="magnet:?xt=urn:btih:aaa"></button>'
+                '</tr></tbody>')
+        class _Resp:
+            def __init__(self, body): self.body = body
+            def read(self): return self.body.encode()
+        with mock.patch.object(vs, "_mikan_html_items", side_effect=search_html), \
+             mock.patch.object(vs, "_pick_mikan_entry", return_value={
+                 "id": "3060", "title": "无职转生 第二季", "href": "/Home/Bangumi/3060"}), \
+             mock.patch("urllib.request.urlopen", return_value=_Resp(page)):
+            items = vs._mikan_bangumi_items(["无职转生 第二季 ～到了异世界就拿出真本事～", "无职转生 第二季"], "2023")
+        titles = [x["title"] for x in items]
+        self.assertEqual(len(titles), 2)
+        self.assertTrue(any(" - 11 " in t for t in titles))
