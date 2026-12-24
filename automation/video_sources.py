@@ -7,6 +7,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import gzip
+import html as _html
 import json
 import os
 from pathlib import Path
@@ -257,6 +258,12 @@ def release_season(title):
     match = re.search(r"第\s*([0-9一二三四五六七八九十百]+)\s*季", title)
     if match:
         return _cn_num(match.group(1))
+    match = re.search(r"(?<!\d)(\d{1,2})\s*期", title)
+    if match:
+        return int(match.group(1))
+    match = re.search(r"[ⅡⅢⅣⅤⅥⅦⅧⅨ]", title)
+    if match:
+        return {"Ⅱ": 2, "Ⅲ": 3, "Ⅳ": 4, "Ⅴ": 5, "Ⅵ": 6, "Ⅶ": 7, "Ⅷ": 8, "Ⅸ": 9}[match.group(0)]
     return None
 
 
@@ -423,7 +430,118 @@ def resolve_season(work, title, seasons):
     return season_mapping(work, seasons).get(season, season)
 
 
+def _mikan_html_items(base, searchstr):
+    import urllib.request
+    url = base.rstrip("/") + "/Home/Search?searchstr=" + urllib.parse.quote(searchstr)
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
+    return urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+
+
+def _mikan_entries(html_text):
+    out = []
+    seen = set()
+    for m in re.finditer(r'<a[^>]+href="(/Home/Bangumi/(\d+))"[^>]*>(.*?)</a>', html_text, re.S):
+        bid = m.group(2)
+        title = _html.unescape(re.sub(r"<[^>]+>", "", m.group(3))).strip()
+        if bid in seen or not title:
+            continue
+        seen.add(bid)
+        out.append({"id": bid, "title": title, "href": m.group(1)})
+    return out
+
+
+def _pick_mikan_entry(entries, aliases):
+    wanted = {normalized(a) for a in aliases if normalized(a)}
+    want_keys = set()
+    for a in aliases:
+        m = release_season(a)
+        base = re.sub(r"[～〜~][^～〜~]*[～〜~]", " ", str(a))
+        base = re.sub(r"第\s*[0-9一二三四五六七八九十百]+\s*[季期部]", " ", base)
+        base = re.sub(r"\b(?:Season|Part|S)\s*\d+\b", " ", base, flags=re.I)
+        base = re.sub(r"\s+", "", base).lower()
+        if base:
+            want_keys.add((base, m))
+    for e in entries:
+        if normalized(e["title"]) in wanted:
+            return e
+    for e in entries:
+        t = e["title"]
+        m = release_season(t)
+        base = re.sub(r"[～〜~][^～〜~]*[～〜~]", " ", t)
+        base = re.sub(r"第\s*[0-9一二三四五六七八九十百]+\s*[季期部]", " ", base)
+        base = re.sub(r"\b(?:Season|Part|S)\s*\d+\b", " ", base, flags=re.I)
+        base = re.sub(r"\s+", "", base).lower()
+        if (base, m) in want_keys:
+            return e
+    return entries[0] if entries else None
+
+
+def _mikan_bangumi_items(aliases):
+    """Port Ani-RSS Mikan lookup: search HTML -> /Home/Bangumi/<id> -> all subgroup rows/magnets."""
+    bases = []
+    for tpl in SITES.get("mikan_cn", ()):
+        b = tpl.split("/RSS/", 1)[0]
+        if b and b not in bases:
+            bases.append(b)
+    # prefer mikanani.me (Ani-RSS default) then mikanime.tv
+    bases.sort(key=lambda b: 0 if "mikanani.me" in b else 1)
+    for base in bases:
+        try:
+            entries = None
+            for q in [a for a in aliases if a][:4]:
+                entries = _mikan_entries(_mikan_html_items(base, q))
+                if entries:
+                    break
+            if not entries:
+                continue
+            ent = _pick_mikan_entry(entries, aliases)
+            if not ent:
+                continue
+            page = urllib.request.urlopen(urllib.request.Request(
+                base + ent["href"], headers={"User-Agent": UA, "Accept": "text/html,*/*"}), timeout=20).read().decode("utf-8", "ignore")
+            out = []
+            for gm in re.finditer(r'<a[^>]*class="subgroup-name[^"]*"[^>]*data-anchor="#(\d+)"[^>]*>(.*?)</a>', page, re.S):
+                gid = gm.group(1)
+                gname = _html.unescape(re.sub(r"<[^>]+>", "", gm.group(2))).strip()
+                anchor = page.find(f'id="{gid}"')
+                if anchor < 0:
+                    continue
+                tb = page.find("<tbody", anchor)
+                te = page.find("</tbody>", tb if tb > 0 else anchor)
+                if tb < 0 or te < 0:
+                    continue
+                tbody = page[tb:te]
+                for row in re.findall(r"<tr[^>]*>(.*?)</tr>", tbody, re.S):
+                    title_m = re.search(r'<a[^>]*class="magnet-link-wrap"[^>]*>(.*?)</a>', row, re.S)
+                    magnet_m = re.search(r'data-clipboard-text="([^"]+)"', row)
+                    if not title_m or not magnet_m:
+                        continue
+                    title = _html.unescape(re.sub(r"<[^>]+>", "", title_m.group(1))).strip()
+                    magnet = _html.unescape(magnet_m.group(1)).strip()
+                    if not title or not magnet:
+                        continue
+                    size_m = re.search(r">\s*(\d+(?:\.\d+)?)\s*([KMGT]B)\s*<", row, re.I)
+                    size = 0
+                    if size_m:
+                        mult = {"KB": 1024, "MB": 1024**2, "GB": 1024**3, "TB": 1024**4}.get(size_m.group(2).upper(), 1)
+                        try:
+                            size = int(float(size_m.group(1)) * mult)
+                        except ValueError:
+                            size = 0
+                    date_m = re.search(r"(\d{4}/\d{2}/\d{2}(?:\s+\d{2}:\d{2}(?::\d{2})?)?)", row)
+                    pub = date_m.group(1) if date_m else ""
+                    out.append({"title": title, "torrent": magnet, "infohash": "", "size": size,
+                                "link": base + "/Home/Episode/" + (re.search(r'/Home/Episode/([0-9a-f]+)', row).group(1) if re.search(r'/Home/Episode/([0-9a-f]+)', row) else ""),
+                                "pub": pub, "subgroup": gname})
+            if out:
+                return out
+        except Exception:
+            continue
+    return []
+
+
 def collect_work(root, work, missing, search_fn=search):
+
     aliases = aliases_for(root, work)
     found = {}
     errors = []
@@ -431,7 +549,12 @@ def collect_work(root, work, missing, search_fn=search):
     season_map = season_mapping(work, seasons)
     for site in SITES:
         items = []
-        for alias in aliases[:6]:
+        if site == "mikan_cn" and search_fn is search:
+            items = _mikan_bangumi_items(aliases)
+            aliases_to_search = []
+        else:
+            aliases_to_search = aliases[:6]
+        for alias in aliases_to_search:
             got = []
             try:
                 got = search_fn(site, alias)
@@ -457,8 +580,6 @@ def collect_work(root, work, missing, search_fn=search):
                 if _ep and _season is not None and (_season, _ep) in missing:
                     usable = True
                     break
-            if usable:
-                break
         for item in items:
             title = str(item.get("title") or "")
             if not matches_title(title, aliases):
