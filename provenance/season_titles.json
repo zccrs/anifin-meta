@@ -1,0 +1,922 @@
+[
+  {
+    "id": "ed4572a77aa4",
+    "path": "动漫/2024年-秋季番/胆大党 第二季 (2024)",
+    "old": "胆大党",
+    "new": "胆大党 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "44f5508d3bab",
+    "path": "动漫/2024年-夏季番/斩神之凡尘神域 (2024)",
+    "old": "斩神之凡尘神域",
+    "new": "斩神之凡尘神域 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "b6be711c726d",
+    "path": "动漫/2023年-春季番/镖人 (2023)",
+    "old": "镖人",
+    "new": "镖人 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "8a8ab325ee27",
+    "path": "动漫/2023年-夏季番/转生成自动贩卖机的我今天也在迷宫徘徊 (2023)",
+    "old": "转生成自动贩卖机的我今天也在迷宫徘徊",
+    "new": "转生成自动贩卖机的我今天也在迷宫徘徊 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a9ebd9aa028a",
+    "path": "动漫/2025年-春季番/最强王者的第二人生 (2025)",
+    "old": "最强王者的第二人生",
+    "new": "最强王者的第二人生 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "eef81777a856",
+    "path": "动漫/2023年-夏季番/身为悲剧始作俑者的最强邪恶BOSS女王为民竭心尽力。 (2023)",
+    "old": "身为悲剧始作俑者的最强邪恶BOSS女王为民竭心尽力。",
+    "new": "身为悲剧始作俑者的最强邪恶BOSS女王为民竭心尽力。 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "53a2fc0bb3fe",
+    "path": "动漫/2023年-春季番/沧元图 (2023)",
+    "old": "沧元图",
+    "new": "沧元图 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "7c686f13d92c",
+    "path": "动漫/2022年-冬季番/关于我转生变成史莱姆这档事 (2022)",
+    "old": "关于我转生变成史莱姆这档事",
+    "new": "关于我转生变成史莱姆这档事 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "99eff9bcdbb5",
+    "path": "动漫/2023年-冬季番/异世界悠闲农家 (2023)",
+    "old": "异世界悠闲农家",
+    "new": "异世界悠闲农家 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a67f7db49eed",
+    "path": "动漫/2024年-夏季番/杖与剑的魔剑谭 (2024)",
+    "old": "杖与剑的魔剑谭",
+    "new": "杖与剑的魔剑谭 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "231180e7d816",
+    "path": "动漫/2024年-秋季番/时光代理人 (2024)",
+    "old": "时光代理人",
+    "new": "时光代理人 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "cfc71e9efcd2",
+    "path": "动漫/2024年-春季番/绝世战魂 (2024)",
+    "old": "绝世战魂",
+    "new": "绝世战魂 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "fc03f62333d2",
+    "path": "动漫/2024年-冬季番/佐佐木与文鸟小哔 (2024)",
+    "old": "佐佐木与文鸟小哔",
+    "new": "佐佐木与文鸟小哔 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "f1974b3f6399",
+    "path": "动漫/2023年-夏季番/独步万古 (2023)",
+    "old": "独步万古",
+    "new": "独步万古 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "109b95a1d5e2",
+    "path": "动漫/2024年-冬季番/异修罗 第二季 (2024)",
+    "old": "异修罗",
+    "new": "异修罗 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "e52291d67fcd",
+    "path": "动漫/2022年-夏季番/诛仙 (2022)",
+    "old": "诛仙",
+    "new": "诛仙 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "c65e8b6737b7",
+    "path": "动漫/2024年-冬季番/公主大人“拷问”的时间到了 第二季 (2024)",
+    "old": "公主大人“拷问”的时间到了",
+    "new": "公主大人“拷问”的时间到了 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "07be550c27db",
+    "path": "动漫/2024年-冬季番/婚戒物语 第二季 (2024)",
+    "old": "婚戒物语",
+    "new": "婚戒物语 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "fec83132ede8",
+    "path": "动漫/2024年-冬季番/魔都精兵的奴隶 (2024)",
+    "old": "魔都精兵的奴隶",
+    "new": "魔都精兵的奴隶 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "6cddd74999fa",
+    "path": "动漫/2023年-春季番/我心里危险的东西 第二季 (2023)",
+    "old": "我心里危险的东西",
+    "new": "我心里危险的东西 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "7a9b334dcdfa",
+    "path": "动漫/2024年-冬季番/星 (2024)",
+    "old": "星",
+    "new": "星 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "db47ab409051",
+    "path": "动漫/2023年-秋季番/偶像梦幻祭 (2023)",
+    "old": "偶像梦幻祭",
+    "new": "偶像梦幻祭 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "7c569d9af39b",
+    "path": "动漫/2023年-夏季番/奇异贤伴 黑色天使 (2023)",
+    "old": "奇异贤伴 黑色天使",
+    "new": "奇异贤伴 黑色天使 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "7564a5c047fc",
+    "path": "动漫/2022年-春季番/剑仙在此 (2022)",
+    "old": "剑仙在此",
+    "new": "剑仙在此 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "cd1b163361ae",
+    "path": "动漫/2023年-夏季番/无脑魔女 (2023)",
+    "old": "无脑魔女",
+    "new": "无脑魔女 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "38367b7e9640",
+    "path": "动漫/2024年-春季番/我们这一家NEXT (2024)",
+    "old": "我们这一家NEXT",
+    "new": "我们这一家NEXT 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d603e069cea0",
+    "path": "动漫/2023年-夏季番/百姓贵族 第二季 (2023)",
+    "old": "百姓贵族",
+    "new": "百姓贵族 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "9a4261f22e27",
+    "path": "动漫/2024年-秋季番/青之壬生浪 (2024)",
+    "old": "青之壬生浪",
+    "new": "青之壬生浪 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "4c9c61dca413",
+    "path": "动漫/2024年-夏季番/剑来 (2024)",
+    "old": "剑来",
+    "new": "剑来 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "dbf6d037661f",
+    "path": "动漫/2023年-冬季番/蓝色管弦乐 (2023)",
+    "old": "蓝色管弦乐",
+    "new": "蓝色管弦乐 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "09b14ca0d061",
+    "path": "动漫/2022年-春季番/间谍过家家 (2022)",
+    "old": "间谍过家家",
+    "new": "间谍过家家 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "9e79c6f27616",
+    "path": "动漫/2025年-秋季番/一拳超人 (2025)",
+    "old": "一拳超人",
+    "new": "一拳超人 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "3b8d91bca2de",
+    "path": "动漫/2024年-秋季番/怪物弹珠 (2024)",
+    "old": "怪物弹珠",
+    "new": "怪物弹珠 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "73b6023267ce",
+    "path": "动漫/2023年-冬季番/拥有超常技能的异世界流浪美食家 (2023)",
+    "old": "拥有超常技能的异世界流浪美食家",
+    "new": "拥有超常技能的异世界流浪美食家 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "4f91f8923f81",
+    "path": "动漫/2024年-春季番/转生为第七王子，随心所欲的魔法学习之路 (2024)",
+    "old": "转生为第七王子，随心所欲的魔法学习之路",
+    "new": "转生为第七王子，随心所欲的魔法学习之路 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "e41dd2b9b2d0",
+    "path": "动漫/2022年-秋季番/这个年纪还能当大侠吗 (2022)",
+    "old": "这个年纪还能当大侠吗",
+    "new": "这个年纪还能当大侠吗 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "ac21bc82b4b0",
+    "path": "动漫/2023年-秋季番/宝可梦 礼宾部 (2023)",
+    "old": "宝可梦 礼宾部",
+    "new": "宝可梦 礼宾部 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "be51fa346d56",
+    "path": "动漫/2024年-春季番/怪獣８号 (2024)",
+    "old": "怪獣８号",
+    "new": "怪獣８号 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "edcbb61ae1d9",
+    "path": "动漫/2022年-夏季番/神墓 (2022)",
+    "old": "神墓",
+    "new": "神墓 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "110dde4dd710",
+    "path": "动漫/2022年-夏季番/苍兰诀 (2022)",
+    "old": "苍兰诀",
+    "new": "苍兰诀 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "5e60edc228d7",
+    "path": "动漫/2024年-秋季番/噗妮露是可爱史莱姆 (2024)",
+    "old": "噗妮露是可爱史莱姆",
+    "new": "噗妮露是可爱史莱姆 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "83581f537679",
+    "path": "动漫/2027年-冬季番/坂本日常 第二季 (2027)",
+    "old": "坂本日常",
+    "new": "坂本日常 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "1ab127a5bda0",
+    "path": "动漫/2022年-冬季番/更衣人偶坠入爱河 第二季 (2022)",
+    "old": "更衣人偶坠入爱河",
+    "new": "更衣人偶坠入爱河 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "b82bf5c87d63",
+    "path": "动漫/2022年-夏季番/龙族 (2022)",
+    "old": "龙族",
+    "new": "龙族 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d82800e680b8",
+    "path": "动漫/2025年-夏季番/杀手旅店 (2025)",
+    "old": "杀手旅店",
+    "new": "杀手旅店 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "1690c9ededf5",
+    "path": "动漫/2022年-春季番/杜鹃的婚约 (2022)",
+    "old": "杜鹃的婚约",
+    "new": "杜鹃的婚约 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "40fff301e3f3",
+    "path": "动漫/2025年-夏季番/野生的大魔王出现了！ (2025)",
+    "old": "野生的大魔王出现了！",
+    "new": "野生的大魔王出现了！ 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "229963671ab6",
+    "path": "动漫/2022年-春季番/彻夜之歌 (2022)",
+    "old": "彻夜之歌",
+    "new": "彻夜之歌 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "55f16eceaae5",
+    "path": "动漫/2023年-秋季番/神选 (2023)",
+    "old": "神选",
+    "new": "神选 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "36eee741d027",
+    "path": "动漫/2022年-秋季番/影实！ (2022)",
+    "old": "影实！",
+    "new": "影实！ 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "28c9fce6cc20",
+    "path": "动漫/2023年-秋季番/极速车魂 第二季 (2023)",
+    "old": "极速车魂",
+    "new": "极速车魂 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "377ad4f5e0fb",
+    "path": "动漫/2023年-秋季番/放学后少年花子君 (2023)",
+    "old": "放学后少年花子君",
+    "new": "放学后少年花子君 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "958c4607062b",
+    "path": "动漫/2023年-秋季番/鸭乃桥论的禁忌推理 第二季 (2023)",
+    "old": "鸭乃桥论的禁忌推理",
+    "new": "鸭乃桥论的禁忌推理 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a5ea20c373bf",
+    "path": "动漫/2023年-秋季番/归还者的魔法要特别 (2023)",
+    "old": "归还者的魔法要特别",
+    "new": "归还者的魔法要特别 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "4824b853864a",
+    "path": "动漫/2023年-秋季番/七大罪 默示录的四骑士 第二季 (2023)",
+    "old": "七大罪 默示录的四骑士",
+    "new": "七大罪 默示录的四骑士 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "18802eae3387",
+    "path": "动漫/2023年-秋季番/腼腆英雄 (2023)",
+    "old": "腼腆英雄",
+    "new": "腼腆英雄 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "bb0922fb860e",
+    "path": "动漫/2023年-秋季番/药屋少女的呢喃 (2023)",
+    "old": "药屋少女的呢喃",
+    "new": "药屋少女的呢喃 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "72e8d4bc517d",
+    "path": "动漫/2023年-秋季番/全力兔子 (2023)",
+    "old": "全力兔子",
+    "new": "全力兔子 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "5ae3a30011e6",
+    "path": "动漫/2023年-秋季番/超超超超超喜欢你的100个女朋友 (2023)",
+    "old": "超超超超超喜欢你的100个女朋友",
+    "new": "超超超超超喜欢你的100个女朋友 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a5bfb2949b2b",
+    "path": "动漫/2023年-冬季番/师兄啊师兄 (2023)",
+    "old": "师兄啊师兄",
+    "new": "师兄啊师兄 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "59757c881dbe",
+    "path": "动漫/2023年-冬季番/Fate／Grand Order 藤丸立香想不明白 第4季 (2023)",
+    "old": "Fate／Grand Order 藤丸立香想不明白",
+    "new": "Fate／Grand Order 藤丸立香想不明白 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "8a8ef40c3d8f",
+    "path": "动漫/2023年-春季番/有兽焉 (2023)",
+    "old": "有兽焉",
+    "new": "有兽焉 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "cba07777ecbe",
+    "path": "动漫/2026年-冬季番/北斗神拳 拳王军杂兵们的挽歌 (2026)",
+    "old": "北斗神拳 拳王军杂兵们的挽歌",
+    "new": "北斗神拳 拳王军杂兵们的挽歌 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "28b05c05bcdd",
+    "path": "动漫/2023年-夏季番/死神 (2023)",
+    "old": "死神",
+    "new": "死神 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d02dda29402a",
+    "path": "动漫/2022年-春季番/骸骨骑士大人异世界冒险中 (2022)",
+    "old": "骸骨骑士大人异世界冒险中",
+    "new": "骸骨骑士大人异世界冒险中 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "111cca587617",
+    "path": "动漫/2024年-秋季番/魔法光源股份有限公司 (2024)",
+    "old": "魔法光源股份有限公司",
+    "new": "魔法光源股份有限公司 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "29ca0fbad49d",
+    "path": "动漫/2025年-春季番/乡下大叔成为剑圣 (2025)",
+    "old": "乡下大叔成为剑圣",
+    "new": "乡下大叔成为剑圣 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "9146928a48b6",
+    "path": "动漫/2024年-夏季番/擅长逃跑的殿下 (2024)",
+    "old": "擅长逃跑的殿下",
+    "new": "擅长逃跑的殿下 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d3af2a1075a8",
+    "path": "动漫/2022年-冬季番/​是王者啊？​ (2022)",
+    "old": "​是王者啊？​",
+    "new": "​是王者啊？​ 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "1dee820c5729",
+    "path": "动漫/2022年-冬季番/我爱我 (2022)",
+    "old": "我爱我",
+    "new": "我爱我 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "607d45106d71",
+    "path": "动漫/2022年-秋季番/我爱我 Part 2 (2022)",
+    "old": "我爱我 Part 2",
+    "new": "我爱我 第二季",
+    "rule": "normalize-season-marker",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "960bf1c815bb",
+    "path": "动漫/2022年-冬季番/测不准的阿波连同学 (2022)",
+    "old": "测不准的阿波连同学",
+    "new": "测不准的阿波连同学 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "3ec9066c5620",
+    "path": "动漫/2022年-冬季番/永生 (2022)",
+    "old": "永生",
+    "new": "永生 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "559d06044756",
+    "path": "动漫/2022年-冬季番/小魔头暴露啦！ (2022)",
+    "old": "小魔头暴露啦！",
+    "new": "小魔头暴露啦！ 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "41907399a650",
+    "path": "动漫/2022年-冬季番/武映三千道 (2022)",
+    "old": "武映三千道",
+    "new": "武映三千道 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a39688cbc455",
+    "path": "动漫/2022年-秋季番/豆吉豆子的家里蹲日常 (2022)",
+    "old": "豆吉豆子的家里蹲日常",
+    "new": "豆吉豆子的家里蹲日常 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "38a7fe6ae8b7",
+    "path": "动漫/2022年-秋季番/机动战士高达 水星的魔女 (2022)",
+    "old": "机动战士高达 水星的魔女",
+    "new": "机动战士高达 水星的魔女 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "4b3321f1deee",
+    "path": "动漫/2026年-秋季番/肥志百科 第15季 (2026)",
+    "old": "肥志百科",
+    "new": "肥志百科 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "3ddcf6ae9db6",
+    "path": "动漫/2024年-春季番/战队大失格 第二季 (2024)",
+    "old": "战队大失格",
+    "new": "战队大失格 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "e6d756d99fc2",
+    "path": "动漫/2024年-春季番/防风少年 (2024)",
+    "old": "防风少年",
+    "new": "防风少年 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d8742f731f90",
+    "path": "动漫/2025年-春季番/正义使者 -我的英雄学院 ILLEGALS- (2025)",
+    "old": "正义使者 -我的英雄学院 ILLEGALS-",
+    "new": "正义使者 -我的英雄学院 ILLEGALS- 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "ecdf5acf279d",
+    "path": "动漫/2024年-夏季番/小市民系列 (2024)",
+    "old": "小市民系列",
+    "new": "小市民系列 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "289580b0d87f",
+    "path": "动漫/2023年-春季番/火凤燎原 (2023)",
+    "old": "火凤燎原",
+    "new": "火凤燎原 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d9205153b217",
+    "path": "动漫/2024年-夏季番/金肉人 完美超人始祖篇 第二季 (2024)",
+    "old": "金肉人 完美超人始祖篇",
+    "new": "金肉人 完美超人始祖篇 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "3622a26de6ee",
+    "path": "动漫/2023年-夏季番/我的幸福婚姻 (2023)",
+    "old": "我的幸福婚姻",
+    "new": "我的幸福婚姻 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "42fd75a2b702",
+    "path": "动漫/2024年-夏季番/监禁区域LevelX (2024)",
+    "old": "监禁区域LevelX",
+    "new": "监禁区域LevelX 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "d00843d81d42",
+    "path": "动漫/2024年-春季番/无名记忆 (2024)",
+    "old": "无名记忆",
+    "new": "无名记忆 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "33f58fe19ad1",
+    "path": "动漫/2024年-春季番/约会大作战 第五季 (2024)",
+    "old": "约会大作战",
+    "new": "约会大作战 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "b7c69026c74a",
+    "path": "动漫/2022年-春季番/青之芦苇 (2022)",
+    "old": "青之芦苇",
+    "new": "青之芦苇 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "0688ef17dc88",
+    "path": "动漫/2022年-春季番/小鸟之翼 -高尔夫少女的故事- (2022)",
+    "old": "小鸟之翼 -高尔夫少女的故事-",
+    "new": "小鸟之翼 -高尔夫少女的故事- 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "6f5fbcbceec9",
+    "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)",
+    "old": "乱马1_2",
+    "new": "乱马1_2 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a505785e0db2",
+    "path": "动漫/2022年-夏季番/食草老龙被冠以恶龙之名 (2022)",
+    "old": "食草老龙被冠以恶龙之名",
+    "new": "食草老龙被冠以恶龙之名 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "1b17f82ba7b1",
+    "path": "动漫/2023年-冬季番/左手上篮 (2023)",
+    "old": "左手上篮",
+    "new": "左手上篮 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "3c81f893597a",
+    "path": "动漫/2024年-春季番/成何体统 (2024)",
+    "old": "成何体统",
+    "new": "成何体统 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "bd45b5d5f1d2",
+    "path": "动漫/2026年-秋季番/猫猫的呢喃 第三季 (2026)",
+    "old": "猫猫的呢喃",
+    "new": "猫猫的呢喃 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "0e14376cf142",
+    "path": "动漫/2026年-冬季番/葬送的芙莉莲 ～●●的魔法～ (2026)",
+    "old": "葬送的芙莉莲 ～●●的魔法～",
+    "new": "葬送的芙莉莲 ～●●的魔法～ 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "ddb303a13f9f",
+    "path": "动漫/2023年-夏季番/葬送的芙莉莲 (2023)",
+    "old": "葬送的芙莉莲",
+    "new": "葬送的芙莉莲 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "2957c3447e7a",
+    "path": "动漫/2022年-夏季番/赛博朋克：边缘行者 (2022)",
+    "old": "赛博朋克：边缘行者",
+    "new": "赛博朋克：边缘行者 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "57d8a118bfa3",
+    "path": "动漫/2026年-秋季番/黑色五叶草 第二季 (2026)",
+    "old": "黑色五叶草",
+    "new": "黑色五叶草 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "6cd8ca156ee9",
+    "path": "动漫/2026年-秋季番/狂王 第2季 (2026)",
+    "old": "狂王",
+    "new": "狂王 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "4a58a11bd3d4",
+    "path": "动漫/2024年-春季番/转生贵族凭鉴定技能扭转人生 (2024)",
+    "old": "转生贵族凭鉴定技能扭转人生",
+    "new": "转生贵族凭鉴定技能扭转人生 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "c305a10f3251",
+    "path": "动漫/2023年-春季番/【我推的孩子】 (2023)",
+    "old": "【我推的孩子】",
+    "new": "【我推的孩子】 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a7c7905bca4d",
+    "path": "动漫/2023年-夏季番/修罗武神 (2023)",
+    "old": "修罗武神",
+    "new": "修罗武神 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "511e59a6344a",
+    "path": "动漫/2023年-春季番/地狱乐 (2023)",
+    "old": "地狱乐",
+    "new": "地狱乐 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "2b8f08000fba",
+    "path": "动漫/2022年-夏季番/转生就是剑 (2022)",
+    "old": "转生就是剑",
+    "new": "转生就是剑 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "579630ab5182",
+    "path": "动漫/2023年-冬季番/冰剑的魔术师将要统一世界 (2023)",
+    "old": "冰剑的魔术师将要统一世界",
+    "new": "冰剑的魔术师将要统一世界 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "b65b59676c42",
+    "path": "动漫/2022年-夏季番/神澜奇域无双珠 (2022)",
+    "old": "神澜奇域无双珠",
+    "new": "神澜奇域无双珠 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "cf55f3b08e6e",
+    "path": "动漫/2023年-冬季番/尼尔：自动人形 Ver1.1a (2023)",
+    "old": "尼尔：自动人形 Ver1.1a",
+    "new": "尼尔：自动人形 Ver1.1a 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "3a73c82158d7",
+    "path": "动漫/2022年-夏季番/卡片战斗先导者 will+Dress 第二季 (2022)",
+    "old": "卡片战斗先导者 will+Dress",
+    "new": "卡片战斗先导者 will+Dress 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "674e8f23dc63",
+    "path": "动漫/2022年-夏季番/5亿年按钮～菅原壮太的超短篇～ (2022)",
+    "old": "5亿年按钮～菅原壮太的超短篇～",
+    "new": "5亿年按钮～菅原壮太的超短篇～ 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "359560fa4d7f",
+    "path": "动漫/2022年-夏季番/少年白马醉春风 (2022)",
+    "old": "少年白马醉春风",
+    "new": "少年白马醉春风 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "0e72c1c0004e",
+    "path": "动漫/2023年-春季番/区区不才，在下野怪 (2023)",
+    "old": "区区不才，在下野怪",
+    "new": "区区不才，在下野怪 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "a1d80636560c",
+    "path": "动漫/2023年-春季番/女神咖啡厅 第二季 (2023)",
+    "old": "女神咖啡厅",
+    "new": "女神咖啡厅 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "34e3f2684e57",
+    "path": "动漫/2023年-春季番/赘婿 (2023)",
+    "old": "赘婿",
+    "new": "赘婿 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  },
+  {
+    "id": "f92a9a1e2ce3",
+    "path": "动漫/2023年-夏季番/第一序列 (2023)",
+    "old": "第一序列",
+    "new": "第一序列 第一季",
+    "rule": "append-first-season",
+    "source": "catalog-title-normalization"
+  }
+]
