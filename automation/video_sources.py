@@ -518,8 +518,11 @@ def _mikan_bangumi_items(aliases, year=None):
             ent = _pick_mikan_entry(entries, aliases)
             if not ent:
                 continue
-            page = urllib.request.urlopen(urllib.request.Request(
-                base + ent["href"], headers={"User-Agent": UA, "Accept": "text/html,*/*"}), timeout=20).read().decode("utf-8", "ignore")
+            try:
+                page = urllib.request.urlopen(urllib.request.Request(
+                    base + ent["href"], headers={"User-Agent": UA, "Accept": "text/html,*/*"}), timeout=20).read().decode("utf-8", "ignore")
+            except Exception:
+                page = ""
             out = []
             for gm in re.finditer(r'<a[^>]*class="subgroup-name[^"]*"[^>]*data-anchor="#(\d+)"[^>]*>(.*?)</a>', page, re.S):
                 gid = gm.group(1)
