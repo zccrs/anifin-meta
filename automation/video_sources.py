@@ -177,6 +177,9 @@ CATALOG = "catalog.json.gz"
 UA = "AnifinMetadata/1.0 (+https://github.com/zccrs/anifin-meta)"
 
 
+EXTRA_SITES = ("anime_garden", "anibt")
+
+
 def rss_items(data):
     root = ET.fromstring(data)
     if root.tag.rsplit("}", 1)[-1] not in ("rss", "RDF", "feed"):
@@ -540,18 +543,94 @@ def _mikan_bangumi_items(aliases):
     return []
 
 
+def _work_bgm_id(root, work):
+    try:
+        txt = (Path(root) / str(work.get("path") or "") / "tvshow.nfo").read_text(encoding="utf-8", errors="ignore")
+        m = re.search(r"<bangumiid>\s*(\d+)\s*</bangumiid>", txt, re.I)
+        if not m:
+            m = re.search(r"bgm\.tv/subject/(\d+)", txt)
+        return m.group(1) if m else ""
+    except Exception:
+        return ""
+
+
+def _anime_garden_items(bgm_id, api_host="https://api.animes.garden"):
+    if not bgm_id:
+        return []
+    data = urllib.parse.urlencode({"subject": str(bgm_id), "pageSize": "200", "duplicate": "false"}).encode()
+    req = urllib.request.Request(api_host.rstrip("/") + "/resources", data=data,
+                                 headers={"User-Agent": UA, "Accept": "application/json",
+                                          "Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        d = json.loads(urllib.request.urlopen(req, timeout=20).read() or b"{}")
+    except Exception:
+        return []
+    out = []
+    for x in d.get("resources") or []:
+        if not isinstance(x, dict):
+            continue
+        title = str(x.get("title") or "").strip()
+        magnet = str(x.get("magnet") or "").strip()
+        if not title or not magnet:
+            continue
+        fansub = x.get("fansub") if isinstance(x.get("fansub"), dict) else {}
+        out.append({"title": title, "torrent": magnet, "infohash": "", "size": x.get("size") or 0,
+                    "link": str(x.get("href") or ""), "pub": str(x.get("createdAt") or ""),
+                    "subgroup": str(fansub.get("name") or "")})
+    return out
+
+
+def _anibt_items(bgm_id, host="https://anibt.net"):
+    if not bgm_id:
+        return []
+    url = host.rstrip("/") + "/api/anime/groups?" + urllib.parse.urlencode({"bgmId": str(bgm_id)})
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+        d = json.loads(urllib.request.urlopen(req, timeout=20).read() or b"{}")
+    except Exception:
+        return []
+    data = d.get("data") if isinstance(d.get("data"), dict) else {}
+    out = []
+    for g in data.get("groups") or []:
+        if not isinstance(g, dict):
+            continue
+        gname = str(g.get("name") or "")
+        for x in g.get("items") or []:
+            if not isinstance(x, dict):
+                continue
+            title = str(x.get("title") or "").strip()
+            magnet = str(x.get("magnet") or "").strip()
+            if not title or not magnet:
+                continue
+            out.append({"title": title, "torrent": magnet, "infohash": "", "size": x.get("size") or 0,
+                        "link": "", "pub": str(x.get("publishedAt") or ""), "subgroup": gname})
+    return out
+
+
 def collect_work(root, work, missing, search_fn=search):
+
 
     aliases = aliases_for(root, work)
     found = {}
     errors = []
     seasons = {s for s, n in missing}
     season_map = season_mapping(work, seasons)
-    for site in SITES:
+    bgm_id = _work_bgm_id(root, work)
+    for site in list(SITES) + list(EXTRA_SITES):
         items = []
+        trusted = False
         if site == "mikan_cn" and search_fn is search:
             items = _mikan_bangumi_items(aliases)
             aliases_to_search = []
+            trusted = True
+        elif site == "anime_garden" and search_fn is search:
+            items = _anime_garden_items(bgm_id)
+            aliases_to_search = []
+            trusted = True
+        elif site == "anibt" and search_fn is search:
+            items = _anibt_items(bgm_id)
+            aliases_to_search = []
+            trusted = True
         else:
             aliases_to_search = aliases[:6]
         for alias in aliases_to_search:
@@ -571,7 +650,7 @@ def collect_work(root, work, missing, search_fn=search):
             usable = False
             for item in got:
                 t = str(item.get("title") or "")
-                if not matches_title(t, aliases):
+                if not trusted and not matches_title(t, aliases):
                     continue
                 if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", t, re.I):
                     continue
@@ -582,7 +661,7 @@ def collect_work(root, work, missing, search_fn=search):
                     break
         for item in items:
             title = str(item.get("title") or "")
-            if not matches_title(title, aliases):
+            if not trusted and not matches_title(title, aliases):
                 continue
             if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", title, re.I):
                 continue
@@ -641,7 +720,7 @@ def source_document(work, season, episode, sources):
     }
 
 
-def plan(root, extra_paths, now, limit, search_fn=search, catalog=None):
+def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_works=False):
     root = Path(root)
     extra_paths = set(extra_paths)
     new_sources = {p[:-5] + ".sources.json" for p in extra_paths if p.endswith(".strm")}
@@ -652,7 +731,11 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None):
     entries = state.setdefault("works", {})
     files, existing = episode_files(root, extra_paths)
     tasks = []
-    airing_ids = MC.airing_ids(root)
+    airing_ids = None if all_works else MC.airing_ids(root)
+    try:
+        retry_hours_plan = float(os.environ.get("ANIFIN_SOURCE_RETRY_HOURS") or "168")
+    except ValueError:
+        retry_hours_plan = 168.0
     for work in catalog["works"]:
         if airing_ids is not None and str(work.get("id")) not in airing_ids:
             continue
@@ -669,8 +752,14 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None):
         prev = entries.get(work["id"], {})
         old_missing = {tuple(x) for x in prev.get("missing", [])}
         new = set(missing) - old_missing
-        if prev and not new and now < int(prev.get("retry_after", 0)):
-            continue
+        if prev and not new:
+            retry_after = int(prev.get("retry_after", 0) or 0)
+            last_attempt = int(prev.get("last_attempt", 0) or 0)
+            # 历史全量轮转时，旧代码留下的 7 天退避不应继续挡住重试；按当前重试窗口重新判断
+            if all_works and last_attempt and now >= last_attempt + int(retry_hours_plan * 3600):
+                retry_after = 0
+            if now < retry_after:
+                continue
         priority = 0 if new_sources.intersection(missing.values()) else 1 if prev and new else 2
         tasks.append((priority, int(prev.get("last_attempt", 0)), work["id"], work, missing))
     def _task_key(t):
@@ -730,10 +819,11 @@ def main():
     parser.add_argument("--paths-file")
     parser.add_argument("--limit", type=int, default=30)
     parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--all", action="store_true", help="扫描全部作品（不仅 airing.json 在播）")
     args = parser.parse_args()
     root = Path(args.root).resolve()
     extra = Path(args.input_paths).read_bytes().decode().split("\0") if args.input_paths else []
-    writes = plan(root, extra, int(time.time()), max(0, args.limit))
+    writes = plan(root, extra, int(time.time()), max(0, args.limit), all_works=args.all)
     if args.apply:
         MC.apply_writes(root, writes)
         if args.paths_file:

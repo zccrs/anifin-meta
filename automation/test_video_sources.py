@@ -239,7 +239,7 @@ class SourcesTests(unittest.TestCase):
                 raise TimeoutError()
             found, errors = vs.collect_work(root, work, {(1, 1)}, dead)
             self.assertEqual(found, {})
-            self.assertEqual(len(calls), len(vs.SITES))
+            self.assertEqual(len(calls), len(vs.SITES) + len(vs.EXTRA_SITES))
             self.assertTrue(all("TimeoutError" in e for e in errors))
 
 if __name__ == "__main__":
