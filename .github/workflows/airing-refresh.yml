@@ -47,6 +47,10 @@ jobs:
           if ! git diff --quiet -- airing.json; then
             git add airing.json
           fi
+          python automation/sync_airing_episodes.py --apply --paths-file "$RUNNER_TEMP/episode-paths"
+          if [[ -s "$RUNNER_TEMP/episode-paths" ]]; then
+            cat "$RUNNER_TEMP/episode-paths" >> "$RUNNER_TEMP/paths"
+          fi
           python automation/video_sources.py --apply --limit 8 --paths-file "$RUNNER_TEMP/source-paths"
           cat "$RUNNER_TEMP/source-paths" >> "$RUNNER_TEMP/paths"
           python automation/sync_danmaku.py --apply --limit 3 --paths-file "$RUNNER_TEMP/danmaku-paths"

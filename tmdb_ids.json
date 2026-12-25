@@ -11490,5 +11490,81 @@
     "year": "2026",
     "source": "anilist",
     "anilist": "209872"
+  },
+  "1741d55b5a9f": {
+    "tmdb": "283428",
+    "source": "existing"
+  },
+  "597f5fff0e3c": {
+    "tmdb": "207347",
+    "source": "existing"
+  },
+  "c91c1f077275": {
+    "tmdb": "127532",
+    "source": "existing"
+  },
+  "1333aa76293b": {
+    "tmdb": "237529",
+    "source": "existing"
+  },
+  "2520553b1cc9": {
+    "tmdb": "280049",
+    "source": "existing"
+  },
+  "ccd170e2045a": {
+    "tmdb": "278043",
+    "source": "existing"
+  },
+  "7abb6b81fa72": {
+    "tmdb": "254492",
+    "source": "existing"
+  },
+  "2283493699db": {
+    "tmdb": "243140",
+    "source": "existing"
+  },
+  "035da54779e3": {
+    "tmdb": "237150",
+    "source": "existing"
+  },
+  "dbb3bd0d791e": {
+    "tmdb": "138948",
+    "source": "existing"
+  },
+  "4633272b0c5a": {
+    "tmdb": "194986",
+    "source": "existing"
+  },
+  "7187e8f460dd": {
+    "tmdb": "35442",
+    "title": "卡片战斗先导者",
+    "year": "2024",
+    "source": "search",
+    "cands": [
+      "35442",
+      "106301",
+      "107974"
+    ]
+  },
+  "ba6187d63393": {
+    "tmdb": "65931",
+    "title": "文豪野犬 第四季",
+    "year": "2023",
+    "source": "validated",
+    "cands": [
+      "65931",
+      "110837"
+    ],
+    "query": "文豪野犬",
+    "kind": "tv"
+  },
+  "3a3199b9e915": {
+    "tmdb": "106301",
+    "title": "卡片战斗先导者 will+Dress 第二季",
+    "year": "2023",
+    "source": "search",
+    "cands": [
+      "106301"
+    ]
   }
 }
