@@ -16,7 +16,11 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
+
+import meta_core as MC
+import sync_bangumi as SB
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36"
@@ -41,6 +45,59 @@ def _date(value):
 
 def _strip(text):
     return html.unescape(re.sub(r"<[^>]+>", " ", text or "")).strip()
+
+
+def _season_number_text(value):
+    """Extract a season number from a Bangumi subject title."""
+    t = str(value or "")
+    m = re.search(r"第\s*([0-9一二三四五六七八九十]+)\s*[季部期]", t)
+    if not m:
+        m = re.search(r"Season\s*(\d+)", t, re.I)
+    if not m:
+        return 0
+    v = m.group(1)
+    if v.isdigit():
+        return int(v)
+    return {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7,
+            "八": 8, "九": 9, "十": 10}.get(v, 0)
+
+
+def _work_season(work):
+    """Season number of the work's primary catalog season (seasons[0].season first)."""
+    seasons = work.get("seasons") or []
+    for item in seasons:
+        if isinstance(item, dict) and item.get("season") is not None:
+            try:
+                return int(item["season"])
+            except (TypeError, ValueError):
+                pass
+    try:
+        return int(work.get("season_number") or 1)
+    except (TypeError, ValueError):
+        return 1
+
+
+def _target_season(work):
+    """Return (season_number, season_dict) for the work's primary season."""
+    seasons = work.get("seasons") or []
+    want = _work_season(work)
+    for item in seasons:
+        if not isinstance(item, dict):
+            continue
+        try:
+            if int(item.get("season") or 1) == want:
+                return want, item
+        except (TypeError, ValueError):
+            continue
+    for item in seasons:
+        if isinstance(item, dict):
+            try:
+                return int(item.get("season") or 1), item
+            except (TypeError, ValueError):
+                continue
+    season = {"season": want, "episodes": []}
+    work["seasons"] = [season]
+    return want, season
 
 
 def parse_tmdb_season(page, season):
@@ -74,98 +131,224 @@ def _ep_rows(work):
     return rows
 
 
+def _select_new(candidates, existing_eps, today):
+    """Filter upstream candidates down to genuinely new, already-aired episodes.
+
+    * Skip entirely when there is no baseline (no existing episodes and no dates):
+      otherwise a missing ``latest`` date would re-append the whole season.
+    * Always diff by episode number, and additionally require air dates newer than
+      the latest existing air date when dates are available.
+    """
+    existing_nums = set()
+    existing_dates = []
+    for e in existing_eps or []:
+        if not isinstance(e, dict):
+            continue
+        num = str(e.get("ep", "")).strip()
+        if num.isdigit():
+            existing_nums.add(int(num))
+        aired = _date(e.get("aired"))
+        if aired:
+            existing_dates.append(aired)
+    latest = max(existing_dates) if existing_dates else ""
+    if not existing_nums and not latest:
+        return []
+    out, seen = [], set()
+    for item in sorted(candidates or [], key=lambda x: (x.get("aired") or "", int(x.get("ep") or 0))):
+        try:
+            ep = int(item.get("ep") or 0)
+        except (TypeError, ValueError):
+            continue
+        aired = _date(item.get("aired"))
+        if ep <= 0 or ep in existing_nums or ep in seen:
+            continue
+        if not aired or aired > today:
+            continue
+        if latest and aired <= latest:
+            continue
+        seen.add(ep)
+        out.append(item)
+    return out
+
+
 def _tmdb_new(work, today):
     tid = str(work.get("tmdb") or "").strip()
     if not tid.isdigit():
         return []
-    rows = _ep_rows(work)
-    dates = {r["aired"] for r in rows if r["aired"]}
-    latest = max(dates) if dates else ""
-    season = int(work.get("season_number") or (work.get("seasons") or [{}])[0].get("season") or 1)
-    candidates = [season] + ([1] if season != 1 else [])
-    for sn in candidates:
+    season, target = _target_season(work)
+    try:
+        page = _http(f"https://www.themoviedb.org/tv/{tid}/season/{season}?language=zh-CN").decode("utf-8", "ignore")
+    except Exception:
+        return []
+    eps = parse_tmdb_season(page, season)
+    if not eps:
+        return []
+    return _select_new(eps, target.get("episodes") or [], today)
+
+
+def _known_bangumi_id(work, root):
+    """Reuse an existing bangumi-state mapping or tvshow.nfo bangumiid when present."""
+    wid = str(work.get("id") or "")
+    if root is not None and wid:
+        state = MC.load_json(Path(root) / "automation" / "bangumi-state.json")
+        subjects = state.get("subjects") if isinstance(state, dict) else None
+        if isinstance(subjects, dict):
+            for sid in sorted(subjects, key=lambda x: str(x)):
+                item = subjects[sid]
+                if isinstance(item, dict) and str(item.get("work_id") or "") == wid:
+                    return str(sid)
+    path = str(work.get("path") or "").strip()
+    if root is not None and path:
+        nfo = Path(root) / path / "tvshow.nfo"
         try:
-            page = _http(f"https://www.themoviedb.org/tv/{tid}/season/{sn}?language=zh-CN").decode("utf-8", "ignore")
-        except Exception:
-            continue
-        eps = parse_tmdb_season(page, sn)
-        if not eps:
-            continue
-        new = [e for e in eps if e["aired"] and e["aired"] > latest and e["aired"] <= today]
-        if new:
-            return new
-    return []
+            node = ET.parse(nfo).getroot()
+            bangumi = node.findtext("bangumiid") or ""
+            if not bangumi:
+                bangumi = next((n.text or "" for n in node.findall("uniqueid")
+                                if n.get("type", "").lower() == "bangumi"), "")
+            if str(bangumi).strip():
+                return str(bangumi).strip()
+        except (OSError, ET.ParseError):
+            pass
+    return ""
 
 
-def _bangumi_new(work, today):
+def _bangumi_new(work, today, root=None):
     title = str(work.get("title") or work.get("name") or "").strip()
     if not title:
         return []
-    base = re.sub(r"\s*第\s*[0-9一二三四五六七八九十百]+\s*[季部期].*$", "", title).strip()
-    base = re.sub(r"\s*(?:Season|S)\s*\d+.*$", "", base, flags=re.I).strip() or title
-    try:
-        q = urllib.parse.quote(base)
-        data = json.loads(_http(f"https://api.bgm.tv/search/subject/{q}?type=2&responseGroup=small&max_results=5", timeout=15))
-        subs = data.get("list") if isinstance(data, dict) else (data or [])
-        sid = None
-        year = str(work.get("year") or "")
-        scored = []
-        for x in subs or []:
-            nm = str(x.get("name_cn") or x.get("name") or "")
-            if not nm:
-                continue
-            if title and (nm == title or title in nm):
-                sc = 30
-            elif base and base in nm:
-                sc = 10
-            else:
-                continue
-            if year and x.get("air_date") and str(x.get("air_date"))[:4] != year:
-                sc -= 5
-            scored.append((sc, x.get("id")))
-        scored.sort(key=lambda z: -z[0])
-        if scored:
+    sid = _known_bangumi_id(work, root)
+    if not sid:
+        base = re.sub(r"\s*第\s*[0-9一二三四五六七八九十百]+\s*[季部期].*$", "", title).strip()
+        base = re.sub(r"\s*(?:Season|S)\s*\d+.*$", "", base, flags=re.I).strip() or title
+        season = _work_season(work)
+        try:
+            q = urllib.parse.quote(base)
+            data = json.loads(_http(f"https://api.bgm.tv/search/subject/{q}?type=2&responseGroup=small&max_results=5", timeout=15))
+            subs = data.get("list") if isinstance(data, dict) else (data or [])
+            year = str(work.get("year") or "")
+            scored = []
+            for x in subs or []:
+                nm = str(x.get("name_cn") or x.get("name") or "")
+                if not nm:
+                    continue
+                if title and (nm == title or title in nm):
+                    sc = 30
+                elif base and base in nm:
+                    sc = 10
+                else:
+                    continue
+                cand_season = _season_number_text(nm)
+                if not cand_season:
+                    cand_season = _season_number_text(x.get("name"))
+                if season > 1:
+                    if cand_season != season:
+                        continue
+                elif cand_season not in (0, 1):
+                    continue
+                if year and x.get("air_date") and str(x.get("air_date"))[:4] != year:
+                    sc -= 5
+                scored.append((sc, x.get("id")))
+            scored.sort(key=lambda z: -z[0])
+            if not scored:
+                return []
             sid = scored[0][1]
-        if not sid:
+        except Exception:
             return []
+    if not sid:
+        return []
+    try:
         eps = json.loads(_http(f"https://api.bgm.tv/v0/episodes?subject_id={sid}&type=0&limit=100&offset=0", timeout=45))
-        rows = _ep_rows(work)
-        latest = max([r["aired"] for r in rows if r["aired"]] or [""])
-        out = []
+        _, target = _target_season(work)
+        candidates = []
         for e in eps.get("data") or []:
             ep = int(e.get("sort") or e.get("ep") or 0)
             ad = _date(e.get("airdate"))
-            if ep and ad and ad > latest and ad <= today:
-                out.append({"ep": ep, "name": str(e.get("name") or f"第{ep}集"), "plot": "",
-                            "aired": ad, "rating": ""})
-        return sorted(out, key=lambda x: x["air_date"] if "air_date" in x else x["aired"])
+            if ep and ad:
+                candidates.append({"ep": ep, "name": str(e.get("name") or f"第{ep}集"),
+                                   "plot": "", "aired": ad, "rating": ""})
+        return _select_new(candidates, target.get("episodes") or [], today)
     except Exception:
         return []
 
 
-def sync_work(work, today):
-    new = _tmdb_new(work, today) or _bangumi_new(work, today)
+def _episode_nfo(work, ep, season):
+    return SB.xml_bytes("episodedetails", [
+        ("title", ep.get("name")), ("plot", ep.get("plot")), ("rating", ep.get("rating")),
+        ("year", work.get("year")), ("showtitle", work.get("title")),
+        ("episode", ep.get("ep")), ("season", season), ("aired", ep.get("aired"))])
+
+
+def _episode_prefix(tracked, path, season):
+    pattern = re.compile(r"^" + re.escape(path) + rf"/Season {season:02d}/(.+) - S{season:02d}E\d+\.strm$")
+    for rel in sorted(tracked or ()):
+        m = pattern.match(str(rel))
+        if m:
+            return m.group(1)
+    return ""
+
+
+def _put_sidecar(root, writes, tracked, rel, data):
+    """Write a placeholder sidecar without overwriting tracked or existing files."""
+    if rel in (tracked or ()) or rel in writes:
+        return False
+    if root is not None and (Path(root) / rel).exists():
+        return False
+    writes[rel] = data
+    return True
+
+
+def sync_work(work, today, root=None, writes=None, tracked=None):
+    """Append newly aired episodes to ``work``; optionally stage placeholder sidecars."""
+    new = _tmdb_new(work, today) or _bangumi_new(work, today, root=root)
     if not new:
         return 0
-    rows = _ep_rows(work)
-    max_ep = max([r["ep"] for r in rows] or [0])
-    target = None
-    for si, s in enumerate(work.get("seasons") or []):
-        if isinstance(s, dict) and int(s.get("season") or si + 1) == int((work.get("seasons") or [{}])[0].get("season") or 1):
-            target = s
-            break
-    if target is None:
-        target = (work.get("seasons") or [{"season": 1, "episodes": []}])[0]
+    season_num, target = _target_season(work)
     eps = target.setdefault("episodes", [])
+    existing = set()
+    max_ep = 0
+    for e in eps:
+        if not isinstance(e, dict):
+            continue
+        num = str(e.get("ep", "")).strip()
+        if num.isdigit():
+            existing.add(int(num))
+            max_ep = max(max_ep, int(num))
+    path = str(work.get("path") or "").strip()
+    if tracked is None:
+        tracked = MC.git_tracked_paths(root) if root is not None else set()
+    prefix = _episode_prefix(tracked, path, season_num) or str(work.get("title") or "episode")
+    if writes is None:
+        writes = {}
     added = 0
-    for item in sorted(new, key=lambda x: x.get("aired") or ""):
-        max_ep += 1
-        eps.append({"ep": max_ep, "name": item.get("name") or f"第{max_ep}集",
-                     "plot": item.get("plot") or "", "aired": item.get("aired") or "",
-                     "rating": item.get("rating") or "", "thumb": ""})
+    for item in sorted(new, key=lambda x: (x.get("aired") or "", int(x.get("ep") or 0))):
+        try:
+            num = int(item.get("ep") or 0)
+        except (TypeError, ValueError):
+            num = 0
+        if num <= 0 or num in existing:
+            num = max_ep + 1
+        if num in existing:
+            continue
+        ep = {"ep": num, "name": item.get("name") or f"第{num}集",
+              "plot": item.get("plot") or "", "aired": item.get("aired") or "",
+              "rating": item.get("rating") or "", "thumb": ""}
+        eps.append(ep)
+        existing.add(num)
+        max_ep = max(max_ep, num)
         added += 1
+        if root is not None and path:
+            stem = f"{path}/Season {season_num:02d}/{prefix} - S{season_num:02d}E{num:02d}"
+            _put_sidecar(root, writes, tracked, stem + ".nfo", _episode_nfo(work, ep, season_num))
+            _put_sidecar(root, writes, tracked, stem + ".strm",
+                         f"{SB.BASE}/v/placeholder/{work.get('id')}/S{season_num:02d}E{num:02d}\n".encode())
     if added:
-        work["episodes"] = len(eps)
+        eps.sort(key=lambda e: int(e.get("ep") or 0) if str(e.get("ep", "")).isdigit() else 0)
+        total = 0
+        for se in work.get("seasons") or []:
+            if isinstance(se, dict):
+                total += len(se.get("episodes") or [])
+        work["episodes"] = max(int(work.get("episodes") or 0), total)
     return added
 
 
@@ -191,24 +374,27 @@ def main():
     cand = [w for w in works if not airing or str(w.get("id")) in airing]
     if args.limit:
         cand = cand[:args.limit]
+    tracked = MC.git_tracked_paths(root)
+    writes = {}
     total = changed = 0
     for w in cand:
         try:
-            n = sync_work(w, today)
+            n = sync_work(w, today, root=root, writes=writes, tracked=tracked)
         except Exception:
             n = 0
         if n:
             total += n
             changed += 1
             print(f"{w.get('title')}: +{n}")
-    if args.apply and total:
+    if total:
+        catalog["count"] = len(works)
         raw = json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-        tmp = cat_path.with_name(cat_path.name + ".tmp")
-        tmp.write_bytes(gzip.compress(raw, mtime=0))
-        tmp.replace(cat_path)
+        writes["catalog.json.gz"] = gzip.compress(raw, mtime=0)
+    if args.apply and total:
+        MC.apply_writes(root, writes)
         if args.paths_file:
             args.paths_file.parent.mkdir(parents=True, exist_ok=True)
-            args.paths_file.write_text("catalog.json.gz\n")
+            args.paths_file.write_bytes(MC.paths_bytes(writes))
         print(f"catalog updated: works={changed}, new episodes={total}")
     else:
         print(f"dry-run: works={changed}, new episodes={total}")

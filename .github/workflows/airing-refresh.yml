@@ -32,6 +32,7 @@ jobs:
             /platforms.json
             /bangumi_tmdb.json
             /tmdb_ids.json
+            /provenance/
             /动漫/**/tvshow.nfo
             /airing.json
           sparse-checkout-cone-mode: false
