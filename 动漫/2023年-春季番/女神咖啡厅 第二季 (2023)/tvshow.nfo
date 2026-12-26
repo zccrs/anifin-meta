@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
   <title>女神咖啡厅 第一季</title>
-  <originaltitle>女神咖啡厅 第二季</originaltitle>
+  <originaltitle>女神咖啡厅</originaltitle>
+  <season_label>第一季</season_label>
+  <season_number>1</season_number>
+  <series_title>女神咖啡厅</series_title>
+  <series_id>tmdb:209707</series_id>
   <year>2023</year>
   <plot>——某处海边，有家古老的咖啡店
 在那里......似乎存在着女神——
@@ -15,6 +19,7 @@
   <rating>6.2</rating>
   <uniqueid type="tmdb" default="true">209707</uniqueid>
   <tmdbid>209707</tmdbid>
+  <bangumiid>398943</bangumiid>
   <uniqueid type="imdb">tt22087138</uniqueid>
   <imdbid>tt22087138</imdbid>
   <genre>爱情</genre>

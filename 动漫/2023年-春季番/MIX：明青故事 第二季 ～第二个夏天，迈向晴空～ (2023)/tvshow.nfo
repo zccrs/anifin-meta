@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <tv>
   <title>MIX：明青故事 第二季 ～第二个夏天，迈向晴空～</title>
-  <originaltitle>MIX：明青故事 第二季 ～第二个夏天，迈向晴空～</originaltitle>
+  <originaltitle>MIX：明青故事</originaltitle>
+  <season_label>第二季</season_label>
+  <season_number>2</season_number>
+  <series_title>MIX：明青故事</series_title>
+  <series_id>tmdb:87456</series_id>
   <year>2023</year>
   <plot>明青学园总是热闹非凡。
 不能输的明青学园，迎来了可靠的新生们！！
@@ -16,6 +20,7 @@
   <rating>6.4</rating>
   <uniqueid type="tmdb" default="true">87456</uniqueid>
   <tmdbid>87456</tmdbid>
+  <bangumiid>394784</bangumiid>
   <uniqueid type="imdb">tt27501617</uniqueid>
   <imdbid>tt27501617</imdbid>
   <genre>爱情</genre>
