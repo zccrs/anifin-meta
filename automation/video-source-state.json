@@ -12597,16 +12597,16 @@
       "retry_after": 1798534559
     },
     "3f1f83c81491": {
-      "attempts": 0,
+      "attempts": 1,
       "errors": [],
-      "last_attempt": 1798255751,
+      "last_attempt": 1798282052,
       "missing": [
         [
           3,
           16
         ]
       ],
-      "retry_after": 1798277351
+      "retry_after": 1798303652
     },
     "3f1f9cb6e69d": {
       "attempts": 3,
@@ -20300,12 +20300,9 @@
       "retry_after": 1797920436
     },
     "628676d4ee1f": {
-      "attempts": 4,
-      "errors": [
-        "acg_rip: skipped_dead_host",
-        "dmhy: skipped_dead_host"
-      ],
-      "last_attempt": 1798201850,
+      "attempts": 5,
+      "errors": [],
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -20316,7 +20313,7 @@
           2
         ]
       ],
-      "retry_after": 1798223450
+      "retry_after": 1798886852
     },
     "629d67ce3ec2": {
       "errors": [
@@ -25450,12 +25447,9 @@
       "retry_after": 1798047012
     },
     "79114c976956": {
-      "attempts": 4,
-      "errors": [
-        "acg_rip: skipped_dead_host",
-        "dmhy: skipped_dead_host"
-      ],
-      "last_attempt": 1798201850,
+      "attempts": 5,
+      "errors": [],
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -25478,7 +25472,7 @@
           8
         ]
       ],
-      "retry_after": 1798223450
+      "retry_after": 1798886852
     },
     "7923804f1600": {
       "attempts": 4,
@@ -26176,12 +26170,9 @@
       "retry_after": 1798877075
     },
     "7f355a44af70": {
-      "attempts": 4,
-      "errors": [
-        "acg_rip: skipped_dead_host",
-        "dmhy: skipped_dead_host"
-      ],
-      "last_attempt": 1798201850,
+      "attempts": 5,
+      "errors": [],
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -26212,7 +26203,7 @@
           8
         ]
       ],
-      "retry_after": 1798223450
+      "retry_after": 1798886852
     },
     "7fda0c68c129": {
       "attempts": 4,
@@ -30661,9 +30652,9 @@
       "retry_after": 1798204512
     },
     "949ebcf899d2": {
-      "attempts": 0,
+      "attempts": 1,
       "errors": [],
-      "last_attempt": 1798255751,
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -30698,7 +30689,7 @@
           30
         ]
       ],
-      "retry_after": 1798277351
+      "retry_after": 1798303652
     },
     "94bbc1980fc8": {
       "attempts": 3,
@@ -31205,12 +31196,9 @@
       "retry_after": 1797920436
     },
     "97064ae81ba6": {
-      "attempts": 4,
-      "errors": [
-        "acg_rip: skipped_dead_host",
-        "dmhy: skipped_dead_host"
-      ],
-      "last_attempt": 1798201850,
+      "attempts": 5,
+      "errors": [],
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -31241,7 +31229,7 @@
           8
         ]
       ],
-      "retry_after": 1798223450
+      "retry_after": 1798886852
     },
     "972cd40aafe0": {
       "attempts": 3,
@@ -36965,11 +36953,9 @@
       "retry_after": 1798209012
     },
     "b221ed9b48a0": {
-      "attempts": 4,
-      "errors": [
-        "acg_rip: skipped_dead_host"
-      ],
-      "last_attempt": 1798202750,
+      "attempts": 5,
+      "errors": [],
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -37000,7 +36986,7 @@
           8
         ]
       ],
-      "retry_after": 1798224350
+      "retry_after": 1798886852
     },
     "b2663b1d6592": {
       "errors": [
@@ -53153,12 +53139,9 @@
       "retry_after": 1798218912
     },
     "f37b020f032e": {
-      "attempts": 4,
-      "errors": [
-        "acg_rip: skipped_dead_host",
-        "dmhy: skipped_dead_host"
-      ],
-      "last_attempt": 1798201850,
+      "attempts": 5,
+      "errors": [],
+      "last_attempt": 1798282052,
       "missing": [
         [
           1,
@@ -53185,7 +53168,7 @@
           7
         ]
       ],
-      "retry_after": 1798223450
+      "retry_after": 1798886852
     },
     "f42d03b22dbc": {
       "errors": [
