@@ -1,5 +1,5 @@
 {
-  "count": 676,
+  "count": 678,
   "entries": [
     {
       "episode": 1,
@@ -8495,6 +8495,36 @@
       "source": "public-rss",
       "sources": 1,
       "work_id": "a9133d5e9e61"
+    },
+    {
+      "episode": 26,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-夏季番/择日飞升 (2026)/Season 01/Zeri Feisheng - S01E26.sources.json",
+      "season": 1,
+      "sites": [
+        "acg_rip",
+        "dmhy"
+      ],
+      "source": "public-rss",
+      "sources": 2,
+      "work_id": "949ebcf899d2"
+    },
+    {
+      "episode": 15,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-冬季番/大王饶命 第三季 (2026)/Season 03/大王饶命 - S03E15.sources.json",
+      "season": 3,
+      "sites": [
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "3f1f83c81491"
     }
-  ]
+  ],
+  "kind": "episode_sources",
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "schema": 1,
+  "source": "public-rss",
+  "updated": "2026-12-26"
 }
