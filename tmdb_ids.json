@@ -4781,17 +4781,6 @@
     ],
     "query": "阿松"
   },
-  "09fc7d8eb015": {
-    "tmdb": "94039",
-    "title": "非人哉 第三季",
-    "year": "2025",
-    "source": "search",
-    "cands": [
-      "94039",
-      "292108"
-    ],
-    "query": "非人哉"
-  },
   "4ff2fb565eda": {
     "tmdb": "346184",
     "title": "FLCL 瞪鞋",
@@ -6729,15 +6718,6 @@
       "316891"
     ]
   },
-  "336d316f770c": {
-    "tmdb": "305313",
-    "title": "罗梅利亚战记",
-    "source": "search_orig",
-    "query": "Romelia War Chronicle",
-    "cands": [
-      "305313"
-    ]
-  },
   "d6f1f3c974bf": {
     "tmdb": "297903",
     "title": "PSYREN -决战游戏-",
@@ -7479,10 +7459,7 @@
     "tmdb": "98823",
     "title": "影之诗F",
     "year": "2022",
-    "source": "search",
-    "cands": [
-      "98823"
-    ]
+    "source": "manual-import-existing"
   },
   "1d57951a0d1b": {
     "tmdb": "",
@@ -8524,15 +8501,6 @@
       "244377"
     ]
   },
-  "680a6adafa6b": {
-    "tmdb": "117061",
-    "title": "侦探已经死了。",
-    "year": "2026",
-    "source": "search",
-    "cands": [
-      "117061"
-    ]
-  },
   "dadc083e93e7": {
     "tmdb": "235808",
     "title": "修罗武神",
@@ -8876,17 +8844,6 @@
       "241138"
     ],
     "query": "高尔夫物语"
-  },
-  "5f27715c92eb": {
-    "tmdb": "285418",
-    "title": "YouTu喵",
-    "year": "2024",
-    "source": "search",
-    "cands": [
-      "285418",
-      "83095",
-      "203704"
-    ]
   },
   "c2a9ea0f94c1": {
     "tmdb": "337331",
@@ -10035,12 +9992,7 @@
     "tmdb": "285418",
     "title": "YouTu喵",
     "year": "2023",
-    "source": "search",
-    "cands": [
-      "285418",
-      "83095",
-      "203704"
-    ]
+    "source": "manual-import-existing"
   },
   "6cddd74999fa": {
     "tmdb": "207250",
@@ -10417,15 +10369,6 @@
       "79481"
     ]
   },
-  "725cd1bd3a09": {
-    "tmdb": "98823",
-    "title": "影之诗F",
-    "year": "2023",
-    "source": "search",
-    "cands": [
-      "98823"
-    ]
-  },
   "d9cbab6d8878": {
     "tmdb": "112501",
     "title": "幼女社长R",
@@ -10684,16 +10627,6 @@
     "title": "BASTARD!! 暗黑破坏神 -地狱的镇魂歌篇-",
     "year": "2023",
     "source": "fail"
-  },
-  "c2c1ae9b7d7e": {
-    "tmdb": "90660",
-    "title": "拳愿阿修罗 Season2",
-    "year": "2023",
-    "source": "search",
-    "cands": [
-      "90660"
-    ],
-    "query": "拳愿阿修罗"
   },
   "ff0a53a5f1b9": {
     "tmdb": "",
@@ -11065,23 +10998,6 @@
     "query": "非人哉",
     "kind": "tv"
   },
-  "b71d26bb224e": {
-    "tmdb": "",
-    "title": "鬼灭之刃 刀匠村篇",
-    "year": "2023",
-    "source": "fail"
-  },
-  "0a2f24dded48": {
-    "tmdb": "68854",
-    "title": "好想告诉你 第三季",
-    "year": "2024",
-    "source": "search",
-    "cands": [
-      "68854",
-      "209648"
-    ],
-    "query": "好想告诉你"
-  },
   "942506e20ec8": {
     "tmdb": "272073",
     "title": "天影",
@@ -11099,12 +11015,6 @@
     "year": "2026",
     "source": "fail"
   },
-  "87008b40d013": {
-    "tmdb": "",
-    "title": "鬼灭之刃 柱训练篇",
-    "year": "2024",
-    "source": "fail"
-  },
   "aac07f1d05e9": {
     "tmdb": "1575337",
     "title": "超辉夜姬！",
@@ -11112,27 +11022,6 @@
     "source": "tmdb-search",
     "kind": "movie",
     "query": "超辉夜姬！"
-  },
-  "8907682864a1": {
-    "tmdb": "91097",
-    "title": "灵笼 第二季",
-    "year": "2025",
-    "source": "search",
-    "cands": [
-      "91097",
-      "280326",
-      "227570"
-    ]
-  },
-  "59c678f27b39": {
-    "tmdb": "69346",
-    "title": "幼女战记 第二季",
-    "year": "2026",
-    "source": "search",
-    "cands": [
-      "69346"
-    ],
-    "query": "幼女战记"
   },
   "c7b03755ca45": {
     "tmdb": "94664",
@@ -11566,5 +11455,29 @@
     "cands": [
       "106301"
     ]
+  },
+  "31ea9d9e32e5": {
+    "tmdb": "85937",
+    "title": "鬼灭之刃 刀匠村篇",
+    "year": "2023",
+    "source": "restore"
+  },
+  "4d4dcf9a64ab": {
+    "tmdb": "85937",
+    "title": "鬼灭之刃 柱训练篇",
+    "year": "2024",
+    "source": "restore"
+  },
+  "96dbc7b4596f": {
+    "tmdb": "68854",
+    "title": "好想告诉你 第三季",
+    "year": "2024",
+    "source": "restore"
+  },
+  "b9b04e9c6bef": {
+    "tmdb": "91097",
+    "title": "灵笼 第二季",
+    "year": "2025",
+    "source": "restore"
   }
 }
