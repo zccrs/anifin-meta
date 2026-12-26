@@ -3,29 +3,12 @@
   "work_id": "e5bbf4e96c27",
   "title": "武动乾坤 第七季",
   "year": "2026",
-  "tmdb": "",
+  "tmdb": "87007",
   "path": "动漫/2026年-冬季番/武动乾坤 第七季 (2026)",
   "season": 7,
   "episode": 4,
   "default_index": 0,
   "sources": [
-    {
-      "source": "mikan_cn",
-      "season": 7,
-      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][04][HEVC][GB][4K]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261205/477a8c79efc6be3a44623d212ac65d7ea1ff67d6.torrent",
-      "size": 1342177280,
-      "pub": "",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 4
-    },
     {
       "source": "dmhy",
       "season": 7,
@@ -35,6 +18,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Sat, 05 Dec 2026 19:29:43 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/732171_GM-Team_7_Martial_Universe_7th_Season_2026_04_HEVC_GB_4K.html",
       "score": 1025,
       "quality": {
         "resolution": "2160p",
@@ -44,18 +28,19 @@
       "episode": 4
     },
     {
-      "source": "mikan_cn",
+      "source": "acg_rip",
       "season": 7,
-      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][04][AVC][GB][1080P]",
+      "release_title": "[GM-Team][国漫][武动乾坤 第7季][Martial Universe 7th Season][2026][04][HEVC][GB][4K]",
       "magnet": "",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261206/8ea34bb0df135e581b5fbd1144d840f6de584169.torrent",
-      "size": 543256768,
-      "pub": "",
-      "score": 500,
+      "torrent_url": "https://acg.rip/t/369276.torrent",
+      "size": 0,
+      "pub": "Sat, 05 Dec 2026 11:29:47 +0000",
+      "page_url": "https://acg.rip/t/369276",
+      "score": 1025,
       "quality": {
-        "resolution": "1080p",
-        "video_codec": "AVC",
+        "resolution": "2160p",
+        "video_codec": "HEVC",
         "group": "GM-Team"
       },
       "episode": 4
@@ -69,6 +54,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Sun, 06 Dec 2026 12:35:56 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/732229_GM-Team_7_Martial_Universe_7th_Season_2026_04_AVC_GB_1080P.html",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -77,5 +63,15 @@
       },
       "episode": 4
     }
-  ]
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "acg_rip",
+      "dmhy"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
 }

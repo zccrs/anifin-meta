@@ -10,23 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[GM-Team][国漫][择日飞升][A Good Day to Ascend][2026][25][HEVC][GB][4K]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261222/0232a688265e8c37a94c5b6931b14d8d7d788f6c.torrent",
-      "size": 1095216640,
-      "pub": "",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 25
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[GM-Team][国漫][择日飞升][A Good Day to Ascend][2026][25][HEVC][GB][4K]",
@@ -35,6 +18,7 @@
       "torrent_url": "",
       "size": 1,
       "pub": "Tue, 22 Dec 2026 00:45:49 +0800",
+      "page_url": "http://share.dmhy.org/topics/view/733160_GM-Team_A_Good_Day_to_Ascend_2026_25_HEVC_GB_4K.html",
       "score": 1025,
       "quality": {
         "resolution": "2160p",
@@ -51,7 +35,8 @@
       "infohash": "",
       "torrent_url": "https://acg.rip/t/370532.torrent",
       "size": 0,
-      "pub": "Mon, 21 Dec 2026 08:45:59 -0800",
+      "pub": "Mon, 21 Dec 2026 16:45:59 +0000",
+      "page_url": "https://acg.rip/t/370532",
       "score": 1025,
       "quality": {
         "resolution": "2160p",
@@ -63,55 +48,17 @@
     {
       "source": "nyaa",
       "season": 1,
-      "release_title": "[Doomdos] - Zeri Feisheng - S01E25 [2160p IQ WEB-DL] [A Good Day to Ascend]",
-      "magnet": "magnet:?xt=urn:btih:4be136e3b72442d727a5a7855a48cbcb51156af9&dn=%5BDoomdos%5D%20-%20Zeri%20Feisheng%20-%20S01E25%20%5B2160p%20IQ%20WEB-DL%5D%20%5BA%20Good%20Day%20to%20Ascend%5D",
-      "infohash": "4be136e3b72442d727a5a7855a48cbcb51156af9",
+      "release_title": "[Shridhuu][1080p] A Good Day to Ascend - 择日飞升 - Zeri Feisheng - S01E25",
+      "magnet": "magnet:?xt=urn:btih:a4fa48fab4ee906a6fddc6fc3070b985d5324861&dn=%5BShridhuu%5D%5B1080p%5D%20A%20Good%20Day%20to%20Ascend%20-%20%E6%8B%A9%E6%97%A5%E9%A3%9E%E5%8D%87%20-%20Zeri%20Feisheng%20-%20S01E25",
+      "infohash": "a4fa48fab4ee906a6fddc6fc3070b985d5324861",
       "torrent_url": "",
       "size": 0,
-      "pub": "Sat, 19 Dec 2026 01:10:11 -0000",
-      "page_url": "https://nyaa.si/download/2198797.torrent",
-      "score": 1050,
-      "quality": {
-        "resolution": "2160p",
-        "media": "WEB-DL",
-        "group": "Doomdos"
-      },
-      "episode": 25
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[ToonsHub] A Good Day to Ascend S01E25 1080p iQ WEB-DL AAC2.0 H.264 (Zeri Feisheng, Multi-Subs)",
-      "magnet": "magnet:?xt=urn:btih:732f7bb0458fc47cd51b80a8ebcc28fcd9e76591&dn=%5BToonsHub%5D%20A%20Good%20Day%20to%20Ascend%20S01E25%201080p%20iQ%20WEB-DL%20AAC2.0%20H.264%20%28Zeri%20Feishe",
-      "infohash": "732f7bb0458fc47cd51b80a8ebcc28fcd9e76591",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 19 Dec 2026 09:54:42 -0000",
-      "page_url": "https://nyaa.si/download/2198928.torrent",
+      "pub": "Fri, 25 Dec 2026 06:05:00 -0000",
+      "page_url": "https://nyaa.si/download/2200905.torrent",
       "score": 550,
       "quality": {
         "resolution": "1080p",
-        "video_codec": "AVC",
-        "media": "WEB-DL",
-        "group": "ToonsHub"
-      },
-      "episode": 25
-    },
-    {
-      "source": "nyaa",
-      "season": 1,
-      "release_title": "[Doomdos] - Zeri Feisheng - S01E25 [1080p IQ WEB-DL] [A Good Day to Ascend]",
-      "magnet": "magnet:?xt=urn:btih:fd8943df9c12d350bb10896ee3ee09bc854a0403&dn=%5BDoomdos%5D%20-%20Zeri%20Feisheng%20-%20S01E25%20%5B1080p%20IQ%20WEB-DL%5D%20%5BA%20Good%20Day%20to%20Ascend%5D",
-      "infohash": "fd8943df9c12d350bb10896ee3ee09bc854a0403",
-      "torrent_url": "",
-      "size": 0,
-      "pub": "Sat, 19 Dec 2026 01:07:02 -0000",
-      "page_url": "https://nyaa.si/download/2198796.torrent",
-      "score": 550,
-      "quality": {
-        "resolution": "1080p",
-        "media": "WEB-DL",
-        "group": "Doomdos"
+        "group": "Shridhuu"
       },
       "episode": 25
     }
@@ -122,7 +69,6 @@
     "sites": [
       "acg_rip",
       "dmhy",
-      "mikan_cn",
       "nyaa"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

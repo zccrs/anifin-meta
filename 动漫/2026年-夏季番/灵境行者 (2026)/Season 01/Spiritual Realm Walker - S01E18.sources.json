@@ -10,24 +10,6 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
-      "season": 1,
-      "release_title": "[GM-Team][国漫][灵境行者][Spirit Realm Walker][2026][18][HEVC][GB][4K]",
-      "magnet": "",
-      "infohash": "",
-      "torrent_url": "https://mikanani.me/Download/20261223/c50d4abdd34a69a4a8a2c5631a8df6140e2a52bf.torrent",
-      "size": 875131072,
-      "pub": "",
-      "page_url": "https://mikanani.me/Home/Episode/c50d4abdd34a69a4a8a2c5631a8df6140e2a52bf",
-      "score": 1025,
-      "quality": {
-        "resolution": "2160p",
-        "video_codec": "HEVC",
-        "group": "GM-Team"
-      },
-      "episode": 18
-    },
-    {
       "source": "dmhy",
       "season": 1,
       "release_title": "[GM-Team][国漫][灵境行者][Spirit Realm Walker][2026][18][HEVC][GB][4K]",
@@ -53,7 +35,7 @@
       "infohash": "",
       "torrent_url": "https://acg.rip/t/370659.torrent",
       "size": 0,
-      "pub": "Wed, 23 Dec 2026 07:38:53 -0800",
+      "pub": "Wed, 23 Dec 2026 15:38:53 +0000",
       "page_url": "https://acg.rip/t/370659",
       "score": 1025,
       "quality": {
@@ -69,8 +51,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
-      "dmhy",
-      "mikan_cn"
+      "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
     "notice": "NOTICE.md"
