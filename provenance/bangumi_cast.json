@@ -1,5 +1,5 @@
 {
-  "count": 17,
+  "count": 18,
   "entries": [
     {
       "actors": 18,
@@ -153,11 +153,20 @@
       "subject_id": 402835,
       "with_image": 25,
       "work_id": "5691d42538c3"
+    },
+    {
+      "actors": 18,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2022年-夏季番/卡片战斗先导者 will+Dress 第二季 (2022)/cast.json",
+      "source": "bangumi",
+      "subject_id": 349388,
+      "with_image": 18,
+      "work_id": "3a73c82158d7"
     }
   ],
   "kind": "bangumi_cast",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-24"
+  "updated": "2026-12-26"
 }

@@ -1,5 +1,5 @@
 {
-  "count": 15,
+  "count": 18,
   "entries": [
     {
       "created": false,
@@ -150,11 +150,41 @@
       "subject_id": "577227",
       "title": "诡秘之主 无面人篇 上半部",
       "work_id": "e8cd9a505ee1"
+    },
+    {
+      "created": false,
+      "episodes_added": 1,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2026年-秋季番/冰之城墙 第二季 (2026) {tmdb-283428}",
+      "source": "bangumi",
+      "subject_id": "665390",
+      "title": "冰之城墙 第二季",
+      "work_id": "1741d55b5a9f"
+    },
+    {
+      "created": true,
+      "episodes_added": 0,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2026年-秋季番/summer film (ending ver.) (2026)",
+      "source": "bangumi",
+      "subject_id": "741823",
+      "title": "summer film (ending ver.)",
+      "work_id": "3a4f7a865fce"
+    },
+    {
+      "created": true,
+      "episodes_added": 0,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2026年-秋季番/《丽都导览·Vlog版》 (2026)",
+      "source": "bangumi",
+      "subject_id": "741964",
+      "title": "《丽都导览·Vlog版》",
+      "work_id": "36c6faccdb1b"
     }
   ],
   "kind": "bangumi_sync",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-24"
+  "updated": "2026-12-26"
 }
