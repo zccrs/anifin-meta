@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 22,
   "entries": [
     {
       "actors": 18,
@@ -162,6 +162,42 @@
       "subject_id": 349388,
       "with_image": 18,
       "work_id": "3a73c82158d7"
+    },
+    {
+      "actors": 30,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2023年-春季番/鬼灭之刃 刀匠村篇 (2023)/cast.json",
+      "source": "bangumi",
+      "subject_id": 369768,
+      "with_image": 30,
+      "work_id": "31ea9d9e32e5"
+    },
+    {
+      "actors": 30,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2024年-春季番/鬼灭之刃 柱训练篇 (2024)/cast.json",
+      "source": "bangumi",
+      "subject_id": 441939,
+      "with_image": 30,
+      "work_id": "4d4dcf9a64ab"
+    },
+    {
+      "actors": 30,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2024年-夏季番/好想告诉你 第三季 (2024)/cast.json",
+      "source": "bangumi",
+      "subject_id": 453140,
+      "with_image": 30,
+      "work_id": "96dbc7b4596f"
+    },
+    {
+      "actors": 2,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2025年-春季番/灵笼 第二季 (2025)/cast.json",
+      "source": "bangumi",
+      "subject_id": 336268,
+      "with_image": 2,
+      "work_id": "b9b04e9c6bef"
     }
   ],
   "kind": "bangumi_cast",
