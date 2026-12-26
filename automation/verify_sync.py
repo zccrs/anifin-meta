@@ -88,7 +88,7 @@ def main():
                     or obj.get("season") != int(match[1])
                     or int(match[1]) != int(match[2]) or obj.get("episode") != int(match[3])
                     or obj.get("default_index") != 0 or not isinstance(obj.get("sources"), list)
-                    or not 1 <= len(obj["sources"]) <= 3):
+                    or not 1 <= len(obj["sources"]) <= 12):
                 raise ValueError("invalid episode sources: " + name)
             for source in obj["sources"]:
                 if not isinstance(source, dict):

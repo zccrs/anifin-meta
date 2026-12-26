@@ -799,7 +799,26 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
                 continue
             seen.add(identity)
             unique.append(c)
-        found[key] = unique[:3]
+        # 保留全局前 3 个候选（下载择优），同时为每个字幕组保留一条最佳候选。
+        # 只截断到 3 条会让“字幕组候选组”在后续集数里整组消失，界面误报缺集。
+        picked, picked_ids = [], set()
+        for c in unique[:3]:
+            identity = c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+            picked.append(c); picked_ids.add(identity)
+        per_group = {}
+        for c in unique:
+            g = str((c.get("quality") or {}).get("group") or "").strip()
+            if g and g not in per_group:
+                per_group[g] = c
+        for g in sorted(per_group):
+            c = per_group[g]
+            identity = c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+            if identity in picked_ids:
+                continue
+            picked.append(c); picked_ids.add(identity)
+            if len(picked) >= 12:
+                break
+        found[key] = picked
     return found, sorted(set(errors))
 
 
@@ -853,23 +872,43 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
         retry_hours_plan = float(os.environ.get("ANIFIN_SOURCE_RETRY_HOURS") or "168")
     except ValueError:
         retry_hours_plan = 168.0
+    try:
+        refresh_hours = float(os.environ.get("ANIFIN_SOURCE_REFRESH_HOURS") or "24")
+    except ValueError:
+        refresh_hours = 24.0
     for work in catalog["works"]:
-        if airing_ids is not None and str(work.get("id")) not in airing_ids:
+        wid = str(work.get("id"))
+        if airing_ids is not None and wid not in airing_ids:
             continue
+        prev = entries.get(wid, {})
         missing = {}
+        all_targets = {}
         for season in work.get("seasons") or []:
             sn = int(season["season"])
             for ep in season.get("episodes") or []:
                 key = (work["path"], sn, int(ep["ep"]))
                 paths = files.get(key, [])
-                if len(paths) == 1 and paths[0] not in existing and not (root / paths[0]).exists():
-                    missing[(sn, int(ep["ep"]))] = paths[0]
-        if not missing:
+                if len(paths) == 1:
+                    path = paths[0]
+                    all_targets[(sn, int(ep["ep"]))] = path
+                    if path not in existing and not (root / path).exists():
+                        missing[(sn, int(ep["ep"]))] = path
+        if not all_targets:
             continue
-        prev = entries.get(work["id"], {})
+        last_refresh = int(prev.get("last_refresh", 0) or 0)
+        whole_refresh = (not prev) or (now >= last_refresh + int(refresh_hours * 3600))
+        if whole_refresh:
+            # 更新中的作品：整部剧（含历史集）周期性重查来源，而不是只补缺文件。
+            target_map = dict(all_targets)
+            refresh = True
+        else:
+            if not missing:
+                continue
+            target_map = dict(missing)
+            refresh = False
         old_missing = {tuple(x) for x in prev.get("missing", [])}
         new = set(missing) - old_missing
-        if prev and not new:
+        if not refresh and prev and not new:
             retry_after = int(prev.get("retry_after", 0) or 0)
             last_attempt = int(prev.get("last_attempt", 0) or 0)
             # 历史全量轮转时，旧代码留下的 7 天退避不应继续挡住重试；按当前重试窗口重新判断
@@ -877,8 +916,8 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
                 retry_after = 0
             if now < retry_after:
                 continue
-        priority = 0 if new_sources.intersection(missing.values()) else 1 if prev and new else 2
-        tasks.append((priority, int(prev.get("last_attempt", 0)), work["id"], work, missing))
+        priority = 0 if new_sources.intersection(target_map.values()) else 1 if prev and new else 2
+        tasks.append((priority, int(prev.get("last_attempt", 0)), wid, work, target_map, refresh))
     def _task_key(t):
         year, latest = _recency_key(t[3])
         latest_key = 0
@@ -902,7 +941,7 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(12, workers))) as pool:
         results = list(pool.map(run_task, selected))
     prov_entries = []
-    for (_, _, wid, work, missing), (found, errors) in zip(selected, results):
+    for (_, _, wid, work, missing, refresh), (found, errors) in zip(selected, results):
         for (sn, ep), sources in found.items():
             path = missing[(sn, ep)]
             obj = source_document(work, sn, ep, sources)
@@ -923,9 +962,12 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
             delay = 7 * 24 * 3600
         else:
             delay = 6 * 3600 if errors else int(retry_hours * 3600)
-        entries[wid] = {"last_attempt": now, "retry_after": now + delay,
-                        "attempts": attempts,
-                        "missing": sorted([list(x) for x in remaining]), "errors": errors}
+        entry = {"last_attempt": now, "retry_after": now + delay,
+                 "attempts": attempts,
+                 "missing": sorted([list(x) for x in remaining]), "errors": errors}
+        if refresh:
+            entry["last_refresh"] = now
+        entries[wid] = entry
         print(f"{wid}: found {len(found)}/{len(missing)}, errors={','.join(errors) or 'none'}", flush=True)
     if prov_entries:
         MC.merge_provenance(root, writes, "episode_sources", prov_entries,

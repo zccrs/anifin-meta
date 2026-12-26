@@ -329,7 +329,7 @@ class VerifySyncTests(unittest.TestCase):
             ("wrong episode", {"episode": 5}, "invalid episode sources"),
             ("default index not zero", {"default_index": 1}, "invalid episode sources"),
             ("empty sources", {"sources": []}, "invalid episode sources"),
-            ("too many sources", {"sources": [one, one, one, one]}, "invalid episode sources"),
+            ("too many sources", {"sources": [one] * 13}, "invalid episode sources"),
             ("sources not list", {"sources": "ab"}, "invalid episode sources"),
             ("source not object", {"sources": ["magnet:?xt=urn:btih:" + "b" * 40]},
              "invalid episode sources"),
