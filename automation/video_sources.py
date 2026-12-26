@@ -799,7 +799,7 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
                 continue
             seen.add(identity)
             unique.append(c)
-        found[key] = unique
+        found[key] = unique[:3]
     return found, sorted(set(errors))
 
 
