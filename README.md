@@ -2,6 +2,8 @@
 
 Anifin（追番盒）内置媒体元数据仓库，与代码仓库 `zccrs/anifin` 分开存放。
 
+> 默认分支 `master` 是拆分后的总入口仓库。旧的完整元数据仓库保留在 `legacy-full` 分支，供当前应用子模块兼容使用；拆分后的元数据在 `anifin-meta-YYYY` / `anifin-media-YYYY`。旧的自动同步工作流也留在 `legacy-full`，待按年度仓库适配后再迁回。
+
 代码仓库以 git submodule 引用本仓库到 `builtin_meta/`：
 
 ```bash
