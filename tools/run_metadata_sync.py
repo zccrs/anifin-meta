@@ -240,7 +240,7 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
         return git(d, "rev-parse", "HEAD").strip()
     git(d, "commit", "-q", "-m", message)
     sha = git(d, "rev-parse", "HEAD").strip()
-    name = d.name
+    name = f"anifin-meta-{d.name}"
     url = f"https://x-access-token:{token}@github.com/{github_owner()}/{name}.git"
     run(["git", "-C", str(d), "-c", "http.version=HTTP/1.1", "push", url, f"HEAD:{branch}"])
     return sha
