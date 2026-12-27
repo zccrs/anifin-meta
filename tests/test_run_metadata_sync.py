@@ -73,6 +73,64 @@ class RunMetadataSyncTest(unittest.TestCase):
         cat = {"works": [{"year": 2024, "path": "动漫/2024年-夏季番/作品 (2024)"}]}
         self.assertEqual(mod.path_year("动漫/2024年-夏季番/作品 (2024)/poster.webp", cat), "2024")
 
+    def test_update_meta_repo_checks_out_fetched_branch_without_origin_ref(self):
+        """Shallow action checkouts only map master; main arrives as FETCH_HEAD."""
+        mod = load_tool()
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        base = Path(tmp.name)
+        upstream = base / "upstream"
+        upstream.mkdir()
+        git = lambda d, *a: subprocess.run(
+            ["git", "-C", str(d), *a], check=True, text=True,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT).stdout
+        git(upstream, "init", "-q", "-b", "main")
+        git(upstream, "config", "user.email", "t@example.com")
+        git(upstream, "config", "user.name", "t")
+        (upstream / "keep.txt").write_text("old")
+        git(upstream, "add", "-A")
+        git(upstream, "commit", "-q", "-m", "initial")
+        git(upstream, "branch", "master")
+
+        root = base / "root"
+        sub = root / "meta" / "2023"
+        sub.parent.mkdir(parents=True)
+        subprocess.run(["git", "clone", "-q", str(upstream), str(sub)], check=True)
+        # Restrict the fetch refspec to master, as actions/checkout does, then
+        # detach the way submodule update leaves the checkout.
+        git(sub, "remote", "set-branches", "origin", "master")
+        git(sub, "config", "user.email", "t@example.com")
+        git(sub, "config", "user.name", "t")
+        git(sub, "checkout", "-q", "--detach", "HEAD")
+        git(sub, "branch", "-D", "main")
+        # A second commit on main must be reachable only through the fetch.
+        other = base / "other"
+        git(upstream, "checkout", "-q", "main")
+        (upstream / "keep.txt").write_text("new")
+        git(upstream, "commit", "-q", "-am", "update")
+        expected = git(upstream, "rev-parse", "HEAD").strip()
+
+        calls = []
+        orig_run = mod.run
+
+        def fake_run(cmd, cwd=None, env=None, check=True):
+            if cmd and cmd[0] == "git" and "push" in cmd:
+                calls.append(cmd)
+                return ""
+            return orig_run(cmd, cwd=cwd, env=env, check=check)
+
+        mod.run = fake_run
+        try:
+            sha = mod.update_meta_repo(
+                root, "meta/2023", {"keep.txt": b"changed"}, "tok", "sync")
+        finally:
+            mod.run = orig_run
+        self.assertEqual(sha, git(sub, "rev-parse", "HEAD").strip())
+        self.assertEqual(git(sub, "rev-parse", "--abbrev-ref", "HEAD").strip(), "main")
+        self.assertEqual((sub / "keep.txt").read_bytes(), b"changed")
+        self.assertEqual(git(sub, "rev-parse", "HEAD^").strip(), expected)
+        self.assertTrue(calls and calls[0][-1] == "HEAD:main")
+
 
 if __name__ == "__main__":
     unittest.main()
