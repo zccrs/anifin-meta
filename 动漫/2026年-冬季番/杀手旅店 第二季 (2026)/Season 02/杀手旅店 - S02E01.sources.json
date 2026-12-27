@@ -30,14 +30,15 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 2,
       "release_title": "[Nix-Raws] 杀手旅店 第二季 / 杀手旅店 第二季 / ホテル・インヒューマンズ 第2期 / Hotel Inhumans S02E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
+      "magnet": "magnet:?xt=urn:btih:7ab4b7709566706dbf6a34056376a50a09c49537",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261006/7ab4b7709566706dbf6a34056376a50a09c49537.torrent",
-      "size": 769235328,
-      "pub": "2026-10-06T13:54:30.264735",
+      "torrent_url": "",
+      "size": 769234944,
+      "pub": "2026-10-06T05:54:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/7ab4b7709566706dbf6a34056376a50a09c49537",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -49,32 +50,35 @@
       "episode": 1
     },
     {
-      "source": "mikan_cn",
+      "source": "anibt",
       "season": 2,
-      "release_title": "[黒ネズミたち] 杀手旅店 第二季 / Hotel Inhumans 2nd Season - 01 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "",
+      "release_title": "[Nix-Raws] 杀手旅店 第二季 / 殺手旅店 第二季 / ホテル・インヒューマンズ 第2期 / Hotel Inhumans S02E01 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:7ab4b7709566706dbf6a34056376a50a09c49537&dn=%5BNix-Raws%5D%20Hotel%20Inhumans%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=769189925&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261004/75b69cc213b868f5f79aae32970984277e5da8ce.torrent",
-      "size": 769235328,
-      "pub": "2026-10-04T23:25:37.380025",
-      "score": 500,
+      "torrent_url": "",
+      "size": 769189925,
+      "pub": "1791266064666",
+      "page_url": "",
+      "score": 640,
       "quality": {
         "resolution": "1080p",
         "video_codec": "AVC",
-        "group": "黒ネズミたち"
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
       },
       "episode": 1
     },
     {
-      "source": "mikan_cn",
+      "source": "anime_garden",
       "season": 2,
-      "release_title": "[黒ネズミたち] 杀手旅店 第二季 / Hotel Inhumans 2nd Season - 01 (CR 1920x1080 AVC AAC MKV)",
-      "magnet": "magnet:?xt=urn:btih:75b69cc213b868f5f79aae32970984277e5da8ce&tr=http%3a%2f%2ft.nyaatracker.com%2fannounce&tr=http%3a%2f%2ftracker.kamigami.org%3a2710%2fannounce&tr=http%3a%2f%2fshare.camoe.cn%3a8080%2fannounce&tr=http%3a%2f%2fopentracker.acgnx.se%2fannounce&tr=http%3a%2f%2fanidex.moe%3a6969%2fannounce&tr=http%3a%2f%2ft.acg.rip%3a6699%2fannounce&tr=https%3a%2f%2ftr.bangumi.moe%3a9696%2fannounce&tr=udp%3a%2f%2ftr.bangumi.moe%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgtracker.com%3a1096%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce",
+      "release_title": "[黒ネズミたち] 殺手旅店 第二季 / Hotel Inhumans 2nd Season - 01 (CR 1920x1080 AVC AAC MKV)",
+      "magnet": "magnet:?xt=urn:btih:75b69cc213b868f5f79aae32970984277e5da8ce",
       "infohash": "",
       "torrent_url": "",
-      "size": 769235353,
-      "pub": "2026/10/04 23:25",
-      "page_url": "https://mikanani.me/Home/Episode/75b69cc213b868f5f79aae32970984277e5da8ce",
+      "size": 806553600,
+      "pub": "2026-10-04T15:25:38.211Z",
+      "page_url": "https://bangumi.moe/torrent/6ac26ff2992853e4c99a8970",
       "score": 500,
       "quality": {
         "resolution": "1080p",
@@ -88,6 +92,8 @@
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

@@ -10,14 +10,15 @@
   "default_index": 0,
   "sources": [
     {
-      "source": "mikan_cn",
+      "source": "anibt",
       "season": 2,
-      "release_title": "[Nix-Raws] 杀手旅店 第二季 / 杀手旅店 第二季 / ホテル・インヒューマンズ 第2期 / Hotel Inhumans S02E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
-      "magnet": "",
+      "release_title": "[Nix-Raws] 杀手旅店 第二季 / 殺手旅店 第二季 / ホテル・インヒューマンズ 第2期 / Hotel Inhumans S02E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:ef29675b99c00ee8f10684da323b8b43edc40f4e&dn=%5BNix-Raws%5D%20Hotel%20Inhumans%20S02%20%5BCR%20WEB-DL%201080p%20AVC%20AAC%5D%5BSC_TC%5D&xl=926237230&tr=https%3A%2F%2Ftracker.anibt.net%2Fannounce",
       "infohash": "",
-      "torrent_url": "https://mikanime.tv/Download/20261213/ef29675b99c00ee8f10684da323b8b43edc40f4e.torrent",
-      "size": 926207168,
-      "pub": "2026-12-13T23:17:13.772677",
+      "torrent_url": "",
+      "size": 926237230,
+      "pub": "1797175025725",
+      "page_url": "",
       "score": 640,
       "quality": {
         "resolution": "1080p",
@@ -47,12 +48,34 @@
         "group": "Nix-Raws"
       },
       "episode": 11
+    },
+    {
+      "source": "anime_garden",
+      "season": 2,
+      "release_title": "[Nix-Raws] 杀手旅店 第二季 / 杀手旅店 第二季 / ホテル・インヒューマンズ 第2期 / Hotel Inhumans S02E11 [CR WEB-DL 1080p AVC AAC][简繁内封]",
+      "magnet": "magnet:?xt=urn:btih:ef29675b99c00ee8f10684da323b8b43edc40f4e",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 926206976,
+      "pub": "2026-12-13T15:17:00.000Z",
+      "page_url": "https://mikanani.me/Home/Episode/ef29675b99c00ee8f10684da323b8b43edc40f4e",
+      "score": 640,
+      "quality": {
+        "resolution": "1080p",
+        "video_codec": "AVC",
+        "media": "WEB-DL",
+        "subtitles": "中文",
+        "group": "Nix-Raws"
+      },
+      "episode": 11
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "anibt",
+      "anime_garden",
       "mikan_cn"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
