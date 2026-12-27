@@ -95,7 +95,7 @@ def assemble_work(root: Path, work: Path):
             if not f.is_file():
                 continue
             rel = f.relative_to(src)
-            if rel.as_posix() == "catalog.json.gz":
+            if rel.as_posix() == "catalog.json.gz" or rel.parts[:1] == (".git",):
                 continue
             dest = work / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
