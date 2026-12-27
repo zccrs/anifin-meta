@@ -405,7 +405,9 @@ def sync(root, api, today, tracked=None, periods=None):
                         notes.append(f"skip cross-quarter: {sid}")
                         continue
                 else:
-                    if (year, index) not in quarters(today)[1:]:
+                    # Historical imports are opt-in through --period. Keep the
+                    # unattended sync restricted to the current/future window.
+                    if periods is None and (year, index) not in quarters(today)[1:]:
                         continue
                     _subj_title = str(subject.get("name_cn") or subject.get("name") or "")
                     _target_sn = season_num(_subj_title)
@@ -603,10 +605,26 @@ def main():
     parser.add_argument("--root", default=".")
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--paths-file")
+    parser.add_argument("--period", action="append", metavar="YEAR:QUARTER",
+                        help="explicit Bangumi quarter (quarter is 1-4); may be repeated")
     args = parser.parse_args()
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
     api = API()
-    writes, notes = sync(Path(args.root), api, today)
+    periods = None
+    if args.period:
+        periods = []
+        for value in args.period:
+            try:
+                year_text, quarter_text = value.split(":", 1)
+                year, quarter_number = int(year_text), int(quarter_text)
+            except (ValueError, TypeError):
+                parser.error(f"invalid --period {value!r}; expected YEAR:QUARTER")
+            if year < 1900 or not 1 <= quarter_number <= 4:
+                parser.error(f"invalid --period {value!r}; year must be >=1900 and quarter 1-4")
+            period = (year, quarter_number - 1)
+            if period not in periods:
+                periods.append(period)
+    writes, notes = sync(Path(args.root), api, today, periods=periods)
     notes = list(notes) + list(api.notes)
     for note in notes:
         print(note)

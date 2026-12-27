@@ -288,7 +288,7 @@ def parse_paths_file(path):
     return [x for x in Path(path).read_text().split("\0") if x]
 
 
-def run_sync(work: Path, mode: str, apply: bool):
+def run_sync(work: Path, mode: str, apply: bool, bangumi_periods=None):
     env = os.environ.copy()
     env["PYTHONDONTWRITEBYTECODE"] = "1"
     py = sys.executable
@@ -297,14 +297,16 @@ def run_sync(work: Path, mode: str, apply: bool):
         subprocess.run([py, str(ROOT / "automation" / script), *args], cwd=str(work),
                        env=env, check=True)
     if mode == "collaboration":
+        bangumi_args = [arg for period in (bangumi_periods or [])
+                        for arg in ("--period", period)]
         if apply:
-            call("sync_bangumi.py", "--root", str(work), "--apply")
+            call("sync_bangumi.py", "--root", str(work), "--apply", *bangumi_args)
             call("video_sources.py", "--root", str(work), "--apply")
             call("sync_danmaku.py", "--root", str(work), "--apply")
             call("sync_platforms.py", "--meta-root", str(work), "--apply")
             call("sync_cast.py", "--root", str(work), "--apply")
         else:
-            call("sync_bangumi.py", "--root", str(work))
+            call("sync_bangumi.py", "--root", str(work), *bangumi_args)
             call("video_sources.py", "--root", str(work))
             call("sync_danmaku.py", "--root", str(work))
             call("sync_platforms.py", "--meta-root", str(work))
@@ -328,6 +330,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("collaboration", "airing"), required=True)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--bangumi-period", action="append", metavar="YEAR:QUARTER",
+                    help="limit Bangumi sync to explicit quarter(s), e.g. 2015:1")
     ap.add_argument("--root", type=Path, default=ROOT)
     args = ap.parse_args()
     root = args.root.resolve()
@@ -337,7 +341,7 @@ def main():
     work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
     try:
         manifest, years = assemble_work(root, work)
-        run_sync(work, args.mode, args.apply)
+        run_sync(work, args.mode, args.apply, args.bangumi_period)
         if not args.apply:
             print("dry-run complete; work tree kept at", work)
             return 0
