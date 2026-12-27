@@ -1,0 +1,137 @@
+# Metadata collaboration
+
+The **Metadata collaboration** workflow runs every two hours on the default
+branch. It queries Bangumi for the previous, current and next anime quarters,
+updates missing aired episodes for matched works, and discovers new TV/WEB
+works in the current and next quarters. Existing curated metadata is preserved.
+Ambiguous matches and multi-season/cross-quarter matches are skipped and logged.
+The source collector scans the entire catalog for missing per-episode
+`.sources.json` files. It searches Mikan, DMHY, ACG.RIP and Nyaa RSS, retains up
+to three ranked candidates, and never replaces existing source files. It does
+not download video files. Ambiguous titles and releases without a clear episode
+number are skipped. Whole-season releases are excluded. Searches also try the
+original-language title taken from episode file names (romaji names that the
+catalog title and `tvshow.nfo` often lack), and a site that fails to connect is
+not retried for the remaining aliases.
+
+Each run processes at most 30 works with missing sources, using three workers.
+New missing episodes are eligible immediately. Unsuccessful searches are retried
+after six hours when a site failed, or seven days when no candidates were found.
+Progress and retry times are stored in `video-source-state.json`. Site blocking,
+changed RSS formats and unavailable releases can leave episodes without sources.
+## Danmaku
+
+The workflow matches works against the Bilibili season index and stores
+per-episode XML sidecars by default. It handles up to 10 works per run with
+retry tracking. Review the provider's terms and redistribution rights before
+publishing collected data.
+Optionally, `DANMAKU_FEED_URL` can point to an authorized licensed feed instead;
+the feed format is described below.
+
+Set the Actions secret `DANMAKU_FEED_URL` to an HTTPS URL template containing
+`{bangumi_id}`, for example `https://your-feed.example/works/{bangumi_id}`.
+Optionally set `DANMAKU_FEED_TOKEN` for a bearer credential. The endpoint must
+return JSON in this format (the values below are illustrative):
+
+```json
+{
+  "bangumi_id": 123,
+  "source": {
+    "name": "Authorized feed",
+    "url": "https://your-feed.example/",
+    "license": "License permitting public redistribution"
+  },
+  "episodes": [{
+    "season": 1,
+    "episode": 1,
+    "format": "json",
+    "revision": "1",
+    "data": {"comments": [{"p": "1.20,1,16777215,42", "m": "Example"}]}
+  }]
+}
+```
+
+Use `format: "xml"` with the complete XML document as a string to preserve XML
+attributes and structure. Additional episode, source and payload fields are
+retained. Map seasons and episode numbers to the catalog. Responses exceeding
+32 MiB are rejected without truncation. The job checks up to 10 mapped works per
+run, retries failures after six hours and rechecks successful works after seven
+days. It only updates its own unchanged files and preserves manual edits.
+Works without an unambiguous Bangumi ID are skipped. Anifin exposes supported
+sidecars through the episode detail download endpoint.
+
+The [Dandanplay usage terms](https://doc.dandanplay.com/open) prohibit bulk
+danmaku downloads and database harvesting. Do not point this scheduled importer
+at that API without explicit permission for the intended bulk use and public
+redistribution. Its recommended `withRelated=true` option does not grant those
+rights. See the provider's terms and each payload's license before publishing.
+
+## Cast and subject mapping
+
+`sync_cast.py` imports Bangumi character/voice-actor data into per-work
+`cast.json` sidecars and `cast/*.webp` avatars in bounded batches (30 works per
+run, 7-day refresh). Works are matched to a Bangumi subject from the curated
+`automation/bangumi-state.json` / `tvshow.nfo` ids first. Only when neither
+provides an id does it fall back to the local `bangumi_tmdb.json` /
+`tmdb_ids.json` cross-site indexes: the TMDB id must resolve to exactly one
+Bangumi subject, the work must be single-season, and the subject's target
+season (if declared) must match. Ambiguous or conflicting mappings are skipped
+and left untouched.
+
+## Configuration
+
+In the repository's **Settings → Secrets and variables → Actions**:
+
+| Name | Location | Purpose |
+| --- | --- | --- |
+| `AI_API_KEY` | Secret | Optional OpenAI-compatible API key |
+| `AI_API_BASE` | Variable | API base URL, e.g. `https://api.openai.com/v1` (default) |
+| `AI_MODEL` | Variable | Model name, required when a key is set |
+
+When configured, the translator calls `POST /chat/completions` for new text
+that does not appear to be Chinese. Without a key, source text is retained.
+When the translation endpoint is rate limited or unavailable, the run preserves the original text, records the skipped translation, and skips further translation calls for that run so metadata collection can still commit. Malformed translation responses still fail the run before any commit. Configure a trusted endpoint
+because source text is sent to it. No API key is written to the repository.
+
+Use **Actions → Metadata collaboration → Run workflow** for a manual run.
+Dry-run is enabled by default. Disable it to write and push changes.
+Dry-runs still contact Bangumi, source sites and the configured AI endpoint,
+which may incur API charges.
+The workflow requires `contents: write` permission on the branch. A fork uses
+its own repository and token; enable Actions in the fork if needed. Protected
+branches may require a different publishing policy.
+
+## Verification and limitations
+
+The importer checks pagination totals and duplicate IDs, validates image
+signatures, preserves existing entries, and checks staged file hashes and
+NFO/STRM pairs before pushing. It verifies the remote branch commit after
+pushing. API failures stop publication. The schedule can be delayed by GitHub.
+The importer only adds missing entries and repairs missing sidecars. Existing
+manual descriptions, ratings and artwork are not replaced automatically.
+Source omissions and ambiguous matches require manual review. Bangumi and
+third-party content remain subject to the terms described in `NOTICE.md`.
+
+## Official streaming platforms
+
+The collaboration workflow refreshes `platforms.json` from
+[bangumi-data](https://github.com/bangumi-data/bangumi-data) (CC BY 4.0).
+It matches typed TMDB IDs or unique normalized titles, preserves attributed
+links for unmatched existing works, and rejects invalid URLs.
+
+## Shared core and local refresh
+
+`meta_core.py` holds the logic shared by the GitHub Actions scripts and the
+app's local metadata refresh (`app/meta_auto.py`): reading `catalog.json.gz` and
+`airing.json`, selecting airing works, atomic safe writes, and
+provenance/license attribution. `local_refresh.py` calls the same collectors
+(`video_sources.collect_work`, `sync_cast.build_cast`, the Bilibili danmaku
+helpers, `sync_platforms.build`) and returns writes for the app's local update
+layer only; it never modifies the read-only built-in or official layers.
+
+Generated sidecars include `license`/`provenance` fields and record entries in
+`provenance/*.json` (`episode_sources`, `bangumi_cast`, `danmaku_bilibili`,
+`danmaku_feed`, `bangumi_sync`). The app triggers refresh passes from episode
+events and `video_events` wakeups; `tools/batch_import_metadata.py` batch-runs
+the ready-made Bangumi/TMDB/AniList/Fribb/media-index importers and records
+dataset-level provenance.

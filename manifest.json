@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "stat_suffix": ".anifin-stat",
+  "meta_layout": "meta/<year>",
+  "media_path_root": "",
+  "years": {
+    "2010": {
+      "meta_repo": "anifin-meta-2010",
+      "meta_commit": "cd2ca95e29a93f706292c0e7157228f07b5a424b",
+      "media_repo": "anifin-media-2010",
+      "media_commit": "95a6f3042cca385f7641674d456f2d41504fa4b5"
+    },
+    "2018": {
+      "meta_repo": "anifin-meta-2018",
+      "meta_commit": "77dbf99ce1f30a2949f8ec19b77ddb0d842c7fce",
+      "media_repo": "anifin-media-2018",
+      "media_commit": "a900933322809708d9d893433ec79ebbe851b678"
+    },
+    "2019": {
+      "meta_repo": "anifin-meta-2019",
+      "meta_commit": "10da4d4446e467d2131267d72cb2cafe6721c010",
+      "media_repo": "anifin-media-2019",
+      "media_commit": "08efcb74f749428c8d1f48d28110416b8736d334"
+    },
+    "2020": {
+      "meta_repo": "anifin-meta-2020",
+      "meta_commit": "8434ce34cfdbb9344923b5069e26abd29fea94d8",
+      "media_repo": "anifin-media-2020",
+      "media_commit": "10d04799dd30c1ec79691b5fcb64a4999e3f3109"
+    },
+    "2022": {
+      "meta_repo": "anifin-meta-2022",
+      "meta_commit": "084f678b344794b687ed3d784c7446d46c297e4b",
+      "media_repo": "anifin-media-2022",
+      "media_commit": "052e9b8f55b3481627d07710eff515f62cd60e5c"
+    },
+    "2023": {
+      "meta_repo": "anifin-meta-2023",
+      "meta_commit": "9c85f8d4cfdb1a5bd2701b9819d40d6aee31c7a6",
+      "media_repo": "anifin-media-2023",
+      "media_commit": "a3b3eb88285e16d61ecd305d7abd3340a7d0a31d"
+    },
+    "2024": {
+      "meta_repo": "anifin-meta-2024",
+      "meta_commit": "0ec5cedb269950588d8ce257afdbc7dbde5733c3",
+      "media_repo": "anifin-media-2024",
+      "media_commit": "d4f6ebb0512e61221e88f26403c96b58a5f86307"
+    },
+    "2025": {
+      "meta_repo": "anifin-meta-2025",
+      "meta_commit": "e786464d7b6a65107d1c177d2007051c4e568b7b",
+      "media_repo": "anifin-media-2025",
+      "media_commit": "53a81adf5d8a3d4603f2fb1de8b7d67d29e1ebfc"
+    },
+    "2026": {
+      "meta_repo": "anifin-meta-2026",
+      "meta_commit": "9da10743d82fd4306e3786230eee523a24a3599a",
+      "media_repo": "anifin-media-2026",
+      "media_commit": "41a2f14405476e45980b4fbf554e6278d582c6d3"
+    },
+    "2027": {
+      "meta_repo": "anifin-meta-2027",
+      "meta_commit": "5b22bf30a9231d9b760310b190475032e9557f43",
+      "media_repo": "anifin-media-2027",
+      "media_commit": "7caf9b54ca46f8a74dc090df36753603c3c46282"
+    }
+  },
+  "common": {
+    "meta_repo": "anifin-meta-common",
+    "meta_commit": "4cc9f79bca0e57d441a8737079bd1f932bcef6a4",
+    "media_repo": "anifin-media-common",
+    "media_commit": "9a2fa8ec5a8881c01a0d2138ba7da7e704f0bd1e"
+  }
+}

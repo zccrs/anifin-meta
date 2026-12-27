@@ -1,0 +1,47 @@
+# anifin-meta
+
+Anifin（追番盒）内置媒体元数据仓库，与代码仓库 `zccrs/anifin` 分开存放。
+
+代码仓库以 git submodule 引用本仓库到 `builtin_meta/`：
+
+```bash
+git clone --recurse-submodules https://github.com/zccrs/anifin.git
+# 或已克隆代码仓库后：
+git -C anifin submodule update --init --depth 1 builtin_meta
+```
+
+包含：`catalog.json.gz`、`动漫/`、`电视剧/`、`电影/` 的 NFO、海报 WebP、分集剧照 WebP 及辅助索引。
+
+## 仓库结构（拆分后）
+
+- `zccrs/anifin-meta`：元数据总入口、manifest、打包脚本、年度仓库引用
+- `zccrs/anifin-meta-YYYY`：按年份存放文本元数据（NFO、catalog、sources、danmaku、`.anifin-stat`）
+- `zccrs/anifin-media-YYYY`：按年份存放图片文件
+- `zccrs/anifin-meta-common` / `zccrs/anifin-media-common`：公共声优头像等不按年份拆分的数据
+
+每个图片文件在年度元数据仓库中有同名侧车文件：
+
+```text
+动漫/.../poster.webp.anifin-stat
+```
+
+内容是 JSON，记录真实图片的 `size`、`mtime`、`mode`、`sha256`、`content_type` 和相对于图片仓库根目录的 `path`。
+不写入仓库 owner、仓库名或 commit，FUSE 运行时根据当前加载的仓库和 manifest 动态拼 raw URL。
+构建元数据镜像时只按 `.anifin-stat` 后缀过滤，不解析文件内容。
+
+## 自动元数据同步
+
+定时任务每两小时从 Bangumi 增量同步季度作品和分集。配置 AI 翻译及手动运行方法见 [Metadata collaboration](automation/README.md)。
+
+## 许可
+
+本仓库采用 REUSE 规范按文件/文件组声明许可，详见 `REUSE.toml`、`LICENSES/` 和 `NOTICE.md`：
+
+- 原创整理/结构/翻译：CC-BY-NC-SA-4.0
+- Bangumi 用户贡献内容：CC-BY-SA-3.0（https://bgm.tv/about/copyright）
+- TMDB：TMDB API Terms of Use（非官方，不获 TMDB 背书；需展示归属声明）
+- AniList：AniList API Terms of Use（非商业；不得批量存储/囤积）
+- Bilibili：哔哩哔哩用户使用协议（非商业；知识产权归 Bilibili/权利方）
+- 小雅 Emby / 本地媒体库及其他第三方图片/文本：未发布开源许可，所有权利归原权利方（personal use only）
+
+第三方内容**不会**因为本仓库的 CC 声明而被再许可；具体以 `NOTICE.md` 与 `LICENSES/LicenseRef-*.txt` 为准。
