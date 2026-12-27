@@ -16,7 +16,7 @@ class WorkflowTests(unittest.TestCase):
     def test_metadata_image_workflow_exists(self):
         text = (WORKFLOWS / "meta-image.yml").read_text(encoding="utf-8")
         self.assertIn("prepare_meta_layers.py", text)
-        self.assertIn("meta-latest", text)
+        self.assertIn("ghcr.io/zccrs/anifin-meta:latest", text)
 
 
 if __name__ == "__main__":
