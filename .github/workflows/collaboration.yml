@@ -9,6 +9,18 @@ on:
         description: '仅演练，不提交元数据'
         type: boolean
         default: true
+      bangumi_periods:
+        description: '指定历史季度（逗号分隔，如 2015:1,2015:2；留空则按默认当前窗口）'
+        type: string
+        default: ''
+      only_year:
+        description: '仅更新指定年份仓库（逗号分隔，如 2015；留空则不限制）'
+        type: string
+        default: ''
+      push_root:
+        description: '是否推送根仓库到 master（历史补齐建议设为 false）'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -20,7 +32,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     env:
       AI_API_BASE: ${{ vars.AI_API_BASE }}
       AI_API_KEY: ${{ secrets.AI_API_KEY }}
@@ -50,10 +62,34 @@ jobs:
 
       - name: Sync metadata across year repositories
         shell: bash
+        env:
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_BANGUMI_PERIODS: ${{ inputs.bangumi_periods }}
+          INPUT_ONLY_YEAR: ${{ inputs.only_year }}
+          INPUT_PUSH_ROOT: ${{ inputs.push_root }}
         run: |
           set -euo pipefail
-          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.dry_run }}" == "false" ]]; then
-            python3 tools/run_metadata_sync.py --mode collaboration --apply
-          else
-            python3 tools/run_metadata_sync.py --mode collaboration
+          git config --global user.name "anifin-sync"
+          git config --global user.email "anifin-sync@users.noreply.github.com"
+          args=(--mode collaboration)
+          if [[ "${{ github.event_name }}" == "schedule" || "${INPUT_DRY_RUN}" == "false" ]]; then
+            args+=(--apply)
           fi
+          if [[ "${INPUT_PUSH_ROOT}" == "false" ]]; then
+            args+=(--no-push-root)
+          fi
+          if [[ -n "${INPUT_BANGUMI_PERIODS}" ]]; then
+            IFS=',' read -ra periods <<< "${INPUT_BANGUMI_PERIODS}"
+            for p in "${periods[@]}"; do
+              p="${p//[[:space:]]/}"
+              [[ -n "$p" ]] && args+=(--bangumi-period "$p")
+            done
+          fi
+          if [[ -n "${INPUT_ONLY_YEAR}" ]]; then
+            IFS=',' read -ra years <<< "${INPUT_ONLY_YEAR}"
+            for y in "${years[@]}"; do
+              y="${y//[[:space:]]/}"
+              [[ -n "$y" ]] && args+=(--only-year "$y")
+            done
+          fi
+          python3 tools/run_metadata_sync.py "${args[@]}"

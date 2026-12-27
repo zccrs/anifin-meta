@@ -330,6 +330,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("collaboration", "airing"), required=True)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--no-push-root", action="store_true",
+                    help="commit root changes locally without pushing HEAD:master")
+    ap.add_argument("--only-year", action="append", metavar="YEAR",
+                    help="limit meta/media repo updates to specific year(s)")
     ap.add_argument("--bangumi-period", action="append", metavar="YEAR:QUARTER",
                     help="limit Bangumi sync to explicit quarter(s), e.g. 2015:1")
     ap.add_argument("--root", type=Path, default=ROOT)
@@ -347,6 +351,10 @@ def main():
             return 0
         git(work, "add", "-A")
         meta, media, root_changes, _ = classify_changes(root, work, manifest)
+        if args.only_year:
+            allowed = set(args.only_year)
+            meta = {k: v for k, v in meta.items() if k in allowed}
+            media = {k: v for k, v in media.items() if k in allowed}
         message = "data: sync metadata via split repositories"
         # update year meta repos
         changed_meta = {}
@@ -388,9 +396,12 @@ def main():
         if status.strip():
             git(root, "commit", "-q", "-m", message)
             root_sha = git(root, "rev-parse", "HEAD").strip()
-            url = f"https://x-access-token:{token}@github.com/{github_owner()}/anifin-meta.git"
-            run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
-            print("root pushed", root_sha)
+            if args.no_push_root:
+                print("root committed (not pushed)", root_sha)
+            else:
+                url = f"https://x-access-token:{token}@github.com/{github_owner()}/anifin-meta.git"
+                run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
+                print("root pushed", root_sha)
         else:
             print("no root changes")
         if changed_meta:

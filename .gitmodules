@@ -2,6 +2,10 @@
 	path = meta/2010
 	url = ../anifin-meta-2010.git
 	branch = main
+[submodule "meta/2015"]
+	path = meta/2015
+	url = ../anifin-meta-2015.git
+	branch = main
 [submodule "meta/2018"]
 	path = meta/2018
 	url = ../anifin-meta-2018.git
