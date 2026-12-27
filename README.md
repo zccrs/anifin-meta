@@ -12,7 +12,7 @@ git clone --recurse-submodules https://github.com/zccrs/anifin.git
 git -C anifin submodule update --init --depth 1 builtin_meta
 ```
 
-包含：`catalog.json.gz`、`动漫/`、`电视剧/`、`电影/` 的 NFO、海报 WebP、分集剧照 WebP 及辅助索引。
+旧 `legacy-full` 分支保留完整旧布局：`catalog.json.gz`、`动漫/` 等 NFO、海报 WebP、分集剧照。拆分后的默认分支由年份仓库和 `manifest.json` 组成。
 
 ## 元数据镜像打包
 
