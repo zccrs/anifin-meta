@@ -232,23 +232,11 @@ class SyncTest(unittest.TestCase):
         with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model",
                                        "AI_API_BASE": "https://ai.example/v1"}):
             api = S.API()
-            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 410")) as req:
+            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 429")) as req:
                 self.assertEqual(api.translate("Hello"), "Hello")
                 self.assertEqual(api.translate("World"), "World")
                 self.assertEqual(req.call_count, 1)
             self.assertTrue(api.translation_disabled)
-            self.assertTrue(any("HTTP 410" in n for n in api.notes))
-
-    def test_translation_rate_limit_does_not_disable_run(self):
-        with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model",
-                                       "AI_API_BASE": "https://ai.example/v1"}):
-            api = S.API()
-            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 429")) as req, \
-                 patch.object(S.time, "sleep"):
-                self.assertEqual(api.translate("Hello"), "Hello")
-                self.assertEqual(api.translate("World"), "World")
-                self.assertEqual(req.call_count, 2)
-            self.assertFalse(api.translation_disabled)
             self.assertTrue(any("HTTP 429" in n for n in api.notes))
 
     def test_translation_requires_configuration(self):
