@@ -12,6 +12,23 @@ git -C anifin submodule update --init --depth 1 builtin_meta
 
 包含：`catalog.json.gz`、`动漫/`、`电视剧/`、`电影/` 的 NFO、海报 WebP、分集剧照 WebP 及辅助索引。
 
+## 元数据镜像打包
+
+元数据镜像在本仓库构建，`anifin` 仓库只放应用代码和应用镜像：
+
+```bash
+git submodule update --init --recursive
+python3 tools/prepare_meta_layers.py --src . --out build_meta
+docker build -t ghcr.io/zccrs/anifin:meta-latest .
+```
+
+- `build_meta/base/`：manifest、全局索引、合并后的 `catalog.json.gz`、common 的 `.anifin-stat`
+- `build_meta/<year>/static/`：该年文本元数据 + `.anifin-stat`
+- `build_meta/<year>/sources/`：`*.sources.json`
+- `build_meta/<year>/danmaku/`：`*.danmaku.json`
+- 每年 3 层，Dockerfile 只按后缀过滤，不读取 `.anifin-stat` 内容
+- 镜像不包含图片二进制，图片由 `anifin-media-<year>` 按需提供
+
 ## 仓库结构（拆分后）
 
 - `zccrs/anifin-meta`：元数据总入口、manifest、打包脚本、年度仓库引用
