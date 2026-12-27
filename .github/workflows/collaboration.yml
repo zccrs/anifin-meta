@@ -21,6 +21,10 @@ on:
         description: '是否推送根仓库到 master（历史补齐建议设为 false）'
         type: boolean
         default: true
+      backfill_year:
+        description: '仅对指定年份执行未翻译条目补译并推送该年仓库（如 2015；留空则走常规同步）'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -67,10 +71,19 @@ jobs:
           INPUT_BANGUMI_PERIODS: ${{ inputs.bangumi_periods }}
           INPUT_ONLY_YEAR: ${{ inputs.only_year }}
           INPUT_PUSH_ROOT: ${{ inputs.push_root }}
+          INPUT_BACKFILL_YEAR: ${{ inputs.backfill_year }}
         run: |
           set -euo pipefail
           git config --global user.name "anifin-sync"
           git config --global user.email "anifin-sync@users.noreply.github.com"
+          if [[ -n "${INPUT_BACKFILL_YEAR}" ]]; then
+            bf_args=(--year "${INPUT_BACKFILL_YEAR}" --no-episodes)
+            if [[ "${INPUT_DRY_RUN}" == "false" ]]; then
+              bf_args+=(--apply --push)
+            fi
+            python3 tools/backfill_untranslated.py "${bf_args[@]}"
+            exit 0
+          fi
           args=(--mode collaboration)
           if [[ "${{ github.event_name }}" == "schedule" || "${INPUT_DRY_RUN}" == "false" ]]; then
             args+=(--apply)

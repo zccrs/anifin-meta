@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""Backfill AI translations for entries marked `untranslated` in a split year meta repo."""
+from __future__ import annotations
+
+import argparse
+import gzip
+import json
+import os
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "automation"))
+import sync_bangumi as SB  # noqa: E402
+
+
+def update_nfo_fields(nfo_path: Path, updates: dict[str, str]) -> bool:
+    if not nfo_path.is_file() or not updates:
+        return False
+    tree = ET.parse(nfo_path)
+    root = tree.getroot()
+    changed = False
+    for tag, value in updates.items():
+        if not value:
+            continue
+        node = root.find(tag)
+        if node is None:
+            node = ET.SubElement(root, tag)
+        if (node.text or "") != value:
+            node.text = value
+            changed = True
+    if changed:
+        ET.indent(root, space="  ")
+        nfo_path.write_bytes(ET.tostring(root, encoding="utf-8", xml_declaration=True) + b"\n")
+    return changed
+
+
+def find_episode_nfo(work_dir: Path, season: int, ep_num: int) -> Path | None:
+    season_dir = work_dir / f"Season {season:02d}"
+    if not season_dir.is_dir():
+        return None
+    suffix = f"S{season:02d}E{ep_num:02d}.nfo"
+    for p in season_dir.iterdir():
+        if p.is_file() and p.name.endswith(suffix):
+            return p
+    return None
+
+
+def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bool) -> dict:
+    cat_path = meta_dir / "catalog.json.gz"
+    catalog = json.loads(gzip.decompress(cat_path.read_bytes()))
+    works = catalog.get("works") or []
+    stats = {
+        "works_total": len(works),
+        "title_translated": 0, "title_remaining": 0,
+        "plot_translated": 0, "plot_remaining": 0,
+        "ep_translated": 0, "ep_remaining": 0,
+        "nfo_updated": 0,
+    }
+    cat_changed = False
+
+    for w in works:
+        work_dir = meta_dir / w["path"]
+        untrans = list(w.get("untranslated") or [])
+        nfo_updates = {}
+        new_untrans = []
+        for field in untrans:
+            if field == "title":
+                val, pending = api.translate_field(w.get("title") or "")
+                if not pending and val:
+                    w["title"] = val
+                    nfo_updates["title"] = val
+                    stats["title_translated"] += 1
+                    cat_changed = True
+                else:
+                    new_untrans.append(field)
+                    stats["title_remaining"] += 1
+            elif field == "plot":
+                val, pending = api.translate_field(w.get("plot") or "")
+                if not pending and val:
+                    w["plot"] = val
+                    nfo_updates["plot"] = val
+                    stats["plot_translated"] += 1
+                    cat_changed = True
+                else:
+                    new_untrans.append(field)
+                    stats["plot_remaining"] += 1
+            else:
+                new_untrans.append(field)
+
+        if new_untrans != untrans:
+            if new_untrans:
+                w["untranslated"] = new_untrans
+            else:
+                w.pop("untranslated", None)
+            cat_changed = True
+        if apply and nfo_updates:
+            if update_nfo_fields(work_dir / "tvshow.nfo", nfo_updates):
+                stats["nfo_updated"] += 1
+
+        if include_episodes:
+            for se in w.get("seasons") or []:
+                sn = int(se.get("season") or 1)
+                for ep in se.get("episodes") or []:
+                    ep_untrans = list(ep.get("untranslated") or [])
+                    if not ep_untrans:
+                        continue
+                    ep_nfo_updates = {}
+                    new_ep_untrans = []
+                    for field in ep_untrans:
+                        if field == "name":
+                            val, pending = api.translate_field(ep.get("name") or "")
+                            if not pending and val:
+                                ep["name"] = val
+                                ep_nfo_updates["title"] = val
+                                cat_changed = True
+                            else:
+                                new_ep_untrans.append(field)
+                        elif field == "plot":
+                            val, pending = api.translate_field(ep.get("plot") or "")
+                            if not pending and val:
+                                ep["plot"] = val
+                                ep_nfo_updates["plot"] = val
+                                cat_changed = True
+                            else:
+                                new_ep_untrans.append(field)
+                        else:
+                            new_ep_untrans.append(field)
+                    if new_ep_untrans != ep_untrans:
+                        if new_ep_untrans:
+                            ep["untranslated"] = new_ep_untrans
+                            stats["ep_remaining"] += 1
+                        else:
+                            ep.pop("untranslated", None)
+                            stats["ep_translated"] += 1
+                        cat_changed = True
+                    else:
+                        stats["ep_remaining"] += 1
+                    if apply and ep_nfo_updates and str(ep.get("ep", "")).isdigit():
+                        nfo = find_episode_nfo(work_dir, sn, int(ep["ep"]))
+                        if nfo and update_nfo_fields(nfo, ep_nfo_updates):
+                            stats["nfo_updated"] += 1
+
+    if apply and cat_changed:
+        cat_path.write_bytes(gzip.compress(
+            json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0))
+    return stats
+
+
+def push_meta_repo(meta_dir: Path, year: str, token: str, message: str) -> str:
+    def git(*args):
+        return subprocess.run(["git", "-C", str(meta_dir), *args], check=True, text=True,
+                              stdout=subprocess.PIPE, stderr=subprocess.STDOUT).stdout
+    git("add", "-A")
+    if not git("status", "--porcelain").strip():
+        return git("rev-parse", "HEAD").strip()
+    git("commit", "-q", "-m", message)
+    sha = git("rev-parse", "HEAD").strip()
+    owner = (os.environ.get("META_REPO_OWNER")
+             or os.environ.get("GITHUB_REPOSITORY_OWNER")
+             or "zccrs").strip()
+    url = f"https://x-access-token:{token}@github.com/{owner}/anifin-meta-{year}.git"
+    subprocess.run(["git", "-C", str(meta_dir), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:main"],
+                   check=True)
+    return sha
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--year", required=True)
+    ap.add_argument("--root", type=Path, default=ROOT)
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--push", action="store_true")
+    ap.add_argument("--no-episodes", action="store_true",
+                    help="only backfill work title/plot, skip episode fields")
+    args = ap.parse_args()
+    meta_dir = args.root.resolve() / "meta" / args.year
+    if not (meta_dir / "catalog.json.gz").is_file():
+        raise SystemExit(f"missing {meta_dir}/catalog.json.gz")
+    api = SB.API()
+    if args.push:
+        subprocess.run(["git", "-C", str(meta_dir), "fetch", "-q", "origin", "main"], check=True)
+        subprocess.run(["git", "-C", str(meta_dir), "checkout", "-q", "-B", "main", "origin/main"], check=True)
+    stats = backfill_year(meta_dir, api, apply=args.apply, include_episodes=not args.no_episodes)
+    print("Backfill stats:", json.dumps(stats, ensure_ascii=False))
+    if args.apply and args.push:
+        token = os.environ.get("META_SYNC_TOKEN") or os.environ.get("GH_TOKEN") or ""
+        if not token:
+            raise SystemExit("META_SYNC_TOKEN or GH_TOKEN is required for --push")
+        sha = push_meta_repo(meta_dir, args.year, token, f"data: backfill AI translations for {args.year}")
+        print(f"anifin-meta-{args.year} pushed: {sha}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
