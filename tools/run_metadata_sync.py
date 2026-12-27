@@ -33,6 +33,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 IMG_EXT = {".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
+
+
+def github_owner():
+    raw = os.environ.get("ANIFIN_GITHUB_OWNER", "").strip()
+    if raw:
+        return raw.split("/", 1)[0]
+    raw = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip()
+    if raw:
+        return raw
+    raw = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if "/" in raw:
+        return raw.split("/", 1)[0]
+    return "anifin"
 ROOT_SKIP = {"meta", ".git", "build_meta", "tools", "tests", ".github"}
 GLOBAL_FILES = [
     "manifest.json", "platforms.json", "airing.json", "tmdb_ids.json",
@@ -226,7 +239,7 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
     git(d, "commit", "-q", "-m", message)
     sha = git(d, "rev-parse", "HEAD").strip()
     name = d.name
-    url = f"https://x-access-token:{token}@github.com/zccrs/{name}.git"
+    url = f"https://x-access-token:{token}@github.com/{github_owner()}/{name}.git"
     run(["git", "-C", str(d), "-c", "http.version=HTTP/1.1", "push", url, f"HEAD:{branch}"])
     return sha
 
@@ -247,7 +260,7 @@ def api_request(url, token, method="GET", body=None, raw=False):
 def commit_media_via_api(repo: str, files: dict, token: str, message: str):
     if not files:
         return None
-    base = f"https://api.github.com/repos/zccrs/{repo}"
+    base = f"https://api.github.com/repos/{github_owner()}/{repo}"
     ref = api_request(base + "/git/ref/heads/main", token)
     parent = ref["object"]["sha"]
     commit = api_request(base + "/git/commits/" + parent, token)
@@ -369,7 +382,7 @@ def main():
         if status.strip():
             git(root, "commit", "-q", "-m", message)
             root_sha = git(root, "rev-parse", "HEAD").strip()
-            url = f"https://x-access-token:{token}@github.com/zccrs/anifin-meta.git"
+            url = f"https://x-access-token:{token}@github.com/{github_owner()}/anifin-meta.git"
             run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
             print("root pushed", root_sha)
         else:
