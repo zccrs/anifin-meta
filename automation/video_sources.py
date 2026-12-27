@@ -816,8 +816,6 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
             if identity in picked_ids:
                 continue
             picked.append(c); picked_ids.add(identity)
-            if len(picked) >= 12:
-                break
         found[key] = picked
     return found, sorted(set(errors))
 
