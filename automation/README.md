@@ -1,5 +1,7 @@
 # Metadata collaboration
 
+> 拆分仓库版本：默认分支的 `Metadata collaboration` 和 `Airing metadata refresh` 通过 `tools/run_metadata_sync.py` 在临时合并工作区运行旧同步脚本，再按年份写回 `meta/<year>`、按需提交图片到 `anifin-media-<year>`，最后更新根仓库 `manifest.json` 和 submodule 指针。跨仓库写入需要 Actions secret `META_SYNC_TOKEN`；元数据镜像由 `Build metadata image` workflow 构建。旧的根目录布局工作流保留在 `legacy-full` 分支。
+
 The **Metadata collaboration** workflow runs every two hours on the default
 branch. It queries Bangumi for the previous, current and next anime quarters,
 updates missing aired episodes for matched works, and discovers new TV/WEB
