@@ -85,7 +85,7 @@ def merge_catalogs(root: Path, years):
 def assemble_work(root: Path, work: Path):
     manifest = load_manifest(root)
     years = sorted((manifest.get("years") or {}).keys(), key=lambda x: int(x) if str(x).isdigit() else str(x))
-    work.mkdir(parents=True)
+    work.mkdir(parents=True, exist_ok=True)
     copy_global(root, work)
     for y in years:
         src = root / "meta" / y
