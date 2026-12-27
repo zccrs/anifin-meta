@@ -196,7 +196,8 @@ def classify_changes(root: Path, work: Path, manifest):
             media.setdefault("common", {})[path] = data
             meta.setdefault("common", {})[path + ".anifin-stat"] = (
                 None if deleted else
-                json.dumps(stat_doc(path, data, (work / path).stat().st_mtime),
+                json.dumps(stat_doc("anifin-media-common/" + path, data,
+                                    (work / path).stat().st_mtime),
                            ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
             )
         elif path.startswith(("动漫/", "电视剧/", "电影/")):
@@ -205,7 +206,8 @@ def classify_changes(root: Path, work: Path, manifest):
                 media.setdefault(y, {})[path] = data
                 meta.setdefault(y, {})[path + ".anifin-stat"] = (
                     None if deleted else
-                    json.dumps(stat_doc(path, data, (work / path).stat().st_mtime),
+                    json.dumps(stat_doc(f"anifin-media-{y}/" + path, data,
+                                        (work / path).stat().st_mtime),
                                ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
                 )
             else:
