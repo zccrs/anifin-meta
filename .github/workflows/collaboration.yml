@@ -1,0 +1,59 @@
+name: Metadata collaboration
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅演练，不提交元数据'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metadata-collaboration-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      AI_API_BASE: ${{ vars.AI_API_BASE }}
+      AI_API_KEY: ${{ secrets.AI_API_KEY }}
+      AI_MODEL: ${{ vars.AI_MODEL }}
+      DANMAKU_FEED_URL: ${{ secrets.DANMAKU_FEED_URL }}
+      DANMAKU_FEED_TOKEN: ${{ secrets.DANMAKU_FEED_TOKEN }}
+      META_SYNC_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Checkout (with year repositories)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          submodules: recursive
+          token: ${{ secrets.META_SYNC_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install image dependency
+        run: python -m pip install --disable-pip-version-check pillow==11.3.0
+
+      - name: Test synchronizer
+        run: python -m unittest discover -s automation -p 'test_*.py' -v
+
+      - name: Sync metadata across year repositories
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.dry_run }}" == "false" ]]; then
+            python3 tools/run_metadata_sync.py --mode collaboration --apply
+          else
+            python3 tools/run_metadata_sync.py --mode collaboration
+          fi

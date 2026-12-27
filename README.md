@@ -21,7 +21,7 @@ git -C anifin submodule update --init --depth 1 builtin_meta
 ```bash
 git submodule update --init --recursive
 python3 tools/prepare_meta_layers.py --src . --out build_meta
-docker build -t ghcr.io/zccrs/anifin:meta-latest .
+docker build -t ghcr.io/zccrs/anifin-meta:latest .
 ```
 
 - `build_meta/base/`：manifest、全局索引、合并后的 `catalog.json.gz`、common 的 `.anifin-stat`

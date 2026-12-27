@@ -1,0 +1,389 @@
+#!/usr/bin/env python3
+"""Run metadata sync scripts against the split year repositories.
+
+The legacy automation scripts expect one metadata root with catalog.json.gz,
+动漫/, cast/ etc.  This wrapper:
+
+1. assembles a temporary legacy-style work tree from meta/<year> submodules;
+2. runs the existing sync scripts in that work tree;
+3. maps changed files back to meta/<year>, meta/common, or the media repos;
+4. commits and pushes year metadata repos and updates media repos via GitHub API;
+5. commits root global files, manifest.json and submodule pointers.
+
+Only paths are inspected for image/.anifin-stat handling; image bytes are sent to
+the media repo and the corresponding .anifin-stat is written into meta.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import gzip
+import hashlib
+import json
+import os
+import re
+import shutil
+import stat
+import subprocess
+import sys
+import tempfile
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+IMG_EXT = {".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
+ROOT_SKIP = {"meta", ".git", "build_meta", "tools", "tests", ".github"}
+GLOBAL_FILES = [
+    "manifest.json", "platforms.json", "airing.json", "tmdb_ids.json",
+    "bangumi_tmdb.json", "tmdb_pages.jsonl", "translation_cache.json",
+    "bili_matches.json", "xiaoya_matches.json", "fribb_map.json",
+    "external_sources.json", "download_sources_format.md", "NOTICE.md",
+    "README.md", "REUSE.toml",
+]
+
+
+def run(cmd, cwd=None, env=None, check=True):
+    return subprocess.run(cmd, cwd=cwd, env=env, check=check, text=True,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT).stdout
+
+
+def git(repo, *args):
+    return run(["git", "-C", str(repo), *args])
+
+
+def load_manifest(root):
+    return json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+
+
+def write_bytes(path: Path, data: bytes):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+
+
+def copy_global(root: Path, work: Path):
+    for name in GLOBAL_FILES:
+        p = root / name
+        if p.is_file():
+            shutil.copy2(p, work / name)
+    for name in ("automation", "provenance", "LICENSES"):
+        p = root / name
+        if p.is_dir():
+            shutil.copytree(p, work / name, dirs_exist_ok=True,
+                            ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+
+
+def merge_catalogs(root: Path, years):
+    works = []
+    for y in years:
+        p = root / "meta" / y / "catalog.json.gz"
+        if p.is_file():
+            works.extend(json.loads(gzip.decompress(p.read_bytes())).get("works") or [])
+    return {"count": len(works), "works": works}
+
+
+def assemble_work(root: Path, work: Path):
+    manifest = load_manifest(root)
+    years = sorted((manifest.get("years") or {}).keys(), key=lambda x: int(x) if str(x).isdigit() else str(x))
+    work.mkdir(parents=True)
+    copy_global(root, work)
+    for y in years:
+        src = root / "meta" / y
+        if not src.is_dir():
+            raise SystemExit(f"missing meta/{y}; run git submodule update --init --recursive")
+        for f in src.rglob("*"):
+            if not f.is_file():
+                continue
+            rel = f.relative_to(src)
+            if rel.as_posix() == "catalog.json.gz":
+                continue
+            dest = work / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(f, dest)
+    merged = merge_catalogs(root, years)
+    (work / "catalog.json.gz").write_bytes(gzip.compress(
+        json.dumps(merged, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0))
+    # Make legacy scripts' git ls-files based tracked checks work.
+    git(work, "init", "-q", "-b", "main")
+    git(work, "config", "user.name", "anifin-sync")
+    git(work, "config", "user.email", "anifin-sync@users.noreply.github.com")
+    git(work, "add", "-A")
+    git(work, "commit", "-q", "-m", "work tree baseline")
+    return manifest, years
+
+
+def changed_paths(work: Path):
+    raw = subprocess.check_output(["git", "-C", str(work), "diff", "--cached", "--name-status", "-z", "HEAD"])
+    parts = raw.split(b"\0")
+    out = []
+    i = 0
+    while i < len(parts) and parts[i]:
+        status = parts[i].decode()
+        path = parts[i + 1].decode() if i + 1 < len(parts) else ""
+        out.append((status, path))
+        i += 2
+    return out
+
+
+def path_year(path: str, catalog):
+    best = None
+    for w in catalog.get("works") or []:
+        rel = str(w.get("path") or "").strip("/")
+        if rel and (path == rel or path.startswith(rel + "/")):
+            if best is None or len(rel) > len(best[0]):
+                best = (rel, str(w.get("year") or ""))
+    if best and best[1].isdigit():
+        return best[1]
+    m = re.match(r"^(?:动漫|电视剧|电影)/(\d{4})年-", path)
+    if m:
+        return m.group(1)
+    raise ValueError(f"cannot map changed path to a year: {path}")
+
+
+def sha256(data: bytes):
+    return hashlib.sha256(data).hexdigest()
+
+
+def stat_doc(rel: str, data: bytes, mtime: int):
+    return {
+        "app": "anifin", "kind": "stat", "schema": 1,
+        "path": rel, "size": len(data), "mtime": int(mtime),
+        "mode": 420, "sha256": sha256(data),
+        "content_type": IMG_EXT.get(Path(rel).suffix.lower(), "application/octet-stream"),
+    }
+
+
+def classify_changes(root: Path, work: Path, manifest):
+    """Return (meta_changes, media_changes, root_changes, new_catalog_by_year)."""
+    meta = {}
+    media = {}
+    root_changes = {}
+    catalog = json.loads(gzip.decompress((work / "catalog.json.gz").read_bytes()))
+    new_catalogs = {}
+    # rebuild per-year catalog files only when the merged catalog changed
+    cat_dirty = any(path == "catalog.json.gz" for _, path in changed_paths(work))
+    if cat_dirty:
+        groups = {}
+        for w in catalog.get("works") or []:
+            groups.setdefault(str(w.get("year") or ""), []).append(w)
+        for y in manifest.get("years") or {}:
+            works = groups.get(str(y), [])
+            data = gzip.compress(json.dumps({"count": len(works), "works": works},
+                                            ensure_ascii=False, separators=(",", ":")).encode(), mtime=0)
+            old = root / "meta" / y / "catalog.json.gz"
+            if not old.is_file() or old.read_bytes() != data:
+                new_catalogs[y] = data
+
+    for status, path in changed_paths(work):
+        if path == "catalog.json.gz":
+            continue
+        deleted = status.startswith("D")
+        data = None if deleted else (work / path).read_bytes()
+        if path.startswith("cast/") and Path(path).suffix.lower() in IMG_EXT:
+            media.setdefault("common", {})[path] = data
+            meta.setdefault("common", {})[path + ".anifin-stat"] = (
+                None if deleted else
+                json.dumps(stat_doc(path, data, (work / path).stat().st_mtime),
+                           ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+            )
+        elif path.startswith(("动漫/", "电视剧/", "电影/")):
+            y = path_year(path, catalog)
+            if Path(path).suffix.lower() in IMG_EXT:
+                media.setdefault(y, {})[path] = data
+                meta.setdefault(y, {})[path + ".anifin-stat"] = (
+                    None if deleted else
+                    json.dumps(stat_doc(path, data, (work / path).stat().st_mtime),
+                               ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+                )
+            else:
+                meta.setdefault(y, {})[path] = data
+        else:
+            root_changes[path] = data
+    for y, data in new_catalogs.items():
+        meta.setdefault(y, {})["catalog.json.gz"] = data
+    return meta, media, root_changes, new_catalogs
+
+
+def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, message: str):
+    d = root / repo_rel
+    if not (d / ".git").exists():
+        raise SystemExit(f"missing submodule checkout: {repo_rel}")
+    branch = "main" if repo_rel != "meta/common" else "main"
+    # submodule checkout is detached; attach to main at the current commit
+    git(d, "fetch", "-q", "origin", branch)
+    git(d, "checkout", "-q", "-B", branch, "origin/" + branch)
+    for path, data in changes.items():
+        target = d / path
+        if data is None:
+            if target.exists():
+                target.unlink()
+        else:
+            write_bytes(target, data)
+    git(d, "add", "-A")
+    status = git(d, "status", "--porcelain")
+    if not status.strip():
+        return git(d, "rev-parse", "HEAD").strip()
+    git(d, "commit", "-q", "-m", message)
+    sha = git(d, "rev-parse", "HEAD").strip()
+    name = d.name
+    url = f"https://x-access-token:{token}@github.com/zccrs/{name}.git"
+    run(["git", "-C", str(d), "-c", "http.version=HTTP/1.1", "push", url, f"HEAD:{branch}"])
+    return sha
+
+
+def api_request(url, token, method="GET", body=None, raw=False):
+    headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+               "User-Agent": "anifin-meta-sync"}
+    data = None
+    if body is not None:
+        data = json.dumps(body).encode()
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=headers, method=method)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        out = r.read()
+    return out if raw else (json.loads(out) if out else None)
+
+
+def commit_media_via_api(repo: str, files: dict, token: str, message: str):
+    if not files:
+        return None
+    base = f"https://api.github.com/repos/zccrs/{repo}"
+    ref = api_request(base + "/git/ref/heads/main", token)
+    parent = ref["object"]["sha"]
+    commit = api_request(base + "/git/commits/" + parent, token)
+    entries = []
+    for path, data in files.items():
+        if data is None:
+            entries.append({"path": path, "mode": "100644", "type": "blob", "sha": None})
+            continue
+        blob = api_request(base + "/git/blobs", token, "POST", {
+            "content": base64.b64encode(data).decode(), "encoding": "base64"})
+        entries.append({"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
+    tree = api_request(base + "/git/trees", token, "POST", {
+        "base_tree": commit["tree"]["sha"], "tree": entries})
+    new_commit = api_request(base + "/git/commits", token, "POST", {
+        "message": message, "tree": tree["sha"], "parents": [parent]})
+    api_request(base + "/git/refs/heads/main", token, "PATCH", {"sha": new_commit["sha"]})
+    return new_commit["sha"]
+
+
+def parse_paths_file(path):
+    if not path or not Path(path).is_file():
+        return []
+    return [x for x in Path(path).read_text().split("\0") if x]
+
+
+def run_sync(work: Path, mode: str, apply: bool):
+    env = os.environ.copy()
+    env["PYTHONDONTWRITEBYTECODE"] = "1"
+    py = sys.executable
+    def call(script, *args):
+        print("+", Path(script).name, *args, flush=True)
+        subprocess.run([py, str(ROOT / "automation" / script), *args], cwd=str(work),
+                       env=env, check=True)
+    if mode == "collaboration":
+        if apply:
+            call("sync_bangumi.py", "--root", str(work), "--apply")
+            call("video_sources.py", "--root", str(work), "--apply")
+            call("sync_danmaku.py", "--root", str(work), "--apply")
+            call("sync_platforms.py", "--meta-root", str(work), "--apply")
+            call("sync_cast.py", "--root", str(work), "--apply")
+        else:
+            call("sync_bangumi.py", "--root", str(work))
+            call("video_sources.py", "--root", str(work))
+            call("sync_danmaku.py", "--root", str(work))
+            call("sync_platforms.py", "--meta-root", str(work))
+            call("sync_cast.py", "--root", str(work))
+    elif mode == "airing":
+        if apply:
+            call("update_airing.py", "--root", str(work), "--apply")
+            call("sync_airing_episodes.py", "--root", str(work), "--apply")
+            call("video_sources.py", "--root", str(work), "--apply", "--limit", "8")
+            call("sync_danmaku.py", "--root", str(work), "--apply", "--limit", "3")
+        else:
+            call("update_airing.py", "--root", str(work))
+            call("sync_airing_episodes.py", "--root", str(work))
+            call("video_sources.py", "--root", str(work), "--limit", "8")
+            call("sync_danmaku.py", "--root", str(work), "--limit", "3")
+    else:
+        raise SystemExit("unknown mode: " + mode)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", choices=("collaboration", "airing"), required=True)
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--root", type=Path, default=ROOT)
+    args = ap.parse_args()
+    root = args.root.resolve()
+    token = os.environ.get("META_SYNC_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    if args.apply and not token:
+        raise SystemExit("META_SYNC_TOKEN is required for --apply")
+    work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
+    try:
+        manifest, years = assemble_work(root, work)
+        run_sync(work, args.mode, args.apply)
+        if not args.apply:
+            print("dry-run complete; work tree kept at", work)
+            return 0
+        git(work, "add", "-A")
+        meta, media, root_changes, _ = classify_changes(root, work, manifest)
+        message = "data: sync metadata via split repositories"
+        # update year meta repos
+        changed_meta = {}
+        for key, changes in sorted(meta.items()):
+            rel = "meta/common" if key == "common" else f"meta/{key}"
+            sha = update_meta_repo(root, rel, changes, token, message)
+            changed_meta[key] = sha
+        # update media repos via API
+        changed_media = {}
+        for key, files in sorted(media.items()):
+            repo = "anifin-media-common" if key == "common" else f"anifin-media-{key}"
+            sha = commit_media_via_api(repo, files, token, message)
+            if sha:
+                changed_media[key] = sha
+        # update manifest and root global files
+        man_path = root / "manifest.json"
+        man = json.loads(man_path.read_text(encoding="utf-8"))
+        for key, sha in changed_meta.items():
+            if key == "common":
+                man.setdefault("common", {})["meta_commit"] = sha
+            else:
+                man.setdefault("years", {}).setdefault(key, {})["meta_commit"] = sha
+        for key, sha in changed_media.items():
+            if key == "common":
+                man.setdefault("common", {})["media_commit"] = sha
+            else:
+                man.setdefault("years", {}).setdefault(key, {})["media_commit"] = sha
+        man_path.write_text(json.dumps(man, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        for path, data in root_changes.items():
+            if data is None:
+                p = root / path
+                if p.exists():
+                    p.unlink()
+            else:
+                write_bytes(root / path, data)
+        # staging root, including updated submodule gitlinks
+        git(root, "add", "-A")
+        status = git(root, "status", "--porcelain")
+        if status.strip():
+            git(root, "commit", "-q", "-m", message)
+            root_sha = git(root, "rev-parse", "HEAD").strip()
+            url = f"https://x-access-token:{token}@github.com/zccrs/anifin-meta.git"
+            run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
+            print("root pushed", root_sha)
+        else:
+            print("no root changes")
+        if changed_meta:
+            print("meta repos updated:", json.dumps(changed_meta, ensure_ascii=False))
+        if changed_media:
+            print("media repos updated:", json.dumps(changed_media, ensure_ascii=False))
+        return 0
+    finally:
+        # keep work tree only when dry-run (needed for inspection); otherwise clean up
+        if args.apply:
+            shutil.rmtree(work, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

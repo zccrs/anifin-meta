@@ -44,7 +44,7 @@ jobs:
           build-args: |
             BASE_IMAGE=ghcr.io/zccrs/anifin:code
           tags: |
-            ghcr.io/zccrs/anifin:meta-latest
-            ghcr.io/zccrs/anifin:meta-${{ github.sha }}
+            ghcr.io/zccrs/anifin-meta:latest
+            ghcr.io/zccrs/anifin-meta:meta-${{ github.sha }}
           cache-from: type=gha
           cache-to: type=gha,mode=max

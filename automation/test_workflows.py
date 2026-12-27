@@ -6,15 +6,17 @@ WORKFLOWS = ROOT / ".github" / "workflows"
 
 
 class WorkflowTests(unittest.TestCase):
-    def test_sparse_checkout_includes_provenance(self):
+    def test_split_layout_workflows_use_submodules_and_sync_tool(self):
         for name in ("airing-refresh.yml", "collaboration.yml"):
             text = (WORKFLOWS / name).read_text(encoding="utf-8")
-            self.assertIn("/provenance/", text, name)
+            self.assertIn("submodules: recursive", text, name)
+            self.assertIn("META_SYNC_TOKEN", text, name)
+            self.assertIn("tools/run_metadata_sync.py", text, name)
 
-    def test_airing_refresh_adds_episode_paths_as_nul(self):
-        text = (WORKFLOWS / "airing-refresh.yml").read_text(encoding="utf-8")
-        self.assertIn("sync_airing_episodes.py --apply --paths-file", text)
-        self.assertIn("--pathspec-file-nul", text)
+    def test_metadata_image_workflow_exists(self):
+        text = (WORKFLOWS / "meta-image.yml").read_text(encoding="utf-8")
+        self.assertIn("prepare_meta_layers.py", text)
+        self.assertIn("meta-latest", text)
 
 
 if __name__ == "__main__":
