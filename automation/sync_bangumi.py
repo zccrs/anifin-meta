@@ -82,6 +82,33 @@ def chinese(value):
     return bool(re.search(r"[\u3400-\u9fff]", value or "")) and not re.search(r"[\u3040-\u30ff]", value or "")
 
 
+def has_chinese_text(value):
+    return bool(re.search(r"[\u3400-\u9fff]", str(value or "")))
+
+
+def episode_prefix(work, subject, known=None):
+    """Pick the episode filename prefix for new or backfilled sidecars.
+
+    Keep an existing Chinese prefix (curated catalog titles and multi-season
+    series titles must stay stable), but never inherit a known romanized
+    prefix.  Otherwise prefer Bangumi's Chinese subject title (name_cn), then
+    fall back to the original subject name (romaji) when the Chinese title is
+    missing, and finally to the catalog work title.
+    """
+    for prefix in (known or {}).values():
+        if has_chinese_text(prefix):
+            return str(prefix)
+    for candidate in (subject.get("name_cn"), subject.get("name")):
+        value = safe_title(candidate or "")
+        if value and has_chinese_text(value):
+            return value
+    for candidate in (subject.get("name"), work.get("title")):
+        value = safe_title(candidate or "")
+        if value:
+            return value
+    return "episode"
+
+
 class API:
     def __init__(self):
         self.last = 0.0
@@ -527,12 +554,16 @@ def sync(root, api, today, tracked=None, periods=None):
                     _sn = 1
                 _known_all = episode_files.get(path, {})
                 _known = _known_all.get(_sn, {}) if isinstance(_known_all, dict) and _sn in _known_all else {}
-                _prefix = next(iter(_known.values()), work["title"])
+                _prefix = episode_prefix(work, subject, _known)
                 for ep in _se.get("episodes") or []:
                     if not isinstance(ep, dict) or not str(ep.get("ep", "")).isdigit():
                         continue
                     n = int(ep["ep"])
-                    stem = f"{path}/Season {_sn:02d}/{_known.get(n, _prefix)} - S{_sn:02d}E{n:02d}"
+                    # Existing episodes keep their own prefix for a missing
+                    # sidecar; a known romanized prefix is only matched so the
+                    # repair does not create a duplicate episode alongside it.
+                    _ep_prefix = _known.get(n) or _prefix
+                    stem = f"{path}/Season {_sn:02d}/{_ep_prefix} - S{_sn:02d}E{n:02d}"
                     normalized = {"ep": n, "name": ep.get("name") or f"第 {n} 集",
                                   "plot": ep.get("plot") or "", "rating": ep.get("rating") or "",
                                   "aired": ep.get("aired") or ""}
@@ -541,10 +572,11 @@ def sync(root, api, today, tracked=None, periods=None):
             eps = target_season.setdefault("episodes", [])
             existing = {int(e["ep"]) for e in eps if isinstance(e, dict) and str(e.get("ep", "")).isdigit()}
             signatures = {sig for sig in (episode_signature(e) for e in eps) if sig}
-            # Preserve the existing filename prefix, including curated punctuation.
+            # Existing Chinese prefixes are curated; romanized prefixes from
+            # disk are migration leftovers and must not be inherited.
             known_all = episode_files.get(path, {})
             known_files = known_all.get(target_sn, {}) if isinstance(known_all, dict) and target_sn in known_all else {}
-            prefix = next(iter(known_files.values()), work["title"])
+            prefix = episode_prefix(work, subject, known_files)
             # No aired episodes can precede the announced start date. Completed
             # series with every numbered episode already present need no API call.
             if str(subject.get("date") or "9999") > today.isoformat():
