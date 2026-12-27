@@ -224,9 +224,12 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
     if not (d / ".git").exists():
         raise SystemExit(f"missing submodule checkout: {repo_rel}")
     branch = "main" if repo_rel != "meta/common" else "main"
-    # submodule checkout is detached; attach to main at the current commit
-    git(d, "fetch", "-q", "origin", branch)
-    git(d, "checkout", "-q", "-B", branch, "origin/" + branch)
+    # submodule checkout is detached; attach to the freshly fetched tip.
+    # A shallow actions/checkout submodule only maps its default branch in
+    # remote.origin.fetch (e.g. master), so fetching another branch updates
+    # FETCH_HEAD without creating refs/remotes/origin/<branch>.
+    git(d, "fetch", "-q", "origin", "refs/heads/" + branch)
+    git(d, "checkout", "-q", "-B", branch, "FETCH_HEAD")
     for path, data in changes.items():
         target = d / path
         if data is None:
