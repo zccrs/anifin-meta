@@ -46,3 +46,7 @@
 	path = meta/common
 	url = ../anifin-meta-common.git
 	branch = main
+[submodule "meta/2011"]
+	path = meta/2011
+	url = ../anifin-meta-2011.git
+	branch = main
