@@ -219,7 +219,7 @@ class SyncTest(unittest.TestCase):
         with patch("urllib.request.urlopen", side_effect=TimeoutError()) as urlopen, patch("time.sleep"):
             with self.assertRaisesRegex(RuntimeError, "network failure"):
                 api.request("https://example.test")
-            self.assertEqual(urlopen.call_count, 5)
+            self.assertEqual(urlopen.call_count, 4)
 
     def test_timeout_retries_respect_attempts(self):
         api = S.API()
@@ -238,6 +238,30 @@ class SyncTest(unittest.TestCase):
                 self.assertEqual(req.call_count, 1)
             self.assertTrue(api.translation_disabled)
             self.assertTrue(any("HTTP 429" in n for n in api.notes))
+
+    def test_request_retries_network_and_5xx_with_5_15_45_backoff(self):
+        api = S.API()
+        sleeps = []
+        err_502 = S.urllib.error.HTTPError("https://api.bgm.tv/x", 502, "Bad Gateway", {}, None)
+        with patch.object(S.urllib.request, "urlopen",
+                          side_effect=[TimeoutError("t1"), S.urllib.error.URLError("u2"), err_502, TimeoutError("t4")]), \
+             patch.object(S.time, "sleep", side_effect=sleeps.append):
+            with self.assertRaises(RuntimeError) as ctx:
+                api.request("https://api.bgm.tv/x")
+        self.assertIn("TimeoutError", str(ctx.exception))
+        self.assertEqual(sleeps, [5, 15, 45])
+
+    def test_request_fails_closed_immediately_on_non_bangumi_429(self):
+        api = S.API()
+        sleeps = []
+        err_429 = S.urllib.error.HTTPError("https://ai.example/v1", 429, "Too Many Requests", {}, None)
+        with patch.object(S.urllib.request, "urlopen", side_effect=err_429) as urlopen, \
+             patch.object(S.time, "sleep", side_effect=sleeps.append):
+            with self.assertRaises(RuntimeError) as ctx:
+                api.request("https://ai.example/v1", bangumi=False)
+        self.assertEqual(str(ctx.exception), "upstream HTTP 429")
+        self.assertEqual(urlopen.call_count, 1)
+        self.assertEqual(sleeps, [])
 
     def test_translation_requires_configuration(self):
         with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": ""}):

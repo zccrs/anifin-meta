@@ -124,7 +124,7 @@ class API:
         if self.ai_key and not self.ai_model:
             raise ValueError("AI_MODEL is required when AI_API_KEY is set")
 
-    def request(self, url, data=None, headers=None, bangumi=False, attempts=5, min_retry_delay=0):
+    def request(self, url, data=None, headers=None, bangumi=False, attempts=4, min_retry_delay=0):
         headers = {"User-Agent": UA, "Accept": "application/json", **(headers or {})}
         if data is not None:
             data = json.dumps(data).encode()
@@ -140,15 +140,17 @@ class API:
                         raise ValueError("response too large")
                     return body
             except urllib.error.HTTPError as e:
+                if e.code == 429 and not bangumi:
+                    raise RuntimeError("upstream HTTP 429") from None
                 if e.code not in (429, 500, 502, 503, 504) or attempt == attempts - 1:
                     raise RuntimeError(f"upstream HTTP {e.code}") from None
                 delay = e.headers.get("Retry-After", "")
-                base_delay = min_retry_delay * (attempt + 1) if (e.code == 429 and min_retry_delay) else 2 ** attempt
+                base_delay = min_retry_delay * (attempt + 1) if (e.code == 429 and min_retry_delay) else 5 * (3 ** attempt)
                 time.sleep(min(120, max(base_delay, int(delay) if delay.isdigit() else 0)))
-            except (OSError, TimeoutError) as exc:
+            except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as exc:
                 if attempt == attempts - 1:
                     raise RuntimeError(f"upstream network failure ({type(exc).__name__})") from None
-                time.sleep(2 ** attempt)
+                time.sleep(5 * (3 ** attempt))
             finally:
                 if bangumi:
                     self.last = time.monotonic()
