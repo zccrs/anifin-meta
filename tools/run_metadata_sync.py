@@ -230,10 +230,6 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
     # FETCH_HEAD without creating refs/remotes/origin/<branch>.
     git(d, "fetch", "-q", "origin", "refs/heads/" + branch)
     git(d, "checkout", "-q", "-B", branch, "FETCH_HEAD")
-    # Airing refresh does not set global identity like collaboration.yml.
-    # Configure the submodule explicitly so commits work in clean Actions jobs.
-    git(d, "config", "user.name", "anifin-sync")
-    git(d, "config", "user.email", "anifin-sync@users.noreply.github.com")
     for path, data in changes.items():
         target = d / path
         if data is None:
