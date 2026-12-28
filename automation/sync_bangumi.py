@@ -370,6 +370,7 @@ def sync(root, api, today, tracked=None, periods=None):
             if norm(alias):
                 names.setdefault(norm(alias), set()).add(w["id"])
     writes, notes = {}, []
+    skipped_episodes = []
     prov_entries = []
     episode_files = {}
     for filename in sorted(tracked):
@@ -584,7 +585,12 @@ def sync(root, api, today, tracked=None, periods=None):
                 total = 0
             if 0 < total <= 5000 and all(n in existing for n in range(1, total + 1)):
                 continue
-            raw_eps = api.episodes(sid)
+            try:
+                raw_eps = api.episodes(sid)
+            except RuntimeError as exc:
+                notes.append(f"skip episodes fetch failure: {sid} ({exc})")
+                skipped_episodes.append(f"{sid}:{work.get('title') or ''}")
+                continue
             undated = sum(not e.get("airdate") for e in raw_eps)
             if undated:
                 notes.append(f"undated upstream episodes: {sid} ({undated})")
@@ -627,6 +633,8 @@ def sync(root, api, today, tracked=None, periods=None):
                 prov_entry["episodes_added"] += 1
             eps.sort(key=lambda e: int(e.get("ep") or 0))
             work["episodes"] = max(int(work.get("episodes") or 0), max(existing, default=0))
+    if skipped_episodes:
+        notes.append(f"episodes fetch failed subjects ({len(skipped_episodes)}): " + ", ".join(skipped_episodes))
     if changed_catalog:
         catalog["count"] = len(works)
         writes[CAT] = gzip.compress(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0)
