@@ -8,7 +8,7 @@ The legacy automation scripts expect one metadata root with catalog.json.gz,
 2. runs the existing sync scripts in that work tree;
 3. maps changed files back to meta/<year>, meta/common, or the media repos;
 4. commits and pushes year metadata repos and updates media repos via GitHub API;
-5. commits root global files, manifest.json and submodule pointers.
+5. commits root global files and submodule pointers.
 
 Only paths are inspected for image/.anifin-stat handling; image bytes are sent to
 the media repo and the corresponding .anifin-stat is written into meta.
@@ -48,7 +48,7 @@ def github_owner():
     return "anifin"
 ROOT_SKIP = {"meta", ".git", "build_meta", "tools", "tests", ".github"}
 GLOBAL_FILES = [
-    "manifest.json", "platforms.json", "airing.json", "tmdb_ids.json",
+    "platforms.json", "airing.json", "tmdb_ids.json",
     "bangumi_tmdb.json", "tmdb_pages.jsonl", "translation_cache.json",
     "bili_matches.json", "xiaoya_matches.json", "fribb_map.json",
     "external_sources.json", "download_sources_format.md", "NOTICE.md",
@@ -65,12 +65,8 @@ def git(repo, *args):
     return run(["git", "-C", str(repo), *args])
 
 
-def load_manifest(root):
-    return json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-
-
-def root_submodule_years(root: Path, manifest=None):
-    """Year keys from root meta/* gitlinks; manifest.json is the fallback."""
+def root_submodule_years(root: Path):
+    """Year keys from root meta/* gitlinks."""
     years = []
     try:
         out = git(root, "ls-tree", "HEAD", "meta/")
@@ -86,11 +82,7 @@ def root_submodule_years(root: Path, manifest=None):
         key = path[len("meta/"):]
         if key and "/" not in key and key != "common":
             years.append(key)
-    if years:
-        return sorted(set(years), key=lambda x: int(x) if x.isdigit() else str(x))
-    manifest = manifest if manifest is not None else load_manifest(root)
-    return sorted((manifest.get("years") or {}).keys(),
-                  key=lambda x: int(x) if x.isdigit() else str(x))
+    return sorted(set(years), key=lambda x: int(x) if x.isdigit() else str(x))
 
 
 def write_bytes(path: Path, data: bytes):
@@ -120,8 +112,7 @@ def merge_catalogs(root: Path, years):
 
 
 def assemble_work(root: Path, work: Path):
-    manifest = load_manifest(root)
-    years = root_submodule_years(root, manifest)
+    years = root_submodule_years(root)
     work.mkdir(parents=True, exist_ok=True)
     copy_global(root, work)
     for y in years:
@@ -147,7 +138,7 @@ def assemble_work(root: Path, work: Path):
     git(work, "config", "user.email", "anifin-sync@users.noreply.github.com")
     git(work, "add", "-A")
     git(work, "commit", "-q", "-m", "work tree baseline")
-    return manifest, years
+    return years
 
 
 def changed_paths(work: Path):
@@ -191,7 +182,7 @@ def stat_doc(rel: str, data: bytes, mtime: int):
     }
 
 
-def classify_changes(root: Path, work: Path, manifest):
+def classify_changes(root: Path, work: Path):
     """Return (meta_changes, media_changes, root_changes, new_catalog_by_year)."""
     meta = {}
     media = {}
@@ -204,7 +195,7 @@ def classify_changes(root: Path, work: Path, manifest):
         groups = {}
         for w in catalog.get("works") or []:
             groups.setdefault(str(w.get("year") or ""), []).append(w)
-        for y in root_submodule_years(root, manifest):
+        for y in root_submodule_years(root):
             works = groups.get(str(y), [])
             data = gzip.compress(json.dumps({"count": len(works), "works": works},
                                             ensure_ascii=False, separators=(",", ":")).encode(), mtime=0)
@@ -385,13 +376,13 @@ def main():
         raise SystemExit("META_SYNC_TOKEN is required for --apply")
     work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
     try:
-        manifest, years = assemble_work(root, work)
+        years = assemble_work(root, work)
         run_sync(work, args.mode, args.apply, args.bangumi_period)
         if not args.apply:
             print("dry-run complete; work tree kept at", work)
             return 0
         git(work, "add", "-A")
-        meta, media, root_changes, _ = classify_changes(root, work, manifest)
+        meta, media, root_changes, _ = classify_changes(root, work)
         if args.only_year:
             allowed = set(args.only_year)
             meta = {k: v for k, v in meta.items() if k in allowed}
@@ -414,20 +405,6 @@ def main():
                 sha = update_meta_repo(root, rel, meta_changes, token, message,
                                        media_commit=media_sha)
                 changed_meta[key] = sha
-        # update manifest and root global files
-        man_path = root / "manifest.json"
-        man = json.loads(man_path.read_text(encoding="utf-8"))
-        for key, sha in changed_meta.items():
-            if key == "common":
-                man.setdefault("common", {})["meta_commit"] = sha
-            else:
-                man.setdefault("years", {}).setdefault(key, {})["meta_commit"] = sha
-        for key, sha in changed_media.items():
-            if key == "common":
-                man.setdefault("common", {})["media_commit"] = sha
-            else:
-                man.setdefault("years", {}).setdefault(key, {})["media_commit"] = sha
-        man_path.write_text(json.dumps(man, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         for path, data in root_changes.items():
             if data is None:
                 p = root / path

@@ -16,8 +16,6 @@ class RenameEpisodePrefixesTest(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name)
-        (root / "manifest.json").write_text(json.dumps({
-            "schema": 1, "years": {"2024": {}, "2025": {}}}), encoding="utf-8")
         self.write_catalog(root, "2025", [
             {"id": "w1", "title": TITLE, "path": WORK_PATH,
              "seasons": [{"season": 1, "episodes": [

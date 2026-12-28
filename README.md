@@ -12,7 +12,7 @@ git clone --recurse-submodules https://github.com/zccrs/anifin.git
 git -C anifin submodule update --init --depth 1 builtin_meta
 ```
 
-旧 `legacy-full` 分支保留完整旧布局：`catalog.json.gz`、`动漫/` 等 NFO、海报 WebP、分集剧照。拆分后的默认分支由年份仓库和 `manifest.json` 组成。
+旧 `legacy-full` 分支保留完整旧布局：`catalog.json.gz`、`动漫/` 等 NFO、海报 WebP、分集剧照。拆分后的默认分支由年份 meta 子模块及其 media 子模块组成，不再维护 `manifest.json`。
 
 ## 元数据镜像打包
 
@@ -24,7 +24,7 @@ python3 tools/prepare_meta_layers.py --src . --out build_meta
 docker build -t ghcr.io/zccrs/anifin-meta:latest .
 ```
 
-- `build_meta/base/`：manifest、全局索引、合并后的 `catalog.json.gz`、common 的 `.anifin-stat`
+- `build_meta/base/`：全局索引、合并后的 `catalog.json.gz`、common 的 `.anifin-stat`
 - `build_meta/<year>/static/`：该年文本元数据 + `.anifin-stat`
 - `build_meta/<year>/sources/`：`*.sources.json`
 - `build_meta/<year>/danmaku/`：`*.danmaku.json`
@@ -33,7 +33,7 @@ docker build -t ghcr.io/zccrs/anifin-meta:latest .
 
 ## 仓库结构（拆分后）
 
-- `zccrs/anifin-meta`：元数据总入口、manifest、打包脚本、年度仓库引用
+- `zccrs/anifin-meta`：元数据总入口、打包脚本、年度 meta 仓库 submodule 引用
 - `zccrs/anifin-meta-YYYY`：按年份存放文本元数据（NFO、catalog、sources、danmaku、`.anifin-stat`）
 - `zccrs/anifin-media-YYYY`：按年份存放图片文件
 - `zccrs/anifin-meta-common` / `zccrs/anifin-media-common`：公共声优头像等不按年份拆分的数据
@@ -45,7 +45,7 @@ docker build -t ghcr.io/zccrs/anifin-meta:latest .
 ```
 
 内容是 JSON，记录真实图片的 `size`、`mtime`、`mode`、`sha256`、`content_type` 和相对于图片仓库根目录的 `path`。
-不写入仓库 owner、仓库名或 commit，FUSE 运行时根据当前加载的仓库和 manifest 动态拼 raw URL。
+不写入仓库 owner、仓库名或 commit，FUSE 运行时根据根仓库及年度 meta 仓库的 submodule gitlink 与同步状态动态拼 raw URL。
 构建元数据镜像时只按 `.anifin-stat` 后缀过滤，不解析文件内容。
 
 ## 自动元数据同步
