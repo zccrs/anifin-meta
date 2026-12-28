@@ -263,6 +263,41 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(urlopen.call_count, 1)
         self.assertEqual(sleeps, [])
 
+    def test_theatrical_movie_uses_movie_library_and_root_strm(self):
+        class MovieAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{
+                    "id": 999001, "platform": "剧场版", "date": "2011-08-27",
+                    "name": "劇場版テスト", "name_cn": "测试剧场版",
+                    "summary": "一部测试剧场版动画简介。",
+                    "rating": {"score": 8.2}, "tags": [{"name": "剧场版"}],
+                    "images": {"large": "https://bgm.example/poster.jpg"},
+                }]
+
+            def poster(self, url):
+                return "poster.jpg", b"\xff\xd8\xff\xe0"
+
+            def episodes(self, subject):
+                raise AssertionError("movies should not fetch episodes")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, _ = S.sync(root, MovieAPI(), dt.date(2026, 12, 28), tracked=set(), periods=[(2011, 2)])
+            base = "电影/测试剧场版 (2011)"
+            self.assertIn(base + "/movie.nfo", writes)
+            self.assertIn(base + "/测试剧场版 (2011).strm", writes)
+            self.assertIn(base + "/poster.jpg", writes)
+            self.assertNotIn(base + "/tvshow.nfo", writes)
+            self.assertIn(b"<movie>", writes[base + "/movie.nfo"])
+            cat = json.loads(gzip.decompress(writes["catalog.json.gz"]))
+            self.assertEqual(len(cat["works"]), 1)
+            w = cat["works"][0]
+            self.assertEqual(w["library"], "电影")
+            self.assertEqual(w["path"], base)
+            self.assertEqual(w["episodes"], 1)
+            self.assertEqual(len(w["seasons"][0]["episodes"]), 1)
+
     def test_translation_requires_configuration(self):
         with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": ""}):
             with self.assertRaises(ValueError):

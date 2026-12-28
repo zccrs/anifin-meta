@@ -270,6 +270,14 @@ def show_nfo(work, subject):
     return xml_bytes("tv", fields)
 
 
+def movie_nfo(work, subject):
+    fields = [("title", work["title"]), ("originaltitle", subject.get("name")),
+              ("year", work["year"]), ("plot", work["plot"]), ("rating", work["rating"]),
+              ("bangumiid", subject["id"])]
+    fields.extend(("genre", x) for x in work["genres"])
+    return xml_bytes("movie", fields)
+
+
 def episode_nfo(work, ep, season):
     return xml_bytes("episodedetails", [("title", ep["name"]), ("plot", ep["plot"]),
         ("rating", ep["rating"]), ("year", work["year"]), ("showtitle", work["title"]),
@@ -362,7 +370,8 @@ def sync(root, api, today, tracked=None, periods=None):
     by_id = {w["id"]: w for w in works}
     names, source_ids = {}, {}
     for w in works:
-        original, bangumi_id = show_identity(root / w["path"] / "tvshow.nfo")
+        nfo_name = "movie.nfo" if w.get("library") == "电影" else "tvshow.nfo"
+        original, bangumi_id = show_identity(root / w["path"] / nfo_name)
         if bangumi_id:
             source_ids.setdefault(bangumi_id, set()).add(w["id"])
         aliases = (w.get("title"), original)
@@ -405,9 +414,10 @@ def sync(root, api, today, tracked=None, periods=None):
             if i and i % 50 == 0:
                 print(f"{q}: inspected {i}/{len(subjects)}", flush=True)
             sid = str(subject.get("id") or "")
-            if (not sid.isdigit() or subject.get("nsfw") or subject.get("platform") not in ("TV", "WEB")
+            if (not sid.isdigit() or subject.get("nsfw") or subject.get("platform") not in ("TV", "WEB", "剧场版")
                     or not str(subject.get("date") or "").startswith(str(year))):
                 continue
+            is_movie = subject.get("platform") == "剧场版"
             prov_entry = None
             aliases = {norm(subject.get(k)) for k in ("name_cn", "name")} - {""}
             entry = state["subjects"].get(sid)
@@ -473,7 +483,7 @@ def sync(root, api, today, tracked=None, periods=None):
                     if norm(title) in names:
                         notes.append(f"skip translated title collision: {sid}")
                         continue
-                    path = f"动漫/{q}/{title} ({year})"
+                    path = f"电影/{title} ({year})" if is_movie else f"动漫/{q}/{title} ({year})"
                     if any(w.get("path") == path for w in works) or (root / path).exists():
                         notes.append(f"path collision: {sid}")
                         continue
@@ -482,12 +492,23 @@ def sync(root, api, today, tracked=None, periods=None):
                         raise ValueError("work ID collision")
                     rating = (subject.get("rating") or {}).get("score") or ""
                     plot, plot_pending = _translate_field(api, subject.get("summary") or "")
-                    work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
-                        "plot": plot, "tmdb": "", "imdb": "",
-                        "episodes": 0, "library": "动漫", "groups": [], "quality": [],
-                        "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
-                        "seasons": [{"season": 1, "episodes": []}], "path": path, "quarters": [q],
-                        "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
+                    if is_movie:
+                        aired = str(subject.get("date") or "")
+                        movie_ep = {"ep": 1, "name": title, "plot": plot, "aired": aired,
+                                    "rating": str(rating), "thumb": ""}
+                        work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
+                            "plot": plot, "tmdb": "", "imdb": "",
+                            "episodes": 1, "library": "电影", "groups": [], "quality": [],
+                            "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
+                            "seasons": [{"season": 1, "episodes": [movie_ep]}], "path": path, "quarters": [q],
+                            "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
+                    else:
+                        work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
+                            "plot": plot, "tmdb": "", "imdb": "",
+                            "episodes": 0, "library": "动漫", "groups": [], "quality": [],
+                            "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
+                            "seasons": [{"season": 1, "episodes": []}], "path": path, "quarters": [q],
+                            "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
                     untranslated = []
                     if title_pending:
                         untranslated.append("title")
@@ -495,8 +516,13 @@ def sync(root, api, today, tracked=None, periods=None):
                         untranslated.append("plot")
                     if untranslated:
                         work["untranslated"] = untranslated
-                    if not put(path + "/tvshow.nfo", show_nfo(work, subject)):
-                        raise ValueError("existing metadata at new work path: " + path)
+                    if is_movie:
+                        if not put(path + "/movie.nfo", movie_nfo(work, subject)):
+                            raise ValueError("existing metadata at new work path: " + path)
+                        put(f"{path}/{title} ({year}).strm", f"{BASE}/v/placeholder/{wid}/S01E01\n".encode())
+                    else:
+                        if not put(path + "/tvshow.nfo", show_nfo(work, subject)):
+                            raise ValueError("existing metadata at new work path: " + path)
                     image = (subject.get("images") or {}).get("large") or (subject.get("images") or {}).get("common")
                     if image:
                         filename, data = api.poster(image)
@@ -520,6 +546,10 @@ def sync(root, api, today, tracked=None, periods=None):
                     continue
                 state["subjects"][sid] = {"work_id": work["id"]}
                 assigned[work["id"]] = sid
+            if is_movie or work.get("library") == "电影":
+                put(f"{work['path']}/{work['title']} ({work['year']}).strm",
+                    f"{BASE}/v/placeholder/{work['id']}/S01E01\n".encode())
+                continue
             seasons = work.get("seasons") or []
             if not seasons:
                 seasons = [{"season": 1, "episodes": []}]
