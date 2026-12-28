@@ -19,6 +19,9 @@ COPY build_meta/2010/danmaku/ /app/builtin_meta/
 COPY build_meta/2011/static/ /app/builtin_meta/
 COPY build_meta/2011/sources/ /app/builtin_meta/
 COPY build_meta/2011/danmaku/ /app/builtin_meta/
+COPY build_meta/2012/static/ /app/builtin_meta/
+COPY build_meta/2012/sources/ /app/builtin_meta/
+COPY build_meta/2012/danmaku/ /app/builtin_meta/
 COPY build_meta/2015/static/ /app/builtin_meta/
 COPY build_meta/2015/sources/ /app/builtin_meta/
 COPY build_meta/2015/danmaku/ /app/builtin_meta/
