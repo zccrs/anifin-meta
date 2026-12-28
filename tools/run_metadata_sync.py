@@ -416,6 +416,8 @@ def main():
         git(root, "add", "-A")
         status = git(root, "status", "--porcelain")
         if status.strip():
+            git(root, "config", "user.name", "anifin-sync")
+            git(root, "config", "user.email", "anifin-sync@users.noreply.github.com")
             git(root, "commit", "-q", "-m", message)
             root_sha = git(root, "rev-parse", "HEAD").strip()
             if args.no_push_root:
