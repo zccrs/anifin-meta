@@ -99,6 +99,8 @@ class RunMetadataSyncTest(unittest.TestCase):
         # Restrict the fetch refspec to master, as actions/checkout does, then
         # detach the way submodule update leaves the checkout.
         git(sub, "remote", "set-branches", "origin", "master")
+        git(sub, "config", "user.email", "t@example.com")
+        git(sub, "config", "user.name", "t")
         git(sub, "checkout", "-q", "--detach", "HEAD")
         git(sub, "branch", "-D", "main")
         # A second commit on main must be reachable only through the fetch.
