@@ -102,6 +102,8 @@ def build_layers(root: Path, out: Path) -> dict:
             for f in p.rglob("*"):
                 if f.is_file():
                     rel = f.relative_to(root)
+                    if any(part.startswith(".") for part in rel.parts):
+                        continue
                     place(f, base / rel)
                     counts["base"] += 1
 
@@ -118,6 +120,8 @@ def build_layers(root: Path, out: Path) -> dict:
             if not f.is_file():
                 continue
             rel = f.relative_to(common)
+            if any(part.startswith(".") for part in rel.parts):
+                continue
             place(f, base / rel)
             counts["base"] += 1
 
@@ -132,8 +136,8 @@ def build_layers(root: Path, out: Path) -> dict:
             if not f.is_file():
                 continue
             rel = f.relative_to(src)
-            if (rel.as_posix() in ("catalog.json.gz", ".git", ".gitmodules") or
-                    rel.parts[:1] == ("media",)):
+            if (rel.as_posix() == "catalog.json.gz" or rel.parts[:1] == ("media",) or
+                    any(part.startswith(".") for part in rel.parts)):
                 continue
             if f.name.endswith(".sources.json"):
                 place(f, sources / rel); counts["sources"] += 1
