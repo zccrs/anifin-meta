@@ -1,5 +1,5 @@
 {
-  "count": 18,
+  "count": 21,
   "entries": [
     {
       "created": false,
@@ -180,11 +180,41 @@
       "subject_id": "741964",
       "title": "《丽都导览·Vlog版》",
       "work_id": "36c6faccdb1b"
+    },
+    {
+      "created": false,
+      "episodes_added": 3,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2026年-秋季番/万相之王 (2026)",
+      "source": "bangumi",
+      "subject_id": "491571",
+      "title": "万相之王",
+      "work_id": "28ac9c093e60"
+    },
+    {
+      "created": false,
+      "episodes_added": 1,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2026年-秋季番/青之箱 第二季 (2026) {tmdb-207347}",
+      "source": "bangumi",
+      "subject_id": "548156",
+      "title": "青之箱 第二季",
+      "work_id": "597f5fff0e3c"
+    },
+    {
+      "created": false,
+      "episodes_added": 7,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2026年-秋季番/魂环 (2026)",
+      "source": "bangumi",
+      "subject_id": "718694",
+      "title": "魂环",
+      "work_id": "9ff99b077400"
     }
   ],
   "kind": "bangumi_sync",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-26"
+  "updated": "2026-12-28"
 }
