@@ -3,11 +3,11 @@
 # Build context: this repository with all year metadata submodules checked out.
 #   git submodule update --init --recursive
 #   python3 tools/prepare_meta_layers.py --src . --out build_meta
-#   docker build -t ghcr.io/zccrs/anifin:meta-latest .
+#   docker build -t ghcr.io/<owner>/anifin:meta-latest .
 #
 # Each year has three layers (static / sources / danmaku). Image binaries are not
 # included; only text metadata and *.anifin-stat sidecars are copied.
-ARG BASE_IMAGE=ghcr.io/zccrs/anifin:code
+ARG BASE_IMAGE=ghcr.io/anifin/anifin:code
 FROM ${BASE_IMAGE}
 
 # Layered metadata is assembled into the same /app/builtin_meta layout the app
@@ -16,6 +16,9 @@ COPY build_meta/base/ /app/builtin_meta/
 COPY build_meta/2010/static/ /app/builtin_meta/
 COPY build_meta/2010/sources/ /app/builtin_meta/
 COPY build_meta/2010/danmaku/ /app/builtin_meta/
+COPY build_meta/2015/static/ /app/builtin_meta/
+COPY build_meta/2015/sources/ /app/builtin_meta/
+COPY build_meta/2015/danmaku/ /app/builtin_meta/
 COPY build_meta/2018/static/ /app/builtin_meta/
 COPY build_meta/2018/sources/ /app/builtin_meta/
 COPY build_meta/2018/danmaku/ /app/builtin_meta/

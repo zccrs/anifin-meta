@@ -107,9 +107,85 @@ class SyncTest(unittest.TestCase):
             cat = json.loads(gzip.decompress(writes[S.CAT]))
             s2 = next(s for s in cat["works"][0]["seasons"] if s["season"] == 2)
             self.assertEqual([e["ep"] for e in s2["episodes"]], [1, 2])
-            self.assertIn(path + "/Season 02/测试番剧 - S02E02.strm", writes)
-            self.assertIn(b"/S02E02", writes[path + "/Season 02/测试番剧 - S02E02.strm"])
+            self.assertIn(path + "/Season 02/测试番剧 第二季 - S02E02.strm", writes)
+            self.assertIn(b"/S02E02", writes[path + "/Season 02/测试番剧 第二季 - S02E02.strm"])
             self.assertFalse(any("skip multi-season" in n for n in notes))
+
+    def test_new_episode_prefix_uses_chinese_subject_name_not_known_romanized(self):
+        class RomanPrefixAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 12, "name": "Fanren Xiu Xian Zhuan Chu Ru Xing Hai",
+                         "name_cn": "凡人修仙传 初入星海", "platform": "TV",
+                         "date": "2026-10-01", "summary": "简介", "tags": [],
+                         "rating": {}, "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [
+                    {"id": 1, "ep": 1, "airdate": "2026-10-01", "name": "第一集", "desc": ""},
+                    {"id": 2, "ep": 2, "airdate": "2026-10-08", "name": "第二集", "desc": ""},
+                ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2026年-秋季番/凡人修仙传 初入星海 (2026)"
+            work = {"id": "abc123", "title": "凡人修仙传 初入星海", "year": "2026",
+                    "episodes": 1, "path": path,
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1, "name": "第一集"}]}]}
+            (root / S.CAT).write_bytes(gzip.compress(json.dumps({"count": 1, "works": [work]}).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>12</bangumiid></tv>")
+            tracked = {path + "/Season 01/Fanren Xiu Xian Zhuan Chu Ru Xing Hai - S01E01.strm"}
+            writes, _ = S.sync(root, RomanPrefixAPI(), dt.date(2026, 12, 1),
+                               tracked=tracked, periods=[(2026, 3)])
+            self.assertIn(path + "/Season 01/凡人修仙传 初入星海 - S01E02.strm", writes)
+            self.assertNotIn(path + "/Season 01/凡人修仙传 初入星海 - S01E01.strm", writes)
+            self.assertFalse(any("Fanren" in name and "E02" in name for name in writes))
+
+    def test_new_episode_prefix_falls_back_to_original_name_without_name_cn(self):
+        class NoChineseNameAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 12, "name": "Roman Title", "name_cn": "",
+                         "platform": "TV", "date": "2026-10-01", "summary": "简介",
+                         "tags": [], "rating": {}, "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": 1, "ep": 1, "airdate": "2026-10-01",
+                         "name": "第一集", "desc": ""}]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2026年-秋季番/中文展示名 (2026)"
+            work = {"id": "abc123", "title": "中文展示名", "year": "2026",
+                    "episodes": 0, "path": path,
+                    "seasons": [{"season": 1, "episodes": []}]}
+            (root / S.CAT).write_bytes(gzip.compress(json.dumps({"count": 1, "works": [work]}).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>12</bangumiid></tv>")
+            writes, _ = S.sync(root, NoChineseNameAPI(), dt.date(2026, 12, 1),
+                               tracked=set(), periods=[(2026, 3)])
+            self.assertIn(path + "/Season 01/Roman Title - S01E01.strm", writes)
+
+    def test_new_episode_prefix_preserves_existing_chinese_prefix(self):
+        class PreserveAPI(FakeAPI):
+            def episodes(self, subject):
+                return [
+                    {"id": 1, "ep": 1, "airdate": "2026-10-01", "name": "第一集", "desc": ""},
+                    {"id": 2, "ep": 2, "airdate": "2026-10-08", "name": "第二集", "desc": ""},
+                ]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2026年-秋季番/测试番剧 (2026)"
+            work = {"id": "abc123", "title": "测试番剧 第二季", "year": "2026",
+                    "episodes": 1, "path": path,
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1, "name": "第一集"}]}]}
+            (root / S.CAT).write_bytes(gzip.compress(json.dumps({"count": 1, "works": [work]}).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>12</bangumiid></tv>")
+            tracked = {path + "/Season 01/测试番剧 - S01E01.strm"}
+            writes, _ = S.sync(root, PreserveAPI(), dt.date(2026, 12, 1),
+                               tracked=tracked, periods=[(2026, 3)])
+            self.assertIn(path + "/Season 01/测试番剧 - S01E02.strm", writes)
 
     def test_pagination_rejects_missing_and_duplicate_data(self):
         api = S.API()
@@ -156,11 +232,23 @@ class SyncTest(unittest.TestCase):
         with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model",
                                        "AI_API_BASE": "https://ai.example/v1"}):
             api = S.API()
-            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 429")) as req:
+            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 410")) as req:
                 self.assertEqual(api.translate("Hello"), "Hello")
                 self.assertEqual(api.translate("World"), "World")
                 self.assertEqual(req.call_count, 1)
             self.assertTrue(api.translation_disabled)
+            self.assertTrue(any("HTTP 410" in n for n in api.notes))
+
+    def test_translation_rate_limit_does_not_disable_run(self):
+        with patch.dict("os.environ", {"AI_API_KEY": "key", "AI_MODEL": "model",
+                                       "AI_API_BASE": "https://ai.example/v1"}):
+            api = S.API()
+            with patch.object(api, "request", side_effect=RuntimeError("upstream HTTP 429")) as req, \
+                 patch.object(S.time, "sleep"):
+                self.assertEqual(api.translate("Hello"), "Hello")
+                self.assertEqual(api.translate("World"), "World")
+                self.assertEqual(req.call_count, 2)
+            self.assertFalse(api.translation_disabled)
             self.assertTrue(any("HTTP 429" in n for n in api.notes))
 
     def test_translation_requires_configuration(self):

@@ -33,6 +33,19 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 IMG_EXT = {".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
+
+
+def github_owner():
+    raw = os.environ.get("ANIFIN_GITHUB_OWNER", "").strip()
+    if raw:
+        return raw.split("/", 1)[0]
+    raw = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip()
+    if raw:
+        return raw
+    raw = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if "/" in raw:
+        return raw.split("/", 1)[0]
+    return "anifin"
 ROOT_SKIP = {"meta", ".git", "build_meta", "tools", "tests", ".github"}
 GLOBAL_FILES = [
     "manifest.json", "platforms.json", "airing.json", "tmdb_ids.json",
@@ -183,7 +196,8 @@ def classify_changes(root: Path, work: Path, manifest):
             media.setdefault("common", {})[path] = data
             meta.setdefault("common", {})[path + ".anifin-stat"] = (
                 None if deleted else
-                json.dumps(stat_doc(path, data, (work / path).stat().st_mtime),
+                json.dumps(stat_doc("anifin-media-common/" + path, data,
+                                    (work / path).stat().st_mtime),
                            ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
             )
         elif path.startswith(("动漫/", "电视剧/", "电影/")):
@@ -192,7 +206,8 @@ def classify_changes(root: Path, work: Path, manifest):
                 media.setdefault(y, {})[path] = data
                 meta.setdefault(y, {})[path + ".anifin-stat"] = (
                     None if deleted else
-                    json.dumps(stat_doc(path, data, (work / path).stat().st_mtime),
+                    json.dumps(stat_doc(f"anifin-media-{y}/" + path, data,
+                                        (work / path).stat().st_mtime),
                                ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
                 )
             else:
@@ -225,8 +240,8 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
         return git(d, "rev-parse", "HEAD").strip()
     git(d, "commit", "-q", "-m", message)
     sha = git(d, "rev-parse", "HEAD").strip()
-    name = d.name
-    url = f"https://x-access-token:{token}@github.com/zccrs/{name}.git"
+    name = f"anifin-meta-{d.name}"
+    url = f"https://x-access-token:{token}@github.com/{github_owner()}/{name}.git"
     run(["git", "-C", str(d), "-c", "http.version=HTTP/1.1", "push", url, f"HEAD:{branch}"])
     return sha
 
@@ -247,7 +262,7 @@ def api_request(url, token, method="GET", body=None, raw=False):
 def commit_media_via_api(repo: str, files: dict, token: str, message: str):
     if not files:
         return None
-    base = f"https://api.github.com/repos/zccrs/{repo}"
+    base = f"https://api.github.com/repos/{github_owner()}/{repo}"
     ref = api_request(base + "/git/ref/heads/main", token)
     parent = ref["object"]["sha"]
     commit = api_request(base + "/git/commits/" + parent, token)
@@ -273,7 +288,7 @@ def parse_paths_file(path):
     return [x for x in Path(path).read_text().split("\0") if x]
 
 
-def run_sync(work: Path, mode: str, apply: bool):
+def run_sync(work: Path, mode: str, apply: bool, bangumi_periods=None):
     env = os.environ.copy()
     env["PYTHONDONTWRITEBYTECODE"] = "1"
     py = sys.executable
@@ -282,14 +297,16 @@ def run_sync(work: Path, mode: str, apply: bool):
         subprocess.run([py, str(ROOT / "automation" / script), *args], cwd=str(work),
                        env=env, check=True)
     if mode == "collaboration":
+        bangumi_args = [arg for period in (bangumi_periods or [])
+                        for arg in ("--period", period)]
         if apply:
-            call("sync_bangumi.py", "--root", str(work), "--apply")
+            call("sync_bangumi.py", "--root", str(work), "--apply", *bangumi_args)
             call("video_sources.py", "--root", str(work), "--apply")
             call("sync_danmaku.py", "--root", str(work), "--apply")
             call("sync_platforms.py", "--meta-root", str(work), "--apply")
             call("sync_cast.py", "--root", str(work), "--apply")
         else:
-            call("sync_bangumi.py", "--root", str(work))
+            call("sync_bangumi.py", "--root", str(work), *bangumi_args)
             call("video_sources.py", "--root", str(work))
             call("sync_danmaku.py", "--root", str(work))
             call("sync_platforms.py", "--meta-root", str(work))
@@ -313,6 +330,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("collaboration", "airing"), required=True)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--no-push-root", action="store_true",
+                    help="commit root changes locally without pushing HEAD:master")
+    ap.add_argument("--only-year", action="append", metavar="YEAR",
+                    help="limit meta/media repo updates to specific year(s)")
+    ap.add_argument("--bangumi-period", action="append", metavar="YEAR:QUARTER",
+                    help="limit Bangumi sync to explicit quarter(s), e.g. 2015:1")
     ap.add_argument("--root", type=Path, default=ROOT)
     args = ap.parse_args()
     root = args.root.resolve()
@@ -322,12 +345,16 @@ def main():
     work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
     try:
         manifest, years = assemble_work(root, work)
-        run_sync(work, args.mode, args.apply)
+        run_sync(work, args.mode, args.apply, args.bangumi_period)
         if not args.apply:
             print("dry-run complete; work tree kept at", work)
             return 0
         git(work, "add", "-A")
         meta, media, root_changes, _ = classify_changes(root, work, manifest)
+        if args.only_year:
+            allowed = set(args.only_year)
+            meta = {k: v for k, v in meta.items() if k in allowed}
+            media = {k: v for k, v in media.items() if k in allowed}
         message = "data: sync metadata via split repositories"
         # update year meta repos
         changed_meta = {}
@@ -369,9 +396,12 @@ def main():
         if status.strip():
             git(root, "commit", "-q", "-m", message)
             root_sha = git(root, "rev-parse", "HEAD").strip()
-            url = f"https://x-access-token:{token}@github.com/zccrs/anifin-meta.git"
-            run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
-            print("root pushed", root_sha)
+            if args.no_push_root:
+                print("root committed (not pushed)", root_sha)
+            else:
+                url = f"https://x-access-token:{token}@github.com/{github_owner()}/anifin-meta.git"
+                run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
+                print("root pushed", root_sha)
         else:
             print("no root changes")
         if changed_meta:

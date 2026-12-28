@@ -49,8 +49,24 @@ class RunMetadataSyncTest(unittest.TestCase):
         self.assertIn(rel + "/poster.webp", media["2024"])
         self.assertIn(rel + "/poster.webp.anifin-stat", meta["2024"])
         self.assertNotIn(rel + "/poster.webp", meta["2024"])
+        stat = json.loads(meta["2024"][rel + "/poster.webp.anifin-stat"])
+        self.assertEqual(stat["path"], "anifin-media-2024/" + rel + "/poster.webp")
         self.assertIn(rel + "/Season 01/作品 - S01E01.sources.json", meta["2024"])
         self.assertIn("automation/bangumi-state.json", root_changes)
+
+    def test_common_stat_path_has_media_repo_prefix(self):
+        mod = load_tool()
+        root = self.make_root()
+        work = root / "work"
+        manifest, _ = mod.assemble_work(root, work)
+        avatar = work / "cast" / "voice.webp"
+        avatar.parent.mkdir(parents=True)
+        avatar.write_bytes(b"RIFFxxxxWEBP")
+        mod.git(work, "add", "-A")
+        meta, media, _, _ = mod.classify_changes(root, work, manifest)
+        self.assertIn("cast/voice.webp", media["common"])
+        stat = json.loads(meta["common"]["cast/voice.webp.anifin-stat"])
+        self.assertEqual(stat["path"], "anifin-media-common/cast/voice.webp")
 
     def test_path_year_from_catalog(self):
         mod = load_tool()
