@@ -118,6 +118,8 @@ def build_layers(root: Path, out: Path) -> dict:
             if not f.is_file():
                 continue
             rel = f.relative_to(common)
+            if any(part.startswith(".") for part in rel.parts):
+                continue
             place(f, base / rel)
             counts["base"] += 1
 

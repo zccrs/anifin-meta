@@ -61,6 +61,22 @@ class PrepareMetaLayersTest(unittest.TestCase):
         self.assertEqual(cat["count"], 1)
         self.assertEqual(cat["works"][0]["id"], "w1")
 
+    def test_common_dotfiles_are_excluded(self):
+        mod = load_tool()
+        root = self.make_tree()
+        common = root / "meta" / "common"
+        for name in (".git", ".gitignore", ".gitmodules", ".DS_Store"):
+            (common / name).write_text("ignored", encoding="utf-8")
+        (common / "cast" / ".DS_Store").write_text("ignored", encoding="utf-8")
+        (common / "cast" / ".hidden-info").write_text("ignored", encoding="utf-8")
+        out = root / "build_meta"
+        mod.build_layers(root, out)
+        for name in (".git", ".gitignore", ".gitmodules", ".DS_Store"):
+            self.assertFalse((out / "base" / name).exists(), name)
+        self.assertFalse((out / "base" / "cast" / ".DS_Store").exists())
+        self.assertFalse((out / "base" / "cast" / ".hidden-info").exists())
+        self.assertTrue((out / "base" / "cast" / "a.webp.anifin-stat").is_file())
+
     def test_rebuild_removes_stale(self):
         mod = load_tool()
         root = self.make_tree()
