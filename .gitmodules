@@ -54,3 +54,23 @@
 	path = meta/2012
 	url = ../anifin-meta-2012.git
 	branch = main
+[submodule "meta/2013"]
+	path = meta/2013
+	url = ../anifin-meta-2013.git
+	branch = main
+[submodule "meta/2014"]
+	path = meta/2014
+	url = ../anifin-meta-2014.git
+	branch = main
+[submodule "meta/2016"]
+	path = meta/2016
+	url = ../anifin-meta-2016.git
+	branch = main
+[submodule "meta/2017"]
+	path = meta/2017
+	url = ../anifin-meta-2017.git
+	branch = main
+[submodule "meta/2021"]
+	path = meta/2021
+	url = ../anifin-meta-2021.git
+	branch = main
