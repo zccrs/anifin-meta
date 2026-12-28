@@ -1,6 +1,7 @@
 import gzip
 import importlib.util
 import json
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -23,10 +24,12 @@ class PrepareMetaLayersTest(unittest.TestCase):
         root = Path(tmp.name)
         (root / "meta" / "2024" / "动漫" / "2024年-夏季番" / "作品 (2024)" / "Season 01").mkdir(parents=True)
         (root / "meta" / "common" / "cast").mkdir(parents=True)
-        (root / "manifest.json").write_text(json.dumps({
-            "schema": 1,
-            "years": {"2024": {"meta_repo": "anifin-meta-2024"}},
-        }), encoding="utf-8")
+        subprocess.run(["git", "-C", str(root), "init", "-q", "-b", "master"], check=True)
+        subprocess.run(["git", "-C", str(root), "config", "user.email", "t@example.com"], check=True)
+        subprocess.run(["git", "-C", str(root), "config", "user.name", "t"], check=True)
+        subprocess.run(["git", "-C", str(root), "update-index", "--add", "--cacheinfo",
+                        "160000," + "a" * 40 + ",meta/2024"], check=True)
+        subprocess.run(["git", "-C", str(root), "commit", "-qm", "gitlinks"], check=True)
         (root / "tmdb_ids.json").write_text("{}", encoding="utf-8")
         w = root / "meta" / "2024" / "动漫" / "2024年-夏季番" / "作品 (2024)"
         (w / "tvshow.nfo").write_text("<tvshow/>", encoding="utf-8")

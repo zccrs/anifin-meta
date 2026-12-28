@@ -49,13 +49,7 @@ def sidecar_kind(name):
     return ""
 
 
-def manifest_years(root):
-    manifest = root / "manifest.json"
-    if manifest.is_file():
-        data = json.loads(manifest.read_text(encoding="utf-8"))
-        years = data.get("years") if isinstance(data, dict) else None
-        if isinstance(years, dict):
-            return sorted(years, key=lambda x: int(x) if str(x).isdigit() else str(x))
+def meta_years(root):
     meta = root / "meta"
     if not meta.is_dir():
         return []
@@ -304,7 +298,7 @@ def select_years(root, requested):
             if not catalog_path.is_file():
                 raise SystemExit(f"missing year catalog: {catalog_path}")
         return years
-    years = [year for year in manifest_years(root)
+    years = [year for year in meta_years(root)
              if (root / "meta" / year / CATALOG).is_file()]
     if not years:
         raise SystemExit(f"no year catalogs found under {root / 'meta'}")

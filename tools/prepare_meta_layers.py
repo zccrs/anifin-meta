@@ -2,12 +2,11 @@
 """Split anifin-meta year repositories into Docker COPY layers.
 
 New layout (root repository):
-  manifest.json
   meta/<year>/...          git submodule -> anifin-meta-<year>
   meta/common/...          git submodule -> anifin-meta-common
 
 Output:
-  build_meta/base/         manifest, global indexes, merged catalog,
+  build_meta/base/         global indexes, merged catalog,
                            common stats (cast/*.anifin-stat)
   build_meta/<year>/static  everything except *.sources.json / *.danmaku.json
                             (including *.anifin-stat sidecars)
@@ -27,7 +26,7 @@ import subprocess
 from pathlib import Path
 
 ROOT_FILES = [
-    "manifest.json", "platforms.json", "airing.json", "tmdb_ids.json",
+    "platforms.json", "airing.json", "tmdb_ids.json",
     "bangumi_tmdb.json", "tmdb_pages.jsonl", "translation_cache.json",
     "bili_matches.json", "xiaoya_matches.json", "fribb_map.json",
     "external_sources.json", "download_sources_format.md", "NOTICE.md",
@@ -68,12 +67,7 @@ def root_submodule_years(root: Path):
 
 
 def load_years(root: Path):
-    manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-    years = root_submodule_years(root)
-    if not years:
-        years = sorted((manifest.get("years") or {}).keys(),
-                       key=lambda x: int(x) if str(x).isdigit() else str(x))
-    return manifest, years
+    return root_submodule_years(root)
 
 
 def merge_catalog(root: Path, years):
@@ -92,7 +86,7 @@ def build_layers(root: Path, out: Path) -> dict:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    _, years = load_years(root)
+    years = load_years(root)
     counts = {"base": 0, "static": 0, "sources": 0, "danmaku": 0}
 
     base = out / "base"

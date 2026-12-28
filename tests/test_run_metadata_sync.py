@@ -26,28 +26,32 @@ class RunMetadataSyncTest(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         root = Path(tmp.name)
         (root / "meta" / "2024" / "动漫" / "2024年-夏季番" / "作品 (2024)").mkdir(parents=True)
-        (root / "manifest.json").write_text(json.dumps({"schema": 1, "years": {
-            "2024": {"meta_repo": "anifin-meta-2024", "media_repo": "anifin-media-2024"}}}))
         (root / "meta" / "2024" / "catalog.json.gz").write_bytes(gzip.compress(json.dumps(
             {"count": 1, "works": [{"id": "w1", "year": 2024,
                                     "path": "动漫/2024年-夏季番/作品 (2024)"}]}).encode()))
         (root / "meta" / "2024" / "动漫" / "2024年-夏季番" / "作品 (2024)" / "tvshow.nfo").write_text("<tvshow/>")
         (root / "automation").mkdir()
         (root / "automation" / "bangumi-state.json").write_text("{}")
+        subprocess.run(["git", "-C", str(root), "init", "-q", "-b", "master"], check=True)
+        subprocess.run(["git", "-C", str(root), "config", "user.email", "t@example.com"], check=True)
+        subprocess.run(["git", "-C", str(root), "config", "user.name", "t"], check=True)
+        subprocess.run(["git", "-C", str(root), "update-index", "--add", "--cacheinfo",
+                        "160000," + "a" * 40 + ",meta/2024"], check=True)
+        subprocess.run(["git", "-C", str(root), "commit", "-qm", "gitlinks"], check=True)
         return root
 
     def test_classify_routes_image_to_media_and_stat_to_meta(self):
         mod = load_tool()
         root = self.make_root()
         work = root / "work"
-        manifest, years = mod.assemble_work(root, work)
+        years = mod.assemble_work(root, work)
         wdir = work / "动漫" / "2024年-夏季番" / "作品 (2024)"
         (wdir / "poster.webp").write_bytes(b"RIFFxxxxWEBP")
         (wdir / "Season 01").mkdir()
         (wdir / "Season 01" / "作品 - S01E01.sources.json").write_text("[]")
         (work / "automation" / "bangumi-state.json").write_text('{"x": 1}')
         mod.git(work, "add", "-A")
-        meta, media, root_changes, _ = mod.classify_changes(root, work, manifest)
+        meta, media, root_changes, _ = mod.classify_changes(root, work)
         rel = "动漫/2024年-夏季番/作品 (2024)"
         self.assertIn(rel + "/poster.webp", media["2024"])
         self.assertIn(rel + "/poster.webp.anifin-stat", meta["2024"])
@@ -61,12 +65,12 @@ class RunMetadataSyncTest(unittest.TestCase):
         mod = load_tool()
         root = self.make_root()
         work = root / "work"
-        manifest, _ = mod.assemble_work(root, work)
+        mod.assemble_work(root, work)
         avatar = work / "cast" / "voice.webp"
         avatar.parent.mkdir(parents=True)
         avatar.write_bytes(b"RIFFxxxxWEBP")
         mod.git(work, "add", "-A")
-        meta, media, _, _ = mod.classify_changes(root, work, manifest)
+        meta, media, _, _ = mod.classify_changes(root, work)
         self.assertIn("cast/voice.webp", media["common"])
         stat = json.loads(meta["common"]["cast/voice.webp.anifin-stat"])
         self.assertEqual(stat["path"], "anifin-media-common/cast/voice.webp")
@@ -160,14 +164,24 @@ class RunMetadataSyncTest(unittest.TestCase):
         git(root, "config", "user.email", "t@example.com")
         git(root, "commit", "-qm", "gitlinks")
         self.assertEqual(mod.root_submodule_years(root), ["2024"])
-        (root / "manifest.json").write_text(json.dumps({
-            "schema": 1, "years": {"2099": {"meta_repo": "anifin-meta-2099"}}}))
-        self.assertEqual(mod.root_submodule_years(root), ["2024"])
+        self.assertFalse((root / "manifest.json").exists())
 
-    def test_apply_commits_media_before_meta_and_updates_root_manifest(self):
+    def test_root_submodule_years_without_gitlinks_is_empty(self):
+        mod = load_tool()
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        subprocess.run(["git", "-C", str(root), "init", "-q", "-b", "master"], check=True)
+        subprocess.run(["git", "-C", str(root), "config", "user.email", "t@example.com"], check=True)
+        subprocess.run(["git", "-C", str(root), "config", "user.name", "t"], check=True)
+        (root / "x").write_text("x")
+        subprocess.run(["git", "-C", str(root), "add", "x"], check=True)
+        subprocess.run(["git", "-C", str(root), "commit", "-qm", "plain"], check=True)
+        self.assertEqual(mod.root_submodule_years(root), [])
+
+    def test_apply_commits_media_before_meta_without_manifest(self):
         mod = load_tool()
         root = self.make_root()
-        manifest = mod.load_manifest(root)
         events = []
 
         def fake_media(repo, files, token, message):
@@ -178,11 +192,11 @@ class RunMetadataSyncTest(unittest.TestCase):
             events.append(("meta", rel, media_commit))
             return "d" * 40
 
-        def fake_classify(root_, work, manifest_):
+        def fake_classify(root_, work):
             return ({"2024": {"x": b"1"}}, {"2024": {"y": b"2"}}, {}, {})
 
         def fake_assemble(root_, work):
-            return manifest, ["2024"]
+            return ["2024"]
 
         with patch.object(sys, "argv",
                           ["run_metadata_sync.py", "--mode", "collaboration",
@@ -199,9 +213,7 @@ class RunMetadataSyncTest(unittest.TestCase):
             ("media", "anifin-media-2024"),
             ("meta", "meta/2024", "c" * 40),
         ])
-        man = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(man["years"]["2024"]["meta_commit"], "d" * 40)
-        self.assertEqual(man["years"]["2024"]["media_commit"], "c" * 40)
+        self.assertFalse((root / "manifest.json").exists())
 
 
 if __name__ == "__main__":
