@@ -69,6 +69,30 @@ def load_manifest(root):
     return json.loads((root / "manifest.json").read_text(encoding="utf-8"))
 
 
+def root_submodule_years(root: Path, manifest=None):
+    """Year keys from root meta/* gitlinks; manifest.json is the fallback."""
+    years = []
+    try:
+        out = git(root, "ls-tree", "HEAD", "meta/")
+    except Exception:  # noqa: BLE001
+        out = ""
+    for line in out.splitlines():
+        parts = line.split(None, 3)
+        if len(parts) != 4:
+            continue
+        mode, _typ, _sha, path = parts
+        if mode != "160000" or not path.startswith("meta/"):
+            continue
+        key = path[len("meta/"):]
+        if key and "/" not in key and key != "common":
+            years.append(key)
+    if years:
+        return sorted(set(years), key=lambda x: int(x) if x.isdigit() else str(x))
+    manifest = manifest if manifest is not None else load_manifest(root)
+    return sorted((manifest.get("years") or {}).keys(),
+                  key=lambda x: int(x) if x.isdigit() else str(x))
+
+
 def write_bytes(path: Path, data: bytes):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(data)
@@ -97,7 +121,7 @@ def merge_catalogs(root: Path, years):
 
 def assemble_work(root: Path, work: Path):
     manifest = load_manifest(root)
-    years = sorted((manifest.get("years") or {}).keys(), key=lambda x: int(x) if str(x).isdigit() else str(x))
+    years = root_submodule_years(root, manifest)
     work.mkdir(parents=True, exist_ok=True)
     copy_global(root, work)
     for y in years:
@@ -108,7 +132,8 @@ def assemble_work(root: Path, work: Path):
             if not f.is_file():
                 continue
             rel = f.relative_to(src)
-            if rel.as_posix() == "catalog.json.gz" or rel.parts[:1] == (".git",):
+            if (rel.as_posix() in ("catalog.json.gz", ".gitmodules") or
+                    rel.parts[:1] in ((".git",), ("media",))):
                 continue
             dest = work / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
@@ -179,7 +204,7 @@ def classify_changes(root: Path, work: Path, manifest):
         groups = {}
         for w in catalog.get("works") or []:
             groups.setdefault(str(w.get("year") or ""), []).append(w)
-        for y in manifest.get("years") or {}:
+        for y in root_submodule_years(root, manifest):
             works = groups.get(str(y), [])
             data = gzip.compress(json.dumps({"count": len(works), "works": works},
                                             ensure_ascii=False, separators=(",", ":")).encode(), mtime=0)
@@ -219,11 +244,12 @@ def classify_changes(root: Path, work: Path, manifest):
     return meta, media, root_changes, new_catalogs
 
 
-def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, message: str):
+def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, message: str,
+                     media_commit=None):
     d = root / repo_rel
     if not (d / ".git").exists():
         raise SystemExit(f"missing submodule checkout: {repo_rel}")
-    branch = "main" if repo_rel != "meta/common" else "main"
+    branch = "main"
     # submodule checkout is detached; attach to the freshly fetched tip.
     # A shallow actions/checkout submodule only maps its default branch in
     # remote.origin.fetch (e.g. master), so fetching another branch updates
@@ -241,6 +267,14 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
                 target.unlink()
         else:
             write_bytes(target, data)
+    if media_commit:
+        media_repo = ("anifin-media-common" if d.name == "common"
+                      else f"anifin-media-{d.name}")
+        (d / "media").mkdir(exist_ok=True)
+        (d / ".gitmodules").write_text(
+            f'[submodule "media"]\n\tpath = media\n\turl = ../{media_repo}.git\n\tupdate = none\n',
+            encoding="utf-8")
+        git(d, "update-index", "--add", "--cacheinfo", f"160000,{media_commit},media")
     git(d, "add", "-A")
     status = git(d, "status", "--porcelain")
     if not status.strip():
@@ -363,19 +397,23 @@ def main():
             meta = {k: v for k, v in meta.items() if k in allowed}
             media = {k: v for k, v in media.items() if k in allowed}
         message = "data: sync metadata via split repositories"
-        # update year meta repos
         changed_meta = {}
-        for key, changes in sorted(meta.items()):
-            rel = "meta/common" if key == "common" else f"meta/{key}"
-            sha = update_meta_repo(root, rel, changes, token, message)
-            changed_meta[key] = sha
-        # update media repos via API
         changed_media = {}
-        for key, files in sorted(media.items()):
-            repo = "anifin-media-common" if key == "common" else f"anifin-media-{key}"
-            sha = commit_media_via_api(repo, files, token, message)
-            if sha:
-                changed_media[key] = sha
+        for key in sorted(set(meta) | set(media)):
+            # Order per year: media commit first, then its meta gitlink, then root.
+            media_files = media.get(key) or {}
+            media_sha = None
+            if media_files:
+                repo = "anifin-media-common" if key == "common" else f"anifin-media-{key}"
+                media_sha = commit_media_via_api(repo, media_files, token, message)
+                if media_sha:
+                    changed_media[key] = media_sha
+            meta_changes = meta.get(key) or {}
+            if meta_changes or media_sha:
+                rel = "meta/common" if key == "common" else f"meta/{key}"
+                sha = update_meta_repo(root, rel, meta_changes, token, message,
+                                       media_commit=media_sha)
+                changed_meta[key] = sha
         # update manifest and root global files
         man_path = root / "manifest.json"
         man = json.loads(man_path.read_text(encoding="utf-8"))

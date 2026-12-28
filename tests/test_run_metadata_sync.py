@@ -1,10 +1,13 @@
 import gzip
 import importlib.util
 import json
+import os
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 TOOL = ROOT / "tools" / "run_metadata_sync.py"
@@ -118,9 +121,11 @@ class RunMetadataSyncTest(unittest.TestCase):
             return orig_run(cmd, cwd=cwd, env=env, check=check)
 
         mod.run = fake_run
+        media_sha = "b" * 40
         try:
             sha = mod.update_meta_repo(
-                root, "meta/2023", {"keep.txt": b"changed"}, "tok", "sync")
+                root, "meta/2023", {"keep.txt": b"changed"}, "tok", "sync",
+                media_commit=media_sha)
         finally:
             mod.run = orig_run
         self.assertEqual(sha, git(sub, "rev-parse", "HEAD").strip())
@@ -128,6 +133,75 @@ class RunMetadataSyncTest(unittest.TestCase):
         self.assertEqual((sub / "keep.txt").read_bytes(), b"changed")
         self.assertEqual(git(sub, "rev-parse", "HEAD^").strip(), expected)
         self.assertTrue(calls and calls[0][-1] == "HEAD:main")
+        self.assertEqual((sub / ".gitmodules").read_text(), (
+            '[submodule "media"]\n\tpath = media\n\turl = ../anifin-media-2023.git\n'
+            '\tupdate = none\n'))
+        self.assertIn(f"160000 commit {media_sha}\tmedia", git(sub, "ls-tree", "HEAD"))
+        self.assertEqual(git(sub, "status", "--porcelain").strip(), "")
+
+    def test_root_submodule_years_prefers_gitlinks_without_manifest(self):
+        mod = load_tool()
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name) / "root"
+        root.mkdir()
+        git = lambda d, *a: subprocess.run(
+            ["git", "-C", str(d), *a], check=True, text=True,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT).stdout
+        git(root, "init", "-q", "-b", "master")
+        git(root, "config", "user.email", "t@example.com")
+        git(root, "config", "user.name", "t")
+        (root / "meta" / "2024").mkdir(parents=True)
+        (root / "meta" / "common").mkdir(parents=True)
+        git(root, "update-index", "--add", "--cacheinfo",
+            "160000," + "a" * 40 + ",meta/2024")
+        git(root, "update-index", "--add", "--cacheinfo",
+            "160000," + "b" * 40 + ",meta/common")
+        git(root, "config", "user.email", "t@example.com")
+        git(root, "commit", "-qm", "gitlinks")
+        self.assertEqual(mod.root_submodule_years(root), ["2024"])
+        (root / "manifest.json").write_text(json.dumps({
+            "schema": 1, "years": {"2099": {"meta_repo": "anifin-meta-2099"}}}))
+        self.assertEqual(mod.root_submodule_years(root), ["2024"])
+
+    def test_apply_commits_media_before_meta_and_updates_root_manifest(self):
+        mod = load_tool()
+        root = self.make_root()
+        manifest = mod.load_manifest(root)
+        events = []
+
+        def fake_media(repo, files, token, message):
+            events.append(("media", repo))
+            return "c" * 40
+
+        def fake_meta(root_, rel, changes, token, message, media_commit=None):
+            events.append(("meta", rel, media_commit))
+            return "d" * 40
+
+        def fake_classify(root_, work, manifest_):
+            return ({"2024": {"x": b"1"}}, {"2024": {"y": b"2"}}, {}, {})
+
+        def fake_assemble(root_, work):
+            return manifest, ["2024"]
+
+        with patch.object(sys, "argv",
+                          ["run_metadata_sync.py", "--mode", "collaboration",
+                           "--apply", "--root", str(root)]), \
+             patch.dict(os.environ, {"META_SYNC_TOKEN": "tok"}), \
+             patch.object(mod, "assemble_work", side_effect=fake_assemble), \
+             patch.object(mod, "run_sync"), \
+             patch.object(mod, "classify_changes", side_effect=fake_classify), \
+             patch.object(mod, "commit_media_via_api", side_effect=fake_media), \
+             patch.object(mod, "update_meta_repo", side_effect=fake_meta), \
+             patch.object(mod, "git", return_value=""):
+            self.assertEqual(mod.main(), 0)
+        self.assertEqual(events, [
+            ("media", "anifin-media-2024"),
+            ("meta", "meta/2024", "c" * 40),
+        ])
+        man = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(man["years"]["2024"]["meta_commit"], "d" * 40)
+        self.assertEqual(man["years"]["2024"]["media_commit"], "c" * 40)
 
 
 if __name__ == "__main__":
