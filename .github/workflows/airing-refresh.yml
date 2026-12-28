@@ -15,7 +15,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     env:
       META_SYNC_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
       PYTHONDONTWRITEBYTECODE: '1'
