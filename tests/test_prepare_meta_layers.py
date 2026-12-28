@@ -61,20 +61,28 @@ class PrepareMetaLayersTest(unittest.TestCase):
         self.assertEqual(cat["count"], 1)
         self.assertEqual(cat["works"][0]["id"], "w1")
 
-    def test_common_dotfiles_are_excluded(self):
+    def test_dotfiles_are_excluded_from_all_layers(self):
         mod = load_tool()
         root = self.make_tree()
         common = root / "meta" / "common"
+        year = root / "meta" / "2024"
         for name in (".git", ".gitignore", ".gitmodules", ".DS_Store"):
             (common / name).write_text("ignored", encoding="utf-8")
+            (year / name).write_text("ignored", encoding="utf-8")
         (common / "cast" / ".DS_Store").write_text("ignored", encoding="utf-8")
         (common / "cast" / ".hidden-info").write_text("ignored", encoding="utf-8")
+        (year / "动漫" / "2024年-夏季番" / "作品 (2024)" / ".DS_Store").write_text("ignored", encoding="utf-8")
+        (root / "LICENSES").mkdir()
+        (root / "LICENSES" / ".hidden").write_text("ignored", encoding="utf-8")
         out = root / "build_meta"
         mod.build_layers(root, out)
         for name in (".git", ".gitignore", ".gitmodules", ".DS_Store"):
             self.assertFalse((out / "base" / name).exists(), name)
+            self.assertFalse((out / "2024" / "static" / name).exists(), name)
         self.assertFalse((out / "base" / "cast" / ".DS_Store").exists())
         self.assertFalse((out / "base" / "cast" / ".hidden-info").exists())
+        self.assertFalse((out / "2024" / "static" / "动漫" / "2024年-夏季番" / "作品 (2024)" / ".DS_Store").exists())
+        self.assertFalse((out / "base" / "LICENSES" / ".hidden").exists())
         self.assertTrue((out / "base" / "cast" / "a.webp.anifin-stat").is_file())
 
     def test_rebuild_removes_stale(self):
