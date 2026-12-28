@@ -23,6 +23,7 @@ import gzip
 import json
 import os
 import shutil
+import subprocess
 from pathlib import Path
 
 ROOT_FILES = [
@@ -43,9 +44,35 @@ def place(src: Path, dst: Path):
         shutil.copy2(src, dst)
 
 
+def root_submodule_years(root: Path):
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(root), "ls-tree", "HEAD", "meta/"],
+            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+    except OSError:
+        return []
+    if proc.returncode != 0:
+        return []
+    years = []
+    for line in proc.stdout.splitlines():
+        parts = line.split(None, 3)
+        if len(parts) != 4:
+            continue
+        mode, _typ, _sha, path = parts
+        if mode != "160000" or not path.startswith("meta/"):
+            continue
+        key = path[len("meta/"):]
+        if key and "/" not in key and key != "common":
+            years.append(key)
+    return sorted(set(years), key=lambda x: int(x) if x.isdigit() else str(x))
+
+
 def load_years(root: Path):
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
-    years = sorted((manifest.get("years") or {}).keys(), key=lambda x: int(x) if str(x).isdigit() else str(x))
+    years = root_submodule_years(root)
+    if not years:
+        years = sorted((manifest.get("years") or {}).keys(),
+                       key=lambda x: int(x) if str(x).isdigit() else str(x))
     return manifest, years
 
 
@@ -111,7 +138,8 @@ def build_layers(root: Path, out: Path) -> dict:
             if not f.is_file():
                 continue
             rel = f.relative_to(src)
-            if rel.as_posix() == "catalog.json.gz":
+            if (rel.as_posix() in ("catalog.json.gz", ".git", ".gitmodules") or
+                    rel.parts[:1] == ("media",)):
                 continue
             if f.name.endswith(".sources.json"):
                 place(f, sources / rel); counts["sources"] += 1
