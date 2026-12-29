@@ -301,17 +301,18 @@ class SyncTest(unittest.TestCase):
         self.assertIn("TimeoutError", str(ctx.exception))
         self.assertEqual(sleeps, [5, 15, 45])
 
-    def test_request_fails_closed_immediately_on_non_bangumi_429(self):
+    def test_request_retries_non_bangumi_429_with_backoff(self):
         api = S.API()
         sleeps = []
         err_429 = S.urllib.error.HTTPError("https://ai.example/v1", 429, "Too Many Requests", {}, None)
         with patch.object(S.urllib.request, "urlopen", side_effect=err_429) as urlopen, \
              patch.object(S.time, "sleep", side_effect=sleeps.append):
             with self.assertRaises(RuntimeError) as ctx:
-                api.request("https://ai.example/v1", bangumi=False)
+                api.request("https://ai.example/v1", bangumi=False,
+                            attempts=4, min_retry_delay=10)
         self.assertEqual(str(ctx.exception), "upstream HTTP 429")
-        self.assertEqual(urlopen.call_count, 1)
-        self.assertEqual(sleeps, [])
+        self.assertEqual(urlopen.call_count, 4)
+        self.assertEqual(sleeps, [10, 20, 30])
 
     def test_theatrical_movie_uses_movie_library_and_root_strm(self):
         class MovieAPI(FakeAPI):
