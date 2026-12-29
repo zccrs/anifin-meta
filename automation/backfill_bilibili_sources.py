@@ -210,7 +210,9 @@ def main():
                       f"changed_files={changed} elapsed={int(time.time() - t0)}s", flush=True)
     print(f"DONE works={done} added_candidates={added} changed_files={changed} "
           f"errors={errors_total} apply={args.apply} elapsed={int(time.time() - t0)}s", flush=True)
-    return 2 if errors_total else 0
+    # Per-work risk-control/network warnings must not discard candidates already
+    # added for other works.  Only a dry run reports warnings through exit status.
+    return 2 if errors_total and not args.apply else 0
 
 
 if __name__ == "__main__":
