@@ -32,13 +32,6 @@ TRUSTED_GROUPS = (
     "记录", "loli", "7³acg", "xy-sub", "comicat", "sakurato", "subsplease",
 )
 
-BAD_TOKENS = (
-    "预告", "pv", "cm ", "ncop", "nced", "menu", "ost", "ova", "oad",
-    "特典", "sp", "总集篇", "總集篇", "剧场版", "劇場版", "广告", "广告片段",
-)
-
-REJECT_QUALITY = ("cam", "ts版", "枪版", "槍版", "广告", "watermark", "水印")
-
 # 发布站点常用繁体/旧字形，catalog 标题通常为简体；仅需覆盖常见动画标题用字。
 _T2S = str.maketrans({a: b for a, b in (
     ("牆", "墙"), ("墻", "墙"), ("葉", "叶"), ("國", "国"), ("騎", "骑"),
@@ -76,21 +69,6 @@ _T2S = str.maketrans({a: b for a, b in (
     ("戲", "戏"), ("觀", "观"), ("覺", "觉"), ("親", "亲"), ("絕", "绝"),
     ("讓", "让"), ("樣", "样"),
 )})
-
-def reject_release(title):
-    low = str(title or "").lower()
-    t = str(title or "")
-    if any(x in low for x in REJECT_QUALITY):
-        return True
-    for b in BAD_TOKENS:
-        if b == "sp":
-            if re.search(r"(?<![a-z])sp(?![a-z])", low):
-                return True
-        elif b in low:
-            return True
-    if "vostfr" in low and not any(x in t for x in ("简", "繁", "中字", "中文字幕", "内嵌", "内封", "双语")):
-        return True
-    return False
 
 def quality_info(title):
     t = str(title or "")
@@ -156,7 +134,7 @@ def quality_info(title):
 
 def candidate_from_item(source, item, ep, batch=False, ep_range=None, season=1):
     title = str(item.get("title") or "").strip()
-    if not title or reject_release(title):
+    if not title:
         return None
     torrent = str(item.get("torrent") or "").strip()
     infohash = str(item.get("infohash") or "").strip()
@@ -321,7 +299,7 @@ def episode_number(title):
         match = re.search(pattern, title, re.I)
         if match:
             n = int(match.group(1))
-            return n if 1 <= n <= 300 else None
+            return n if 1 <= n <= 9999 else None
     return None
 
 
@@ -348,16 +326,6 @@ def release_year(title):
     text = re.sub(r"\b\d{3,4}\s*[xX×]\s*\d{3,4}\b", " ", str(title or ""))
     match = re.search(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)", text)
     return int(match.group(1)) if match else None
-
-
-def older_release(title, work):
-    """True when a season-less release predates the catalog entry's season."""
-    declared = title_season(work)
-    year = str(work.get("year") or "").strip()
-    if not declared or declared <= 1 or not year.isdigit():
-        return False
-    released = release_year(title)
-    return bool(released and released < int(year) - 1)
 
 
 def matches_title(title, aliases):
@@ -406,7 +374,6 @@ def season_mapping(work, seasons):
     return {}
 
 
-SEASONLESS_DATE_DAYS = 30
 _CATALOG_CACHE = {}
 
 
@@ -569,7 +536,8 @@ def resolve_release(work, title, seasons, pub=None, offset=0):
 
     Handles season-less absolute episode numbering (e.g. sequel releases
     numbered 15-27 while the catalog season has 1-13) using the series offset
-    from earlier seasons plus the release date to reject previous-season hits.
+    from earlier seasons; the release date only picks the closest
+    absolute/local episode mapping, never rejects a matching candidate.
     """
     ep = episode_number(title)
     if ep is None:
@@ -585,10 +553,7 @@ def resolve_release(work, title, seasons, pub=None, offset=0):
     internal = next(iter(seasons))
     declared = title_season(work) or internal
     if declared > 1:
-        if older_release(title, work):
-            return None
         info = _season_episode_info(work, internal)
-        max_ep = max(info) if info else 300
         candidates = []
         if offset > 0:
             mapped = ep - offset
@@ -609,22 +574,12 @@ def resolve_release(work, title, seasons, pub=None, offset=0):
                 scored.append((abs((pub_date - aired).days), candidate))
             if scored:
                 scored.sort(key=lambda x: (x[0], x[1]))
-                if scored[0][0] > SEASONLESS_DATE_DAYS:
-                    return None
                 return internal, scored[0][1]
         if offset > 0:
-            if ep > max_ep:
-                mapped = ep - offset
-                if mapped >= 1 and (not info or mapped in info):
-                    return internal, mapped
-                return None
-            if pub_date is None:
-                # 无发布日期时，season-less 且集号落在本季范围内更可能是上一季发布。
-                return None
-            return internal, candidates[0] if len(candidates) == 1 else None
-        return None
-    if older_release(title, work):
-        return None
+            mapped = ep - offset
+            if mapped in candidates:
+                return internal, mapped
+        return internal, candidates[0]
     return internal, ep
 
 
@@ -707,25 +662,6 @@ def aliases_for(root, work):
                 aliases.append(head_root)
             break
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
-
-
-def resolve_season(work, title, seasons):
-    season = release_season(title)
-    if season is None:
-        if len(seasons) != 1:
-            return None
-        declared = title_season(work)
-        if declared and declared > 1:
-            # A short alias can match season-1 releases; never assign a
-            # season-less release to a catalogue entry declaring a later season.
-            return None
-        # Season-less releases are often an earlier season of a
-        # long-running show (e.g. a 2018 release matched against
-        # "星辰变 第六季" from 2025), so skip ones that predate it.
-        if older_release(title, work):
-            return None
-        season = next(iter(seasons))
-    return season_mapping(work, seasons).get(season, season)
 
 
 def _mikan_html_items(base, searchstr):
@@ -1034,7 +970,6 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
     found = {}
     errors = []
     seasons = {s for s, n in missing}
-    target_keys = set(missing)
     season_map = season_mapping(work, seasons)
     bgm_id = _work_bgm_id(root, work)
     offset = episode_offset(root, work, bgm_id)
@@ -1081,21 +1016,6 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             else:
                 if site_health is not None:
                     site_health.record_ok(site)
-            # Only stop once this alias covers every missing episode; a
-            # season-specific query often returns only the first episode and
-            # must not suppress trying the shorter base-title alias.
-            hit_keys = set()
-            for item in got:
-                t = str(item.get("title") or "")
-                if not trusted and not matches_title(t, aliases):
-                    continue
-                if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", t, re.I):
-                    continue
-                resolved = resolve_release(work, t, seasons, item.get("pub"), offset)
-                if resolved is not None and resolved in missing:
-                    hit_keys.add(resolved)
-            if target_keys and hit_keys >= target_keys:
-                break
         for item in items:
             title = str(item.get("title") or "")
             if not trusted and not matches_title(title, aliases):
@@ -1127,37 +1047,18 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             bili_found, bili_errors = {}, [f"bilibili: {str(exc)[:100]}"]
     for key, candidates in found.items():
         unique, seen = [], set()
-        def ident(cand):
-            return (str(cand.get("source") or ""),
-                    cand.get("infohash") or cand.get("magnet") or cand.get("torrent_url"))
-
         for c in sorted(candidates, key=lambda c: (c["score"], c["size"]), reverse=True):
-            identity = ident(c)
+            # 仅折叠同一站点内完全相同的抓取重复项；跨站同一资源保留为
+            # 多个来源，不同发布标题/不同链接全部保留，不做质量或数量截断。
+            identity = (str(c.get("source") or ""),
+                        str(c.get("release_title") or ""),
+                        c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+                        or c.get("page_url"))
             if identity in seen:
                 continue
             seen.add(identity)
             unique.append(c)
-        # 保留全局前 3 个候选（下载择优），同时为每个来源站点、每个字幕组
-        # 各保留一条最佳候选，避免跨站去重导致某些来源整集缺失。
-        picked, picked_ids = [], set()
-        for c in unique[:3]:
-            identity = ident(c)
-            picked.append(c); picked_ids.add(identity)
-        per_site = {}
-        per_group = {}
-        for c in unique:
-            site = str(c.get("source") or "")
-            g = str((c.get("quality") or {}).get("group") or "").strip()
-            if site and site not in per_site:
-                per_site[site] = c
-            if g and g not in per_group:
-                per_group[g] = c
-        for c in list(per_site.values()) + [per_group[k] for k in sorted(per_group)]:
-            identity = ident(c)
-            if identity in picked_ids:
-                continue
-            picked.append(c); picked_ids.add(identity)
-        found[key] = picked
+        found[key] = unique
     if run_bili:
         for key, candidates in (bili_found or {}).items():
             if key not in missing:

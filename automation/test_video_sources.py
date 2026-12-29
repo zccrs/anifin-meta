@@ -83,7 +83,7 @@ class SourcesTests(unittest.TestCase):
         self.assertEqual(vs.release_year("[Group][Show][2018][07][1080p]"), 2018)
         self.assertEqual(vs.release_year("Show 1920x1080 2025"), 2025)
 
-    def test_seasonless_older_release_is_rejected(self):
+    def test_seasonless_release_is_kept_without_time_filter(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             subprocess.run(["git", "init", "-q", temp], check=True)
@@ -103,7 +103,7 @@ class SourcesTests(unittest.TestCase):
             sources = [p for p in writes if p.endswith(".sources.json")]
             self.assertEqual(len(sources), 1)
             picked = json.loads(writes[sources[0]])["sources"]
-            self.assertEqual({c["release_title"] for c in picked}, {new["title"]})
+            self.assertEqual({c["release_title"] for c in picked}, {old["title"], new["title"]})
 
     def test_search_falls_back_to_next_mirror(self):
         urls = vs.search_urls("mikan_cn", "测试")
@@ -421,8 +421,10 @@ class SourceHttpRegressionTests(unittest.TestCase):
             self.assertEqual(sorted(found), [(2, n) for n in range(1, 14)])
             self.assertEqual({c["source"] for c in found[(2, 2)]},
                              set(vs.SITES) | set(vs.EXTRA_SITES))
+            # 不做质量/时效/数量截断：旧季无季号发布、同资源跨站副本全部保留。
             titles = [c["release_title"] for c in found[(2, 2)]]
-            self.assertNotIn("[桜都字幕组] 冰之城墙 [02][1080P]", titles)
+            self.assertIn("[桜都字幕组] 冰之城墙 [02][1080P]", titles)
+            self.assertGreater(len(found[(2, 2)]), 3)
 
     def test_missing_nfo_bangumi_id_uses_tmdb_mapping(self):
         with tempfile.TemporaryDirectory() as temp:

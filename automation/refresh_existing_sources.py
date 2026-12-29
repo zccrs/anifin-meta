@@ -26,29 +26,23 @@ def merge_sources(old, new):
         if not isinstance(s, dict):
             continue
         ident = (str(s.get("source") or ""),
+                 str(s.get("release_title") or s.get("title") or ""),
                  s.get("infohash") or s.get("magnet") or s.get("torrent_url")
-                 or s.get("release_title"))
+                 or s.get("page_url"))
         if ident in seen:
             continue
         seen.add(ident)
         merged.append(s)
-    # 保留旧默认项在前，其余按质量分/大小排序（旧项顺序稳定）
-    old_ids = []
-    for s in old or []:
-        if isinstance(s, dict):
-            old_ids.append((str(s.get("source") or ""),
-                            s.get("infohash") or s.get("magnet") or s.get("torrent_url")
-                            or s.get("release_title")))
-    old_pos = {k: i for i, k in enumerate(old_ids)}
-    merged.sort(key=lambda s: (0 if (str(s.get("source") or ""),
-                                      s.get("infohash") or s.get("magnet")
-                                      or s.get("torrent_url") or s.get("release_title")) in old_pos else 1,
-                               -int(s.get("score") or 0), -int(s.get("size") or 0)))
+    # 收录不截断；评分/大小只决定排序与默认项（default_index=0）。
+    merged.sort(key=lambda s: (-int(s.get("score") or 0), -int(s.get("size") or 0),
+                               str(s.get("source") or ""),
+                               str(s.get("release_title") or s.get("title") or "")))
     return merged
 
 
-def refresh_one(root, work, dry_run=False, site_health=None):
-    files, _existing = V.episode_files(root)
+def refresh_one(root, work, dry_run=False, site_health=None, files=None):
+    if files is None:
+        files, _existing = V.episode_files(root)
     targets = {}
     for (path, sn, ep), paths in files.items():
         if path == work.get("path") and len(paths) == 1:
@@ -63,12 +57,10 @@ def refresh_one(root, work, dry_run=False, site_health=None):
     for key, rel in targets.items():
         fp = root / rel
         old = []
-        default_index = 0
         if fp.is_file():
             try:
                 obj0 = json.loads(fp.read_text(encoding="utf-8"))
                 old = obj0.get("sources") or []
-                default_index = int(obj0.get("default_index") or 0)
             except Exception:
                 old = []
         new = found.get(key) or []
@@ -80,7 +72,7 @@ def refresh_one(root, work, dry_run=False, site_health=None):
         changed += 1
         if not dry_run:
             obj = V.source_document(work, key[0], key[1], merged)
-            obj["default_index"] = default_index
+            obj["default_index"] = 0
             writes[rel] = (json.dumps(obj, ensure_ascii=False, indent=2) + "\n").encode()
     if writes and not dry_run:
         MC.apply_writes(root, writes)
@@ -110,6 +102,8 @@ def main():
             print("LOCKED: refill/fresh process is running", flush=True)
             return 2
     catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()).decode("utf-8"))
+    files, _existing = V.episode_files(root)
+    active_paths = {path for path, _sn, _ep in files}
     works = []
     for w in catalog.get("works") or []:
         try:
@@ -117,8 +111,9 @@ def main():
                 continue
         except ValueError:
             pass
-        p = root / str(w.get("path") or "")
-        if p.is_dir() and any(p.glob("**/*.sources.json")):
+        path = str(w.get("path") or "")
+        p = root / path
+        if path in active_paths and p.is_dir():
             works.append(w)
     skip_ids = {x.strip() for x in str(args.skip_ids or "").split(",") if x.strip()}
     if skip_ids:
@@ -134,7 +129,7 @@ def main():
     # 一轮扫描内共享站点健康度：宿主级故障几次后本轮不再逐个等超时
     site_health = V.SiteHealth()
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
-        futs = {pool.submit(refresh_one, root, w, not args.apply, site_health): w for w in works}
+        futs = {pool.submit(refresh_one, root, w, not args.apply, site_health, files): w for w in works}
         for fut in concurrent.futures.as_completed(futs):
             done += 1
             try:
