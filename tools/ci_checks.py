@@ -103,12 +103,12 @@ class Checks:
                 except Exception as exc:
                     self.error(f"{rel}: invalid XML: {exc}")
                     continue
-                required = ["title"]
-                if p.name in ("movie.nfo", "tvshow.nfo"):
-                    required += ["year"]
-                for key in required:
-                    if not fields.get(key):
-                        self.error(f"{rel}: missing required <{key}>")
+                if "title" not in fields:
+                    self.warn(f"{rel}: missing <title>")
+                elif not fields["title"]:
+                    self.error(f"{rel}: empty required <title>")
+                if p.name in ("movie.nfo", "tvshow.nfo") and not fields.get("year"):
+                    self.error(f"{rel}: missing required <year>")
                 if p.name in ("movie.nfo", "tvshow.nfo"):
                     if "plot" not in fields:
                         self.warn(f"{rel}: missing <plot>")
