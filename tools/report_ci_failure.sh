@@ -33,7 +33,7 @@ fi
 
 marker="<!-- anifin-ci-source:${source_repo} -->"
 title="CI failure: ${source_name}"
-body="$(cat <<EOF
+body="$(cat <<EOF_BODY
 ${marker}
 ## Metadata CI failure
 
@@ -46,7 +46,7 @@ ${marker}
 \`\`\`text
 ${summary}
 \`\`\`
-EOF
+EOF_BODY
 )"
 
 if ! gh api "repos/${issue_repo}/labels/ci-failure" >/dev/null 2>&1; then
@@ -55,14 +55,18 @@ if ! gh api "repos/${issue_repo}/labels/ci-failure" >/dev/null 2>&1; then
     -f description='Metadata CI failures awaiting repair' >/dev/null
 fi
 
-existing="$(gh api "repos/${issue_repo}/issues" -f state=open -f labels=ci-failure -F per_page=100 \
-  | jq -r --arg marker "$marker" '[.[] | select(.pull_request == null) | select((.body // "") | contains($marker)) | .number][0] // empty')"
+existing="$(gh api --method GET \
+  "repos/${issue_repo}/issues?state=open&labels=ci-failure&per_page=100" \
+  | jq -r --arg marker "$marker" \
+    '[.[] | select(.pull_request == null) | select((.body // "") | contains($marker)) | .number][0] // empty')"
 
 if [[ -n "$existing" ]]; then
   gh api "repos/${issue_repo}/issues/${existing}/comments" --method POST -f body="$body" >/dev/null
   echo "Updated ${issue_repo}#${existing} with this CI run."
 else
-  issue_url="$(gh api "repos/${issue_repo}/issues" --method POST \
-    -f title="$title" -f body="$body" -f 'labels[]=ci-failure' --jq .html_url)"
+  payload="$(jq -n --arg title "$title" --arg body "$body" \
+    '{title: $title, body: $body, labels: ["ci-failure"]}')"
+  issue_url="$(printf '%s' "$payload" | gh api "repos/${issue_repo}/issues" \
+    --method POST --input - --jq .html_url)"
   echo "Created ${issue_url}."
 fi
