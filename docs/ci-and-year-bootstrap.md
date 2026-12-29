@@ -14,7 +14,7 @@ repository.
 | `anifin-meta` | `Metadata collaboration` (`collaboration.yml`) | Every two hours; manual | Runs metadata synchronization. After a successful scheduled or manual sync, runs the next-year bootstrap. |
 | `anifin-meta` | `Airing metadata refresh` (`airing-refresh.yml`) | Twice hourly; manual | Refreshes airing metadata across annual repositories. |
 | `anifin-meta` | `Build metadata image` (`meta-image.yml`) | Push to `master`; manual | Builds and publishes the metadata container image. |
-| `anifin-meta-2027` | `Metadata CI` (`.github/workflows/metadata-ci.yml`) | Push/PR; daily schedule; manual | Downloads the shared checker from the root repository and checks this annual repository. New annual repositories use `tools/templates/yearly-metadata-ci.yml`. |
+| `anifin-meta-2010`–`anifin-meta-2027` | `Metadata CI` (`.github/workflows/metadata-ci.yml`) | Push/PR; daily schedule; manual | Downloads the shared checker from the root repository and checks that annual repository. Workflows use `tools/templates/yearly-metadata-ci.yml`. |
 | `anifin-media-YYYY` | No standalone workflow currently | — | Its referenced commit is checked from root Metadata CI; its assets are covered by the metadata reference warnings. |
 
 ## CI failure reporting
@@ -36,10 +36,11 @@ and have Issues read/write access on `zccrs/anifin-meta`. The reporting job has
 metadata check job only needs `contents: read`. If the secret is unavailable,
 the workflow emits a warning and preserves the CI result.
 
-The currently checked-out annual repositories before 2027 do not yet have
-standalone workflows. Root Metadata CI checks their contents when their
-submodules are checked out. The workflow template is present in 2027 and is
-copied into newly created annual metadata repositories.
+Root Metadata CI also checks each checked-out annual gitlink and compares it
+with that repository's remote `main`. Annual metadata repositories from 2010
+through 2027 each have their own Metadata CI workflow. The yearly media
+repositories do not have standalone workflows; their gitlinks and referenced
+assets are checked by the root and annual metadata checks.
 
 ## Check policy
 
@@ -61,8 +62,9 @@ signals:
   catalog work has a TMDB ID, its NFO must include `tmdbid`; numeric IDs and
   years are checked when present.
 - Every `*.sources.json` must be valid JSON with schema version 1, integer
-  season/episode, `default_index: 0`, a non-empty `sources` array, and object
-  entries. Any supplied source URL must use HTTP(S) or the magnet scheme.
+  season/episode, `default_index: 0`, a `sources` array, and object entries.
+  The array may be empty when collection found no candidates; otherwise index 0
+  must exist. Any supplied source URL must use HTTP(S) or the magnet scheme.
 - Every `*.anifin-stat` must be valid JSON with a string `path` field.
 
 ### Warnings (`::warning::`, non-blocking)
@@ -114,20 +116,3 @@ create public repositories and push to the root repository. Set
 The bootstrap pre-creates the next calendar year; it does not infer new years
 from catalog contents. This makes the repository available before that year's
 metadata sync begins.
-
-## CI failure reporting
-
-CI failures are reported through GitHub Issues in `zccrs/anifin-meta` with the
-`ci-failure` label. Alma's 10-minute poll reads these issues and dispatches
-repairs. Root and annual `metadata-ci.yml` workflows run an always-on reporting
-job after the check job. It creates one open issue per source repository and
-adds a comment with the latest run link and a truncated error summary on later
-failures from that repository. Successful runs leave the issue open for the
-poller to process; the poller owns repair dispatch and issue lifecycle.
-
-The reporting job needs `issues: write` and `actions: read` permissions. It
-uses `META_SYNC_TOKEN` in the root repository and each annual repository; the
-token must be authorized to create and comment on issues in
-`zccrs/anifin-meta` (a classic token needs the `repo` scope). Fork pull requests
-do not receive repository secrets, so their reporting step can only emit a
-warning when the token is unavailable.
