@@ -1,5 +1,5 @@
 {
-  "count": 3947,
+  "count": 3948,
   "entries": [
     {
       "episode": 1,
@@ -9942,13 +9942,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 10,
+      "sources": 9,
       "work_id": "97c7fd445ede"
     },
     {
@@ -9991,12 +9990,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 9,
+      "sources": 10,
       "work_id": "97c7fd445ede"
     },
     {
@@ -20012,13 +20012,10 @@
       "path": "动漫/2026年-冬季番/火 (2026)/Season 01/火 - S01E01.sources.json",
       "season": 1,
       "sites": [
-        "anibt",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
+        "anibt"
       ],
       "source": "public-rss",
-      "sources": 4,
+      "sources": 1,
       "work_id": "ec7338cbcb70"
     },
     {
@@ -20027,13 +20024,10 @@
       "path": "动漫/2026年-冬季番/火 (2026)/Season 01/火 - S01E02.sources.json",
       "season": 1,
       "sites": [
-        "anibt",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
+        "anibt"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "ec7338cbcb70"
     },
     {
@@ -20042,13 +20036,10 @@
       "path": "动漫/2026年-冬季番/火 (2026)/Season 01/火 - S01E03.sources.json",
       "season": 1,
       "sites": [
-        "anibt",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
+        "anibt"
       ],
       "source": "public-rss",
-      "sources": 4,
+      "sources": 1,
       "work_id": "ec7338cbcb70"
     },
     {
@@ -20057,13 +20048,10 @@
       "path": "动漫/2026年-冬季番/火 (2026)/Season 01/火 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "anibt",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
+        "anibt"
       ],
       "source": "public-rss",
-      "sources": 4,
+      "sources": 1,
       "work_id": "ec7338cbcb70"
     },
     {
@@ -57761,6 +57749,18 @@
       "source": "public-rss",
       "sources": 1,
       "work_id": "a9133d5e9e61"
+    },
+    {
+      "episode": 13,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-夏季番/灵境行者 (2026)/Season 01/灵境行者 - S01E13.sources.json",
+      "season": 1,
+      "sites": [
+        "bilibili"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "e3aae26d111f"
     }
   ],
   "kind": "episode_sources",
