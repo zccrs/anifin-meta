@@ -1,5 +1,5 @@
 {
-  "count": 22,
+  "count": 23,
   "entries": [
     {
       "actors": 18,
@@ -198,11 +198,20 @@
       "subject_id": 336268,
       "with_image": 2,
       "work_id": "b9b04e9c6bef"
+    },
+    {
+      "actors": 3,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2017年-秋季番/菲梦少女 (2017)/cast.json",
+      "source": "bangumi",
+      "subject_id": 350610,
+      "with_image": 2,
+      "work_id": "099b55c77c09"
     }
   ],
   "kind": "bangumi_cast",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-26"
+  "updated": "2026-12-29"
 }
