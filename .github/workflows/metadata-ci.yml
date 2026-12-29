@@ -2,9 +2,9 @@ name: Metadata CI
 
 on:
   push:
-    paths: ['.github/workflows/**', 'tools/ci_checks.py', 'meta/**']
+    paths: ['.github/workflows/**', 'tools/**', 'meta/**']
   pull_request:
-    paths: ['.github/workflows/**', 'tools/ci_checks.py', 'meta/**']
+    paths: ['.github/workflows/**', 'tools/**', 'meta/**']
   schedule:
     - cron: '37 5 * * *'
   workflow_dispatch:
@@ -15,6 +15,11 @@ permissions:
 jobs:
   metadata:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      CI_LOG_FILE: ${{ runner.temp }}/metadata-ci.log
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,23 +29,65 @@ jobs:
         with:
           python-version: '3.12'
       - name: Check metadata repositories
-        run: python tools/ci_checks.py root --changed-only
+        shell: bash
+        run: |
+          set -o pipefail
+          python tools/ci_checks.py root --changed-only 2>&1 | tee -a "$CI_LOG_FILE"
       - name: Check submodule gitlinks
         shell: bash
         run: |
           set -euo pipefail
-          while IFS= read -r path; do
-            [[ "$path" == meta/* ]] || continue
-            year="${path#meta/}"
-            [[ "$year" =~ ^[0-9]{4}$ ]] || continue
-            head="$(git -C "$path" rev-parse HEAD 2>/dev/null || true)"
-            remote="$(git -C "$path" ls-remote origin refs/heads/main | awk 'NR==1 {print $1}')"
-            [[ -n "$head" && -n "$remote" ]] || { echo "::warning::无法验证 submodule $path 的 main commit"; continue; }
-            [[ "$head" == "$remote" ]] || echo "::warning::meta/$year gitlink $head 落后 main $remote"
-            media_sha="$(git -C "$path" ls-tree HEAD media | awk '$1=="160000" {print $3}')"
-            if [[ -z "$media_sha" ]]; then
-              echo "::warning::meta/$year/media 不是有效的 media submodule gitlink"
-            elif ! gh api "repos/${GITHUB_REPOSITORY_OWNER}/anifin-media-${year}/commits/${media_sha}" >/dev/null 2>&1; then
-              echo "::warning::meta/$year/media gitlink $media_sha 在远端 media 仓库中无法验证"
-            fi
-          done < <(git submodule foreach --quiet 'printf "%s\n" "$displaypath"')
+          {
+            while IFS= read -r path; do
+              [[ "$path" == meta/* ]] || continue
+              year="${path#meta/}"
+              [[ "$year" =~ ^[0-9]{4}$ ]] || continue
+              head="$(git -C "$path" rev-parse HEAD 2>/dev/null || true)"
+              remote="$(git -C "$path" ls-remote origin refs/heads/main | awk 'NR==1 {print $1}')"
+              [[ -n "$head" && -n "$remote" ]] || { echo "::warning::无法验证 submodule $path 的 main commit"; continue; }
+              [[ "$head" == "$remote" ]] || echo "::warning::meta/$year gitlink $head 落后 main $remote"
+              media_sha="$(git -C "$path" ls-tree HEAD media | awk '$1=="160000" {print $3}')"
+              if [[ -z "$media_sha" ]]; then
+                echo "::warning::meta/$year/media 不是有效的 media submodule gitlink"
+              elif ! gh api "repos/${GITHUB_REPOSITORY_OWNER}/anifin-media-${year}/commits/${media_sha}" >/dev/null 2>&1; then
+                echo "::warning::meta/$year/media gitlink $media_sha 在远端 media 仓库中无法验证"
+              fi
+            done < <(git submodule foreach --quiet 'printf "%s\n" "$displaypath"')
+          } 2>&1 | tee -a "$CI_LOG_FILE"
+      - name: Make error annotations fail the job
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "$CI_LOG_FILE" ]] && grep -q '::error::' "$CI_LOG_FILE"; then
+            exit 1
+          fi
+      - name: Save CI log for failure report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: metadata-ci-log
+          path: ${{ runner.temp }}/metadata-ci.log
+          if-no-files-found: ignore
+
+  report:
+    if: ${{ always() }}
+    needs: [metadata]
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        if: always()
+        continue-on-error: true
+        with:
+          name: metadata-ci-log
+          path: ci-artifact
+      - name: Report CI failure to the root repository
+        env:
+          GH_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
+          CI_RESULT: ${{ needs.metadata.result }}
+          CI_LOG_FILE: ci-artifact/metadata-ci.log
+        run: bash tools/report_ci_failure.sh

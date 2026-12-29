@@ -17,6 +17,25 @@ repository.
 | `anifin-meta-2027` | `Metadata CI` (`.github/workflows/metadata-ci.yml`) | Push/PR; daily schedule; manual | Downloads the shared checker from the root repository and checks this annual repository. New annual repositories use `tools/templates/yearly-metadata-ci.yml`. |
 | `anifin-media-YYYY` | No standalone workflow currently | — | Its referenced commit is checked from root Metadata CI; its assets are covered by the metadata reference warnings. |
 
+## CI failure reporting
+
+When a metadata CI job fails or emits an `::error::` annotation, its reporting
+job uses `META_SYNC_TOKEN` to create or update an issue in
+`zccrs/anifin-meta` with the `ci-failure` label. The issue title identifies the
+source repository/year, and its body includes the failed Actions run link and
+an error-log summary truncated to 8 KB. There is one open issue per source
+repository; later failures add a comment to that issue. Successful runs leave
+the issue open so it remains visible to the repair queue.
+
+**CI failures are reported through GitHub Issues (`label=ci-failure`); Alma's
+10-minute poll reads them and dispatches repairs.**
+
+`META_SYNC_TOKEN` must be available to the root and annual metadata workflows
+and have Issues read/write access on `zccrs/anifin-meta`. The reporting job has
+`issues: write` (and `actions: read` to retrieve the run log artifact); the
+metadata check job only needs `contents: read`. If the secret is unavailable,
+the workflow emits a warning and preserves the CI result.
+
 The currently checked-out annual repositories before 2027 do not yet have
 standalone workflows. Root Metadata CI checks their contents when their
 submodules are checked out. The workflow template is present in 2027 and is
@@ -91,3 +110,20 @@ create public repositories and push to the root repository. Set
 The bootstrap pre-creates the next calendar year; it does not infer new years
 from catalog contents. This makes the repository available before that year's
 metadata sync begins.
+
+## CI failure reporting
+
+CI failures are reported through GitHub Issues in `zccrs/anifin-meta` with the
+`ci-failure` label. Alma's 10-minute poll reads these issues and dispatches
+repairs. Root and annual `metadata-ci.yml` workflows run an always-on reporting
+job after the check job. It creates one open issue per source repository and
+adds a comment with the latest run link and a truncated error summary on later
+failures from that repository. Successful runs leave the issue open for the
+poller to process; the poller owns repair dispatch and issue lifecycle.
+
+The reporting job needs `issues: write` and `actions: read` permissions. It
+uses `META_SYNC_TOKEN` in the root repository and each annual repository; the
+token must be authorized to create and comment on issues in
+`zccrs/anifin-meta` (a classic token needs the `repo` scope). Fork pull requests
+do not receive repository secrets, so their reporting step can only emit a
+warning when the token is unavailable.
