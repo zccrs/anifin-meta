@@ -56,9 +56,9 @@ signals:
 - Catalog season/episode entries must have the expected object shape and no
   duplicate episode numbers within a season.
 - Every NFO must be well-formed XML and contain a non-empty `title`.
-  `movie.nfo` and `tvshow.nfo` also require `year` and `plot`. When the matching
-  catalog work has a TMDB ID, its NFO must include `tmdbid`; numeric IDs and
-  years are checked when present.
+  `movie.nfo` and `tvshow.nfo` also require `year`. A `<plot>` element that is
+  present but empty is an error. When the matching catalog work has a TMDB ID,
+  its NFO must include `tmdbid`; numeric IDs and years are checked when present.
 - Every `*.sources.json` must be valid JSON with schema version 1, integer
   season/episode, `default_index: 0`, a non-empty `sources` array, and object
   entries. Any supplied source URL must use HTTP(S) or the magnet scheme.
@@ -66,6 +66,8 @@ signals:
 
 ### Warnings (`::warning::`, non-blocking)
 
+- `movie.nfo` and `tvshow.nfo` without a `<plot>` element at all (no plot
+  source available yet) produce a warning instead of an error.
 - For added or modified NFO files, `title` and `plot` values that contain
   Japanese kana, or contain Latin letters without Chinese characters, produce
   one warning per field with the NFO path. Episode NFO files are included.

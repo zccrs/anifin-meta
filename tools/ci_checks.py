@@ -105,10 +105,15 @@ class Checks:
                     continue
                 required = ["title"]
                 if p.name in ("movie.nfo", "tvshow.nfo"):
-                    required += ["year", "plot"]
+                    required += ["year"]
                 for key in required:
                     if not fields.get(key):
                         self.error(f"{rel}: missing required <{key}>")
+                if p.name in ("movie.nfo", "tvshow.nfo"):
+                    if "plot" not in fields:
+                        self.warn(f"{rel}: missing <plot>")
+                    elif not fields["plot"]:
+                        self.error(f"{rel}: empty required <plot>")
                 if p.name in ("movie.nfo", "tvshow.nfo"):
                     nfo_dir = p.parent.relative_to(self.root).as_posix()
                     catalog_work = next((w for w in getattr(self, "catalog_works", [])
