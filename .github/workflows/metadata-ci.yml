@@ -1,0 +1,46 @@
+name: Metadata CI
+
+on:
+  push:
+    paths: ['.github/workflows/**', 'tools/ci_checks.py', 'meta/**']
+  pull_request:
+    paths: ['.github/workflows/**', 'tools/ci_checks.py', 'meta/**']
+  schedule:
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check metadata repositories
+        run: python tools/ci_checks.py root --changed-only
+      - name: Check submodule gitlinks
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r path; do
+            [[ "$path" == meta/* ]] || continue
+            year="${path#meta/}"
+            [[ "$year" =~ ^[0-9]{4}$ ]] || continue
+            head="$(git -C "$path" rev-parse HEAD 2>/dev/null || true)"
+            remote="$(git -C "$path" ls-remote origin refs/heads/main | awk 'NR==1 {print $1}')"
+            [[ -n "$head" && -n "$remote" ]] || { echo "::warning::无法验证 submodule $path 的 main commit"; continue; }
+            [[ "$head" == "$remote" ]] || echo "::warning::meta/$year gitlink $head 落后 main $remote"
+            media_sha="$(git -C "$path" ls-tree HEAD media | awk '$1=="160000" {print $3}')"
+            if [[ -z "$media_sha" ]]; then
+              echo "::warning::meta/$year/media 不是有效的 media submodule gitlink"
+            elif ! gh api "repos/${GITHUB_REPOSITORY_OWNER}/anifin-media-${year}/commits/${media_sha}" >/dev/null 2>&1; then
+              echo "::warning::meta/$year/media gitlink $media_sha 在远端 media 仓库中无法验证"
+            fi
+          done < <(git submodule foreach --quiet 'printf "%s\n" "$displaypath"')

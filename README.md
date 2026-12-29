@@ -52,6 +52,8 @@ docker build -t ghcr.io/zccrs/anifin-meta:latest .
 
 定时任务每两小时从 Bangumi 增量同步季度作品和分集。配置 AI 翻译及手动运行方法见 [Metadata collaboration](automation/README.md)。
 
+CI 检查范围、fail/warning 规则和新年份仓库 bootstrap 流程见 [Metadata CI and annual repository bootstrap](docs/ci-and-year-bootstrap.md)。
+
 ## 许可
 
 本仓库采用 REUSE 规范按文件/文件组声明许可，详见 `REUSE.toml`、`LICENSES/` 和 `NOTICE.md`：

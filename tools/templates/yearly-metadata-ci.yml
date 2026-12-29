@@ -1,0 +1,26 @@
+name: Metadata CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check metadata structure
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/zccrs/anifin-meta/master/tools/ci_checks.py -o /tmp/ci_checks.py
+          python /tmp/ci_checks.py meta --changed-only

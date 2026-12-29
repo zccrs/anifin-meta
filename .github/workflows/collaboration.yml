@@ -34,6 +34,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  bootstrap-next-year:
+    needs: sync
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.META_SYNC_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Create next annual repositories when missing
+        env:
+          GH_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
+        run: python tools/bootstrap_year.py
+
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 240

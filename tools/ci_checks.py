@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Structural CI checks for anifin metadata repositories.
+
+Usage: python tools/ci_checks.py [root|meta|media] [--changed-only]
+Warnings are emitted as GitHub annotations; certain structural errors fail CI.
+"""
+from __future__ import annotations
+
+import argparse
+import gzip
+import json
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+LATIN = re.compile(r"^[\W\d_]*[A-Za-z][A-Za-z\W\d_]*$", re.UNICODE)
+KANA = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff]")
+CHINESE = re.compile(r"[\u3400-\u9fff]")
+EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
+
+
+class Checks:
+    def __init__(self, root: Path):
+        self.root = root
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+
+    def error(self, message: str) -> None:
+        self.errors.append(message)
+
+    def warn(self, message: str) -> None:
+        self.warnings.append(message)
+
+    def catalog(self):
+        p = self.root / "catalog.json.gz"
+        if not p.exists():
+            return None
+        try:
+            obj = json.loads(gzip.decompress(p.read_bytes()))
+        except Exception as exc:
+            self.error(f"{p}: invalid gzip/JSON: {exc}")
+            return None
+        if not isinstance(obj, dict) or not isinstance(obj.get("works"), list):
+            self.error(f"{p}: expected object with works array")
+            return None
+        ids, paths = set(), set()
+        self.catalog_works = []
+        for i, work in enumerate(obj["works"]):
+            if not isinstance(work, dict):
+                self.error(f"{p}: works[{i}] must be an object")
+                continue
+            for key in ("id", "path", "title", "year"):
+                if work.get(key) in (None, ""):
+                    self.error(f"{p}: works[{i}] missing {key}")
+            if work.get("id") in ids:
+                self.error(f"{p}: duplicate work id {work.get('id')}")
+            ids.add(work.get("id"))
+            rel = str(work.get("path") or "").strip("/")
+            if rel in paths:
+                self.error(f"{p}: duplicate work path {rel}")
+            paths.add(rel)
+            self.catalog_works.append(work)
+            if rel and not (self.root / rel).is_dir():
+                self.error(f"{p}: work path does not exist: {rel}")
+            for season in work.get("seasons") or []:
+                if not isinstance(season, dict):
+                    self.error(f"{p}: invalid season in {rel}")
+                    continue
+                seen = set()
+                for ep in season.get("episodes") or []:
+                    if not isinstance(ep, dict) or ep.get("ep") is None:
+                        self.error(f"{p}: invalid episode entry in {rel}")
+                        continue
+                    if ep["ep"] in seen:
+                        self.error(f"{p}: duplicate episode {ep['ep']} in {rel}")
+                    seen.add(ep["ep"])
+        self._catalog_paths = paths
+        return obj
+
+    def run(self, mode: str, changed_only: bool) -> int:
+        cat = self.catalog() if mode != "media" else None
+        for p in self.root.rglob("*"):
+            if not p.is_file() or ".git" in p.parts or "media" in p.relative_to(self.root).parts[:1]:
+                continue
+            rel = p.relative_to(self.root).as_posix()
+            if p.suffix.lower() == ".nfo":
+                try:
+                    tree = ET.parse(p)
+                    fields = {node.tag.lower(): (node.text or "").strip() for node in tree.getroot().iter()}
+                except Exception as exc:
+                    self.error(f"{rel}: invalid XML: {exc}")
+                    continue
+                required = ["title"]
+                if p.name in ("movie.nfo", "tvshow.nfo"):
+                    required += ["year", "plot"]
+                for key in required:
+                    if not fields.get(key):
+                        self.error(f"{rel}: missing required <{key}>")
+                if p.name in ("movie.nfo", "tvshow.nfo"):
+                    nfo_dir = p.parent.relative_to(self.root).as_posix()
+                    catalog_work = next((w for w in getattr(self, "catalog_works", [])
+                                         if str(w.get("path") or "").strip("/") == nfo_dir), None)
+                    if catalog_work and catalog_work.get("tmdb") and not fields.get("tmdbid"):
+                        self.error(f"{rel}: catalog has TMDB id but NFO is missing <tmdbid>")
+                if fields.get("tmdbid") and not fields["tmdbid"].isdigit():
+                    self.error(f"{rel}: <tmdbid> must be numeric")
+                if fields.get("year") and not fields["year"].isdigit():
+                    self.error(f"{rel}: <year> must be numeric")
+                for node in tree.getroot().iter():
+                    if node.tag.lower() not in ("thumb", "poster", "fanart", "thumbnail"):
+                        continue
+                    ref = (node.text or "").strip()
+                    if not ref or ref.startswith(("http://", "https://")):
+                        continue
+                    candidates = (p.parent / ref, self.root / ref, self.root / "media" / ref)
+                    if not any(candidate.exists() for candidate in candidates):
+                        self.warn(f"媒体引用文件未找到: {rel} -> {ref}")
+                if changed_only and self._changed(rel):
+                    for key in ("title", "plot"):
+                        value = fields.get(key, "")
+                        if value and (KANA.search(value) or (LATIN.fullmatch(value) and not CHINESE.search(value))):
+                            self.warn(f"翻译疑似未完成 ({key}): {rel}")
+            elif p.name.endswith(".sources.json"):
+                try:
+                    obj = json.loads(p.read_text(encoding="utf-8"))
+                    if (not isinstance(obj, dict) or obj.get("schema") != 1
+                            or not isinstance(obj.get("sources"), list)
+                            or not obj["sources"]
+                            or obj.get("default_index") != 0
+                            or not isinstance(obj.get("season"), int)
+                            or not isinstance(obj.get("episode"), int)):
+                        raise ValueError("expected schema=1, season, episode, default_index=0, sources[]")
+                    for source in obj["sources"]:
+                        if not isinstance(source, dict):
+                            raise ValueError("each source must be an object")
+                        url = source.get("magnet") or source.get("torrent_url") or ""
+                        if url and not str(url).startswith(("magnet:?", "https://", "http://")):
+                            raise ValueError("source URL must be HTTP(S) or magnet")
+                except Exception as exc:
+                    self.error(f"{rel}: invalid sources JSON: {exc}")
+            elif p.name.endswith(".anifin-stat"):
+                try:
+                    obj = json.loads(p.read_text(encoding="utf-8"))
+                    if not isinstance(obj, dict) or not isinstance(obj.get("path"), str):
+                        raise ValueError("expected object with string path")
+                    target = self.root / obj["path"]
+                    if not target.exists() and not (self.root / "media" / obj["path"]).exists():
+                        self.warn(f"媒体引用文件未找到: {rel} -> {obj['path']}")
+                except Exception as exc:
+                    self.error(f"{rel}: invalid stat JSON: {exc}")
+            elif p.suffix.lower() in (".jpg", ".png", ".webp") and p.name.endswith(".sources.json"):
+                pass
+            elif p.suffix.lower() in (".strm", ".nfo", ".sources.json", ".danmaku.json") and "Season " in rel:
+                if not EPISODE.search(p.name):
+                    self.warn(f"分集文件名未匹配 <title> - SxxExx.*: {rel}")
+
+        # Existing media references can be out-of-tree and some media gitlinks are not initialized.
+        if cat:
+            for w in cat.get("works", []):
+                rel = str(w.get("path") or "")
+                if not rel:
+                    continue
+                name = Path(rel).name
+                if not re.search(r" \(\d{4}\)(?: \{tmdb-\d+\})?$", name):
+                    self.warn(f"作品目录命名不符合 <title> (<year>) {{tmdb-id}}: {rel}")
+        for warning in self.warnings:
+            print(f"::warning::{warning}")
+        for error in self.errors:
+            print(f"::error::{error}")
+        print(f"CI metadata checks: {len(self.errors)} error(s), {len(self.warnings)} warning(s)")
+        return 1 if self.errors else 0
+
+    def _changed(self, rel: str) -> bool:
+        try:
+            base = subprocess.run(["git", "rev-parse", "--verify", "HEAD^"], cwd=self.root,
+                                  capture_output=True, text=True, check=False)
+            if base.returncode == 0:
+                result = subprocess.run(["git", "diff", "--name-only", "HEAD^", "HEAD", "--", rel], cwd=self.root,
+                                        capture_output=True, text=True, check=False)
+            else:
+                result = subprocess.run(["git", "show", "--format=", "--name-only", "HEAD", "--", rel], cwd=self.root,
+                                        capture_output=True, text=True, check=False)
+            return bool(result.stdout.strip())
+        except OSError:
+            return True
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("mode", choices=("root", "meta", "media"), nargs="?", default="root")
+    parser.add_argument("--changed-only", action="store_true")
+    args = parser.parse_args()
+    root = Path.cwd()
+    if args.mode == "root":
+        candidates = [p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]") if p.is_dir()]
+        failed = False
+        for year in candidates:
+            failed |= bool(Checks(year).run("meta", args.changed_only))
+        return int(failed)
+    return Checks(root).run(args.mode, args.changed_only)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
