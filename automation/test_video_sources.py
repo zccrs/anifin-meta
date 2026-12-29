@@ -426,6 +426,38 @@ class SourceHttpRegressionTests(unittest.TestCase):
             self.assertIn("[桜都字幕组] 冰之城墙 [02][1080P]", titles)
             self.assertGreater(len(found[(2, 2)]), 3)
 
+    def test_split_year_root_maps_cumulative_episode_via_parent_bgm_index(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repo = Path(temp)
+            root = repo / "meta" / "2026"
+            path = "动漫/2026年-秋季番/青之箱 第二季 (2026) {tmdb-207347}"
+            folder = root / path
+            (folder / "Season 02").mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>548156</bangumiid></tv>")
+            work = {"id": "w", "title": "青之箱 第二季", "path": path, "year": "2026",
+                    "seasons": [{"season": 2, "episodes": [
+                        {"ep": n, "aired": f"2026-12-{(n + 15):02d}"}
+                        for n in range(1, 13)]}]}
+            (root / vs.CATALOG).write_bytes(gzip.compress(
+                json.dumps({"works": [work]}).encode()))
+            (repo / "bangumi_tmdb.json").write_text(json.dumps({
+                "548156": {"targets": [{"type": "tv", "id": 207347, "season": 2}],
+                           "rules": [{"season": 2, "start": 26, "end": 26,
+                                      "episodeStart": 1}]},
+            }))
+            self.assertEqual(vs.episode_offset(root, work), 25)
+            self.assertEqual(vs.resolve_release(
+                work, "[SweetSub][青之箱][37][1080P]", {2}, "2026-12-28", 25), (2, 12))
+            missing = {(2, n): f"e{n}" for n in range(1, 13)}
+            item = {"title": "[SweetSub][青之箱][37][1080P]",
+                    "torrent": "magnet:?xt=urn:btih:" + "7" * 40,
+                    "pub": "2026-12-28"}
+            found, errors = vs.collect_work(
+                root, work, missing, lambda site, title: [item])
+            self.assertEqual(errors, [])
+            self.assertEqual(sorted(found), [(2, 12)])
+            self.assertNotIn((2, 37), found)
+
     def test_missing_nfo_bangumi_id_uses_tmdb_mapping(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

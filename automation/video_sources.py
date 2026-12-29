@@ -432,8 +432,18 @@ def _absolute_season(work):
     return None
 
 
+def _global_index(root, name):
+    """Find a root-repo index also when running against meta/<year>."""
+    root = Path(root)
+    for base in (root, root.parent, root.parent.parent):
+        path = base / name
+        if path.is_file():
+            return path
+    return root / name
+
+
 def _bgm_mapping(root, work, absolute, bgm_id=""):
-    path = Path(root) / "bangumi_tmdb.json"
+    path = _global_index(root, "bangumi_tmdb.json")
     if not path.is_file():
         return 0
     try:
@@ -470,6 +480,8 @@ def episode_offset(root, work, bgm_id=""):
     absolute = _absolute_season(work)
     if not absolute or absolute <= 1:
         return 0
+    if not bgm_id:
+        bgm_id = _work_bgm_id(root, work)
     tmdb = str(work.get("tmdb") or "").strip()
     base = _base_series_title(work.get("title"))
     counts = {}
@@ -847,12 +859,12 @@ def _mikan_bangumi_items(aliases, year=None):
 
 def _mapped_bgm_id(root, work):
     """Resolve a Bangumi subject from local TMDB mapping indexes when nfo lacks it."""
-    index_path = Path(root) / "bangumi_tmdb.json"
+    index_path = _global_index(root, "bangumi_tmdb.json")
     if not index_path.is_file():
         return ""
     tmdb = str(work.get("tmdb") or "").strip()
     if not tmdb:
-        tmdb_map = Path(root) / "tmdb_ids.json"
+        tmdb_map = _global_index(root, "tmdb_ids.json")
         if tmdb_map.is_file():
             try:
                 row = json.loads(tmdb_map.read_text(encoding="utf-8")).get(str(work.get("id") or ""))
