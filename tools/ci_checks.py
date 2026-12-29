@@ -27,6 +27,7 @@ class Checks:
         self.errors: list[str] = []
         self.warnings: list[str] = []
         self._media_warning_emitted = False
+        self._changed_files: set[str] | None = None
 
     def media_ready(self) -> bool:
         media = self.root / "media"
@@ -189,6 +190,8 @@ class Checks:
         return 1 if self.errors else 0
 
     def _changed(self, rel: str) -> bool:
+        if self._changed_files is not None:
+            return rel in self._changed_files
         try:
             base = subprocess.run(["git", "rev-parse", "--verify", "HEAD^"], cwd=self.root,
                                   capture_output=True, text=True, check=False)
@@ -198,9 +201,10 @@ class Checks:
             else:
                 result = subprocess.run(["git", "show", "--format=", "--name-only", "HEAD", "--", rel], cwd=self.root,
                                         capture_output=True, text=True, check=False)
-            return bool(result.stdout.strip())
+            self._changed_files = set(result.stdout.splitlines())
         except OSError:
-            return True
+            self._changed_files = set()
+        return rel in self._changed_files
 
 
 def main() -> int:
