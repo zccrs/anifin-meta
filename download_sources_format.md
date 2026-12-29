@@ -58,6 +58,7 @@
 
 - `default_index`：默认下载在 `sources` 中的下标；`sources` 已按质量分从高到低排序，当前默认固定为 `0`。
 - `sources`：每集最多保留 3 条不同来源/发布标题的高分候选。
+- 当采集时没有可用候选时，`sources` 可以为空数组；此时 `default_index` 仍为 `0`，但没有默认来源可选。CI 允许这种有效的“无候选”记录，并校验非空数组中的来源对象。
 - `source`：`mikan_cn` / `dmhy` / `acg_rip` / `nyaa` / `anime_garden` / `anibt` / `bilibili` 等来源 id。
 - `release_title`：发布组原始标题。
 - `magnet`：磁力链接；能直接拿到磁力时填写。

@@ -141,11 +141,12 @@ class Checks:
                     obj = json.loads(p.read_text(encoding="utf-8"))
                     if (not isinstance(obj, dict) or obj.get("schema") != 1
                             or not isinstance(obj.get("sources"), list)
-                            or not obj["sources"]
                             or obj.get("default_index") != 0
                             or not isinstance(obj.get("season"), int)
                             or not isinstance(obj.get("episode"), int)):
                         raise ValueError("expected schema=1, season, episode, default_index=0, sources[]")
+                    if obj["sources"] and obj["default_index"] >= len(obj["sources"]):
+                        raise ValueError("default_index must point to an item in non-empty sources[]")
                     for source in obj["sources"]:
                         if not isinstance(source, dict):
                             raise ValueError("each source must be an object")

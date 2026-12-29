@@ -19,7 +19,7 @@ jobs:
       contents: read
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      CI_LOG_FILE: ${{ runner.temp }}/metadata-ci.log
+      CI_LOG_FILE: metadata-ci.log
     steps:
       - uses: actions/checkout@v4
         with:
@@ -66,7 +66,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: metadata-ci-log
-          path: ${{ runner.temp }}/metadata-ci.log
+          path: metadata-ci.log
           if-no-files-found: ignore
 
   report:
