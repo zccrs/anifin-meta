@@ -26,6 +26,16 @@ class Checks:
         self.root = root
         self.errors: list[str] = []
         self.warnings: list[str] = []
+        self._media_warning_emitted = False
+
+    def media_ready(self) -> bool:
+        media = self.root / "media"
+        return media.is_dir() and ((media / ".git").exists() or any(media.iterdir()))
+
+    def media_unavailable(self, rel: str) -> None:
+        if not self._media_warning_emitted:
+            self.warn(f"media submodule 未 checkout，跳过逐文件存在性判断: {rel}")
+            self._media_warning_emitted = True
 
     def error(self, message: str) -> None:
         self.errors.append(message)
@@ -112,11 +122,14 @@ class Checks:
                     if node.tag.lower() not in ("thumb", "poster", "fanart", "thumbnail"):
                         continue
                     ref = (node.text or "").strip()
-                    if not ref or ref.startswith(("http://", "https://")):
+                    if not ref or ref.startswith(("http://", "https://", "/")):
                         continue
                     candidates = (p.parent / ref, self.root / ref, self.root / "media" / ref)
                     if not any(candidate.exists() for candidate in candidates):
-                        self.warn(f"媒体引用文件未找到: {rel} -> {ref}")
+                        if self.media_ready():
+                            self.warn(f"媒体引用文件未找到: {rel} -> {ref}")
+                        else:
+                            self.media_unavailable(rel)
                 if changed_only and self._changed(rel):
                     for key in ("title", "plot"):
                         value = fields.get(key, "")
@@ -147,7 +160,10 @@ class Checks:
                         raise ValueError("expected object with string path")
                     target = self.root / obj["path"]
                     if not target.exists() and not (self.root / "media" / obj["path"]).exists():
-                        self.warn(f"媒体引用文件未找到: {rel} -> {obj['path']}")
+                        if self.media_ready():
+                            self.warn(f"媒体引用文件未找到: {rel} -> {obj['path']}")
+                        else:
+                            self.media_unavailable(rel)
                 except Exception as exc:
                     self.error(f"{rel}: invalid stat JSON: {exc}")
             elif p.suffix.lower() in (".jpg", ".png", ".webp") and p.name.endswith(".sources.json"):

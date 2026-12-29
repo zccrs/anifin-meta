@@ -50,9 +50,9 @@ signals:
 - For added or modified NFO files, `title` and `plot` values that contain
   Japanese kana, or contain Latin letters without Chinese characters, produce
   one warning per field with the NFO path. Episode NFO files are included.
-- Missing poster, thumbnail, fanart, or stat-referenced assets produce warnings.
-  A missing or uninitialized media checkout is not treated as proof that the
-  remote asset is absent.
+- Missing poster, thumbnail, fanart, or stat-referenced assets produce warnings
+  when the media submodule is checked out. If it is unavailable, CI emits one
+  warning per annual repository and skips per-file existence conclusions.
 - Work directory names that do not end in `(<year>)` or
   `(<year>) {tmdb-id}`, and season files that do not follow the
   `作品名 - SxxExx.*` pattern, produce warnings.
