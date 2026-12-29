@@ -138,6 +138,73 @@ class BilibiliSourcesTests(unittest.TestCase):
             self.assertEqual(BS.configured_cookies("explicit-ck"), "explicit-ck")
             self.assertEqual(BS.configured_cookies(""), "")
 
+    def test_nfo_season_matching_rejects_spinoff_and_keeps_correct_season(self):
+        import datetime as dt
+        work = {
+            "title": "全职法师", "season_number": 7, "season_label": "第七季",
+            "seasons": [{"season": 7, "episodes": [
+                {"ep": i, "aired": (dt.date(2026, 5, 13) + dt.timedelta(days=7 * (i - 1))).isoformat()}
+                for i in range(1, 13)]}],
+        }
+        fetched = []
+
+        def fake_search(cookies, keyword):
+            if "全职法师" in keyword:
+                return [{"season_id": 5864, "title": "全职法师Q版小剧场"},
+                        {"season_id": 9999, "title": "全职法师 第七季"}]
+            return []
+
+        def fake_eps(cookies, sid):
+            fetched.append(sid)
+            base = dt.datetime(2026, 5, 13, tzinfo=dt.timezone.utc)
+            return [{"ep": i, "ep_id": 500 + i, "cid": 800 + i, "bvid": f"BV{i}",
+                     "title": i, "long_title": "", "duration_ms": 1400000,
+                     "pub_time": int((base + dt.timedelta(days=7 * (i - 1))).timestamp())}
+                    for i in range(1, 13)]
+
+        with mock.patch.object(BS, "search_bangumi", side_effect=fake_search), \
+             mock.patch.object(BS, "search_videos", return_value=[]), \
+             mock.patch.object(BS, "season_episodes", side_effect=fake_eps):
+            found, errors = BS.collect_for_work(work, cookies="")
+        self.assertEqual(errors, [])
+        self.assertEqual(fetched, [9999])
+        self.assertEqual(sorted(found), [(7, i) for i in range(1, 13)])
+        cand = found[(7, 1)][0]
+        self.assertEqual(cand["bili_ep"]["season_id"], 9999)
+        self.assertEqual(cand["quality"]["group"], "B站")
+
+    def test_seasonless_wrong_season_dates_are_rejected(self):
+        import datetime as dt
+        work = {
+            "title": "一人之下", "season_number": 6, "season_label": "第六季",
+            "seasons": [{"season": 6, "episodes": [
+                {"ep": i, "aired": (dt.date(2026, 1, 2) + dt.timedelta(days=7 * (i - 1))).isoformat()}
+                for i in range(1, 27)]}],
+        }
+
+        def eps_for(year):
+            base = dt.datetime(year, 1, 2, 10, tzinfo=dt.timezone.utc)
+            if year == 2016:
+                base = dt.datetime(2016, 7, 8, 10, tzinfo=dt.timezone.utc)
+            return [{"ep": i, "ep_id": i, "cid": i, "bvid": f"BV{year}{i}",
+                     "title": i, "long_title": "", "duration_ms": 1400000,
+                     "pub_time": int((base + dt.timedelta(days=7 * (i - 1))).timestamp())}
+                    for i in range(1, 27)]
+
+        def fake_search(cookies, keyword):
+            return [{"season_id": 5050, "title": "一人之下"},
+                    {"season_id": 6060, "title": "一人之下"}]
+
+        with mock.patch.object(BS, "search_bangumi", side_effect=fake_search), \
+             mock.patch.object(BS, "search_videos", return_value=[]), \
+             mock.patch.object(BS, "season_episodes",
+                               side_effect=lambda c, sid: eps_for(2016 if sid == 5050 else 2026)):
+            found, errors = BS.collect_for_work(work, cookies="")
+        self.assertEqual(errors, [])
+        self.assertEqual(sorted(found), [(6, i) for i in range(1, 27)])
+        self.assertTrue(all(cands[0]["bili_ep"]["season_id"] == 6060
+                            for cands in found.values()))
+
     def test_merge_preserves_existing_order_and_appends_bilibili(self):
         import backfill_bilibili_sources as BB
         old = [{"source": "nyaa", "release_title": "old-high", "score": 1025},
