@@ -185,6 +185,10 @@ def main() -> int:
         subprocess.run(["git", "-C", str(meta_dir), "checkout", "-q", "-B", "main", "origin/main"], check=True)
     stats = backfill_year(meta_dir, api, apply=args.apply, include_episodes=not args.no_episodes)
     print("Backfill stats:", json.dumps(stats, ensure_ascii=False))
+    remaining = sum(int(stats.get(key) or 0) for key in
+                    ("title_remaining", "plot_remaining", "ep_remaining"))
+    if args.apply and remaining:
+        raise SystemExit(f"translation incomplete: {remaining} fields remain; refusing to push")
     if args.apply and args.push:
         token = os.environ.get("META_SYNC_TOKEN") or os.environ.get("GH_TOKEN") or ""
         if not token:

@@ -40,7 +40,7 @@ concurrency:
 jobs:
   bootstrap-next-year:
     needs: sync
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.backfill_year == '' && inputs.backfill_bilibili_year == '')
     runs-on: ubuntu-latest
     permissions:
       contents: write
