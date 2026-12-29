@@ -578,13 +578,23 @@ def _day_from_ts(value):
         return None
 
 
+_BILI_EARLY_TOLERANCE_DAYS = 7
+
+
 def _validate_bili_episodes(eps, expected):
+    """Return a match score, or None when the candidate is clearly wrong.
+
+    Late publications (4K remasters, repairs, collections) are always valid;
+    only clearly earlier publications are rejected, with a small tolerance
+    for timezone differences or early leaks.  Episode count matching is
+    unchanged.
+    """
     if not eps or not expected:
         return None
     diff_count = abs(len(eps) - len(expected))
     if diff_count > max(1, len(expected) // 5):
         return None
-    deltas = []
+    late_days = []
     for e in eps:
         ep = int(e.get("ep") or 0)
         aired = expected.get(ep)
@@ -592,14 +602,15 @@ def _validate_bili_episodes(eps, expected):
             continue
         a = _day_from_text(aired)
         p = _day_from_ts(e.get("pub_time"))
-        if a and p:
-            deltas.append(abs((p - a).days))
-    if deltas:
-        deltas.sort()
-        median = deltas[len(deltas) // 2]
-        if median > 180:
+        if not a or not p:
+            continue
+        delta = (p - a).days
+        if delta < -_BILI_EARLY_TOLERANCE_DAYS:
             return None
-        return (diff_count, median)
+        late_days.append(max(0, delta))
+    if late_days:
+        late_days.sort()
+        return (diff_count, late_days[len(late_days) // 2])
     return (diff_count, 999)
 
 

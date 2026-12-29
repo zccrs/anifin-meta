@@ -205,6 +205,28 @@ class BilibiliSourcesTests(unittest.TestCase):
         self.assertTrue(all(cands[0]["bili_ep"]["season_id"] == 6060
                             for cands in found.values()))
 
+    def test_validate_episodes_late_allowed_early_rejected(self):
+        import datetime as dt
+        expected = {
+            i: (dt.date(2022, 4, 1) + dt.timedelta(days=7 * (i - 1))).isoformat()
+            for i in range(1, 4)
+        }
+        base = dt.datetime(2025, 1, 15, 12, tzinfo=dt.timezone.utc)
+        late = [{"ep": i, "pub_time": int((base + dt.timedelta(days=7 * (i - 1))).timestamp())}
+                for i in range(1, 4)]
+        self.assertIsNotNone(BS._validate_bili_episodes(late, expected))
+        early_base = dt.datetime(2021, 12, 1, 12, tzinfo=dt.timezone.utc)
+        early = [{"ep": i, "pub_time": int((early_base + dt.timedelta(days=7 * (i - 1))).timestamp())}
+                 for i in range(1, 4)]
+        self.assertIsNone(BS._validate_bili_episodes(early, expected))
+        tolerance = [{"ep": i, "pub_time": int((dt.datetime(2022, 3, 27, 12, tzinfo=dt.timezone.utc)
+                                                + dt.timedelta(days=7 * (i - 1))).timestamp())}
+                     for i in range(1, 4)]
+        self.assertIsNotNone(BS._validate_bili_episodes(tolerance, expected))
+        expected10 = {i: "2022-04-01" for i in range(1, 11)}
+        self.assertIsNone(BS._validate_bili_episodes(
+            [{"ep": i, "pub_time": int(base.timestamp())} for i in range(1, 14)], expected10))
+
     def test_merge_preserves_existing_order_and_appends_bilibili(self):
         import backfill_bilibili_sources as BB
         old = [{"source": "nyaa", "release_title": "old-high", "score": 1025},
