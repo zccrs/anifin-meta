@@ -1,3 +1,4 @@
+import datetime as dt
 import gzip
 import json
 from pathlib import Path
@@ -102,7 +103,7 @@ class SourcesTests(unittest.TestCase):
             sources = [p for p in writes if p.endswith(".sources.json")]
             self.assertEqual(len(sources), 1)
             picked = json.loads(writes[sources[0]])["sources"]
-            self.assertEqual([c["release_title"] for c in picked], [new["title"]])
+            self.assertEqual({c["release_title"] for c in picked}, {new["title"]})
 
     def test_search_falls_back_to_next_mirror(self):
         urls = vs.search_urls("mikan_cn", "测试")
@@ -365,3 +366,74 @@ class SourceHttpRegressionTests(unittest.TestCase):
         titles = [x["title"] for x in items]
         self.assertEqual(len(titles), 2)
         self.assertTrue(any(" - 11 " in t for t in titles))
+
+    def test_mikan_picks_plain_title_entry(self):
+        entries = [{"id": "4098", "title": "冰之城墙 第二季", "href": "/Home/Bangumi/4098"},
+                   {"id": "3898", "title": "冰之城墙", "href": "/Home/Bangumi/3898"}]
+        self.assertEqual(vs._pick_mikan_entry(entries, ["冰之城墙"])["id"], "3898")
+        self.assertEqual(vs._pick_mikan_entry(entries, ["冰之城墙 第二季", "冰之城墙"])["id"], "4098")
+
+    def test_traditional_release_title_matches_simplified_alias(self):
+        self.assertTrue(vs.matches_title(
+            "冰之城牆「氷の城壁」The Ramparts of Ice S02E02 1080p 日英雙語-多國字幕",
+            ["冰之城墙 第二季", "冰之城墙"]))
+        self.assertTrue(vs.matches_title("七葉樹王國的七名騎士 S01E02 1080p", ["七叶树王国的七名骑士"]))
+
+    def test_nyaa_searches_all_anime_categories(self):
+        self.assertIn("c=1_0", vs.search_urls("nyaa", "冰之城墙")[0])
+
+    def test_sequel_absolute_episode_numbers_map_by_offset_and_date(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/2026年-秋季番/Example Show 第二季 (2026)"
+            folder = root / path / "Season 02"
+            folder.mkdir(parents=True)
+            for n in range(1, 14):
+                (folder / f"Example Show - S02E{n:02d}.strm").write_text("placeholder")
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            base = dt.date(2026, 10, 1)
+            work = {"id": "s2", "title": "冰之城墙 第二季", "path": path, "year": "2026",
+                    "seasons": [{"season": 2, "episodes": [
+                        {"ep": n, "aired": (base + dt.timedelta(days=7 * (n - 1))).isoformat()}
+                        for n in range(1, 14)]}]}
+            s1 = {"id": "s1", "title": "冰之城墙 第一季",
+                  "path": "动漫/2026年-春季番/Example Show (2026)", "year": "2026",
+                  "seasons": [{"season": 1, "episodes": [{"ep": n} for n in range(1, 15)]}]}
+            (root / vs.CATALOG).write_bytes(gzip.compress(json.dumps({"works": [s1, work]}).encode()))
+            items = []
+            for n in range(1, 14):
+                absolute = n + 14
+                pub = (base + dt.timedelta(days=7 * (n - 1) + 2)).isoformat()
+                items.append({"title": f"[SweetSub][冰之城墙][{absolute}][WebRip][1080P]",
+                              "torrent": f"magnet:?xt=urn:btih:{n:040x}", "pub": pub})
+            items.append({"title": "[桜都字幕组] 冰之城墙 [02][1080P]",
+                          "torrent": "magnet:?xt=urn:btih:" + "9" * 40, "pub": "2026-04-13"})
+            explicit = {"title": "冰之城牆「氷の城壁」S02E02 1080p",
+                        "torrent": "magnet:?xt=urn:btih:" + "8" * 40, "pub": "2026-10-08"}
+            items.append(explicit)
+            def fake_search(site, title):
+                # 第二季查询只命中第 2 集，不能阻止继续查询基础标题别名。
+                return [explicit] if title == "冰之城墙 第二季" else list(items)
+            missing = {(2, n): f"e{n}" for n in range(1, 14)}
+            found, errors = vs.collect_work(root, work, missing, fake_search)
+            self.assertEqual(errors, [])
+            self.assertEqual(sorted(found), [(2, n) for n in range(1, 14)])
+            self.assertEqual({c["source"] for c in found[(2, 2)]},
+                             set(vs.SITES) | set(vs.EXTRA_SITES))
+            titles = [c["release_title"] for c in found[(2, 2)]]
+            self.assertNotIn("[桜都字幕组] 冰之城墙 [02][1080P]", titles)
+
+    def test_missing_nfo_bangumi_id_uses_tmdb_mapping(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            path = "动漫/2026年-秋季番/Example Show 第二季 (2026)"
+            (root / path).mkdir(parents=True)
+            (root / path / "tvshow.nfo").write_text("<tv><title>Example Show 第二季</title></tv>")
+            (root / "bangumi_tmdb.json").write_text(json.dumps({
+                "535669": {"targets": [{"type": "tv", "id": 283428, "season": 1}]},
+                "665390": {"targets": [{"type": "tv", "id": 283428, "season": 2}]},
+            }))
+            work = {"id": "w", "title": "Example Show 第二季", "tmdb": "283428",
+                    "path": path, "seasons": [{"season": 2, "episodes": [{"ep": 1}]}]}
+            self.assertEqual(vs._work_bgm_id(root, work), "665390")

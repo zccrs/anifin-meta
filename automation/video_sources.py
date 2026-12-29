@@ -38,6 +38,44 @@ BAD_TOKENS = (
 
 REJECT_QUALITY = ("cam", "ts版", "枪版", "槍版", "广告", "watermark", "水印")
 
+# 发布站点常用繁体/旧字形，catalog 标题通常为简体；仅需覆盖常见动画标题用字。
+_T2S = str.maketrans({a: b for a, b in (
+    ("牆", "墙"), ("墻", "墙"), ("葉", "叶"), ("國", "国"), ("騎", "骑"),
+    ("樹", "树"), ("雙", "双"), ("語", "语"), ("簡", "简"), ("體", "体"),
+    ("內", "内"), ("異", "异"), ("轉", "转"), ("聖", "圣"), ("隱", "隐"),
+    ("瞞", "瞒"), ("稱", "称"), ("號", "号"), ("劍", "剑"), ("龍", "龙"),
+    ("門", "门"), ("夢", "梦"), ("樂", "乐"), ("園", "园"), ("劇", "剧"),
+    ("場", "场"), ("傷", "伤"), ("戰", "战"), ("記", "记"), ("錄", "录"),
+    ("戀", "恋"), ("愛", "爱"), ("與", "与"), ("這", "这"), ("來", "来"),
+    ("遠", "远"), ("裡", "里"), ("為", "为"), ("於", "于"), ("從", "从"),
+    ("們", "们"), ("個", "个"), ("會", "会"), ("說", "说"), ("對", "对"),
+    ("錯", "错"), ("過", "过"), ("還", "还"), ("無", "无"), ("敵", "敌"),
+    ("殺", "杀"), ("擊", "击"), ("頭", "头"), ("髮", "发"), ("東", "东"),
+    ("車", "车"), ("話", "话"), ("電", "电"), ("視", "视"), ("聽", "听"),
+    ("聲", "声"), ("區", "区"), ("間", "间"), ("時", "时"), ("節", "节"),
+    ("實", "实"), ("際", "际"), ("線", "线"), ("組", "组"), ("緣", "缘"),
+    ("狀", "状"), ("現", "现"), ("萬", "万"), ("歲", "岁"), ("醫", "医"),
+    ("藥", "药"), ("術", "术"), ("師", "师"), ("學", "学"), ("邊", "边"),
+    ("達", "达"), ("進", "进"), ("運", "运"), ("選", "选"), ("連", "连"),
+    ("遊", "游"), ("製", "制"), ("產", "产"), ("業", "业"), ("鳥", "鸟"),
+    ("魚", "鱼"), ("風", "风"), ("雲", "云"), ("飛", "飞"), ("點", "点"),
+    ("傳", "传"), ("統", "统"), ("續", "续"), ("終", "终"), ("結", "结"),
+    ("純", "纯"), ("級", "级"), ("約", "约"), ("紅", "红"), ("綠", "绿"),
+    ("藍", "蓝"), ("銀", "银"), ("鐵", "铁"), ("鋼", "钢"), ("鐘", "钟"),
+    ("長", "长"), ("開", "开"), ("關", "关"), ("陰", "阴"), ("陽", "阳"),
+    ("靈", "灵"), ("響", "响"), ("頁", "页"), ("顯", "显"), ("類", "类"),
+    ("動", "动"), ("勞", "劳"), ("裝", "装"), ("補", "补"), ("觸", "触"),
+    ("認", "认"), ("識", "识"), ("證", "证"), ("讚", "赞"), ("賞", "赏"),
+    ("價", "价"), ("質", "质"), ("購", "购"), ("買", "买"), ("賣", "卖"),
+    ("讀", "读"), ("寫", "写"), ("畫", "画"), ("貓", "猫"), ("豬", "猪"),
+    ("馬", "马"), ("雞", "鸡"), ("鴨", "鸭"), ("蟲", "虫"), ("貝", "贝"),
+    ("發", "发"), ("滅", "灭"), ("燒", "烧"), ("熱", "热"), ("燈", "灯"),
+    ("營", "营"), ("爭", "争"), ("權", "权"), ("勝", "胜"), ("負", "负"),
+    ("敗", "败"), ("鬥", "斗"), ("勢", "势"), ("勵", "励"), ("勸", "劝"),
+    ("戲", "戏"), ("觀", "观"), ("覺", "觉"), ("親", "亲"), ("絕", "绝"),
+    ("讓", "让"), ("樣", "样"),
+)})
+
 def reject_release(title):
     low = str(title or "").lower()
     t = str(title or "")
@@ -167,7 +205,8 @@ SITES = {
         "https://www.dmhy.org/topics/rss/rss.xml?keyword={query}",
     ),
     "nyaa": (
-        "https://nyaa.si/?page=rss&q={query}&c=1_2",
+        # c=1_0 = 全部动画分类：c=1_2 仅英文翻译，会漏掉中文/生肉发布。
+        "https://nyaa.si/?page=rss&q={query}&c=1_0",
     ),
 }
 STATE = "automation/video-source-state.json"
@@ -270,7 +309,7 @@ def search(site, title):
 
 
 def normalized(text):
-    return re.sub(r"[\W_]+", "", str(text or "").casefold())
+    return re.sub(r"[\W_]+", "", str(text or "").translate(_T2S).casefold())
 
 
 def episode_number(title):
@@ -364,6 +403,228 @@ def season_mapping(work, seasons):
     if absolute and absolute != internal:
         return {absolute: internal}
     return {}
+
+
+SEASONLESS_DATE_DAYS = 30
+_CATALOG_CACHE = {}
+
+
+def _catalog_works(root):
+    path = Path(root) / CATALOG
+    try:
+        key = (str(Path(root).resolve()), path.stat().st_mtime_ns, path.stat().st_size)
+    except OSError:
+        return []
+    if key in _CATALOG_CACHE:
+        return _CATALOG_CACHE[key]
+    try:
+        data = json.loads(gzip.decompress(path.read_bytes()))
+        works = data.get("works") or []
+    except (OSError, ValueError):
+        works = []
+    _CATALOG_CACHE[key] = works
+    return works
+
+
+def _parse_date(value):
+    text = str(value or "").strip()
+    if not text:
+        return None
+    match = re.search(r"(?:19|20)\d{2}[-/]\d{1,2}[-/]\d{1,2}", text)
+    if match:
+        parts = re.split(r"[-/]", match.group(0))
+        try:
+            return dt.date(int(parts[0]), int(parts[1]), int(parts[2]))
+        except ValueError:
+            return None
+    for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S", "%d %b %Y"):
+        try:
+            return dt.datetime.strptime(text, fmt).date()
+        except ValueError:
+            continue
+    return None
+
+
+def _base_series_title(title):
+    return normalized(re.sub(
+        r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+|Part\s*\d+).*$",
+        "", str(title or ""), flags=re.I).strip())
+
+
+def _absolute_season(work):
+    declared = title_season(work)
+    if declared:
+        return declared
+    rows = [s for s in (work.get("seasons") or []) if isinstance(s, dict)]
+    if len(rows) == 1:
+        try:
+            return int(rows[0].get("season") or 1)
+        except (TypeError, ValueError):
+            return None
+    return None
+
+
+def _bgm_mapping(root, work, absolute, bgm_id=""):
+    path = Path(root) / "bangumi_tmdb.json"
+    if not path.is_file():
+        return 0
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return 0
+    tmdb = str(work.get("tmdb") or "").strip()
+    for bid, row in (data.items() if isinstance(data, dict) else ()):
+        if not isinstance(row, dict):
+            continue
+        targets = row.get("targets") if isinstance(row.get("targets"), list) else []
+        matched = bool(bgm_id and str(bid) == str(bgm_id))
+        if not matched and tmdb:
+            matched = any(isinstance(t, dict) and str(t.get("id") or "") == tmdb
+                          for t in targets)
+        if not matched:
+            continue
+        for rule in row.get("rules") or []:
+            if not isinstance(rule, dict):
+                continue
+            try:
+                season = int(rule.get("season") or 0)
+                start = int(rule.get("start") or 0)
+                ep_start = int(rule.get("episodeStart") or 0)
+            except (TypeError, ValueError):
+                continue
+            if season == absolute and start >= ep_start >= 1:
+                return start - ep_start
+    return 0
+
+
+def episode_offset(root, work, bgm_id=""):
+    """Absolute episode offset for a sequel (S2E01 is absolute release #15)."""
+    absolute = _absolute_season(work)
+    if not absolute or absolute <= 1:
+        return 0
+    tmdb = str(work.get("tmdb") or "").strip()
+    base = _base_series_title(work.get("title"))
+    counts = {}
+    for other in _catalog_works(root):
+        if not isinstance(other, dict):
+            continue
+        oid = str(other.get("id") or "")
+        if oid and oid == str(work.get("id") or ""):
+            continue
+        other_tmdb = str(other.get("tmdb") or "").strip()
+        if tmdb and other_tmdb:
+            if other_tmdb != tmdb:
+                continue
+        elif base:
+            if _base_series_title(other.get("title")) != base:
+                continue
+        else:
+            continue
+        other_abs = _absolute_season(other)
+        if not other_abs or other_abs >= absolute:
+            continue
+        rows = [s for s in (other.get("seasons") or []) if isinstance(s, dict)]
+        count = 0
+        for row in rows:
+            try:
+                row_season = int(row.get("season") or 1)
+            except (TypeError, ValueError):
+                continue
+            if len(rows) == 1 or row_season == other_abs:
+                count = max(count, len(row.get("episodes") or []))
+        if count:
+            counts[other_abs] = max(counts.get(other_abs, 0), count)
+    offset = sum(counts.get(s, 0) for s in range(1, absolute))
+    if offset:
+        return offset
+    return _bgm_mapping(root, work, absolute, bgm_id)
+
+
+def _season_episode_info(work, season):
+    out = {}
+    for row in work.get("seasons") or []:
+        if not isinstance(row, dict):
+            continue
+        try:
+            row_season = int(row.get("season") or 1)
+        except (TypeError, ValueError):
+            continue
+        if row_season != int(season):
+            continue
+        for ep in row.get("episodes") or []:
+            if not isinstance(ep, dict):
+                continue
+            try:
+                number = int(ep.get("ep") or ep.get("episode") or 0)
+            except (TypeError, ValueError):
+                continue
+            if number > 0:
+                out[number] = _parse_date(ep.get("aired"))
+    return out
+
+
+def resolve_release(work, title, seasons, pub=None, offset=0):
+    """Resolve a release title to (internal season, episode) or None.
+
+    Handles season-less absolute episode numbering (e.g. sequel releases
+    numbered 15-27 while the catalog season has 1-13) using the series offset
+    from earlier seasons plus the release date to reject previous-season hits.
+    """
+    ep = episode_number(title)
+    if ep is None:
+        return None
+    rel_season = release_season(title)
+    if rel_season is not None:
+        season = season_mapping(work, seasons).get(rel_season, rel_season)
+        if season not in seasons:
+            return None
+        return season, ep
+    if len(seasons) != 1:
+        return None
+    internal = next(iter(seasons))
+    declared = title_season(work) or internal
+    if declared > 1:
+        if older_release(title, work):
+            return None
+        info = _season_episode_info(work, internal)
+        max_ep = max(info) if info else 300
+        candidates = []
+        if offset > 0:
+            mapped = ep - offset
+            if mapped >= 1 and (not info or mapped in info):
+                candidates.append(mapped)
+        if ep >= 1 and (not info or ep in info):
+            candidates.append(ep)
+        candidates = list(dict.fromkeys(candidates))
+        if not candidates:
+            return None
+        pub_date = _parse_date(pub)
+        if pub_date is not None and info:
+            scored = []
+            for candidate in candidates:
+                aired = info.get(candidate)
+                if aired is None:
+                    continue
+                scored.append((abs((pub_date - aired).days), candidate))
+            if scored:
+                scored.sort(key=lambda x: (x[0], x[1]))
+                if scored[0][0] > SEASONLESS_DATE_DAYS:
+                    return None
+                return internal, scored[0][1]
+        if offset > 0:
+            if ep > max_ep:
+                mapped = ep - offset
+                if mapped >= 1 and (not info or mapped in info):
+                    return internal, mapped
+                return None
+            if pub_date is None:
+                # 无发布日期时，season-less 且集号落在本季范围内更可能是上一季发布。
+                return None
+            return internal, candidates[0] if len(candidates) == 1 else None
+        return None
+    if older_release(title, work):
+        return None
+    return internal, ep
 
 
 def episode_files(root, extra_paths=()):
@@ -520,15 +781,17 @@ def _pick_mikan_entry(entries, aliases):
         if specific_parts and ep in specific_parts:
             score += 50
         if normalized(e["title"]) in wanted:
-            score += 30
+            score += 50
         base_e = normalized(re.sub(r"[ⅡⅢⅣⅤⅥ]", "", e["title"]))
+        containment = 0
         for a in aliases:
             na = normalized(re.sub(r"[ⅡⅢⅣⅤⅥ]", "", a))
             if na and (na in base_e or base_e in na):
-                score += 5 + min(len(na), 10)
+                containment = max(containment, 5 + min(len(na), 10))
+        score += containment
         if score > best_score:
             best, best_score = e, score
-    return best if best_score >= 50 else None
+    return best if best_score >= 40 else None
 
 def _mikan_bangumi_items(aliases, year=None):
     """Port Ani-RSS Mikan lookup: search HTML -> /Home/Bangumi/<id> -> all subgroup rows/magnets."""
@@ -645,15 +908,67 @@ def _mikan_bangumi_items(aliases, year=None):
     return []
 
 
+def _mapped_bgm_id(root, work):
+    """Resolve a Bangumi subject from local TMDB mapping indexes when nfo lacks it."""
+    index_path = Path(root) / "bangumi_tmdb.json"
+    if not index_path.is_file():
+        return ""
+    tmdb = str(work.get("tmdb") or "").strip()
+    if not tmdb:
+        tmdb_map = Path(root) / "tmdb_ids.json"
+        if tmdb_map.is_file():
+            try:
+                row = json.loads(tmdb_map.read_text(encoding="utf-8")).get(str(work.get("id") or ""))
+                if isinstance(row, dict) and row.get("tmdb") is not None:
+                    tmdb = str(row.get("tmdb") or "").strip()
+            except (OSError, ValueError):
+                tmdb = ""
+    if not tmdb.isdigit():
+        return ""
+    rows = [s for s in (work.get("seasons") or []) if isinstance(s, dict)]
+    if len(rows) > 1:
+        return ""
+    try:
+        season = int(rows[0].get("season") or 1) if rows else None
+    except (TypeError, ValueError):
+        season = None
+    try:
+        data = json.loads(index_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    ids = set()
+    for bid, row in (data.items() if isinstance(data, dict) else ()):
+        if not isinstance(row, dict):
+            continue
+        for target in row.get("targets") or []:
+            if not isinstance(target, dict):
+                continue
+            if target.get("type") not in ("tv", "movie"):
+                continue
+            if str(target.get("id") or "") != tmdb:
+                continue
+            target_season = target.get("season")
+            if season is not None and target_season is not None:
+                try:
+                    if int(target_season) != season:
+                        continue
+                except (TypeError, ValueError):
+                    continue
+            ids.add(str(bid))
+    return next(iter(ids)) if len(ids) == 1 else ""
+
+
 def _work_bgm_id(root, work):
     try:
         txt = (Path(root) / str(work.get("path") or "") / "tvshow.nfo").read_text(encoding="utf-8", errors="ignore")
         m = re.search(r"<bangumiid>\s*(\d+)\s*</bangumiid>", txt, re.I)
         if not m:
             m = re.search(r"bgm\.tv/subject/(\d+)", txt)
-        return m.group(1) if m else ""
+        if m:
+            return m.group(1)
     except Exception:
-        return ""
+        pass
+    return _mapped_bgm_id(root, work)
 
 
 def _anime_garden_items(bgm_id, api_host="https://api.animes.garden"):
@@ -717,8 +1032,10 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
     found = {}
     errors = []
     seasons = {s for s, n in missing}
+    target_keys = set(missing)
     season_map = season_mapping(work, seasons)
     bgm_id = _work_bgm_id(root, work)
+    offset = episode_offset(root, work, bgm_id)
     for site in list(SITES) + list(EXTRA_SITES):
         items = []
         trusted = False
@@ -758,31 +1075,31 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
             else:
                 if site_health is not None:
                     site_health.record_ok(site)
-            # Only stop on a usable single-episode hit; a season-batch result
-            # has a matching title but no episode number and must not suppress
-            # trying shorter aliases.
-            usable = False
+            # Only stop once this alias covers every missing episode; a
+            # season-specific query often returns only the first episode and
+            # must not suppress trying the shorter base-title alias.
+            hit_keys = set()
             for item in got:
                 t = str(item.get("title") or "")
                 if not trusted and not matches_title(t, aliases):
                     continue
                 if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", t, re.I):
                     continue
-                _ep = episode_number(t)
-                _season = resolve_season(work, t, seasons)
-                if _ep and _season is not None and (_season, _ep) in missing:
-                    usable = True
-                    break
+                resolved = resolve_release(work, t, seasons, item.get("pub"), offset)
+                if resolved is not None and resolved in missing:
+                    hit_keys.add(resolved)
+            if target_keys and hit_keys >= target_keys:
+                break
         for item in items:
             title = str(item.get("title") or "")
             if not trusted and not matches_title(title, aliases):
                 continue
             if re.search(r"(?:S\d+E\d+\s*[-~–]\s*E?\d+|\d{1,3}\s*[-~–]\s*\d{1,3}|全集|合集|batch|complete series)", title, re.I):
                 continue
-            ep = episode_number(title)
-            season = resolve_season(work, title, seasons)
-            if season is None or ep is None:
+            resolved = resolve_release(work, title, seasons, item.get("pub"), offset)
+            if resolved is None:
                 continue
+            season, ep = resolved
             if (season, ep) not in missing:
                 continue
             candidate = candidate_from_item({"id": site}, item, ep, season=season)
@@ -790,26 +1107,33 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
                 found.setdefault((season, ep), []).append(candidate)
     for key, candidates in found.items():
         unique, seen = [], set()
+        def ident(cand):
+            return (str(cand.get("source") or ""),
+                    cand.get("infohash") or cand.get("magnet") or cand.get("torrent_url"))
+
         for c in sorted(candidates, key=lambda c: (c["score"], c["size"]), reverse=True):
-            identity = c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+            identity = ident(c)
             if identity in seen:
                 continue
             seen.add(identity)
             unique.append(c)
-        # 保留全局前 3 个候选（下载择优），同时为每个字幕组保留一条最佳候选。
-        # 只截断到 3 条会让“字幕组候选组”在后续集数里整组消失，界面误报缺集。
+        # 保留全局前 3 个候选（下载择优），同时为每个来源站点、每个字幕组
+        # 各保留一条最佳候选，避免跨站去重导致某些来源整集缺失。
         picked, picked_ids = [], set()
         for c in unique[:3]:
-            identity = c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+            identity = ident(c)
             picked.append(c); picked_ids.add(identity)
+        per_site = {}
         per_group = {}
         for c in unique:
+            site = str(c.get("source") or "")
             g = str((c.get("quality") or {}).get("group") or "").strip()
+            if site and site not in per_site:
+                per_site[site] = c
             if g and g not in per_group:
                 per_group[g] = c
-        for g in sorted(per_group):
-            c = per_group[g]
-            identity = c.get("infohash") or c.get("magnet") or c.get("torrent_url")
+        for c in list(per_site.values()) + [per_group[k] for k in sorted(per_group)]:
+            identity = ident(c)
             if identity in picked_ids:
                 continue
             picked.append(c); picked_ids.add(identity)

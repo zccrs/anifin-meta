@@ -16,7 +16,7 @@ from pathlib import Path
 import meta_core as MC
 import video_sources as V
 
-LOCK = "/home/abc/.hermes/state/refill_video_sources.lock"
+LOCK = os.environ.get("ANIFIN_SOURCES_LOCK") or "/tmp/anifin-refill-video-sources.lock"
 
 
 def merge_sources(old, new):
@@ -25,7 +25,8 @@ def merge_sources(old, new):
     for s in list(old or []) + list(new or []):
         if not isinstance(s, dict):
             continue
-        ident = (s.get("infohash") or s.get("magnet") or s.get("torrent_url")
+        ident = (str(s.get("source") or ""),
+                 s.get("infohash") or s.get("magnet") or s.get("torrent_url")
                  or s.get("release_title"))
         if ident in seen:
             continue
@@ -35,10 +36,12 @@ def merge_sources(old, new):
     old_ids = []
     for s in old or []:
         if isinstance(s, dict):
-            old_ids.append(s.get("infohash") or s.get("magnet") or s.get("torrent_url")
-                            or s.get("release_title"))
+            old_ids.append((str(s.get("source") or ""),
+                            s.get("infohash") or s.get("magnet") or s.get("torrent_url")
+                            or s.get("release_title")))
     old_pos = {k: i for i, k in enumerate(old_ids)}
-    merged.sort(key=lambda s: (0 if (s.get("infohash") or s.get("magnet")
+    merged.sort(key=lambda s: (0 if (str(s.get("source") or ""),
+                                      s.get("infohash") or s.get("magnet")
                                       or s.get("torrent_url") or s.get("release_title")) in old_pos else 1,
                                -int(s.get("score") or 0), -int(s.get("size") or 0)))
     return merged
@@ -96,6 +99,8 @@ def main():
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
     root = Path(args.root).resolve()
+    if args.apply:
+        Path(LOCK).parent.mkdir(parents=True, exist_ok=True)
     lockf = open(LOCK, "w") if args.apply else None
     if lockf:
         import fcntl
