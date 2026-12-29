@@ -173,6 +173,49 @@ class BilibiliSourcesTests(unittest.TestCase):
         self.assertEqual(cand["bili_ep"]["season_id"], 9999)
         self.assertEqual(cand["quality"]["group"], "B站")
 
+    def test_up_talk_and_radio_candidates_are_rejected(self):
+        import datetime as dt
+        work = {
+            "title": "测试旧番 第二季", "season_number": 2, "season_label": "第二季",
+            "seasons": [{"season": 2, "episodes": [
+                {"ep": 1, "aired": "2022-04-01"},
+                {"ep": 2, "aired": "2022-04-08"},
+            ]}],
+        }
+        base = dt.datetime(2026, 1, 1, 12, tzinfo=dt.timezone.utc)
+
+        def fake_eps(cookies, sid):
+            return [{"ep": i, "ep_id": 700 + i, "cid": 800 + i, "bvid": f"BV{i}",
+                     "title": i, "long_title": "", "duration_ms": 1400000,
+                     "pub_time": int(base.timestamp())}
+                    for i in (1, 2)]
+
+        def fake_videos(cookies, keyword, page=1):
+            if page != 1:
+                return []
+            return [
+                {"bvid": "BVgood", "title": "测试旧番 第二季 第2话",
+                 "duration": 1400, "author": "UP", "play": 100},
+                {"bvid": "BVtalk", "title": "测试旧番 第二季 第2话 配音后谈",
+                 "duration": 1400, "author": "UP", "play": 999},
+                {"bvid": "BVradio", "title": "测试旧番 第二季 广播第2回",
+                 "duration": 1400, "author": "UP", "play": 999},
+                {"bvid": "BVinterview", "title": "测试旧番 第二季 主创访谈 第2集",
+                 "duration": 1400, "author": "UP", "play": 999},
+            ]
+
+        with mock.patch.object(BS, "search_bangumi",
+                               return_value=[{"season_id": 777, "title": "测试旧番 第二季"}]), \
+             mock.patch.object(BS, "season_episodes", side_effect=fake_eps), \
+             mock.patch.object(BS, "search_videos", side_effect=fake_videos):
+            found, errors = BS.collect_for_work(work, cookies="")
+        self.assertEqual(errors, [])
+        titles = [c["release_title"] for c in found[(2, 2)]]
+        self.assertIn("测试旧番 第二季 第2话", titles)
+        self.assertNotIn("测试旧番 第二季 第2话 配音后谈", titles)
+        self.assertNotIn("测试旧番 第二季 广播第2回", titles)
+        self.assertNotIn("测试旧番 第二季 主创访谈 第2集", titles)
+
     def test_seasonless_wrong_season_dates_are_rejected(self):
         import datetime as dt
         work = {
