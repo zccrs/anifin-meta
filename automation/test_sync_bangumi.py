@@ -51,6 +51,56 @@ class SyncTest(unittest.TestCase):
             again, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1), **opts)
             self.assertEqual(again, {})
 
+    def test_episode_number_prefers_season_ep_over_cumulative_sort(self):
+        raw = {"ep": 12, "sort": 37, "airdate": "2026-12-27", "name": "私の彼氏は"}
+        episodes = [{"ep": i, "sort": 25 + i} for i in range(1, 13)]
+        self.assertEqual(S.episode_number(raw, episodes), 12)
+        self.assertEqual(
+            S.source_episode(FakeAPI(), raw, dt.date(2026, 12, 28), episodes)["ep"], 12)
+
+    def test_episode_number_converts_cumulative_sort_without_ep(self):
+        episodes = [{"ep": i, "sort": 25 + i} for i in range(1, 12)]
+        episodes.append({"sort": 37, "airdate": "2026-12-27", "name": "私の彼氏は"})
+        self.assertEqual(S.episode_number(episodes[-1], episodes), 12)
+
+    def test_episode_number_keeps_sort_without_offset_evidence(self):
+        self.assertEqual(S.episode_number({"sort": 2}), 2)
+
+    def test_cumulative_sort_does_not_add_wrong_episode_number(self):
+        class CumulativeAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 12, "name": "Test S2", "name_cn": "测试番剧 第二季",
+                         "platform": "TV", "date": "2026-10-01", "summary": "简介",
+                         "tags": [], "rating": {}, "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                rows = [{"id": i, "ep": i, "sort": 25 + i, "airdate": f"2026-10-{i:02d}",
+                         "name": f"第{i}集", "desc": ""} for i in range(1, 12)]
+                rows.append({"id": 12, "sort": 37, "airdate": "2026-12-27",
+                             "name": "第十二集", "desc": ""})
+                return rows
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2026年-秋季番/测试番剧 第二季 (2026)"
+            work = {"id": "abc123", "title": "测试番剧 第二季", "year": "2026",
+                    "episodes": 11, "path": path,
+                    "seasons": [{"season": 2, "episodes": [
+                        {"ep": i, "name": f"第{i}集", "aired": f"2026-10-{i:02d}"}
+                        for i in range(1, 12)]}]}
+            (root / S.CAT).write_bytes(gzip.compress(
+                json.dumps({"count": 1, "works": [work]}).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text("<tv><bangumiid>12</bangumiid></tv>")
+            writes, _ = S.sync(root, CumulativeAPI(), dt.date(2026, 12, 28),
+                               tracked=set(), periods=[(2026, 3)])
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            eps = cat["works"][0]["seasons"][0]["episodes"]
+            self.assertEqual([e["ep"] for e in eps], list(range(1, 13)))
+            self.assertIn(path + "/Season 02/测试番剧 第二季 - S02E12.strm", writes)
+            self.assertFalse(any("E37" in name for name in writes))
+
     def test_skips_upstream_duplicate_episode_identity(self):
         class DupAPI(FakeAPI):
             def episodes(self, subject):

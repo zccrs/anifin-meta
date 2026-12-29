@@ -261,8 +261,9 @@ def _bangumi_new(work, today, root=None):
         eps = json.loads(_http(f"https://api.bgm.tv/v0/episodes?subject_id={sid}&type=0&limit=100&offset=0", timeout=45))
         _, target = _target_season(work)
         candidates = []
-        for e in eps.get("data") or []:
-            ep = int(e.get("sort") or e.get("ep") or 0)
+        raw_eps = eps.get("data") or []
+        for e in raw_eps:
+            ep = SB.episode_number(e, raw_eps)
             ad = _date(e.get("airdate"))
             if ep and ad:
                 candidates.append({"ep": ep, "name": str(e.get("name") or f"第{ep}集"),

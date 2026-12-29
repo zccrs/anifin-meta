@@ -284,13 +284,57 @@ def episode_nfo(work, ep, season):
         ("episode", ep["ep"]), ("season", season), ("aired", ep["aired"])])
 
 
-def source_episode(api, raw, today):
-    num = raw.get("ep") or raw.get("sort")
+def episode_int(value):
     try:
-        n = float(num)
-        if not n.is_integer() or n < 1 or n > 9999:
-            return None
-        n = int(n)
+        n = float(value)
+    except (TypeError, ValueError):
+        return 0
+    return int(n) if n.is_integer() and 1 <= n <= 9999 else 0
+
+
+def bangumi_sort_offset(episodes):
+    """Most common ``sort - ep`` offset among Bangumi episode records."""
+    counts = {}
+    for item in episodes or ():
+        if not isinstance(item, dict):
+            continue
+        ep = episode_int(item.get("ep"))
+        sort = episode_int(item.get("sort"))
+        if ep and sort and sort > ep:
+            offset = sort - ep
+            counts[offset] = counts.get(offset, 0) + 1
+    if not counts:
+        return None
+    return max(counts, key=lambda offset: (counts[offset], -offset))
+
+
+def episode_number(raw, episodes=None):
+    """Season-local episode number for a Bangumi episode record.
+
+    Bangumi ``ep`` is the number within the subject's own episode list, while
+    ``sort`` is the cumulative series ordering and can continue across seasons
+    (S2E12 can have ep=12 and sort=37). Prefer ``ep``; when it is missing,
+    subtract the cumulative offset observed in sibling records.
+    """
+    if not isinstance(raw, dict):
+        return 0
+    ep = episode_int(raw.get("ep"))
+    if ep:
+        return ep
+    sort = episode_int(raw.get("sort"))
+    if not sort:
+        return 0
+    offset = bangumi_sort_offset(episodes)
+    if offset is not None and sort > offset:
+        return sort - offset
+    return sort
+
+
+def source_episode(api, raw, today, episodes=None):
+    n = episode_number(raw, episodes)
+    if not n:
+        return None
+    try:
         aired = dt.date.fromisoformat(str(raw.get("airdate") or ""))
     except (ValueError, TypeError):
         return None
@@ -626,16 +670,10 @@ def sync(root, api, today, tracked=None, periods=None):
                 notes.append(f"undated upstream episodes: {sid} ({undated})")
             seen = set()
             for raw in raw_eps:
-                ep = source_episode(api, raw, today) if not existing else None
-                if ep is None:
-                    num = raw.get("ep") or raw.get("sort")
-                    try:
-                        number = float(num)
-                        if not number.is_integer() or int(number) in existing:
-                            continue
-                    except (ValueError, TypeError):
-                        continue
-                    ep = source_episode(api, raw, today)
+                number = episode_number(raw, raw_eps)
+                if not number or number in existing:
+                    continue
+                ep = source_episode(api, raw, today, raw_eps)
                 if not ep or ep["ep"] in existing or ep["ep"] in seen:
                     continue
                 sig = episode_signature(ep)

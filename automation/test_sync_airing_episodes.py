@@ -117,6 +117,47 @@ class AiringEpisodeTests(unittest.TestCase):
             self.assertEqual([e["ep"] for e in new], [2])
             self.assertTrue(all("subject_id=12345" in u for u in calls))
 
+    def test_bangumi_prefers_season_episode_over_cumulative_sort(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "automation").mkdir()
+            (root / "automation" / "bangumi-state.json").write_text(json.dumps({
+                "subjects": {"12345": {"work_id": "w1"}}}), encoding="utf-8")
+            work = {"id": "w1", "title": "示例番 第二季", "year": "2026", "path": PATH,
+                    "seasons": [{"season": 2, "episodes": [
+                        {"ep": i, "aired": f"2020-01-{i:02d}"} for i in range(1, 12)]}]}
+
+            def fake(url, timeout=25):
+                return json.dumps({"data": [
+                    {"ep": i, "sort": 25 + i, "airdate": f"2020-01-{i:02d}", "name": f"第{i}集"}
+                    for i in range(1, 12)
+                ] + [{"ep": 12, "sort": 37, "airdate": "2020-01-12",
+                      "name": "第十二集"}]}).encode()
+
+            with patch.object(SA, "_http", side_effect=fake):
+                new = SA._bangumi_new(work, TODAY, root=root)
+            self.assertEqual([e["ep"] for e in new], [12])
+
+    def test_bangumi_converts_missing_ep_from_cumulative_sort(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "automation").mkdir()
+            (root / "automation" / "bangumi-state.json").write_text(json.dumps({
+                "subjects": {"12345": {"work_id": "w1"}}}), encoding="utf-8")
+            work = {"id": "w1", "title": "示例番 第二季", "year": "2026", "path": PATH,
+                    "seasons": [{"season": 2, "episodes": [
+                        {"ep": i, "aired": f"2020-01-{i:02d}"} for i in range(1, 12)]}]}
+
+            def fake(url, timeout=25):
+                rows = [{"ep": i, "sort": 25 + i, "airdate": f"2020-01-{i:02d}",
+                         "name": f"第{i}集"} for i in range(1, 12)]
+                rows.append({"sort": 37, "airdate": "2020-01-12", "name": "第十二集"})
+                return json.dumps({"data": rows}).encode()
+
+            with patch.object(SA, "_http", side_effect=fake):
+                new = SA._bangumi_new(work, TODAY, root=root)
+            self.assertEqual([e["ep"] for e in new], [12])
+
     def test_bangumi_reuses_tvshow_nfo_bangumiid(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
