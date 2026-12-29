@@ -25,6 +25,10 @@ on:
         description: '仅对指定年份执行未翻译条目补译并推送该年仓库（如 2015；留空则走常规同步）'
         type: string
         default: ''
+      backfill_bilibili_year:
+        description: '仅对指定年度仓库回填 B 站来源（2017/2018/2019/2020/2021/2027）'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -92,12 +96,35 @@ jobs:
           INPUT_ONLY_YEAR: ${{ inputs.only_year }}
           INPUT_PUSH_ROOT: ${{ inputs.push_root }}
           INPUT_BACKFILL_YEAR: ${{ inputs.backfill_year }}
+          INPUT_BACKFILL_BILIBILI_YEAR: ${{ inputs.backfill_bilibili_year }}
         run: |
           set -euo pipefail
           git config --global user.name "anifin-sync"
           git config --global user.email "anifin-sync@users.noreply.github.com"
+          if [[ -n "${INPUT_BACKFILL_BILIBILI_YEAR}" ]]; then
+            year="${INPUT_BACKFILL_BILIBILI_YEAR}"
+            [[ "${year}" =~ ^(2017|2018|2019|2020|2021|2027)$ ]] || {
+              echo "unsupported Bilibili backfill year: ${year}" >&2
+              exit 2
+            }
+            meta_dir="meta/${year}"
+            git -C "${meta_dir}" fetch -q origin main
+            git -C "${meta_dir}" checkout -q -B main origin/main
+            python3 automation/backfill_bilibili_sources.py --root "${meta_dir}" --workers 2 --apply
+            git -C "${meta_dir}" add -A
+            if git -C "${meta_dir}" diff --cached --quiet; then
+              echo "no Bilibili candidates added for ${year}"
+              exit 0
+            fi
+            git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
+            owner="${GITHUB_REPOSITORY_OWNER}"
+            push_url="https://x-access-token:${META_SYNC_TOKEN}@github.com/${owner}/anifin-meta-${year}.git"
+            git -C "${meta_dir}" -c http.version=HTTP/1.1 push -q "${push_url}" HEAD:refs/heads/main
+            echo "anifin-meta-${year} pushed: $(git -C "${meta_dir}" rev-parse HEAD)"
+            exit 0
+          fi
           if [[ -n "${INPUT_BACKFILL_YEAR}" ]]; then
-            bf_args=(--year "${INPUT_BACKFILL_YEAR}" --no-episodes)
+            bf_args=(--year "${INPUT_BACKFILL_YEAR}")
             if [[ "${INPUT_DRY_RUN}" == "false" ]]; then
               bf_args+=(--apply --push)
             fi

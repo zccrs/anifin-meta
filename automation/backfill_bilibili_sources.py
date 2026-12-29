@@ -182,7 +182,7 @@ def main():
     cookies = args.bilibili_cookies
     print(f"bilibili backfill works={len(works)} workers={args.workers} apply={args.apply}",
           flush=True)
-    done = added = changed = 0
+    done = added = changed = errors_total = 0
     t0 = time.time()
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futs = {pool.submit(backfill_one, root, w, files, not args.apply, cookies): w
@@ -197,6 +197,10 @@ def main():
                 continue
             added += int(r.get("added") or 0)
             changed += int(r.get("files") or 0)
+            errors = [str(x) for x in (r.get("errors") or [])]
+            if errors:
+                errors_total += len(errors)
+                print(f"WARN {r.get('id')}: {'; '.join(errors[:3])}", flush=True)
             if r.get("files"):
                 print(f"[{done}/{len(works)}] {r.get('title')} +{r.get('added')} "
                       f"({r.get('files')} files) total_added={added} "
@@ -205,8 +209,8 @@ def main():
                 print(f"[{done}/{len(works)}] progress total_added={added} "
                       f"changed_files={changed} elapsed={int(time.time() - t0)}s", flush=True)
     print(f"DONE works={done} added_candidates={added} changed_files={changed} "
-          f"apply={args.apply} elapsed={int(time.time() - t0)}s", flush=True)
-    return 0
+          f"errors={errors_total} apply={args.apply} elapsed={int(time.time() - t0)}s", flush=True)
+    return 2 if errors_total else 0
 
 
 if __name__ == "__main__":
