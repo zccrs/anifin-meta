@@ -1,0 +1,158 @@
+import json
+import os
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import bilibili_sources as BS
+import video_sources as VS
+
+
+class BilibiliSourcesTests(unittest.TestCase):
+    def _work(self):
+        return {
+            "id": "w1", "title": "测试作品 第二季", "year": "2026",
+            "path": "动漫/2026年-冬季番/测试作品 第二季 (2026)",
+            "seasons": [{"season": 2, "episodes": [{"ep": n} for n in (1, 2, 3)]}],
+        }
+
+    def _fake_bangumi(self, cookies, keyword):
+        return [{"season_id": 42, "title": "测试作品 第二季", "index_show": "全3话"}]
+
+    def _fake_episodes(self, cookies, season_id):
+        return [{"ep": n, "ep_id": 100 + n, "cid": 200 + n, "bvid": f"BV{n}",
+                 "title": str(n), "long_title": f"标题{n}", "duration_ms": 1400000,
+                 "pub_time": 1790000000} for n in (1, 2, 3)]
+
+    def _fake_videos(self, cookies, keyword, page=1):
+        if page != 1:
+            return []
+        return [
+            {"bvid": "BVup", "title": "测试作品 第二季 4K修复 第2话",
+             "duration": 1400, "author": "UP", "play": 99},
+            {"bvid": "BVclip", "title": "测试作品 第二季 第2话 片段",
+             "duration": 1400, "author": "UP", "play": 999},
+            {"bvid": "BVfull", "title": "测试作品 第二季 全3话 4K",
+             "duration": 50000, "author": "UP", "play": 999},
+        ]
+
+    def test_official_and_up_candidates_with_remaster_filtering(self):
+        work = self._work()
+        with mock.patch.object(BS, "search_bangumi", side_effect=self._fake_bangumi), \
+             mock.patch.object(BS, "search_videos", side_effect=self._fake_videos), \
+             mock.patch.object(BS, "season_episodes", side_effect=self._fake_episodes):
+            found, errors = BS.collect_for_work(
+                work, aliases=["测试作品 第二季", "测试作品"],
+                wanted={(2, 1), (2, 2), (2, 3)}, cookies="",
+                quality_fn=VS.quality_info)
+        self.assertEqual(errors, [])
+        self.assertEqual(sorted(found), [(2, 1), (2, 2), (2, 3)])
+        first = found[(2, 1)][0]
+        self.assertEqual(first["source"], "bilibili")
+        self.assertTrue(first["direct"])
+        self.assertEqual(first["episode"], 1)
+        self.assertEqual(first["season"], 2)
+        self.assertEqual(first["torrent_url"], "")
+        self.assertEqual(first["bili_ep"]["ep_id"], 101)
+        self.assertEqual(first["page_url"], "https://www.bilibili.com/bangumi/play/ep101")
+        self.assertEqual(first["quality"]["platform"], "bilibili")
+        ep2 = found[(2, 2)]
+        titles = [c["release_title"] for c in ep2]
+        self.assertIn("测试作品 第二季 4K修复 第2话", titles)
+        self.assertNotIn("测试作品 第二季 第2话 片段", titles)
+        self.assertNotIn("测试作品 第二季 全3话 4K", titles)
+        self.assertTrue(any(c.get("remaster") and c["score"] == 20000 for c in ep2))
+
+    def test_collect_work_sites_filter_runs_only_bilibili(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            wd = root / self._work()["path"]
+            wd.mkdir(parents=True)
+            (wd / "tvshow.nfo").write_text(
+                "<tv><title>测试作品 第二季</title><originaltitle>Test Show S2</originaltitle></tv>",
+                encoding="utf-8")
+            missing = {(2, 1): "e1", (2, 2): "e2", (2, 3): "e3"}
+            with mock.patch.object(VS, "search",
+                                   side_effect=AssertionError("RSS must be skipped")) as patched, \
+                 mock.patch.object(BS, "search_bangumi", side_effect=self._fake_bangumi), \
+                 mock.patch.object(BS, "search_videos", side_effect=self._fake_videos), \
+                 mock.patch.object(BS, "season_episodes", side_effect=self._fake_episodes):
+                found, errors = VS.collect_work(
+                    root, self._work(), missing, search_fn=patched,
+                    sites=["bilibili"], bili_cookies="")
+        self.assertEqual(errors, [])
+        self.assertEqual(sorted(found), [(2, 1), (2, 2), (2, 3)])
+        self.assertTrue(all(c["source"] == "bilibili"
+                            for cands in found.values() for c in cands))
+
+    def test_search_uses_search_page_referer(self):
+        seen = {}
+
+        class Resp:
+            def read(self):
+                return b'{"code":0,"data":{"result":[]}}'
+
+        def fake_open(req, timeout=0):
+            seen.update({k.lower(): v for k, v in req.header_items()})
+            return Resp()
+
+        with mock.patch.object(BS.urllib.request, "urlopen", fake_open):
+            BS._get_json(BS.SEARCH + "?x=1", "ck")
+        self.assertEqual(seen.get("referer"), "https://search.bilibili.com/")
+
+    def test_anonymous_search_uses_buvid_and_retries_voucher(self):
+        calls = []
+        search_count = [0]
+
+        def fake_get(url, cookies=None, timeout=20):
+            calls.append((url, cookies))
+            if url == BS.SPI:
+                return {"code": 0, "data": {"b_3": "b3value", "b_4": "b4value"}}
+            if BS.SEARCH in url:
+                search_count[0] += 1
+                if search_count[0] == 1:
+                    return {"code": 0, "data": {"v_voucher": "voucher"}}
+                return {"code": 0, "data": {"result": [
+                    {"season_id": 7, "title": "<em>作品</em>"}]}}
+            raise AssertionError(url)
+
+        old = dict(BS._BUVID)
+        BS._BUVID.update(at=0, cookies="")
+        try:
+            with mock.patch.object(BS, "_wbi_key", return_value="k"), \
+                    mock.patch.object(BS, "_get_json", side_effect=fake_get), \
+                    mock.patch.object(BS.time, "sleep", lambda *_: None):
+                rows = BS.search_bangumi("", "作品")
+        finally:
+            BS._BUVID.update(old)
+        self.assertEqual(rows[0]["season_id"], 7)
+        search_calls = [c for c in calls if BS.SEARCH in c[0]]
+        self.assertGreaterEqual(len(search_calls), 2)
+        self.assertTrue(all("buvid3=b3value" in str(c[1]) for c in search_calls))
+
+    def test_cookie_config_env_and_explicit_override(self):
+        with mock.patch.dict(os.environ, {"ANIFIN_BILI_COOKIES": "env-ck",
+                                          "BILIBILI_COOKIES": ""}, clear=False):
+            self.assertEqual(BS.configured_cookies(), "env-ck")
+            self.assertEqual(BS.configured_cookies("explicit-ck"), "explicit-ck")
+            self.assertEqual(BS.configured_cookies(""), "")
+
+    def test_merge_preserves_existing_order_and_appends_bilibili(self):
+        import backfill_bilibili_sources as BB
+        old = [{"source": "nyaa", "release_title": "old-high", "score": 1025},
+               {"source": "dmhy", "release_title": "old-low", "score": 500}]
+        new = [
+            {"source": "bilibili", "release_title": "up", "score": 0,
+             "bili_ep": {"bvid": "BV2", "play": 10}, "page_url": "https://x/BV2"},
+            {"source": "bilibili", "release_title": "remaster", "score": 20000,
+             "bili_ep": {"bvid": "BV1", "play": 100}, "page_url": "https://x/BV1"},
+        ]
+        merged = BB.merge_sources(old, new)
+        self.assertEqual([c["release_title"] for c in merged],
+                         ["old-high", "old-low", "remaster", "up"])
+        self.assertEqual(BB.merge_sources(merged, new), merged)
+
+
+if __name__ == "__main__":
+    unittest.main()

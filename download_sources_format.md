@@ -58,7 +58,7 @@
 
 - `default_index`：默认下载在 `sources` 中的下标；`sources` 已按质量分从高到低排序，当前默认固定为 `0`。
 - `sources`：每集最多保留 3 条不同来源/发布标题的高分候选。
-- `source`：`mikan_cn` / `dmhy` / `acg_rip` / `nyaa` 等来源 id。
+- `source`：`mikan_cn` / `dmhy` / `acg_rip` / `nyaa` / `anime_garden` / `anibt` / `bilibili` 等来源 id。
 - `release_title`：发布组原始标题。
 - `magnet`：磁力链接；能直接拿到磁力时填写。
 - `torrent_url`：种子下载地址；Mikan/ACG 等只提供种子链接时填写。
@@ -67,7 +67,15 @@
 - `infohash`：已知的 40 位十六进制 infohash。
 - `size`：发布大小（字节），未知为 0。
 - `score`：按质量规则计算的综合分。
-- `quality`：分辨率/位深/编码/介质/字幕/字幕组标签。
+- `quality`：分辨率/位深/编码/介质/字幕/字幕组标签；B 站候选另含 `platform: "bilibili"`、`up`、`play`、`official` 或 `duration_ms`。
+- `page_url`：来源页面链接；B 站候选指向番剧分集页或 UP 主视频页。
+- `direct`：B 站直下来源为 `true`，此时 `magnet` / `torrent_url` / `infohash` 为空，应用按 `bili_ep` 直下。
+- `remaster`：已核对官方分集时长的 4K 修复/重制视频为 `true`。
+- `bili_ep`：B 站直下分集信息（`ep`、`ep_id`、`cid`、`bvid`、`title`、`long_title`、`duration_ms`；UP 主视频带 `author`/`play`）。
+
+## B 站来源采集
+
+`automation/video_sources.py` 与 `automation/backfill_bilibili_sources.py` 除 RSS 站点外，也采集 B 站官方番剧分集与 UP 主单集/4K 视频。匿名搜索使用访客 `buvid3`/`buvid4`（自动获取，无需登录）；可选登录 cookies 通过环境变量 `ANIFIN_BILI_COOKIES` / `BILIBILI_COOKIES` 或命令行 `--bilibili-cookies` 传入，GitHub Actions 对应 Secret `BILIBILI_COOKIES`。官方分集分 500，核对时长的 4K 重制分 20000；合集/解说/片段和错误季号会被过滤。
 
 ## 合集候选
 

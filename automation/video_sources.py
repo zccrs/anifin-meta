@@ -22,6 +22,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 import meta_core as MC
+import bilibili_sources as BS
 
 TRUSTED_GROUPS = (
     "lolihouse", "喵萌", "豌豆", "桜都", "樱都", "nekomoe", "ani", "千夏", "幻樱",
@@ -1025,7 +1026,8 @@ def _anibt_items(bgm_id, host="https://anibt.net"):
     return out
 
 
-def collect_work(root, work, missing, search_fn=search, site_health=None):
+def collect_work(root, work, missing, search_fn=search, site_health=None,
+                 sites=None, bilibili_fn=None, bili_cookies=None):
 
 
     aliases = aliases_for(root, work)
@@ -1036,7 +1038,11 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
     season_map = season_mapping(work, seasons)
     bgm_id = _work_bgm_id(root, work)
     offset = episode_offset(root, work, bgm_id)
+    active_sites = (set(sites) if sites is not None
+                    else set(SITES) | set(EXTRA_SITES) | {"bilibili"})
     for site in list(SITES) + list(EXTRA_SITES):
+        if site not in active_sites:
+            continue
         items = []
         trusted = False
         if site_health is not None and site_health.is_dead(site):
@@ -1105,6 +1111,20 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
             candidate = candidate_from_item({"id": site}, item, ep, season=season)
             if candidate:
                 found.setdefault((season, ep), []).append(candidate)
+    run_bili = ("bilibili" in active_sites
+                and (bilibili_fn is not None or search_fn is search))
+    bili_found, bili_errors = {}, []
+    if run_bili:
+        try:
+            if bilibili_fn is not None:
+                bili_found, bili_errors = bilibili_fn(
+                    work, aliases, set(missing), bili_cookies)
+            else:
+                bili_found, bili_errors = BS.collect_for_work(
+                    work, aliases=aliases, wanted=set(missing),
+                    cookies=bili_cookies, quality_fn=quality_info)
+        except Exception as exc:                      # noqa: BLE001
+            bili_found, bili_errors = {}, [f"bilibili: {str(exc)[:100]}"]
     for key, candidates in found.items():
         unique, seen = [], set()
         def ident(cand):
@@ -1138,6 +1158,25 @@ def collect_work(root, work, missing, search_fn=search, site_health=None):
                 continue
             picked.append(c); picked_ids.add(identity)
         found[key] = picked
+    if run_bili:
+        for key, candidates in (bili_found or {}).items():
+            if key not in missing:
+                continue
+            fresh, seen = [], set()
+            for c in sorted(candidates or [],
+                            key=lambda c: (c.get("score") or 0,
+                                           c.get("size") or 0), reverse=True):
+                bili_ep = c.get("bili_ep") if isinstance(c.get("bili_ep"), dict) else {}
+                ident = (str(c.get("source") or ""),
+                         str(c.get("release_title") or ""),
+                         str(c.get("page_url") or bili_ep.get("bvid")
+                             or bili_ep.get("ep_id") or ""))
+                if ident in seen:
+                    continue
+                seen.add(ident)
+                fresh.append(c)
+            found[key] = list(found.get(key) or []) + fresh
+        errors.extend(bili_errors or [])
     return found, sorted(set(errors))
 
 

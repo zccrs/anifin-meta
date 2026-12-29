@@ -43,6 +43,7 @@ jobs:
       AI_MODEL: ${{ vars.AI_MODEL }}
       DANMAKU_FEED_URL: ${{ secrets.DANMAKU_FEED_URL }}
       DANMAKU_FEED_TOKEN: ${{ secrets.DANMAKU_FEED_TOKEN }}
+      BILIBILI_COOKIES: ${{ secrets.BILIBILI_COOKIES }}
       META_SYNC_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
       PYTHONDONTWRITEBYTECODE: '1'
     steps:

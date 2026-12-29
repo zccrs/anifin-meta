@@ -8,13 +8,22 @@ updates missing aired episodes for matched works, and discovers new TV/WEB
 works in the current and next quarters. Existing curated metadata is preserved.
 Ambiguous matches and multi-season/cross-quarter matches are skipped and logged.
 The source collector scans the entire catalog for missing per-episode
-`.sources.json` files. It searches Mikan, DMHY, ACG.RIP and Nyaa RSS, retains up
-to three ranked candidates, and never replaces existing source files. It does
-not download video files. Ambiguous titles and releases without a clear episode
-number are skipped. Whole-season releases are excluded. Searches also try the
+`.sources.json` files. It searches Mikan, DMHY, ACG.RIP, Nyaa RSS, AnimeGarden,
+AniBT and Bilibili; official Bilibili seasons contribute episode lists and UP
+videos contribute single-episode/4K remaster candidates (`source: "bilibili"`,
+`direct: true`, `bili_ep`). It never replaces existing source files and does
+not download video files. Ambiguous titles, wrong season numbers, compilations
+and clips without a clear episode number are skipped. Searches also try the
 original-language title taken from episode file names (romaji names that the
 catalog title and `tvshow.nfo` often lack), and a site that fails to connect is
 not retried for the remaining aliases.
+
+Bilibili search works anonymously with visitor `buvid3`/`buvid4` cookies
+obtained automatically from the fingerprint endpoint; login cookies are optional
+and can be supplied with the `BILIBILI_COOKIES` (or `ANIFIN_BILI_COOKIES`) secret
+when risk control (`v_voucher`) appears. `automation/backfill_bilibili_sources.py`
+merges Bilibili candidates into existing year-repo sidecars without removing or
+reordering old entries (`--root <year repo> [--workers N] [--limit N] [--apply]`).
 
 Each run processes at most 30 works with missing sources, using three workers.
 New missing episodes are eligible immediately. Unsuccessful searches are retried
@@ -89,6 +98,7 @@ In the repository's **Settings → Secrets and variables → Actions**:
 | `AI_API_KEY` | Secret | Optional OpenAI-compatible API key |
 | `AI_API_BASE` | Variable | API base URL, e.g. `https://api.openai.com/v1` (default) |
 | `AI_MODEL` | Variable | Model name, required when a key is set |
+| `BILIBILI_COOKIES` | Secret | Optional Bilibili login cookies for source collection (anonymous buvid works by default) |
 
 When configured, the translator calls `POST /chat/completions` for new text
 that does not appear to be Chinese. Without a key, source text is retained.
