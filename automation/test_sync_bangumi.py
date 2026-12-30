@@ -32,6 +32,34 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(S.quarter_dates(2026, 3), ("2026-10-01", "2027-01-01"))
         self.assertEqual(S.quarters(dt.date(2027, 1, 1)), [(2026, 3), (2027, 0), (2027, 1)])
 
+    def test_chinese_compound_season_number(self):
+        self.assertEqual(S.season_num("辛普森一家 第三十三季"), 33)
+        self.assertEqual(S.season_num("恶搞之家 第二十三季"), 23)
+        self.assertEqual(S.season_num("作品 第十二季"), 12)
+
+    def test_standalone_special_does_not_claim_series_metadata(self):
+        class SpecialAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 592718, "name": "The Simpsons The Past and the Furious",
+                         "name_cn": "辛普森一家：过去与狂暴", "platform": "WEB",
+                         "date": "2025-02-12", "summary": "", "tags": [{"name": "欧美"}],
+                         "rating": {}, "images": {}, "nsfw": False}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            (root / "bangumi_tmdb.json").write_text(json.dumps({
+                "592718": {"targets": [{"type": "tv", "id": 456, "season": 1}]},
+            }))
+            writes, _ = S.sync(root, SpecialAPI(), dt.date(2026, 12, 30),
+                               tracked=set(), periods=[(2025, 0)])
+            work = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]
+            self.assertNotIn("series_id", work)
+            self.assertNotIn("series_title", work)
+            self.assertNotIn("season_number", work)
+            self.assertEqual(work["tmdb"], "456")
+            self.assertEqual([s["season"] for s in work["seasons"]], [1])
+
     def test_new_work_keeps_declared_season_number(self):
         class SeasonAPI(FakeAPI):
             def subjects(self, year, index):

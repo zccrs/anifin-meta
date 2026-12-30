@@ -67,8 +67,16 @@ def season_num(value):
     v = m.group(1)
     if v.isdigit():
         return int(v)
-    return {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7,
-            "八": 8, "九": 9, "十": 10}.get(v, 0)
+    digits = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7,
+              "八": 8, "九": 9}
+    if v == "十":
+        return 10
+    if "十" in v:
+        left, _, right = v.partition("十")
+        tens = digits.get(left, 1) if left else 1
+        ones = digits.get(right, 0) if right else 0
+        return tens * 10 + ones if left in ("", "一", "二", "三", "四", "五", "六", "七", "八", "九") and (not right or right in digits) else 0
+    return digits.get(v, 0)
 
 def base_title(value):
     return re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十]+\s*[季部期]|Season\s*\d+).*$", "", str(value or ""), flags=re.I).strip()
@@ -630,9 +638,10 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                             if str(sibling.get("tmdb") or "").isdigit():
                                 tmdb_id = str(sibling["tmdb"])
                                 break
-                    series_title = base_title(title).strip() if not is_movie else ""
-                    series_id = f"tmdb:{tmdb_id}" if (not is_movie and tmdb_id) else ""
-                    if not is_movie:
+                    series_work = (not is_movie) and (_raw_sn > 0 or bool(_siblings))
+                    series_title = base_title(title).strip() if series_work else ""
+                    series_id = f"tmdb:{tmdb_id}" if (series_work and tmdb_id) else ""
+                    if series_work:
                         for sibling in _siblings:
                             if not series_title and sibling.get("series_title"):
                                 series_title = sibling["series_title"]
@@ -651,14 +660,17 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                             "seasons": [{"season": 1, "episodes": [movie_ep]}], "path": path, "quarters": [q],
                             "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
                     else:
+                        seasonal = {"season_number": _target_sn,
+                                    "season_label": season_label(_target_sn),
+                                    "series_title": series_title} if series_work else {}
                         work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
                             "plot": plot, "tmdb": tmdb_id, "imdb": "",
                             "episodes": 0, "library": "动漫", "groups": [], "quality": [],
                             "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
-                            "seasons": [{"season": _target_sn, "episodes": []}], "path": path, "quarters": [q],
-                            "season_number": _target_sn, "season_label": season_label(_target_sn),
-                            "series_title": series_title,
+                            "seasons": [{"season": _target_sn if series_work else 1, "episodes": []}],
+                            "path": path, "quarters": [q],
                             "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
+                        work.update(seasonal)
                         if series_id:
                             work["series_id"] = series_id
                     untranslated = []
