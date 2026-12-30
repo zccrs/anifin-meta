@@ -149,22 +149,15 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
     return stats
 
 
-def push_meta_repo(meta_dir: Path, year: str, token: str, message: str) -> str:
+def commit_meta_repo(meta_dir: Path, message: str) -> str | None:
     def git(*args):
         return subprocess.run(["git", "-C", str(meta_dir), *args], check=True, text=True,
                               stdout=subprocess.PIPE, stderr=subprocess.STDOUT).stdout
     git("add", "-A")
     if not git("status", "--porcelain").strip():
-        return git("rev-parse", "HEAD").strip()
+        return None
     git("commit", "-q", "-m", message)
-    sha = git("rev-parse", "HEAD").strip()
-    owner = (os.environ.get("META_REPO_OWNER")
-             or os.environ.get("GITHUB_REPOSITORY_OWNER")
-             or "zccrs").strip()
-    url = f"https://x-access-token:{token}@github.com/{owner}/anifin-meta-{year}.git"
-    subprocess.run(["git", "-C", str(meta_dir), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:main"],
-                   check=True)
-    return sha
+    return git("rev-parse", "HEAD").strip()
 
 
 def main() -> int:
@@ -172,7 +165,10 @@ def main() -> int:
     ap.add_argument("--year", required=True)
     ap.add_argument("--root", type=Path, default=ROOT)
     ap.add_argument("--apply", action="store_true")
-    ap.add_argument("--push", action="store_true")
+    ap.add_argument("--push", action="store_true",
+                    help="push to origin main with local git credentials")
+    ap.add_argument("--outbox-dir", type=Path, default=None,
+                    help="write a fast-forward bundle for the root sync-outbox branch")
     ap.add_argument("--no-episodes", action="store_true",
                     help="only backfill work title/plot, skip episode fields")
     args = ap.parse_args()
@@ -180,21 +176,32 @@ def main() -> int:
     if not (meta_dir / "catalog.json.gz").is_file():
         raise SystemExit(f"missing {meta_dir}/catalog.json.gz")
     api = SB.API()
-    if args.push:
+    base = None
+    if args.push or args.outbox_dir:
         subprocess.run(["git", "-C", str(meta_dir), "fetch", "-q", "origin", "main"], check=True)
-        subprocess.run(["git", "-C", str(meta_dir), "checkout", "-q", "-B", "main", "origin/main"], check=True)
+        base = subprocess.run(["git", "-C", str(meta_dir), "rev-parse", "FETCH_HEAD"], check=True,
+                              text=True, stdout=subprocess.PIPE).stdout.strip()
+        subprocess.run(["git", "-C", str(meta_dir), "checkout", "-q", "-B", "main", base], check=True)
     stats = backfill_year(meta_dir, api, apply=args.apply, include_episodes=not args.no_episodes)
     print("Backfill stats:", json.dumps(stats, ensure_ascii=False))
     remaining = sum(int(stats.get(key) or 0) for key in
                     ("title_remaining", "plot_remaining", "ep_remaining"))
     if args.apply and remaining:
         raise SystemExit(f"translation incomplete: {remaining} fields remain; refusing to push")
-    if args.apply and args.push:
-        token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
-        if not token:
-            raise SystemExit("GH_TOKEN or GITHUB_TOKEN is required for --push")
-        sha = push_meta_repo(meta_dir, args.year, token, f"data: backfill AI translations for {args.year}")
-        print(f"anifin-meta-{args.year} pushed: {sha}")
+    if args.apply and (args.push or args.outbox_dir):
+        message = f"data: backfill AI translations for {args.year}"
+        sha = commit_meta_repo(meta_dir, message)
+        if sha is None:
+            print(f"anifin-meta-{args.year}: no changes")
+            return 0
+        if args.outbox_dir:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import outbox  # noqa: E402
+            outbox.stage_meta_repo(meta_dir, f"anifin-meta-{args.year}", base, args.outbox_dir)
+            print(f"anifin-meta-{args.year} staged for outbox: {sha}")
+        if args.push:
+            subprocess.run(["git", "-C", str(meta_dir), "push", "origin", "HEAD:main"], check=True)
+            print(f"anifin-meta-{args.year} pushed: {sha}")
     return 0
 
 

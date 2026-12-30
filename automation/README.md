@@ -1,6 +1,6 @@
 # Metadata collaboration
 
-> 拆分仓库版本：默认分支的 `Metadata collaboration` 和 `Airing metadata refresh` 通过 `tools/run_metadata_sync.py` 在临时合并工作区运行旧同步脚本。GitHub Actions 仅使用内置 `GITHUB_TOKEN`（`contents: write`）维护根仓库文件（如 `airing.json`、`platforms.json`），不再在 Actions 中存放个人 PAT（`META_SYNC_TOKEN` 已撤销）；跨仓库写入 `anifin-meta-<year>` / `anifin-media-<year>` 及新年度仓创建由本地 `gh auth` 执行。元数据镜像由 `Build metadata image` workflow 构建。旧的根目录布局工作流保留在 `legacy-full` 分支。
+> 拆分仓库版本：默认分支的 `Metadata collaboration` 和 `Airing metadata refresh` 通过 `tools/run_metadata_sync.py` 在临时合并工作区运行旧同步脚本，并把各年度仓/媒体仓的变更以 fast-forward bundle 发布到根仓 `sync-outbox` 分支；各年度仓和媒体仓的 `Apply metadata outbox` workflow 用自己的 `GITHUB_TOKEN` 拉取并推进本仓 `main`。Actions 中不再存放个人 PAT（`META_SYNC_TOKEN` 已撤销），只使用最小权限的内置 `GITHUB_TOKEN`；根仓 `Align metadata gitlinks` 定期把 `meta/<year>` gitlink 对齐到年度仓 `main`。新年度仓创建由本地 `gh auth` 执行（`tools/bootstrap_year.py`）。元数据镜像由 `Build metadata image` workflow 构建。旧的根目录布局工作流保留在 `legacy-full` 分支。
 
 The **Metadata collaboration** workflow runs every two hours on the default
 branch. It queries Bangumi for the previous, current and next anime quarters,

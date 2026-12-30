@@ -7,8 +7,9 @@ The legacy automation scripts expect one metadata root with catalog.json.gz,
 1. assembles a temporary legacy-style work tree from meta/<year> submodules;
 2. runs the existing sync scripts in that work tree;
 3. maps changed files back to meta/<year>, meta/common, or the media repos;
-4. commits and pushes year metadata repos and updates media repos via GitHub API;
-5. commits root global files and submodule pointers.
+4. stages fast-forward git bundles for year metadata/media repos on the root
+   repository's ``sync-outbox`` branch (no personal token or cross-repo push);
+5. commits root global files; gitlinks are advanced by the align workflow.
 
 Only paths are inspected for image/.anifin-stat handling; image bytes are sent to
 the media repo and the corresponding .anifin-stat is written into meta.
@@ -16,7 +17,6 @@ the media repo and the corresponding .anifin-stat is written into meta.
 from __future__ import annotations
 
 import argparse
-import base64
 import gzip
 import hashlib
 import json
@@ -27,9 +27,10 @@ import stat
 import subprocess
 import sys
 import tempfile
-import urllib.error
-import urllib.request
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import outbox  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 IMG_EXT = {".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
@@ -47,7 +48,6 @@ def github_owner():
         return raw.split("/", 1)[0]
     return "anifin"
 ROOT_SKIP = {"meta", ".git", "build_meta", "tools", "tests", ".github"}
-ROOT_SAFE_ONLY_FILES = {"airing.json", "platforms.json"}
 GLOBAL_FILES = [
     "platforms.json", "airing.json", "tmdb_ids.json",
     "bangumi_tmdb.json", "tmdb_pages.jsonl", "translation_cache.json",
@@ -254,8 +254,8 @@ def classify_changes(root: Path, work: Path):
     return meta, media, root_changes, new_catalogs
 
 
-def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, message: str,
-                     media_commit=None):
+def update_meta_repo(root: Path, repo_rel: str, changes: dict, message: str,
+                     outbox_dir: Path, media_commit=None):
     d = root / repo_rel
     if not (d / ".git").exists():
         raise SystemExit(f"missing submodule checkout: {repo_rel}")
@@ -265,7 +265,8 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
     # remote.origin.fetch (e.g. master), so fetching another branch updates
     # FETCH_HEAD without creating refs/remotes/origin/<branch>.
     git(d, "fetch", "-q", "origin", "refs/heads/" + branch)
-    git(d, "checkout", "-q", "-B", branch, "FETCH_HEAD")
+    base = git(d, "rev-parse", "FETCH_HEAD").strip()
+    git(d, "checkout", "-q", "-B", branch, base)
     # Airing refresh does not set global identity like collaboration.yml.
     # Configure the submodule explicitly so commits work in clean Actions jobs.
     git(d, "config", "user.name", "anifin-sync")
@@ -288,59 +289,44 @@ def update_meta_repo(root: Path, repo_rel: str, changes: dict, token: str, messa
     git(d, "add", "-A")
     status = git(d, "status", "--porcelain")
     if not status.strip():
-        return git(d, "rev-parse", "HEAD").strip()
+        return base, None
     git(d, "commit", "-q", "-m", message)
     sha = git(d, "rev-parse", "HEAD").strip()
     name = f"anifin-meta-{d.name}"
-    url = f"https://x-access-token:{token}@github.com/{github_owner()}/{name}.git"
-    run(["git", "-C", str(d), "-c", "http.version=HTTP/1.1", "push", url, f"HEAD:{branch}"])
-    return sha
+    outbox.stage_meta_repo(d, name, base, outbox_dir)
+    return base, sha
 
 
-def api_request(url, token, method="GET", body=None, raw=False):
-    headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
-               "User-Agent": "anifin-meta-sync"}
-    data = None
-    if body is not None:
-        data = json.dumps(body).encode()
-        headers["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        out = r.read()
-    return out if raw else (json.loads(out) if out else None)
-
-
-def can_push_repo(repo: str, token: str) -> bool:
-    if not token:
-        return False
-    try:
-        data = api_request(f"https://api.github.com/repos/{github_owner()}/{repo}", token)
-    except Exception:  # noqa: BLE001
-        return False
-    return bool((data or {}).get("permissions", {}).get("push"))
-
-
-def commit_media_via_api(repo: str, files: dict, token: str, message: str):
+def stage_media_repo(repo: str, files: dict, message: str, outbox_dir: Path):
+    """Create a fast-forward bundle for a public media repository."""
     if not files:
         return None
-    base = f"https://api.github.com/repos/{github_owner()}/{repo}"
-    ref = api_request(base + "/git/ref/heads/main", token)
-    parent = ref["object"]["sha"]
-    commit = api_request(base + "/git/commits/" + parent, token)
-    entries = []
-    for path, data in files.items():
-        if data is None:
-            entries.append({"path": path, "mode": "100644", "type": "blob", "sha": None})
-            continue
-        blob = api_request(base + "/git/blobs", token, "POST", {
-            "content": base64.b64encode(data).decode(), "encoding": "base64"})
-        entries.append({"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
-    tree = api_request(base + "/git/trees", token, "POST", {
-        "base_tree": commit["tree"]["sha"], "tree": entries})
-    new_commit = api_request(base + "/git/commits", token, "POST", {
-        "message": message, "tree": tree["sha"], "parents": [parent]})
-    api_request(base + "/git/refs/heads/main", token, "PATCH", {"sha": new_commit["sha"]})
-    return new_commit["sha"]
+    tmp = Path(tempfile.mkdtemp(prefix="anifin-media-"))
+    try:
+        d = tmp / repo
+        run(["git", "init", "-q", "-b", "main", str(d)])
+        git(d, "remote", "add", "origin", f"https://github.com/{github_owner()}/{repo}.git")
+        git(d, "fetch", "-q", "--depth", "1", "origin", "main")
+        base = git(d, "rev-parse", "FETCH_HEAD").strip()
+        git(d, "checkout", "-q", "-B", "main", base)
+        git(d, "config", "user.name", "anifin-sync")
+        git(d, "config", "user.email", "anifin-sync@users.noreply.github.com")
+        for path, data in files.items():
+            target = d / path
+            if data is None:
+                if target.exists():
+                    target.unlink()
+            else:
+                write_bytes(target, data)
+        git(d, "add", "-A")
+        if not git(d, "status", "--porcelain").strip():
+            return None
+        git(d, "commit", "-q", "-m", message)
+        sha = git(d, "rev-parse", "HEAD").strip()
+        outbox.create_bundle(d, base, outbox_dir / f"{repo}.bundle", ref="main")
+        return sha
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 def parse_paths_file(path):
@@ -402,8 +388,8 @@ def main():
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--no-push-root", action="store_true",
                     help="commit root changes locally without pushing HEAD:master")
-    ap.add_argument("--allow-cross-repo-skip", action="store_true",
-                    help="skip cross-repo meta/media pushes when token only has root repo access")
+    ap.add_argument("--no-publish-outbox", action="store_true",
+                    help="skip publishing the sync-outbox branch")
     ap.add_argument("--only-year", action="append", metavar="YEAR",
                     help="limit meta/media repo updates to specific year(s)")
     ap.add_argument("--bangumi-period", action="append", metavar="YEAR:QUARTER",
@@ -417,10 +403,8 @@ def main():
     ap.add_argument("--root", type=Path, default=ROOT)
     args = ap.parse_args()
     root = args.root.resolve()
-    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
-    if args.apply and not token:
-        raise SystemExit("GH_TOKEN or GITHUB_TOKEN is required for --apply")
     work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
+    outbox_dir = Path(tempfile.mkdtemp(prefix="anifin-outbox-"))
     try:
         years = assemble_work(root, work)
         run_sync(work, args.mode, args.apply, args.bangumi_period,
@@ -437,48 +421,22 @@ def main():
         message = "data: sync metadata via split repositories"
         changed_meta = {}
         changed_media = {}
-        skipped_cross_repo = {}
-        push_access_cache: dict[str, bool] = {}
-
-        def has_push_access(repo_name: str) -> bool:
-            if repo_name not in push_access_cache:
-                push_access_cache[repo_name] = can_push_repo(repo_name, token)
-            return push_access_cache[repo_name]
-
         for key in sorted(set(meta) | set(media)):
-            # Order per year: media commit first, then its meta gitlink, then root.
+            # Order per year: media bundle first, then its meta gitlink, then root.
             media_files = media.get(key) or {}
             meta_changes = meta.get(key) or {}
             media_repo = "anifin-media-common" if key == "common" else f"anifin-media-{key}"
-            meta_repo = "anifin-meta-common" if key == "common" else f"anifin-meta-{key}"
-            if args.allow_cross_repo_skip:
-                missing_access = []
-                if media_files and not has_push_access(media_repo):
-                    missing_access.append((media_repo, len(media_files)))
-                if (meta_changes or media_files) and not has_push_access(meta_repo):
-                    missing_access.append((meta_repo, len(meta_changes)))
-                if missing_access:
-                    for repo_name, count in missing_access:
-                        skipped_cross_repo[repo_name] = count
-                    continue
             media_sha = None
             if media_files:
-                media_sha = commit_media_via_api(media_repo, media_files, token, message)
+                media_sha = stage_media_repo(media_repo, media_files, message, outbox_dir)
                 if media_sha:
                     changed_media[key] = media_sha
             if meta_changes or media_sha:
                 rel = "meta/common" if key == "common" else f"meta/{key}"
-                sha = update_meta_repo(root, rel, meta_changes, token, message,
-                                       media_commit=media_sha)
-                changed_meta[key] = sha
-        if skipped_cross_repo:
-            summary = ", ".join(f"{repo} ({count} files)" for repo, count in sorted(skipped_cross_repo.items()))
-            print(
-                "::warning::Skipped cross-repo push without push permission for: "
-                f"{summary}. Repo-scoped GITHUB_TOKEN only writes to anifin-meta; "
-                "run tools/run_metadata_sync.py locally with gh auth to push annual/media updates."
-            )
-            root_changes = {k: v for k, v in root_changes.items() if k in ROOT_SAFE_ONLY_FILES}
+                base, sha = update_meta_repo(root, rel, meta_changes, message,
+                                             outbox_dir, media_commit=media_sha)
+                if sha:
+                    changed_meta[key] = sha
         for path, data in root_changes.items():
             if data is None:
                 p = root / path
@@ -486,31 +444,35 @@ def main():
                     p.unlink()
             else:
                 write_bytes(root / path, data)
-        # staging root, including updated submodule gitlinks
-        git(root, "add", "-A")
-        status = git(root, "status", "--porcelain")
-        if status.strip():
-            git(root, "config", "user.name", "anifin-sync")
-            git(root, "config", "user.email", "anifin-sync@users.noreply.github.com")
-            git(root, "commit", "-q", "-m", message)
-            root_sha = git(root, "rev-parse", "HEAD").strip()
-            if args.no_push_root:
-                print("root committed (not pushed)", root_sha)
-            else:
-                url = f"https://x-access-token:{token}@github.com/{github_owner()}/anifin-meta.git"
-                run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1", "push", url, "HEAD:master"])
-                print("root pushed", root_sha)
+        if root_changes:
+            git(root, "add", "-A", "--", *sorted(root_changes))
+            status = git(root, "status", "--porcelain")
+            if status.strip():
+                git(root, "config", "user.name", "anifin-sync")
+                git(root, "config", "user.email", "anifin-sync@users.noreply.github.com")
+                git(root, "commit", "-q", "-m", message)
+                root_sha = git(root, "rev-parse", "HEAD").strip()
+                if args.no_push_root:
+                    print("root committed (not pushed)", root_sha)
+                else:
+                    run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1",
+                         "push", "origin", "HEAD:master"])
+                    print("root pushed", root_sha)
         else:
             print("no root changes")
+        if not args.no_publish_outbox:
+            published = outbox.publish_outbox(root, outbox_dir, "chore: publish sync outbox")
+            print("outbox published" if published else "no outbox bundles")
         if changed_meta:
-            print("meta repos updated:", json.dumps(changed_meta, ensure_ascii=False))
+            print("meta repos staged:", json.dumps(changed_meta, ensure_ascii=False))
         if changed_media:
-            print("media repos updated:", json.dumps(changed_media, ensure_ascii=False))
+            print("media repos staged:", json.dumps(changed_media, ensure_ascii=False))
         return 0
     finally:
         # keep work tree only when dry-run (needed for inspection); otherwise clean up
         if args.apply:
             shutil.rmtree(work, ignore_errors=True)
+        shutil.rmtree(outbox_dir, ignore_errors=True)
 
 
 if __name__ == "__main__":

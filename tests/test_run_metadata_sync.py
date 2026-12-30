@@ -206,19 +206,26 @@ class RunMetadataSyncTest(unittest.TestCase):
                 return ""
             return orig_run(cmd, cwd=cwd, env=env, check=check)
 
+        outbox_dir = base / "outbox"
         mod.run = fake_run
         media_sha = "b" * 40
         try:
-            sha = mod.update_meta_repo(
-                root, "meta/2023", {"keep.txt": b"changed"}, "tok", "sync",
-                media_commit=media_sha)
+            base_sha, sha = mod.update_meta_repo(
+                root, "meta/2023", {"keep.txt": b"changed"}, "sync",
+                outbox_dir, media_commit=media_sha)
         finally:
             mod.run = orig_run
         self.assertEqual(sha, git(sub, "rev-parse", "HEAD").strip())
+        self.assertEqual(base_sha, expected)
         self.assertEqual(git(sub, "rev-parse", "--abbrev-ref", "HEAD").strip(), "main")
         self.assertEqual((sub / "keep.txt").read_bytes(), b"changed")
         self.assertEqual(git(sub, "rev-parse", "HEAD^").strip(), expected)
-        self.assertTrue(calls and calls[0][-1] == "HEAD:main")
+        self.assertFalse(calls)
+        bundle = outbox_dir / "anifin-meta-2023.bundle"
+        self.assertTrue(bundle.is_file())
+        heads = subprocess.run(["git", "bundle", "list-heads", str(bundle)],
+                               check=True, text=True, stdout=subprocess.PIPE).stdout
+        self.assertIn(sha, heads)
         self.assertEqual((sub / ".gitmodules").read_text(), (
             '[submodule "media"]\n\tpath = media\n\turl = ../anifin-media-2023.git\n'
             '\tupdate = none\n'))
@@ -261,18 +268,18 @@ class RunMetadataSyncTest(unittest.TestCase):
         subprocess.run(["git", "-C", str(root), "commit", "-qm", "plain"], check=True)
         self.assertEqual(mod.root_submodule_years(root), [])
 
-    def test_apply_commits_media_before_meta_without_manifest(self):
+    def test_apply_stages_media_bundle_before_meta_bundle(self):
         mod = load_tool()
         root = self.make_root()
         events = []
 
-        def fake_media(repo, files, token, message):
+        def fake_media(repo, files, message, outbox_dir):
             events.append(("media", repo))
             return "c" * 40
 
-        def fake_meta(root_, rel, changes, token, message, media_commit=None):
+        def fake_meta(root_, rel, changes, message, outbox_dir, media_commit=None):
             events.append(("meta", rel, media_commit))
-            return "d" * 40
+            return "b" * 40, "d" * 40
 
         def fake_classify(root_, work):
             return ({"2024": {"x": b"1"}}, {"2024": {"y": b"2"}}, {}, {})
@@ -282,12 +289,11 @@ class RunMetadataSyncTest(unittest.TestCase):
 
         with patch.object(sys, "argv",
                           ["run_metadata_sync.py", "--mode", "collaboration",
-                           "--apply", "--root", str(root)]), \
-             patch.dict(os.environ, {"GH_TOKEN": "tok"}, clear=False), \
+                           "--apply", "--no-publish-outbox", "--root", str(root)]), \
              patch.object(mod, "assemble_work", side_effect=fake_assemble), \
              patch.object(mod, "run_sync"), \
              patch.object(mod, "classify_changes", side_effect=fake_classify), \
-             patch.object(mod, "commit_media_via_api", side_effect=fake_media), \
+             patch.object(mod, "stage_media_repo", side_effect=fake_media), \
              patch.object(mod, "update_meta_repo", side_effect=fake_meta), \
              patch.object(mod, "git", return_value=""):
             self.assertEqual(mod.main(), 0)
@@ -297,10 +303,10 @@ class RunMetadataSyncTest(unittest.TestCase):
         ])
         self.assertFalse((root / "manifest.json").exists())
 
-    def test_allow_cross_repo_skip_only_writes_root_safe_files(self):
+    def test_apply_writes_root_changes_and_publishes_outbox(self):
         mod = load_tool()
         root = self.make_root()
-        called_push = []
+        published = []
 
         def fake_classify(root_, work):
             return (
@@ -319,19 +325,20 @@ class RunMetadataSyncTest(unittest.TestCase):
 
         with patch.object(sys, "argv",
                           ["run_metadata_sync.py", "--mode", "airing",
-                           "--apply", "--allow-cross-repo-skip", "--no-push-root",
-                           "--root", str(root)]), \
-             patch.dict(os.environ, {"GH_TOKEN": "tok"}, clear=False), \
+                           "--apply", "--no-push-root", "--root", str(root)]), \
              patch.object(mod, "assemble_work", side_effect=fake_assemble), \
              patch.object(mod, "run_sync"), \
              patch.object(mod, "classify_changes", side_effect=fake_classify), \
-             patch.object(mod, "can_push_repo", return_value=False), \
-             patch.object(mod, "commit_media_via_api", side_effect=lambda *a, **k: called_push.append("media")), \
-             patch.object(mod, "update_meta_repo", side_effect=lambda *a, **k: called_push.append("meta")):
+             patch.object(mod, "stage_media_repo", return_value="c" * 40), \
+             patch.object(mod, "update_meta_repo", return_value=("b" * 40, "d" * 40)), \
+             patch.object(mod, "git", return_value=""), \
+             patch.object(mod.outbox, "publish_outbox",
+                          side_effect=lambda root_, outbox_dir, message: published.append(True)):
             self.assertEqual(mod.main(), 0)
-        self.assertEqual(called_push, [])
         self.assertEqual((root / "airing.json").read_bytes(), b'{"ok":true}')
-        self.assertFalse((root / "automation" / "video-source-state.json").exists())
+        self.assertEqual((root / "automation" / "video-source-state.json").read_bytes(),
+                         b'{"dirty":true}')
+        self.assertTrue(published)
 
 
 if __name__ == "__main__":

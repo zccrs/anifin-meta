@@ -17,7 +17,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      GH_TOKEN: ${{ github.token }}
       PYTHONDONTWRITEBYTECODE: '1'
       ANIFIN_SOURCE_RETRY_HOURS: '6'
       ANIFIN_SOURCES_WORKERS: '6'
@@ -38,4 +37,4 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 tools/run_metadata_sync.py --mode airing --apply --allow-cross-repo-skip
+          python3 tools/run_metadata_sync.py --mode airing --apply

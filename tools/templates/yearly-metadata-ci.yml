@@ -39,36 +39,3 @@ jobs:
           if [[ -f "$CI_LOG_FILE" ]] && grep -q '::error::' "$CI_LOG_FILE"; then
             exit 1
           fi
-      - name: Save CI log for failure report
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: metadata-ci-log
-          path: metadata-ci.log
-          if-no-files-found: ignore
-
-  report:
-    if: ${{ always() }}
-    needs: [metadata]
-    runs-on: ubuntu-latest
-    permissions:
-      actions: read
-      contents: read
-      issues: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        if: always()
-        continue-on-error: true
-        with:
-          name: metadata-ci-log
-          path: ci-artifact
-      - name: Report CI failure
-        env:
-          GH_TOKEN: ${{ github.token }}
-          CI_RESULT: ${{ needs.metadata.result }}
-          CI_LOG_FILE: ci-artifact/metadata-ci.log
-        shell: bash
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/zccrs/anifin-meta/master/tools/report_ci_failure.sh -o /tmp/report_ci_failure.sh
-          bash /tmp/report_ci_failure.sh

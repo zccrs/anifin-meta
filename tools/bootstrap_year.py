@@ -93,6 +93,7 @@ def main() -> int:
         "catalog.json.gz": gzip.compress(b'{"count":0,"works":[]}', mtime=0),
         "README.md": f"# anifin-meta-{year}\n\nAnnual metadata repository.\n",
         ".github/workflows/metadata-ci.yml": Path("tools/templates/yearly-metadata-ci.yml").read_text(encoding="utf-8"),
+        ".github/workflows/apply-outbox.yml": Path("tools/templates/yearly-apply-outbox.yml").read_text(encoding="utf-8"),
     }, submodules=((media_name, "media"),))
     if not (media_ready and meta_ready):
         print(f"Year {year} repositories require local bootstrap; skipped in Actions")

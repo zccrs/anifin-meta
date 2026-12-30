@@ -1,0 +1,40 @@
+name: Apply metadata outbox
+
+on:
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for pending outbox bundle
+        id: check
+        shell: bash
+        run: |
+          set -euo pipefail
+          repo="${GITHUB_REPOSITORY#*/}"
+          url="https://raw.githubusercontent.com/${GITHUB_REPOSITORY_OWNER}/anifin-meta/sync-outbox/outbox/${repo}.bundle"
+          if curl -fsSL "$url" -o /tmp/outbox.bundle; then
+            echo "pending=true" >> "$GITHUB_OUTPUT"
+            echo "pending outbox bundle for ${repo}"
+          else
+            echo "pending=false" >> "$GITHUB_OUTPUT"
+            echo "no pending outbox bundle for ${repo}"
+          fi
+      - name: Checkout repository
+        if: steps.check.outputs.pending == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Apply pending outbox bundle
+        if: steps.check.outputs.pending == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/zccrs/anifin-meta/master/tools/apply_outbox.py -o /tmp/apply_outbox.py
+          python3 /tmp/apply_outbox.py --bundle /tmp/outbox.bundle

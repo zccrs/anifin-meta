@@ -63,7 +63,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Create next annual repositories when missing
+      - name: Verify next annual repositories exist
         env:
           GH_TOKEN: ${{ github.token }}
         run: python tools/bootstrap_year.py
@@ -78,7 +78,6 @@ jobs:
       DANMAKU_FEED_URL: ${{ secrets.DANMAKU_FEED_URL }}
       DANMAKU_FEED_TOKEN: ${{ secrets.DANMAKU_FEED_TOKEN }}
       BILIBILI_COOKIES: ${{ secrets.BILIBILI_COOKIES }}
-      GH_TOKEN: ${{ github.token }}
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Checkout (with year repositories)
@@ -122,33 +121,36 @@ jobs:
             }
             meta_dir="meta/${year}"
             git -C "${meta_dir}" fetch -q origin main
-            git -C "${meta_dir}" checkout -q -B main origin/main
+            base="$(git -C "${meta_dir}" rev-parse FETCH_HEAD)"
+            git -C "${meta_dir}" checkout -q -B main "${base}"
             python3 automation/backfill_bilibili_sources.py --root "${meta_dir}" --workers 2 --apply
             git -C "${meta_dir}" add -A
             if git -C "${meta_dir}" diff --cached --quiet; then
               echo "no Bilibili candidates added for ${year}"
-            else
-              git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
-              owner="${GITHUB_REPOSITORY_OWNER}"
-              push_url="https://x-access-token:${GH_TOKEN}@github.com/${owner}/anifin-meta-${year}.git"
-              git -C "${meta_dir}" -c http.version=HTTP/1.1 push -q "${push_url}" HEAD:refs/heads/main
-              echo "anifin-meta-${year} pushed: $(git -C "${meta_dir}" rev-parse HEAD)"
+              exit 0
             fi
-            python3 tools/advance_year_gitlink.py "${year}"
+            git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
+            rm -rf /tmp/outbox && mkdir -p /tmp/outbox
+            python3 tools/outbox.py stage --repo "anifin-meta-${year}" --dir "${meta_dir}" \
+              --base "${base}" --outbox /tmp/outbox
+            python3 tools/outbox.py publish --root . --outbox /tmp/outbox \
+              --message "chore: publish Bilibili backfill outbox for ${year}"
             exit 0
           fi
           if [[ -n "${INPUT_BACKFILL_YEAR}" ]]; then
             bf_args=(--year "${INPUT_BACKFILL_YEAR}")
             if [[ "${INPUT_DRY_RUN}" == "false" ]]; then
-              bf_args+=(--apply --push)
+              rm -rf /tmp/outbox && mkdir -p /tmp/outbox
+              bf_args+=(--apply --outbox-dir /tmp/outbox)
             fi
             python3 tools/backfill_untranslated.py "${bf_args[@]}"
-            if [[ "${INPUT_DRY_RUN}" == "false" ]]; then
-              python3 tools/advance_year_gitlink.py "${INPUT_BACKFILL_YEAR}"
+            if [[ "${INPUT_DRY_RUN}" == "false" && -n "$(ls -A /tmp/outbox 2>/dev/null)" ]]; then
+              python3 tools/outbox.py publish --root . --outbox /tmp/outbox \
+                --message "chore: publish backfill outbox for ${INPUT_BACKFILL_YEAR}"
             fi
             exit 0
           fi
-          args=(--mode collaboration --allow-cross-repo-skip)
+          args=(--mode collaboration)
           if [[ "${{ github.event_name }}" == "schedule" || "${INPUT_DRY_RUN}" == "false" ]]; then
             args+=(--apply)
           fi

@@ -3,6 +3,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WORKFLOWS = ROOT / ".github" / "workflows"
+TEMPLATES = ROOT / "tools" / "templates"
 
 
 class WorkflowTests(unittest.TestCase):
@@ -11,16 +12,33 @@ class WorkflowTests(unittest.TestCase):
             text = (WORKFLOWS / name).read_text(encoding="utf-8")
             self.assertIn("submodules: recursive", text, name)
             self.assertNotIn("META_SYNC_TOKEN", text, name)
-            self.assertIn("github.token", text, name)
             self.assertIn("tools/run_metadata_sync.py", text, name)
+            self.assertNotIn("allow-cross-repo-skip", text, name)
 
-    def test_no_workflow_or_template_uses_personal_meta_sync_token(self):
-        targets = list(WORKFLOWS.glob("*.yml")) + [
-            ROOT / "tools" / "templates" / "yearly-metadata-ci.yml",
-        ]
+    def test_no_workflow_or_template_uses_personal_tokens(self):
+        targets = list(WORKFLOWS.glob("*.yml")) + list(TEMPLATES.glob("*.yml"))
         for path in targets:
             text = path.read_text(encoding="utf-8")
             self.assertNotIn("META_SYNC_TOKEN", text, str(path))
+            self.assertNotIn("report_ci_failure", text, str(path))
+
+    def test_ci_workflows_do_not_create_issues(self):
+        for path in [WORKFLOWS / "metadata-ci.yml", TEMPLATES / "yearly-metadata-ci.yml"]:
+            text = path.read_text(encoding="utf-8")
+            self.assertNotIn("issues: write", text, str(path))
+            self.assertNotIn("report:", text, str(path))
+
+    def test_outbox_workflows_exist(self):
+        root_align = (WORKFLOWS / "align-gitlinks.yml").read_text(encoding="utf-8")
+        self.assertIn("tools/align_year_gitlinks.py", root_align)
+        self.assertIn("contents: write", root_align)
+        apply = (TEMPLATES / "yearly-apply-outbox.yml").read_text(encoding="utf-8")
+        self.assertIn("contents: write", apply)
+        self.assertIn("apply_outbox.py", apply)
+        self.assertIn("sync-outbox", apply)
+        collaboration = (WORKFLOWS / "collaboration.yml").read_text(encoding="utf-8")
+        self.assertIn("tools/outbox.py publish", collaboration)
+        self.assertNotIn("advance_year_gitlink.py", collaboration)
 
     def test_metadata_image_workflow_exists(self):
         text = (WORKFLOWS / "meta-image.yml").read_text(encoding="utf-8")
@@ -28,11 +46,9 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("${{ github.repository_owner }}", text)
         self.assertIn("ghcr.io/${{ github.repository_owner }}/anifin-meta:latest", text)
 
-    def test_stale_year_gitlinks_fail_ci_and_backfills_advance_root(self):
+    def test_stale_year_gitlinks_fail_ci(self):
         ci = (WORKFLOWS / "metadata-ci.yml").read_text(encoding="utf-8")
-        collaboration = (WORKFLOWS / "collaboration.yml").read_text(encoding="utf-8")
         self.assertIn('echo "::error::meta/$year gitlink', ci)
-        self.assertEqual(collaboration.count('python3 tools/advance_year_gitlink.py'), 2)
 
 
 if __name__ == "__main__":
