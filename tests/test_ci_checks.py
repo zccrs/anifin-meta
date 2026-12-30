@@ -41,6 +41,25 @@ class WesternChecksTest(unittest.TestCase):
         self.assertFalse(checks.errors)
         self.assertTrue(any("episodes=0" in w for w in checks.warnings))
 
+    def test_western_bangumi_zero_episodes_requires_allowlist(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_western_anime({"works": [{
+            "path": "动漫/2025年-春季番/新作品 (2025)", "year": "2025",
+            "genres": ["欧美"], "source": "bangumi", "episodes": 0,
+            "seasons": [{"season": 1, "episodes": []}],
+        }]})
+        self.assertTrue(any("未在 zero-episode allowlist" in e for e in checks.errors))
+
+    def test_western_allowlisted_zero_episodes_warns_only(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_western_anime({"works": [{
+            "path": "动漫/2024年-秋季番/狗桥 (2024)", "year": "2024",
+            "genres": ["欧美"], "source": "bangumi", "episodes": 0,
+            "seasons": [{"season": 1, "episodes": []}],
+        }]})
+        self.assertFalse(checks.errors)
+        self.assertTrue(any("episodes=0" in w for w in checks.warnings))
+
     def test_western_year_gap_warning(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

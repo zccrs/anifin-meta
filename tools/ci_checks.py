@@ -75,6 +75,52 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2021/动漫/2021年-春季番/未來宅急便 第一季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 未來宅急便 第一季 (Bangumi 497258); retain warning until a verified series mapping is added.",
     "path:meta/2021/动漫/2021年-春季番/迷你小洞 第1季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 迷你小洞 第1季 (Bangumi 490300); retain warning until a verified series mapping is added.",
     "path:meta/2021/动漫/2021年-秋季番/面包理发店第三季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 面包理发店第三季 (Bangumi 544905); retain warning until a verified series mapping is added.",
+    "path:meta/2023/动漫/2023年-冬季番/小松鼠的欢乐生活 (2023)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2023/动漫/2023年-冬季番/混世闲喵 试播集 (2023)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2023/动漫/2023年-冬季番/RWBY Chibi Season 4 (2023)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2023/动漫/2023年-春季番/Integra Type S_ Chiaki’s Journey II (2023)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2023/动漫/2023年-春季番/青蛙和蟾蜍 (2023)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2023/动漫/2023年-春季番/你会进入梦境世界吗？ (2023)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/飞哥与小佛 第五季 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/熊猫和甘米熊 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/煤气灯区 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/蜘蛛侠与他的神奇朋友们 第四季 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/Wylde Pak (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/Marvel's Meet Spidey and his Amazing Friends Season 4 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-夏季番/钢铁侠和他超棒的朋友们 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-夏季番/变形金刚：赛博世界 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-夏季番/桂妮维亚骑士团 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-秋季番/微笑朋友 第三季 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+    "path:meta/2025/动漫/2025年-秋季番/低危营地生存秀：汤姆和杰克 第二季 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
+}
+
+WESTERN_ZERO_EPISODE_ALLOWLIST = {
+    "path:meta/2023/动漫/2023年-夏季番/乐一通 第六季 (2023)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/英雄联盟：双城之战 第二季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/假如…？ 第三季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/守望者 第二章 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/机械之声的传奇第三季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/珍翠·周与黑社会 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/星际迷航：下层舰员 第五季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/外星也难民：万圣节特别篇 2 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/恶搞之家 万圣节2024 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/Over The Garden Wall 10th Anniversary Stop Motion Short (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/坏蛋联盟：偷偷来搞鬼 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/龙王子 第七季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/Hello Neighbor_ Welcome To Raven Brooks Season 2 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/狗桥 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/变形金刚_地球火种 第三季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/DC Metal Force (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/野兽小子：孤狼 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/The Simpsons O C’mon All Ye Faithful (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/低危营地生存秀 第四季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2024/动漫/2024年-秋季番/低危营地生存秀 汤姆和杰克 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2025/动漫/2025年-冬季番/Oh My God, Yes! A Series of Extremely Relatable Circumstances (2025)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/阿斯特克斯与奥贝里克斯：首领争夺战 (2025)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2025/动漫/2025年-春季番/Lulu is a rhinoceros (2025)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2025/动漫/2025年-夏季番/Krapopolis Season 3 (2025)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2025/动漫/2025年-夏季番/Women Wearing Shoulder Pads (2025)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
+    "path:meta/2025/动漫/2025年-秋季番/变形金刚_地球火种 第四季 (2025)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
 }
 
 
@@ -329,6 +375,13 @@ class Checks:
         print(f"CI metadata checks: {len(self.errors)} error(s), {len(self.warnings)} warning(s)")
         return 1 if self.errors else 0
 
+    def _meta_path_keys(self, rel: str) -> list[str]:
+        keys = ["path:" + rel]
+        match = re.search(r"(?:^|/)(\d{4})年-", rel)
+        if match:
+            keys.append(f"path:meta/{match.group(1)}/{rel}")
+        return keys
+
     def _check_series(self, records: list[dict]) -> None:
         # Catch records that have no grouping fields at all. These legacy records
         # otherwise disappear before the sibling-series checks below can see them.
@@ -344,11 +397,7 @@ class Checks:
             if missing and self._changed_only and not self._changed(rec["path"]):
                 missing = []  # historical gap; enforce this rule when that NFO changes
             if missing:
-                path_keys = ["path:" + rec["path"]]
-                # Annual repositories run the same checker with paths relative to
-                # the year repo, while root Metadata CI sees meta/<year>/... paths.
-                if self.root.name.isdigit() and len(self.root.name) == 4:
-                    path_keys.append("path:meta/" + self.root.name + "/" + rec["path"])
+                path_keys = self._meta_path_keys(rec["path"])
                 reason = next((SERIES_ID_MISSING_ALLOWLIST[k] for k in path_keys
                                if k in SERIES_ID_MISSING_ALLOWLIST), None)
                 if not reason and rec.get("series_title"):
@@ -451,7 +500,13 @@ class Checks:
             if episodes > 0 and not numbers:
                 self.error(f"{rel}: 欧美作品 episodes={episodes} 但 seasons 中没有分集记录")
             if year.isdigit() and int(year) < current_year and episodes <= 0:
-                self.warn(f"{rel}: 欧美作品已过播映年份但 episodes=0（可能漏集或未回填）")
+                reason = next((WESTERN_ZERO_EPISODE_ALLOWLIST[k] for k in
+                               self._meta_path_keys(rel + "/tvshow.nfo")
+                               if k in WESTERN_ZERO_EPISODE_ALLOWLIST), None)
+                if work.get("source") == "bangumi" and int(year) >= 2022 and not reason:
+                    self.error(f"{rel}: 欧美作品已过播映年份但 episodes=0 且未在 zero-episode allowlist")
+                else:
+                    self.warn(f"{rel}: 欧美作品已过播映年份但 episodes=0（可能漏集或未回填）")
             if episodes > 0 and numbers and len(numbers) != episodes and max_ep == episodes:
                 self.warn(f"{rel}: 欧美作品分集记录 {len(numbers)} 条，与 episodes={episodes} 不一致")
 
