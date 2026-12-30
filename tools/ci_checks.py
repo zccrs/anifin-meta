@@ -26,6 +26,24 @@ PART_OR_SPECIAL = re.compile(r"(?:第\s*[二2]部分|第\s*\d+部分|part\s*\d+|
 SEASON_LABEL_NUMBER = re.compile(r"第\s*([0-9一二三四五六七八九十]+)\s*季")
 
 
+def season_ordinal(value: str) -> int | None:
+    match = SEASON_LABEL_NUMBER.search(value or "")
+    if not match:
+        return None
+    token = match.group(1)
+    if token.isdigit():
+        return int(token)
+    chinese = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+               "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+    if token in chinese:
+        return chinese[token]
+    if "十" in token and len(token) == 2:
+        tens = chinese.get(token[0], 1)
+        ones = chinese.get(token[1], 0)
+        return tens * 10 + ones
+    return None
+
+
 class Checks:
     def __init__(self, root: Path):
         self.root = root
@@ -277,7 +295,12 @@ class Checks:
             missing = [r["path"] for r in siblings if not r["series_id"]]
             work_ids = [r["path"] for r in siblings if r["series_id"] and WORK_ID.fullmatch(r["series_id"])]
             if missing:
-                self.warn(f"series {group[0]['series_title'] or key}: missing series_id in {', '.join(missing)} (canonical shared ID needs mapping)")
+                message = (f"series {group[0]['series_title'] or key}: missing series_id in "
+                           f"{', '.join(missing)} (canonical shared ID needs mapping)")
+                if ids:
+                    self.error(message)
+                else:
+                    self.warn(message)
             if work_ids:
                 self.error(f"series {group[0]['series_title'] or key}: series_id looks like work id in {', '.join(work_ids)}")
             if len(ids) > 1:
@@ -289,14 +312,13 @@ class Checks:
             numbered = [(int(r["season_number"]), r) for r in siblings if r["season_number"].isdigit() and int(r["season_number"]) > 0]
             seen: dict[int, tuple[str, str]] = {}
             for number, rec in numbered:
+                title_number = season_ordinal(rec.get("title", ""))
+                if title_number and title_number != number:
+                    self.error(f"{rec['path']}: season_number {number} does not match title {rec.get('title')!r}")
                 label = rec["season_label"]
-                label_match = SEASON_LABEL_NUMBER.search(label)
-                if label_match:
-                    token = label_match.group(1)
-                    chinese = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
-                    label_number = int(token) if token.isdigit() else chinese.get(token)
-                    if label_number and label_number != number:
-                        self.error(f"{rec['path']}: season_number {number} does not match season_label {label!r}")
+                label_number = season_ordinal(label)
+                if label_number and label_number != number:
+                    self.error(f"{rec['path']}: season_number {number} does not match season_label {label!r}")
                 previous = seen.get(number)
                 if previous and not (PART_OR_SPECIAL.search(rec.get("title", "")) or PART_OR_SPECIAL.search(previous[1])):
                     self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {previous[0]}, {rec['path']}")

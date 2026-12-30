@@ -20,8 +20,17 @@ class SeriesChecksTest(unittest.TestCase):
             {"path": "a/tvshow.nfo", "series_id": "", "series_title": "Series", "season_number": "1", "season_label": "第一季"},
             {"path": "b/tvshow.nfo", "series_id": "0123456789ab", "series_title": "Series", "season_number": "2", "season_label": "第二季"},
         ])
-        self.assertTrue(any("missing series_id" in e for e in checks.warnings))
+        self.assertTrue(any("missing series_id" in e for e in checks.errors))
         self.assertTrue(any("looks like work id" in e for e in checks.errors))
+
+    def test_missing_series_id_is_warning_when_no_sibling_has_a_canonical_id(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "", "series_title": "Series", "season_number": "1", "season_label": "第一季", "title": "Series 第一季", "dir": Path("Series 第一季")},
+            {"path": "b/tvshow.nfo", "series_id": "", "series_title": "Series", "season_number": "2", "season_label": "第二季", "title": "Series 第二季", "dir": Path("Series 第二季")},
+        ])
+        self.assertFalse(checks.errors)
+        self.assertTrue(any("missing series_id" in warning for warning in checks.warnings))
 
     def test_duplicate_season_number_is_error(self):
         checks = ci_checks.Checks(Path("."))
@@ -47,6 +56,14 @@ class SeriesChecksTest(unittest.TestCase):
             {"path": "b/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series", "season_number": "3", "season_label": "第三季", "title": "Series 第三季"},
         ])
         self.assertTrue(any("does not match season_label" in e for e in checks.errors))
+
+    def test_season_number_must_match_title(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "dir": Path("Series 第二季 (2024)"), "series_id": "tmdb:123", "series_title": "Series", "season_number": "1", "season_label": "第一季", "title": "Series 第二季"},
+            {"path": "b/tvshow.nfo", "dir": Path("Series 第2季 (2025)"), "series_id": "tmdb:123", "series_title": "Series", "season_number": "2", "season_label": "第二季", "title": "Series 第二季"},
+        ])
+        self.assertTrue(any("does not match title" in error for error in checks.errors))
 
     def test_episode_season_must_match_directory(self):
         with tempfile.TemporaryDirectory() as tmp:
