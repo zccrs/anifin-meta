@@ -19,6 +19,12 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("${{ github.repository_owner }}", text)
         self.assertIn("ghcr.io/${{ github.repository_owner }}/anifin-meta:latest", text)
 
+    def test_stale_year_gitlinks_fail_ci_and_backfills_advance_root(self):
+        ci = (WORKFLOWS / "metadata-ci.yml").read_text(encoding="utf-8")
+        collaboration = (WORKFLOWS / "collaboration.yml").read_text(encoding="utf-8")
+        self.assertIn('echo "::error::meta/$year gitlink', ci)
+        self.assertEqual(collaboration.count('python3 tools/advance_year_gitlink.py'), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

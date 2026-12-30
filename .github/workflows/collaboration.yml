@@ -114,13 +114,14 @@ jobs:
             git -C "${meta_dir}" add -A
             if git -C "${meta_dir}" diff --cached --quiet; then
               echo "no Bilibili candidates added for ${year}"
-              exit 0
+            else
+              git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
+              owner="${GITHUB_REPOSITORY_OWNER}"
+              push_url="https://x-access-token:${META_SYNC_TOKEN}@github.com/${owner}/anifin-meta-${year}.git"
+              git -C "${meta_dir}" -c http.version=HTTP/1.1 push -q "${push_url}" HEAD:refs/heads/main
+              echo "anifin-meta-${year} pushed: $(git -C "${meta_dir}" rev-parse HEAD)"
             fi
-            git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
-            owner="${GITHUB_REPOSITORY_OWNER}"
-            push_url="https://x-access-token:${META_SYNC_TOKEN}@github.com/${owner}/anifin-meta-${year}.git"
-            git -C "${meta_dir}" -c http.version=HTTP/1.1 push -q "${push_url}" HEAD:refs/heads/main
-            echo "anifin-meta-${year} pushed: $(git -C "${meta_dir}" rev-parse HEAD)"
+            python3 tools/advance_year_gitlink.py "${year}"
             exit 0
           fi
           if [[ -n "${INPUT_BACKFILL_YEAR}" ]]; then
@@ -129,6 +130,9 @@ jobs:
               bf_args+=(--apply --push)
             fi
             python3 tools/backfill_untranslated.py "${bf_args[@]}"
+            if [[ "${INPUT_DRY_RUN}" == "false" ]]; then
+              python3 tools/advance_year_gitlink.py "${INPUT_BACKFILL_YEAR}"
+            fi
             exit 0
           fi
           args=(--mode collaboration)

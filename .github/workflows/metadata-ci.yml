@@ -45,7 +45,7 @@ jobs:
               head="$(git -C "$path" rev-parse HEAD 2>/dev/null || true)"
               remote="$(git -C "$path" ls-remote origin refs/heads/main | awk 'NR==1 {print $1}')"
               [[ -n "$head" && -n "$remote" ]] || { echo "::warning::无法验证 submodule $path 的 main commit"; continue; }
-              [[ "$head" == "$remote" ]] || echo "::warning::meta/$year gitlink $head 落后 main $remote"
+              [[ "$head" == "$remote" ]] || echo "::error::meta/$year gitlink $head 与年度仓 main $remote 不一致"
               media_sha="$(git -C "$path" ls-tree HEAD media | awk '$1=="160000" {print $3}')"
               if [[ -z "$media_sha" ]]; then
                 echo "::warning::meta/$year/media 不是有效的 media submodule gitlink"
