@@ -69,7 +69,7 @@ def align(root: Path, attempts: int = MAX_ATTEMPTS) -> dict[str, str]:
     last: dict[str, str] = {}
     for attempt in range(1, attempts + 1):
         git(root, "fetch", "--no-tags", "origin", "master")
-        git(root, "reset", "--hard", "origin/master")
+        git(root, "reset", "--hard", "FETCH_HEAD")
         last = align_once(root)
         if not last:
             print("all metadata gitlinks already match remote main")
@@ -92,7 +92,7 @@ def align(root: Path, attempts: int = MAX_ATTEMPTS) -> dict[str, str]:
             sha = remote_main(annual)
             if not sha:
                 continue
-            tree = git(root, "ls-tree", "origin/master", f"meta/{key}").split()
+            tree = git(root, "ls-tree", "FETCH_HEAD", f"meta/{key}").split()
             if len(tree) < 3 or tree[2] != sha:
                 mismatched[key] = sha
         if not mismatched:
