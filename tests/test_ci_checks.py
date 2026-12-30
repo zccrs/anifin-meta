@@ -14,6 +14,20 @@ spec.loader.exec_module(ci_checks)
 
 
 class SeriesChecksTest(unittest.TestCase):
+    def test_title_season_marker_with_no_series_fields_warns(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([{"path": "a/tvshow.nfo", "series_id": "", "series_title": "",
+                               "season_number": "", "season_label": "", "title": "辛普森一家 第二十九季"}])
+        self.assertTrue(any("title contains season marker" in warning and "<series_id>" in warning
+                            and "<series_title>" in warning and "<season_number>" in warning
+                            for warning in checks.warnings))
+
+    def test_chinese_title_season_mismatch_is_error_even_without_series_fields(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([{"path": "a/tvshow.nfo", "series_id": "", "series_title": "",
+                               "season_number": "2", "season_label": "", "title": "作品 第三季"}])
+        self.assertTrue(any("season_number 2 does not match title" in error for error in checks.errors))
+
     def test_title_siblings_require_one_non_work_series_id(self):
         checks = ci_checks.Checks(Path("."))
         checks._check_series([

@@ -22,8 +22,9 @@ EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
 EPISODE_SEASON = re.compile(r" - S(\d{2})E\d{2,3}\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
 WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
-PART_OR_SPECIAL = re.compile(r"(?:第\s*[二2]部分|第\s*\d+部分|part\s*\d+|NHK|特别篇|特別編|特别篇)", re.IGNORECASE)
+PART_OR_SPECIAL = re.compile(r"(?:第\s*[二2]部分|第\s*\d+部分|part\s*\d+|上篇|下篇|上部|下部|NHK|特别篇|特別編|特别篇)", re.IGNORECASE)
 SEASON_LABEL_NUMBER = re.compile(r"第\s*([0-9一二三四五六七八九十]+)\s*季")
+TITLE_SEASON_HINT = re.compile(r"(?:第\s*[0-9一二三四五六七八九十]+\s*(?:季|期|部分)|\bSeason\s*\d+\b|\bS\d{1,2}\b)", re.IGNORECASE)
 SERIES_ID_MISSING_ALLOWLIST = {
     "我爱我": ("TMDB IDs 16941 and 106840 identify separate season-level records; "
                 "no shared series-level TMDB/TVDB ID is verified."),
@@ -43,9 +44,12 @@ def season_ordinal(value: str) -> int | None:
                "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
     if token in chinese:
         return chinese[token]
-    if "十" in token and len(token) == 2:
-        tens = chinese.get(token[0], 1)
-        ones = chinese.get(token[1], 0)
+    if token == "十":
+        return 10
+    if "十" in token and len(token) <= 3:
+        left, _, right = token.partition("十")
+        tens = chinese.get(left, 1) if left else 1
+        ones = chinese.get(right, 0) if right else 0
         return tens * 10 + ones
     return None
 
@@ -277,6 +281,23 @@ class Checks:
         return 1 if self.errors else 0
 
     def _check_series(self, records: list[dict]) -> None:
+        # Catch records that have no grouping fields at all. These legacy records
+        # otherwise disappear before the sibling-series checks below can see them.
+        for rec in records:
+            title = rec.get("title", "")
+            hint = TITLE_SEASON_HINT.search(title)
+            if not hint:
+                continue
+            missing = [tag for tag, key in (("series_id", "series_id"),
+                                             ("series_title", "series_title"),
+                                             ("season_number", "season_number"))
+                       if not rec.get(key)]
+            if missing:
+                self.warn(f"{rec['path']}: title contains season marker {hint.group(0)!r} but missing <{'>, <'.join(missing)}>")
+            title_number = season_ordinal(title)
+            number = rec.get("season_number", "")
+            if title_number and number.isdigit() and int(number) != title_number:
+                self.error(f"{rec['path']}: season_number {number} does not match title {title!r}")
         # Group explicitly named series first. The title fallback catches legacy records
         # whose series_id is absent, provided they declare a numbered season.
         groups: dict[str, list[dict]] = {}
