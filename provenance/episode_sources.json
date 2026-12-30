@@ -1,5 +1,5 @@
 {
-  "count": 3959,
+  "count": 3960,
   "entries": [
     {
       "episode": 1,
@@ -4433,13 +4433,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 6,
+      "sources": 5,
       "work_id": "70cf6a42bb33"
     },
     {
@@ -4450,13 +4449,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 6,
+      "sources": 5,
       "work_id": "70cf6a42bb33"
     },
     {
@@ -9168,12 +9166,11 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 4,
       "work_id": "b5ebbf1f3f10"
     },
     {
@@ -13516,11 +13513,12 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 19,
       "work_id": "9bb01ed24a51"
     },
     {
@@ -13883,12 +13881,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 10,
+      "sources": 11,
       "work_id": "70cf6a42bb33"
     },
     {
@@ -45844,13 +45843,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 23,
+      "sources": 17,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45861,12 +45859,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 18,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45883,7 +45882,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 23,
+      "sources": 18,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45894,13 +45893,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 17,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45917,7 +45915,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 20,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45934,7 +45932,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 22,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45945,13 +45943,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 21,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45962,13 +45959,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 21,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -45985,7 +45981,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 22,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -46002,7 +45998,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 22,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -46036,7 +46032,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 19,
       "work_id": "93d6f98f7c81"
     },
     {
@@ -57837,6 +57833,19 @@
       "source": "public-rss",
       "sources": 1,
       "work_id": "615679b7ad53"
+    },
+    {
+      "episode": 6,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/雪中悍刀行 (2026)/Season 01/雪中悍刀行 - S01E06.sources.json",
+      "season": 1,
+      "sites": [
+        "bilibili",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 4,
+      "work_id": "6a4bc2338a8e"
     }
   ],
   "kind": "episode_sources",
