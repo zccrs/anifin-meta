@@ -17,7 +17,7 @@ class SeriesChecksTest(unittest.TestCase):
             {"path": "a/tvshow.nfo", "series_id": "", "series_title": "Series", "season_number": "1", "season_label": "第一季"},
             {"path": "b/tvshow.nfo", "series_id": "0123456789ab", "series_title": "Series", "season_number": "2", "season_label": "第二季"},
         ])
-        self.assertTrue(any("missing series_id" in e for e in checks.errors))
+        self.assertTrue(any("missing series_id" in e for e in checks.warnings))
         self.assertTrue(any("looks like work id" in e for e in checks.errors))
 
     def test_duplicate_season_number_is_error(self):
@@ -28,6 +28,22 @@ class SeriesChecksTest(unittest.TestCase):
             {**base, "path": "b/tvshow.nfo", "season_number": "2"},
         ])
         self.assertTrue(any("duplicate season_number 2" in e for e in checks.errors))
+
+    def test_split_part_with_same_season_number_is_not_duplicate(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series", "season_number": "2", "season_label": "第二季", "title": "Series 第二季"},
+            {"path": "b/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series", "season_number": "2", "season_label": "第二季", "title": "Series 第二季 第2部分"},
+        ])
+        self.assertFalse(any("duplicate season_number" in e for e in checks.errors))
+
+    def test_season_label_must_match_number(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series", "season_number": "2", "season_label": "第三季", "title": "Series"},
+            {"path": "b/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series", "season_number": "3", "season_label": "第三季", "title": "Series 第三季"},
+        ])
+        self.assertTrue(any("does not match season_label" in e for e in checks.errors))
 
     def test_episode_season_must_match_directory(self):
         with tempfile.TemporaryDirectory() as tmp:

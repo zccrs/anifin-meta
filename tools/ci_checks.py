@@ -22,6 +22,8 @@ EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
 EPISODE_SEASON = re.compile(r" - S(\d{2})E\d{2,3}\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
 WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
+PART_OR_SPECIAL = re.compile(r"(?:第\s*[二2]部分|第\s*\d+部分|part\s*\d+|NHK|特别篇|特別編|特别篇)", re.IGNORECASE)
+SEASON_LABEL_NUMBER = re.compile(r"第\s*([0-9一二三四五六七八九十]+)\s*季")
 
 
 class Checks:
@@ -130,7 +132,7 @@ class Checks:
                     series_records.append({"path": rel, "dir": p.parent, "series_id": get("series_id"),
                                            "series_title": get("series_title"),
                                            "season_number": get("season_number"),
-                                           "season_label": get("season_label")})
+                                           "season_label": get("season_label"), "title": get("title")})
                     season_dir = p.parent.name
                     season_match = SEASON_DIR.fullmatch(season_dir)
                     if season_match:
@@ -248,7 +250,7 @@ class Checks:
             missing = [r["path"] for r in siblings if not r["series_id"]]
             work_ids = [r["path"] for r in siblings if r["series_id"] and WORK_ID.fullmatch(r["series_id"])]
             if missing:
-                self.error(f"series {group[0]['series_title'] or key}: missing series_id in {', '.join(missing)}")
+                self.warn(f"series {group[0]['series_title'] or key}: missing series_id in {', '.join(missing)} (canonical shared ID needs mapping)")
             if work_ids:
                 self.error(f"series {group[0]['series_title'] or key}: series_id looks like work id in {', '.join(work_ids)}")
             if len(ids) > 1:
@@ -258,11 +260,20 @@ class Checks:
             if missing_seasons:
                 self.error(f"series {group[0]['series_title'] or key}: missing/invalid season_number in {', '.join(missing_seasons)}")
             numbered = [(int(r["season_number"]), r) for r in siblings if r["season_number"].isdigit() and int(r["season_number"]) > 0]
-            seen: dict[int, str] = {}
+            seen: dict[int, tuple[str, str]] = {}
             for number, rec in numbered:
-                if number in seen:
-                    self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {seen[number]}, {rec['path']}")
-                seen[number] = rec["path"]
+                label = rec["season_label"]
+                label_match = SEASON_LABEL_NUMBER.search(label)
+                if label_match:
+                    token = label_match.group(1)
+                    chinese = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+                    label_number = int(token) if token.isdigit() else chinese.get(token)
+                    if label_number and label_number != number:
+                        self.error(f"{rec['path']}: season_number {number} does not match season_label {label!r}")
+                previous = seen.get(number)
+                if previous and not (PART_OR_SPECIAL.search(rec.get("title", "")) or PART_OR_SPECIAL.search(previous[1])):
+                    self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {previous[0]}, {rec['path']}")
+                seen[number] = (rec["path"], rec.get("title", ""))
 
     def _changed(self, rel: str) -> bool:
         if self._changed_files is not None:
