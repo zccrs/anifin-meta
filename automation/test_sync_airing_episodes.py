@@ -246,6 +246,39 @@ class AiringEpisodeTests(unittest.TestCase):
                     (1, "2020-01-01", "一"), (2, "2020-01-08", "二")])):
                 self.assertEqual(SA.sync_work(work, TODAY, root=root, writes={}, tracked=tracked), 0)
 
+    def test_sync_work_translates_new_episode_and_preserves_existing_chinese(self):
+        work = make_work([{"ep": 1, "name": "已有中文", "plot": "现有简介", "aired": "2020-01-01"}])
+        api = type("API", (), {"translate_field": lambda self, text: (
+            {"日本語の話": "日文集名译文", "日本語のあらすじ": "日文简介译文"}.get(text, text), False)})()
+        with patch.object(SA, "_tmdb_new", return_value=[{
+                "ep": 2, "name": "日本語の話", "plot": "日本語のあらすじ", "aired": "2020-01-08"}]), \
+                patch.object(SA, "_bangumi_new", return_value=[]):
+            self.assertEqual(SA.sync_work(work, TODAY, api=api), 1)
+        eps = work["seasons"][0]["episodes"]
+        self.assertEqual(eps[0]["name"], "已有中文")
+        self.assertEqual(eps[0]["plot"], "现有简介")
+        self.assertEqual(eps[1]["name"], "日文集名译文")
+        self.assertEqual(eps[1]["plot"], "日文简介译文")
+        self.assertNotIn("untranslated", eps[1])
+
+    def test_sync_work_marks_untranslated_fields_when_translation_fails(self):
+        work = make_work([{"ep": 1, "name": "已有中文", "aired": "2020-01-01"}])
+
+        class BrokenAPI:
+            def translate_field(self, text):
+                if text:
+                    raise RuntimeError("translation unavailable")
+                return "", False
+
+        with patch.object(SA, "_tmdb_new", return_value=[{
+                "ep": 2, "name": "日本語の話", "plot": "日本語のあらすじ", "aired": "2020-01-08"}]), \
+                patch.object(SA, "_bangumi_new", return_value=[]):
+            self.assertEqual(SA.sync_work(work, TODAY, api=BrokenAPI()), 1)
+        ep = work["seasons"][0]["episodes"][1]
+        self.assertEqual(ep["name"], "日本語の話")
+        self.assertEqual(ep["plot"], "日本語のあらすじ")
+        self.assertEqual(ep["untranslated"], ["name", "plot"])
+
     def test_sync_work_skips_tracked_strm_but_adds_missing_nfo(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

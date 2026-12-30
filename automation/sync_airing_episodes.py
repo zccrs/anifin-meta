@@ -299,8 +299,10 @@ def _put_sidecar(root, writes, tracked, rel, data):
     return True
 
 
-def sync_work(work, today, root=None, writes=None, tracked=None):
+def sync_work(work, today, root=None, writes=None, tracked=None, api=None):
     """Append newly aired episodes to ``work``; optionally stage placeholder sidecars."""
+    if api is None:
+        api = SB.API()
     new = _tmdb_new(work, today) or _bangumi_new(work, today, root=root)
     if not new:
         return 0
@@ -331,9 +333,23 @@ def sync_work(work, today, root=None, writes=None, tracked=None):
             num = max_ep + 1
         if num in existing:
             continue
-        ep = {"ep": num, "name": item.get("name") or f"第{num}集",
-              "plot": item.get("plot") or "", "aired": item.get("aired") or "",
+        ep_name = item.get("name") or f"第{num}集"
+        ep_plot = item.get("plot") or ""
+        untranslated = []
+        translated = {}
+        for field, value in (("name", ep_name), ("plot", ep_plot)):
+            try:
+                translated[field], pending = SB._translate_field(api, value)
+            except Exception:
+                translated[field] = value
+                pending = bool(value) and not SB.chinese(value)
+            if pending:
+                untranslated.append(field)
+        ep = {"ep": num, "name": translated["name"],
+              "plot": translated["plot"], "aired": item.get("aired") or "",
               "rating": item.get("rating") or "", "thumb": ""}
+        if untranslated:
+            ep["untranslated"] = untranslated
         eps.append(ep)
         existing.add(num)
         max_ep = max(max_ep, num)
@@ -377,10 +393,11 @@ def main():
         cand = cand[:args.limit]
     tracked = MC.git_tracked_paths(root)
     writes = {}
+    api = SB.API()
     total = changed = 0
     for w in cand:
         try:
-            n = sync_work(w, today, root=root, writes=writes, tracked=tracked)
+            n = sync_work(w, today, root=root, writes=writes, tracked=tracked, api=api)
         except Exception:
             n = 0
         if n:
