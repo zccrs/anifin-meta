@@ -382,6 +382,40 @@ def run_sync(work: Path, mode: str, apply: bool, bangumi_periods=None,
         raise SystemExit("unknown mode: " + mode)
 
 
+
+def push_root_commit(root: Path, root_changes: dict, sha: str, attempts: int = 5) -> str:
+    """Push the root commit, rebasing onto concurrent master pushes if needed."""
+    for attempt in range(1, attempts + 1):
+        pushed = subprocess.run(
+            ["git", "-C", str(root), "-c", "http.version=HTTP/1.1",
+             "push", "origin", "HEAD:master"],
+            text=True, capture_output=True,
+        )
+        if pushed.returncode == 0:
+            print("root pushed", sha)
+            return sha
+        print(f"root push attempt {attempt}/{attempts} failed: {pushed.stderr.strip()[:400]}")
+        git(root, "fetch", "-q", "origin", "master")
+        rebased = subprocess.run(["git", "-C", str(root), "rebase", "FETCH_HEAD"],
+                                 text=True, capture_output=True)
+        if rebased.returncode != 0:
+            # Keep the freshly computed metadata values on conflict.
+            subprocess.run(["git", "-C", str(root), "checkout", "--theirs", "--",
+                            *sorted(root_changes)], text=True, capture_output=True)
+            subprocess.run(["git", "-C", str(root), "add", "--", *sorted(root_changes)],
+                           text=True, capture_output=True)
+            env = os.environ.copy()
+            env["GIT_EDITOR"] = "true"
+            cont = subprocess.run(["git", "-C", str(root), "rebase", "--continue"],
+                                  text=True, capture_output=True, env=env)
+            if cont.returncode != 0:
+                subprocess.run(["git", "-C", str(root), "rebase", "--abort"],
+                               text=True, capture_output=True)
+                raise RuntimeError(f"could not rebase root changes: {rebased.stderr.strip()}")
+        sha = git(root, "rev-parse", "HEAD").strip()
+    raise RuntimeError(f"could not push root master after {attempts} attempts")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=("collaboration", "airing"), required=True)
@@ -455,9 +489,9 @@ def main():
                 if args.no_push_root:
                     print("root committed (not pushed)", root_sha)
                 else:
-                    run(["git", "-C", str(root), "-c", "http.version=HTTP/1.1",
-                         "push", "origin", "HEAD:master"])
-                    print("root pushed", root_sha)
+                    root_sha = push_root_commit(root, root_changes, root_sha)
+            else:
+                print("no root changes")
         else:
             print("no root changes")
         if not args.no_publish_outbox:
