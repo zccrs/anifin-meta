@@ -14,13 +14,27 @@ spec.loader.exec_module(ci_checks)
 
 
 class SeriesChecksTest(unittest.TestCase):
-    def test_title_season_marker_with_no_series_fields_warns(self):
+    def test_title_season_marker_with_no_series_fields_errors(self):
         checks = ci_checks.Checks(Path("."))
         checks._check_series([{"path": "a/tvshow.nfo", "series_id": "", "series_title": "",
                                "season_number": "", "season_label": "", "title": "辛普森一家 第二十九季"}])
-        self.assertTrue(any("title contains season marker" in warning and "<series_id>" in warning
-                            and "<series_title>" in warning and "<season_number>" in warning
-                            for warning in checks.warnings))
+        self.assertTrue(any("title contains season marker" in error and "<series_id>" in error
+                            and "<series_title>" in error and "<season_number>" in error
+                            for error in checks.errors))
+        self.assertFalse(checks.warnings)
+
+    def test_allowlisted_missing_title_season_fields_warns_with_reason(self):
+        path = "legacy/tvshow.nfo"
+        ci_checks.SERIES_ID_MISSING_ALLOWLIST["path:" + path] = "No verified TMDB TV mapping."
+        try:
+            checks = ci_checks.Checks(Path("."))
+            checks._check_series([{"path": path, "series_id": "", "series_title": "",
+                                   "season_number": "", "season_label": "", "title": "Unknown 第二季"}])
+            self.assertFalse(checks.errors)
+            self.assertTrue(any("allowlisted unresolved" in warning and "No verified TMDB TV mapping" in warning
+                                for warning in checks.warnings))
+        finally:
+            del ci_checks.SERIES_ID_MISSING_ALLOWLIST["path:" + path]
 
     def test_chinese_title_season_mismatch_is_error_even_without_series_fields(self):
         checks = ci_checks.Checks(Path("."))
@@ -113,6 +127,7 @@ class SeriesChecksTest(unittest.TestCase):
             season.mkdir(parents=True)
             (show / "tvshow.nfo").write_text(
                 "<tv><title>Show Season 4</title><year>2026</year><plot>plot</plot>"
+                "<series_id>tmdb:123</series_id><series_title>Show</series_title>"
                 "<season_number>4</season_number><season_label>第四季</season_label></tv>"
             )
             (season / "Show - S04E01.nfo").write_text("<episodedetails><title>x</title><season>4</season></episodedetails>")

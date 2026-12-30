@@ -30,6 +30,50 @@ SERIES_ID_MISSING_ALLOWLIST = {
                 "no shared series-level TMDB/TVDB ID is verified."),
     "猫猫的呢喃": ("TMDB series lookup has no verified series ID (tmdb_ids source=fail); "
                    "Bangumi 707667 is not an allowed series_id namespace under the current policy."),
+    "path:meta/2011/动漫/2011年-冬季番/吸血丸 第二期 (2011)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 吸血丸 第二期 (Bangumi 46078); retain warning until a verified series mapping is added.",
+    "path:meta/2011/动漫/2011年-冬季番/银河铁道999 超越时空的能量之旅 第2季 (2011)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 银河铁道999 超越时空的能量之旅 第2季 (Bangumi 485622); retain warning until a verified series mapping is added.",
+    "path:meta/2011/动漫/2011年-夏季番/好帅好可爱宣言! 第2期 (2011)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 好帅好可爱宣言! 第2期 (Bangumi 20528); retain warning until a verified series mapping is added.",
+    "path:meta/2011/动漫/2011年-秋季番/产品用途拟人化剧场 pure skin jelly 滋润的众人 第二季 (2011)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 产品用途拟人化剧场 pure skin jelly 滋润的众人 第二季 (Bangumi 210763); retain warning until a verified series mapping is added.",
+    "path:meta/2011/动漫/2011年-秋季番/拖线狂想曲第三季 (2011)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 拖线狂想曲第三季 (Bangumi 111249); retain warning until a verified series mapping is added.",
+    "path:meta/2012/动漫/2012年-夏季番/Bad Days Season 1 (2012)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 糟糕日子 第一季 (Bangumi 77084); retain warning until a verified series mapping is added.",
+    "path:meta/2013/动漫/2013年-冬季番/Bad Days Season 2 (2013)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 糟糕的一天 第二季 (Bangumi 77085); retain warning until a verified series mapping is added.",
+    "path:meta/2013/动漫/2013年-春季番/一千零一夜 第二季 (2013)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 一千零一夜 第二季 (Bangumi 713895); retain warning until a verified series mapping is added.",
+    "path:meta/2014/动漫/2014年-夏季番/蛋计划 第一季 (2014)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 蛋计划 第一季 (Bangumi 582445); retain warning until a verified series mapping is added.",
+    "path:meta/2014/动漫/2014年-秋季番/大吉成长记 第一季 (2014)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 大吉成长记 第一季 (Bangumi 630315); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-冬季番/WASIMO 第二季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for WASIMO 第二季 (Bangumi 183496); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-冬季番/美食大冒险 第二季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 美食大冒险 第二季 (Bangumi 452017); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/5.5频道 第二季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 5.5频道 第二季 (Bangumi 238441); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/乐高：生化战士 第二季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 乐高：生化战士 第二季 (Bangumi 559862); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/探险活宝 第六季短篇 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 探险活宝 第六季短篇 (Bangumi 200548); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/新大头儿子和小头爸爸 第三季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 新大头儿子和小头爸爸 第三季 (Bangumi 566082); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/气球狗迪尼 第二期 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 气球狗迪尼 第二期 (Bangumi 132770); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/泡芙小姐 第六季 感爱季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 泡芙小姐 第六季 感爱季 (Bangumi 207416); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/海底小纵队 第四季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 海底小纵队 第四季 (Bangumi 640917); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-夏季番/爆笑星际 第四季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 爆笑星际 第四季 (Bangumi 230900); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-春季番/反斗小王子 第18季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 反斗小王子 第18季 (Bangumi 416208); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-春季番/土豆侠 第二季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 土豆侠 第二季 (Bangumi 696164); retain warning until a verified series mapping is added.",
+    "path:meta/2015/动漫/2015年-春季番/螺丝钉 第三季 (2015)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 螺丝钉 第三季 (Bangumi 658356); retain warning until a verified series mapping is added.",
+    "path:meta/2016/动漫/2016年-冬季番/火线小剧场 第一季 (2016)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 火线小剧场 第一季 (Bangumi 205534); retain warning until a verified series mapping is added.",
+    "path:meta/2016/动漫/2016年-夏季番/私たち、らくろじ部！ 2期 (2016)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 我们是乐逻部！第2期 (Bangumi 259628); retain warning until a verified series mapping is added.",
+    "path:meta/2016/动漫/2016年-春季番/忍者乱太郎 第24季 (2016)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 忍者乱太郎 第24季 (Bangumi 180288); retain warning until a verified series mapping is added.",
+    "path:meta/2016/动漫/2016年-春季番/快递侠 第二季 (2016)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 快递侠 第二季 (Bangumi 185211); retain warning until a verified series mapping is added.",
+    "path:meta/2016/动漫/2016年-春季番/爆笑星际2 第五季 (2016)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 爆笑星际2 第五季 (Bangumi 230901); retain warning until a verified series mapping is added.",
+    "path:meta/2016/动漫/2016年-秋季番/猪迪克之古怪岛大冒险 第1季 (2016)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 猪迪克之古怪岛大冒险 第1季 (Bangumi 248886); retain warning until a verified series mapping is added.",
+    "path:meta/2017/动漫/2017年-冬季番/Mickey and the Roadster Racers Season 1 (2017)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 米奇妙妙车队 第一季 (Bangumi 709294); retain warning until a verified series mapping is added.",
+    "path:meta/2017/动漫/2017年-冬季番/天降美食 第一季 (2017)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 天降美食 第一季 (Bangumi 530442); retain warning until a verified series mapping is added.",
+    "path:meta/2017/动漫/2017年-夏季番/成为英雄吧 第一季 (2017)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 成为英雄吧 第一季 (Bangumi 627297); retain warning until a verified series mapping is added.",
+    "path:meta/2017/动漫/2017年-春季番/恶搞柴犬 第二季 (2017)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 恶搞柴犬 第二季 (Bangumi 313063); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-夏季番/Gabby's Dollhouse Season 2 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 盖比的娃娃屋 第二季 (Bangumi 736304); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-夏季番/The Casagrandes Season 3 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 卡萨格兰德一家 第三季 (Bangumi 736237); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-夏季番/吃鸡大作战 第4季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 吃鸡大作战 第4季 (Bangumi 340940); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-夏季番/派乐萌奇 第三季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 派乐萌奇 第三季 (Bangumi 656872); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-春季番/Trash Truck Season 2 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 小汉克和垃圾车 第二季 (Bangumi 736329); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-春季番/あはれ！名作くん シーズン6 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 做得很好！名作君 第六季 (Bangumi 663691); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-春季番/动物合唱团 第二季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 动物合唱团 第二季 (Bangumi 469995); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-春季番/小马宝莉之魔力新世界 第二季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 小马宝莉之魔力新世界 第二季 (Bangumi 419826); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-春季番/未來宅急便 第一季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 未來宅急便 第一季 (Bangumi 497258); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-春季番/迷你小洞 第1季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 迷你小洞 第1季 (Bangumi 490300); retain warning until a verified series mapping is added.",
+    "path:meta/2021/动漫/2021年-秋季番/面包理发店第三季 (2021)/tvshow.nfo": "No unique TMDB TV series ID is available from the existing Bangumi mapping for 面包理发店第三季 (Bangumi 544905); retain warning until a verified series mapping is added.",
 }
 
 
@@ -293,7 +337,20 @@ class Checks:
                                              ("season_number", "season_number"))
                        if not rec.get(key)]
             if missing:
-                self.warn(f"{rec['path']}: title contains season marker {hint.group(0)!r} but missing <{'>, <'.join(missing)}>")
+                path_keys = ["path:" + rec["path"]]
+                # Annual repositories run the same checker with paths relative to
+                # the year repo, while root Metadata CI sees meta/<year>/... paths.
+                if self.root.name.isdigit() and len(self.root.name) == 4:
+                    path_keys.append("path:meta/" + self.root.name + "/" + rec["path"])
+                reason = next((SERIES_ID_MISSING_ALLOWLIST[k] for k in path_keys
+                               if k in SERIES_ID_MISSING_ALLOWLIST), None)
+                if not reason and rec.get("series_title"):
+                    reason = SERIES_ID_MISSING_ALLOWLIST.get(rec["series_title"])
+                message = f"{rec['path']}: title contains season marker {hint.group(0)!r} but missing <{'>, <'.join(missing)}>"
+                if reason:
+                    self.warn(message + f"; allowlisted unresolved: {reason}")
+                else:
+                    self.error(message)
             title_number = season_ordinal(title)
             number = rec.get("season_number", "")
             if title_number and number.isdigit() and int(number) != title_number:
@@ -350,6 +407,8 @@ class Checks:
                     self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {previous[0]}, {rec['path']}")
                 seen[number] = (rec["path"], rec.get("title", ""))
         for title, reason in SERIES_ID_MISSING_ALLOWLIST.items():
+            if title.startswith("path:"):
+                continue  # reported with the missing-field annotation above
             if any(rec["series_title"] == title and not rec["series_id"] for rec in records):
                 self.warn(f"series {title}: series_id allowlisted as unresolved: {reason}")
 
