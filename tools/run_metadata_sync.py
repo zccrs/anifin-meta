@@ -111,8 +111,26 @@ def merge_catalogs(root: Path, years):
     return {"count": len(works), "works": works}
 
 
+def refresh_year_submodules(root: Path, years):
+    """Use each annual repo's current origin/main before building a sync tree."""
+    for year in years:
+        src = root / "meta" / year
+        if not (src / ".git").exists():
+            # Static fixture trees and incomplete local checkouts have no remote ref.
+            continue
+        dirty = git(src, "status", "--porcelain").strip()
+        if dirty:
+            raise RuntimeError(f"meta/{year} has local changes; refusing to replace its checkout before sync")
+        git(src, "fetch", "--no-tags", "origin", "main")
+        current = git(src, "rev-parse", "HEAD").strip()
+        latest = git(src, "rev-parse", "FETCH_HEAD").strip()
+        if current != latest:
+            git(src, "checkout", "--detach", latest)
+
+
 def assemble_work(root: Path, work: Path):
     years = root_submodule_years(root)
+    refresh_year_submodules(root, years)
     work.mkdir(parents=True, exist_ok=True)
     copy_global(root, work)
     for y in years:

@@ -40,6 +40,62 @@ class RunMetadataSyncTest(unittest.TestCase):
         subprocess.run(["git", "-C", str(root), "commit", "-qm", "gitlinks"], check=True)
         return root
 
+    def test_assemble_work_refreshes_annual_main_before_merging_catalogs(self):
+        mod = load_tool()
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        base = Path(tmp.name)
+        remote = base / "annual.git"
+        subprocess.run(["git", "init", "--bare", "-q", "-b", "main", str(remote)], check=True)
+        seed = base / "seed"
+        subprocess.run(["git", "init", "-q", "-b", "main", str(seed)], check=True)
+        git_seed = lambda *args: subprocess.run(
+            ["git", "-C", str(seed), *args], check=True, text=True,
+            stdout=subprocess.PIPE, stderr=subprocess.STDOUT).stdout
+        git_seed("config", "user.email", "t@example.com")
+        git_seed("config", "user.name", "t")
+        old_path = "动漫/2026年-冬季番/猫猫的呢喃 (2026)"
+        (seed / old_path).mkdir(parents=True)
+        (seed / old_path / "tvshow.nfo").write_text("<tv/>")
+        (seed / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({
+            "count": 2,
+            "works": [
+                {"id": "deleted-placeholder", "year": 2026, "path": old_path},
+                {"id": "kept-work", "year": 2026, "path": "动漫/2026年-秋季番/保留作品 (2026)"},
+            ],
+        }, ensure_ascii=False).encode()))
+        git_seed("add", "-A")
+        git_seed("commit", "-qm", "catalog with placeholder")
+        git_seed("remote", "add", "origin", str(remote))
+        git_seed("push", "-q", "-u", "origin", "main")
+
+        root = base / "root"
+        annual = root / "meta" / "2026"
+        annual.parent.mkdir(parents=True)
+        subprocess.run(["git", "clone", "-q", str(remote), str(annual)], check=True)
+
+        # The latest annual main removes the placeholder work and its directory.
+        git_seed("rm", "-qr", old_path)
+        (seed / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({
+            "count": 1,
+            "works": [{"id": "kept-work", "year": 2026,
+                       "path": "动漫/2026年-秋季番/保留作品 (2026)"}],
+        }, ensure_ascii=False).encode()))
+        git_seed("add", "catalog.json.gz")
+        git_seed("commit", "-qm", "remove placeholder from catalog")
+        git_seed("push", "-q", "origin", "main")
+
+        work = base / "work"
+        with patch.object(mod, "root_submodule_years", return_value=["2026"]):
+            mod.assemble_work(root, work)
+        merged = json.loads(gzip.decompress((work / "catalog.json.gz").read_bytes()))
+        self.assertEqual(merged["count"], 1)
+        self.assertEqual([item["id"] for item in merged["works"]], ["kept-work"])
+        self.assertFalse((work / old_path).exists())
+        self.assertEqual(git_seed("rev-parse", "HEAD").strip(),
+                         subprocess.run(["git", "-C", str(annual), "rev-parse", "HEAD"],
+                                        check=True, text=True, stdout=subprocess.PIPE).stdout.strip())
+
     def test_classify_routes_image_to_media_and_stat_to_meta(self):
         mod = load_tool()
         root = self.make_root()
