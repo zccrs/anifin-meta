@@ -127,7 +127,12 @@ def safe_title(value):
 
 
 def chinese(value):
-    return bool(re.search(r"[\u3400-\u9fff]", value or "")) and not re.search(r"[\u3040-\u30ff]", value or "")
+    text = str(value or "")
+    cjk = len(re.findall(r"[\u3400-\u9fff]", text))
+    if not cjk:
+        return False
+    kana = len(re.findall(r"[\u3040-\u30ff\u31f0-\u31ff]", text))
+    return kana == 0 or (cjk >= 8 and cjk >= kana * 2)
 
 
 def has_chinese_text(value):

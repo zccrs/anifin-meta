@@ -19,6 +19,15 @@ from pathlib import Path
 LATIN = re.compile(r"^[\W\d_]*[A-Za-z][A-Za-z\W\d_]*$", re.UNICODE)
 KANA = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff]")
 CHINESE = re.compile(r"[\u3400-\u9fff]")
+
+
+def is_chinese_text(value: str) -> bool:
+    text = str(value or "")
+    cjk = len(CHINESE.findall(text))
+    if not cjk:
+        return False
+    kana = len(KANA.findall(text))
+    return kana == 0 or (cjk >= 8 and cjk >= kana * 2)
 EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
 EPISODE_SEASON = re.compile(r" - S(\d{2})E\d{2,3}\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
@@ -320,7 +329,7 @@ class Checks:
                 if changed_only and self._changed(rel):
                     for key in ("title", "plot"):
                         value = fields.get(key, "")
-                        if value and (KANA.search(value) or (LATIN.fullmatch(value) and not CHINESE.search(value))):
+                        if value and not is_chinese_text(value) and (KANA.search(value) or LATIN.fullmatch(value)):
                             self.warn(f"翻译疑似未完成 ({key}): {rel}")
             elif p.name.endswith(".sources.json"):
                 try:

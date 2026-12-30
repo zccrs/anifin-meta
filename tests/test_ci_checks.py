@@ -203,6 +203,13 @@ class SeriesChecksTest(unittest.TestCase):
             self.assertEqual(checks.run("meta", False), 0)
             self.assertFalse(any("filename season" in e for e in checks.errors))
 
+    def test_is_chinese_text_matches_sync_bangumi_rule(self):
+        self.assertTrue(ci_checks.is_chinese_text("角色原案由羽音たらく负责，讲述了夏日里的青春故事。"))
+        self.assertFalse(ci_checks.is_chinese_text("日本語の説明"))
+        self.assertFalse(ci_checks.is_chinese_text("ある日、少女は不思議な世界へ旅立つ。"))
+        self.assertFalse(ci_checks.is_chinese_text("劇場版 魔法少女まどか☆マギカ 新編 叛逆の物語"))
+        self.assertFalse(ci_checks.is_chinese_text("English Only Title"))
+
     def test_catalog_season_number_must_match_tvshow_nfo(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

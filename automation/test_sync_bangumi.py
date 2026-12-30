@@ -567,5 +567,23 @@ class SyncTest(unittest.TestCase):
             self.assertEqual(ep.get("untranslated"), ["name", "plot"])
 
 
+    def test_chinese_detection_allows_minor_kana_and_rejects_japanese(self):
+        # Pure Chinese & Chinese with minor kana/Japanese proper nouns
+        self.assertTrue(S.chinese("在盛夏等待"))
+        self.assertTrue(S.chinese("角色原案由羽音たらく负责，讲述了夏日里的青春故事。"))
+        self.assertTrue(S.chinese("脚本：花田十辉 分镜：おざわかずひろ 演出：阿部雅司 作画监督：中田正彦"))
+        # Boundary: short Japanese phrase with few kana must still be rejected
+        self.assertFalse(S.chinese("日本語の説明"))  # 5 cjk (< 8), 1 kana
+        self.assertFalse(S.chinese("神之雷（いかずち）"))  # 3 cjk, 4 kana
+        # Genuine Japanese sentences & kanji-heavy Japanese titles
+        self.assertFalse(S.chinese("ある日、少女は不思議な世界へ旅立つ。"))
+        self.assertFalse(S.chinese("魔法少女まどか☆マギカ"))
+        self.assertFalse(S.chinese("劇場版 魔法少女まどか☆マギカ 新編 叛逆の物語"))
+        # Pure kana, English, empty
+        self.assertFalse(S.chinese("あいうえお"))
+        self.assertFalse(S.chinese("Fate/Zero Remix I"))
+        self.assertFalse(S.chinese(""))
+
+
 if __name__ == "__main__":
     unittest.main()
