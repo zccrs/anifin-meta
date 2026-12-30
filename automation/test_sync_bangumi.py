@@ -183,6 +183,42 @@ class SyncTest(unittest.TestCase):
             again, _ = S.sync(root, FakeAPI(), dt.date(2026, 12, 1), **opts)
             self.assertEqual(again, {})
 
+    def test_historical_subject_includes_undated_episodes(self):
+        class UndatedAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 549976, "name": "Family Guy Season 23",
+                         "name_cn": "恶搞之家 第二十三季", "platform": "TV",
+                         "date": "2025-02-16", "summary": "简介",
+                         "tags": [{"name": "欧美"}], "rating": {},
+                         "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": 1, "ep": 1, "airdate": "", "name": "第一集", "desc": ""},
+                        {"id": 2, "ep": 2, "airdate": "", "name": "第二集", "desc": ""}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, _ = S.sync(root, UndatedAPI(), dt.date(2026, 12, 30),
+                               tracked=set(), periods=[(2025, 3)])
+            work = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]
+            self.assertEqual(work["episodes"], 2)
+            self.assertEqual([e["aired"] for e in work["seasons"][0]["episodes"]], ["", ""])
+
+    def test_current_year_subject_skips_undated_episodes(self):
+        class UndatedAPI(FakeAPI):
+            def episodes(self, subject):
+                return [{"id": 1, "ep": 1, "airdate": "", "name": "第一集", "desc": ""}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, _ = S.sync(root, UndatedAPI(), dt.date(2026, 12, 30),
+                               tracked=set(), periods=[(2026, 3)])
+            work = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]
+            self.assertEqual(work["episodes"], 0)
+            self.assertEqual(work["seasons"][0]["episodes"], [])
+
     def test_episode_number_prefers_season_ep_over_cumulative_sort(self):
         raw = {"ep": 12, "sort": 37, "airdate": "2026-12-27", "name": "私の彼氏は"}
         episodes = [{"ep": i, "sort": 25 + i} for i in range(1, 13)]

@@ -384,20 +384,26 @@ def episode_number(raw, episodes=None):
     return sort
 
 
-def source_episode(api, raw, today, episodes=None):
+def source_episode(api, raw, today, episodes=None, allow_undated=False):
     n = episode_number(raw, episodes)
     if not n:
         return None
-    try:
-        aired = dt.date.fromisoformat(str(raw.get("airdate") or ""))
-    except (ValueError, TypeError):
-        return None
-    if aired > today:
+    aired_text = str(raw.get("airdate") or "").strip()
+    if aired_text:
+        try:
+            aired = dt.date.fromisoformat(aired_text)
+        except (ValueError, TypeError):
+            return None
+        if aired > today:
+            return None
+    elif allow_undated:
+        aired = None
+    else:
         return None
     name = raw.get("name_cn") or raw.get("name") or f"第 {n} 集"
     plot = raw.get("desc") or ""
     rating = (raw.get("rating") or {}).get("score") if isinstance(raw.get("rating"), dict) else ""
-    out = {"ep": n, "name": "", "plot": "", "aired": aired.isoformat(),
+    out = {"ep": n, "name": "", "plot": "", "aired": aired.isoformat() if aired else "",
            "rating": str(rating or ""), "thumb": ""}
     untranslated = []
     value, pending = _translate_field(api, name)
@@ -793,7 +799,12 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                 number = episode_number(raw, raw_eps)
                 if not number or number in existing:
                     continue
-                ep = source_episode(api, raw, today, raw_eps)
+                try:
+                    subject_year = int(str(subject.get("date") or "0")[:4])
+                except ValueError:
+                    subject_year = 0
+                ep = source_episode(api, raw, today, raw_eps,
+                                    allow_undated=0 < subject_year < today.year)
                 if not ep or ep["ep"] in existing or ep["ep"] in seen:
                     continue
                 sig = episode_signature(ep)
