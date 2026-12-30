@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 26,
   "entries": [
     {
       "actors": 18,
@@ -207,11 +207,38 @@
       "subject_id": 350610,
       "with_image": 2,
       "work_id": "099b55c77c09"
+    },
+    {
+      "actors": 1,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2025年-冬季番/哈莉·奎茵 第五季 (2025)/cast.json",
+      "source": "bangumi",
+      "subject_id": 465871,
+      "with_image": 1,
+      "work_id": "0296c2109969"
+    },
+    {
+      "actors": 11,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2025年-秋季番/魔法俏佳人：魔法再现 (2025)/cast.json",
+      "source": "bangumi",
+      "subject_id": 625026,
+      "with_image": 11,
+      "work_id": "04b24200bbc9"
+    },
+    {
+      "actors": 7,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2022年-秋季番/星球大战：绝地传说 (2022)/cast.json",
+      "source": "bangumi",
+      "subject_id": 385317,
+      "with_image": 7,
+      "work_id": "09a5cd8288e1"
     }
   ],
   "kind": "bangumi_cast",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
