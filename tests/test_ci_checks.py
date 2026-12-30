@@ -23,6 +23,14 @@ class SeriesChecksTest(unittest.TestCase):
                             for error in checks.errors))
         self.assertFalse(checks.warnings)
 
+    def test_changed_only_skips_unchanged_missing_title_fields(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._changed_only = True
+        checks._changed_files = set()
+        checks._check_series([{"path": "old/tvshow.nfo", "series_id": "", "series_title": "",
+                               "season_number": "", "season_label": "", "title": "Unknown 第二季"}])
+        self.assertFalse(checks.errors)
+
     def test_allowlisted_missing_title_season_fields_warns_with_reason(self):
         path = "legacy/tvshow.nfo"
         ci_checks.SERIES_ID_MISSING_ALLOWLIST["path:" + path] = "No verified TMDB TV mapping."

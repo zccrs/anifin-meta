@@ -105,6 +105,7 @@ class Checks:
         self.warnings: list[str] = []
         self._media_warning_emitted = False
         self._changed_files: set[str] | None = None
+        self._changed_only = False
 
     def media_ready(self) -> bool:
         media = self.root / "media"
@@ -168,6 +169,7 @@ class Checks:
         return obj
 
     def run(self, mode: str, changed_only: bool) -> int:
+        self._changed_only = changed_only
         cat = self.catalog() if mode != "media" else None
         series_records = []
         episode_season_checks: list[tuple[Path, str, int, int | None]] = []
@@ -336,6 +338,8 @@ class Checks:
                                              ("series_title", "series_title"),
                                              ("season_number", "season_number"))
                        if not rec.get(key)]
+            if missing and self._changed_only and not self._changed(rec["path"]):
+                missing = []  # historical gap; enforce this rule when that NFO changes
             if missing:
                 path_keys = ["path:" + rec["path"]]
                 # Annual repositories run the same checker with paths relative to
