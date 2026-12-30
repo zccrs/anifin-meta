@@ -19,6 +19,9 @@ LATIN = re.compile(r"^[\W\d_]*[A-Za-z][A-Za-z\W\d_]*$", re.UNICODE)
 KANA = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff]")
 CHINESE = re.compile(r"[\u3400-\u9fff]")
 EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
+EPISODE_SEASON = re.compile(r" - S(\d{2})E\d{2,3}\.")
+SEASON_DIR = re.compile(r"^Season (\d{2})$")
+WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
 
 
 class Checks:
@@ -92,6 +95,7 @@ class Checks:
 
     def run(self, mode: str, changed_only: bool) -> int:
         cat = self.catalog() if mode != "media" else None
+        series_records = []
         for p in self.root.rglob("*"):
             if not p.is_file() or ".git" in p.parts or "media" in p.relative_to(self.root).parts[:1]:
                 continue
@@ -120,6 +124,24 @@ class Checks:
                                          if str(w.get("path") or "").strip("/") == nfo_dir), None)
                     if catalog_work and catalog_work.get("tmdb") and not fields.get("tmdbid"):
                         self.error(f"{rel}: catalog has TMDB id but NFO is missing <tmdbid>")
+                if p.name == "tvshow.nfo":
+                    get = lambda tag: next(((n.text or "").strip() for n in tree.getroot().iter()
+                                             if n.tag.lower() == tag), "")
+                    series_records.append({"path": rel, "dir": p.parent, "series_id": get("series_id"),
+                                           "series_title": get("series_title"),
+                                           "season_number": get("season_number"),
+                                           "season_label": get("season_label")})
+                    season_dir = p.parent.name
+                    season_match = SEASON_DIR.fullmatch(season_dir)
+                    if season_match:
+                        sn = get("season_number")
+                        if sn and (not sn.isdigit() or int(sn) != int(season_match.group(1))):
+                            self.error(f"{rel}: season_number {sn!r} does not match directory {season_dir}")
+                else:
+                    season_match = SEASON_DIR.fullmatch(p.parent.name)
+                    episode_match = EPISODE_SEASON.search(p.name)
+                    if season_match and episode_match and int(season_match.group(1)) != int(episode_match.group(1)):
+                        self.error(f"{rel}: filename season S{episode_match.group(1)} does not match directory {p.parent.name}")
                 if fields.get("tmdbid") and not fields["tmdbid"].isdigit():
                     self.error(f"{rel}: <tmdbid> must be numeric")
                 if fields.get("year") and not fields["year"].isdigit():
@@ -178,6 +200,12 @@ class Checks:
             elif p.suffix.lower() in (".strm", ".nfo", ".sources.json", ".danmaku.json") and "Season " in rel:
                 if not EPISODE.search(p.name):
                     self.warn(f"分集文件名未匹配 <title> - SxxExx.*: {rel}")
+                season_match = SEASON_DIR.fullmatch(p.parent.name)
+                episode_match = EPISODE_SEASON.search(p.name)
+                if season_match and episode_match and int(season_match.group(1)) != int(episode_match.group(1)):
+                    self.error(f"{rel}: filename season S{episode_match.group(1)} does not match directory {p.parent.name}")
+
+        self._check_series(series_records)
 
         # Existing media references can be out-of-tree and some media gitlinks are not initialized.
         if cat:
@@ -194,6 +222,47 @@ class Checks:
             print(f"::error::{error}")
         print(f"CI metadata checks: {len(self.errors)} error(s), {len(self.warnings)} warning(s)")
         return 1 if self.errors else 0
+
+    def _check_series(self, records: list[dict]) -> None:
+        # Group explicitly named series first. The title fallback catches legacy records
+        # whose series_id is absent, provided they declare a numbered season.
+        groups: dict[str, list[dict]] = {}
+        for rec in records:
+            sid = rec["series_id"]
+            title = rec["series_title"]
+            season = rec["season_number"]
+            if sid:
+                key = "id:" + sid
+            elif title and season.isdigit() and int(season) > 0:
+                key = "title:" + title
+            else:
+                continue
+            groups.setdefault(key, []).append(rec)
+        for key, group in groups.items():
+            title_siblings = [r for r in records if r["series_title"] and r["series_title"] == group[0]["series_title"]
+                              and r["season_number"].isdigit() and int(r["season_number"]) > 0]
+            siblings = title_siblings if len(title_siblings) > 1 else group
+            if len(siblings) < 2:
+                continue
+            ids = {r["series_id"] for r in siblings if r["series_id"]}
+            missing = [r["path"] for r in siblings if not r["series_id"]]
+            work_ids = [r["path"] for r in siblings if r["series_id"] and WORK_ID.fullmatch(r["series_id"])]
+            if missing:
+                self.error(f"series {group[0]['series_title'] or key}: missing series_id in {', '.join(missing)}")
+            if work_ids:
+                self.error(f"series {group[0]['series_title'] or key}: series_id looks like work id in {', '.join(work_ids)}")
+            if len(ids) > 1:
+                details = ", ".join(f"{r['path']}={r['series_id']}" for r in siblings if r["series_id"])
+                self.error(f"series {group[0]['series_title'] or key}: inconsistent series_id ({details})")
+            missing_seasons = [r["path"] for r in siblings if not r["season_number"].isdigit() or int(r["season_number"]) <= 0]
+            if missing_seasons:
+                self.error(f"series {group[0]['series_title'] or key}: missing/invalid season_number in {', '.join(missing_seasons)}")
+            numbered = [(int(r["season_number"]), r) for r in siblings if r["season_number"].isdigit() and int(r["season_number"]) > 0]
+            seen: dict[int, str] = {}
+            for number, rec in numbered:
+                if number in seen:
+                    self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {seen[number]}, {rec['path']}")
+                seen[number] = rec["path"]
 
     def _changed(self, rel: str) -> bool:
         if self._changed_files is not None:
