@@ -2462,11 +2462,13 @@
     },
     "0ec395887dbc": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798576813,
-      "last_refresh": 1798576813,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [],
-      "retry_after": 1798598413
+      "retry_after": 1798691914
     },
     "0f2d9e161f9e": {
       "errors": [],
@@ -5544,10 +5546,10 @@
       "retry_after": 1798502599
     },
     "20dd4a0c57d7": {
-      "attempts": 7,
+      "attempts": 8,
       "errors": [],
-      "last_attempt": 1798579081,
-      "last_refresh": 1798579081,
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [
         [
           1,
@@ -5602,7 +5604,7 @@
           13
         ]
       ],
-      "retry_after": 1799183881
+      "retry_after": 1799275114
     },
     "2110d16399a6": {
       "errors": [],
@@ -9321,10 +9323,10 @@
     "2fdaa9679411": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798579081,
-      "last_refresh": 1798579081,
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [],
-      "retry_after": 1799183881
+      "retry_after": 1798691914
     },
     "2ffb73ff7568": {
       "attempts": 4,
@@ -22537,10 +22539,13 @@
     },
     "6a4bc2338a8e": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798663153,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [],
-      "retry_after": 1798684753
+      "retry_after": 1798691914
     },
     "6af1b17370b1": {
       "attempts": 3,
@@ -30758,11 +30763,13 @@
     },
     "950e63632237": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798579081,
-      "last_refresh": 1798579081,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [],
-      "retry_after": 1799183881
+      "retry_after": 1798691914
     },
     "9533b90a9333": {
       "attempts": 4,
@@ -31314,15 +31321,10 @@
     "97c7fd445ede": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798579081,
-      "last_refresh": 1798579081,
-      "missing": [
-        [
-          2,
-          13
-        ]
-      ],
-      "retry_after": 1799183881
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
+      "missing": [],
+      "retry_after": 1798691914
     },
     "97ef4ebed726": {
       "errors": [
@@ -35048,11 +35050,13 @@
     },
     "a88e576f012c": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798576813,
-      "last_refresh": 1798576813,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [],
-      "retry_after": 1798598413
+      "retry_after": 1798691914
     },
     "a9133d5e9e61": {
       "attempts": 4,
@@ -46813,10 +46817,12 @@
       "retry_after": 1798200012
     },
     "d9b921e6febd": {
-      "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798579081,
-      "last_refresh": 1798579081,
+      "attempts": 1,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798670314,
+      "last_refresh": 1798670314,
       "missing": [
         [
           1,
@@ -46840,6 +46846,10 @@
         ],
         [
           1,
+          6
+        ],
+        [
+          1,
           7
         ],
         [
@@ -46856,10 +46866,14 @@
         ],
         [
           1,
+          11
+        ],
+        [
+          1,
           12
         ]
       ],
-      "retry_after": 1799183881
+      "retry_after": 1798691914
     },
     "d9cbab6d8878": {
       "errors": [
