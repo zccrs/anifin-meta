@@ -297,10 +297,7 @@ class Checks:
             if missing:
                 message = (f"series {group[0]['series_title'] or key}: missing series_id in "
                            f"{', '.join(missing)} (canonical shared ID needs mapping)")
-                if ids:
-                    self.error(message)
-                else:
-                    self.warn(message)
+                self.error(message)
             if work_ids:
                 self.error(f"series {group[0]['series_title'] or key}: series_id looks like work id in {', '.join(work_ids)}")
             if len(ids) > 1:
