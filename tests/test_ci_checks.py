@@ -255,5 +255,47 @@ class SeriesChecksTest(unittest.TestCase):
                 self.assertEqual(episode_fields["season"], str(number))
 
 
+class XiaoyaMatchRuleTest(unittest.TestCase):
+    def test_rule_accepts_only_anime_library_paths(self):
+        anime_candidates = [
+            "/media/每日更新/动漫/日本/2026/胆大党 (2024)",
+            "/media/115/动漫/国漫/狐妖小红娘 黄风岭 (2026)",
+        ]
+        non_anime_candidates = [
+            "/media/cat/动漫/旧镜像 (2026)",
+            "/media/115/电视剧/国产剧/大山的女儿 (2022)",
+            "/media/每日更新/电视剧/115/狐妖小红娘月红篇 (2024)",
+            "/media/电视剧/日本/相棒 (2002)",
+            "/media/PikPak/电视剧/高清剧集B/合集36/奇异镇 (2019)",
+            "/media/纪录片（已刮削）/长命百岁 (2023)",
+            "",
+        ]
+        for path in anime_candidates:
+            self.assertTrue(ci_checks.is_anime_series_path(path), path)
+        for path in non_anime_candidates:
+            self.assertFalse(ci_checks.is_anime_series_path(path), path)
+
+    def test_mock_matches_reject_live_action_and_keep_anime(self):
+        mock = {
+            "good-work": {
+                "series_path": "/media/每日更新/动漫/国漫/狐妖小红娘 黄风岭 (2026)",
+                "match": {"1:1": {"id": "a1"}},
+            },
+            "live-action-match": {
+                "series_path": "/media/每日更新/电视剧/115/狐妖小红娘月红篇 (2024)",
+                "match": {"1:1": {"id": "l1"}},
+            },
+            "unmatched-live-action": {
+                "series_path": "/media/115/电视剧/国产剧/大山的女儿 (2022)",
+                "match": {},
+            },
+        }
+        errors = ci_checks.xiaoya_match_errors(mock)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("live-action-match", errors[0])
+        self.assertIn("non-anime path", errors[0])
+        self.assertNotIn("good-work", "\n".join(errors))
+
+
 if __name__ == "__main__":
     unittest.main()

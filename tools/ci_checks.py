@@ -94,6 +94,33 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2025/动漫/2025年-秋季番/低危营地生存秀：汤姆和杰克 第二季 (2025)/tvshow.nfo": "Bangumi 条目无 bangumi_tmdb target，TMDB series ID 未验证；保留 warning。",
 }
 
+def is_anime_series_path(path: str) -> bool:
+    """Only anime-library paths are valid episodes-thumbnail sources for this metadata repo."""
+    value = str(path or "").replace("\\", "/")
+    if value.startswith("/media/cat") or "/media/cat/" in value:
+        return False
+    return "/动漫/" in value
+
+
+def xiaoya_match_errors(doc) -> list[str]:
+    """Return validation errors for xiaoya_matches.json non-anime matches."""
+    if not isinstance(doc, dict):
+        return ["xiaoya_matches.json: expected object"]
+    errors = []
+    for wid, rec in doc.items():
+        if not isinstance(rec, dict):
+            errors.append(f"xiaoya_matches.json: {wid} must be an object")
+            continue
+        if not rec.get("match"):
+            continue
+        path = str(rec.get("series_path") or "")
+        if not is_anime_series_path(path):
+            errors.append(
+                f"xiaoya_matches.json: {wid} match points to non-anime path: "
+                f"{path or '<empty>'}")
+    return errors
+
+
 WESTERN_ZERO_EPISODE_ALLOWLIST = {
     "path:meta/2023/动漫/2023年-夏季番/乐一通 第六季 (2023)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
     "path:meta/2024/动漫/2024年-秋季番/英雄联盟：双城之战 第二季 (2024)/tvshow.nfo": "Bangumi subject 无分集记录（total=0），无法计数；保留 warning。",
@@ -572,6 +599,17 @@ def main() -> int:
             failed |= bool(Checks(year).run("meta", args.changed_only))
         for warning in western_year_gap_warnings(root):
             print(f"::warning::{warning}")
+        xiaoya = root / "xiaoya_matches.json"
+        if xiaoya.exists():
+            try:
+                xiaoya_doc = json.loads(xiaoya.read_text(encoding="utf-8"))
+            except Exception as exc:
+                print(f"::error::xiaoya_matches.json: invalid JSON: {exc}")
+                failed = True
+            else:
+                for error in xiaoya_match_errors(xiaoya_doc):
+                    print(f"::error::{error}")
+                    failed = True
         return int(failed)
     return Checks(root).run(args.mode, args.changed_only)
 
