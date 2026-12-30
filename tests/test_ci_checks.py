@@ -23,6 +23,23 @@ class SeriesChecksTest(unittest.TestCase):
         self.assertTrue(any("missing series_id" in e for e in checks.errors))
         self.assertTrue(any("looks like work id" in e for e in checks.errors))
 
+    def test_unmapped_series_id_requires_allowlist_or_errors(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "", "series_title": "Unknown", "season_number": "1", "season_label": "第一季", "title": "Unknown 第一季"},
+            {"path": "b/tvshow.nfo", "series_id": "", "series_title": "Unknown", "season_number": "2", "season_label": "第二季", "title": "Unknown 第二季"},
+        ])
+        self.assertTrue(any("missing series_id" in error for error in checks.errors))
+
+    def test_policy_allowlisted_unmapped_series_is_warned_with_reason(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "", "series_title": "我爱我", "season_number": "1", "season_label": "第一季", "title": "我爱我 第一季"},
+            {"path": "b/tvshow.nfo", "series_id": "", "series_title": "我爱我", "season_number": "2", "season_label": "第二季", "title": "我爱我 第二季"},
+        ])
+        self.assertFalse(checks.errors)
+        self.assertTrue(any("series_id allowlisted as unresolved" in warning and "16941" in warning for warning in checks.warnings))
+
     def test_missing_series_id_is_error_when_siblings_exist(self):
         checks = ci_checks.Checks(Path("."))
         checks._check_series([
@@ -118,6 +135,7 @@ class SeriesChecksTest(unittest.TestCase):
             ("2023", "动漫/2023年-夏季番/银砂糖师与黑妖精 第2部分 (2023)", "银砂糖师与黑妖精 第2部分", 2, "Season 02"),
             ("2023", "动漫/2023年-春季番/鬼灭之刃 刀匠村篇 (2023)", "鬼灭之刃 刀匠村篇", 4, "Season 01"),
             ("2024", "动漫/2024年-春季番/鬼灭之刃 柱训练篇 (2024)", "鬼灭之刃 柱训练篇", 5, "Season 01"),
+            ("2026", "动漫/2026年-秋季番/猫猫的呢喃 第三季 (2026)", "猫猫的呢喃 第三季", 3, "Season 03"),
         ]
         for year, rel, title, number, directory in cases:
             with self.subTest(work=rel):
@@ -125,7 +143,7 @@ class SeriesChecksTest(unittest.TestCase):
                 nfo = {e.tag.lower(): (e.text or "").strip() for e in ET.parse(work / "tvshow.nfo").getroot().iter()}
                 self.assertEqual(nfo["title"], title)
                 self.assertEqual(nfo["season_number"], str(number))
-                self.assertEqual(nfo["season_label"], {1: "第一季", 2: "第二季", 4: "第四季", 5: "第五季"}[number])
+                self.assertEqual(nfo["season_label"], {1: "第一季", 2: "第二季", 3: "第三季", 4: "第四季", 5: "第五季"}[number])
                 self.assertTrue((work / directory).is_dir())
                 catalog = json.loads(gzip.decompress((root / year / "catalog.json.gz").read_bytes()))
                 item = next(w for w in catalog["works"] if w.get("path", "").strip("/") == rel)

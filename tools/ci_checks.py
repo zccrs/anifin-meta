@@ -24,6 +24,12 @@ SEASON_DIR = re.compile(r"^Season (\d{2})$")
 WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
 PART_OR_SPECIAL = re.compile(r"(?:第\s*[二2]部分|第\s*\d+部分|part\s*\d+|NHK|特别篇|特別編|特别篇)", re.IGNORECASE)
 SEASON_LABEL_NUMBER = re.compile(r"第\s*([0-9一二三四五六七八九十]+)\s*季")
+SERIES_ID_MISSING_ALLOWLIST = {
+    "我爱我": ("TMDB IDs 16941 and 106840 identify separate season-level records; "
+                "no shared series-level TMDB/TVDB ID is verified."),
+    "猫猫的呢喃": ("TMDB series lookup has no verified series ID (tmdb_ids source=fail); "
+                   "Bangumi 707667 is not an allowed series_id namespace under the current policy."),
+}
 
 
 def season_ordinal(value: str) -> int | None:
@@ -297,7 +303,9 @@ class Checks:
             if missing:
                 message = (f"series {group[0]['series_title'] or key}: missing series_id in "
                            f"{', '.join(missing)} (canonical shared ID needs mapping)")
-                self.error(message)
+                series_title = group[0]["series_title"] or ""
+                if series_title not in SERIES_ID_MISSING_ALLOWLIST:
+                    self.error(message)
             if work_ids:
                 self.error(f"series {group[0]['series_title'] or key}: series_id looks like work id in {', '.join(work_ids)}")
             if len(ids) > 1:
@@ -320,6 +328,9 @@ class Checks:
                 if previous and not (PART_OR_SPECIAL.search(rec.get("title", "")) or PART_OR_SPECIAL.search(previous[1])):
                     self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {previous[0]}, {rec['path']}")
                 seen[number] = (rec["path"], rec.get("title", ""))
+        for title, reason in SERIES_ID_MISSING_ALLOWLIST.items():
+            if any(rec["series_title"] == title and not rec["series_id"] for rec in records):
+                self.warn(f"series {title}: series_id allowlisted as unresolved: {reason}")
 
     def _changed(self, rel: str) -> bool:
         if self._changed_files is not None:
