@@ -13,6 +13,47 @@ ci_checks = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ci_checks)
 
 
+class WesternChecksTest(unittest.TestCase):
+    def test_western_year_mismatch_is_error(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_western_anime({"works": [{
+            "path": "动漫/2024年-秋季番/作品 (2024)", "year": "2025",
+            "genres": ["欧美"], "episodes": 10,
+            "seasons": [{"season": 1, "episodes": [{"ep": i} for i in range(1, 11)]}],
+        }]})
+        self.assertTrue(any("year 2025 与目录年份 2024 不一致" in e for e in checks.errors))
+
+    def test_western_episode_overflow_is_error(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_western_anime({"works": [{
+            "path": "动漫/2024年-秋季番/作品 (2024)", "year": "2024",
+            "genres": ["欧美"], "episodes": 10,
+            "seasons": [{"season": 1, "episodes": [{"ep": i} for i in range(1, 12)]}],
+        }]})
+        self.assertTrue(any("分集编号 11 超过 episodes=10" in e for e in checks.errors))
+
+    def test_western_past_year_zero_episodes_warns(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._check_western_anime({"works": [{
+            "path": "动漫/2024年-秋季番/作品 (2024)", "year": "2024",
+            "genres": ["欧美"], "episodes": 0, "seasons": [{"season": 1, "episodes": []}],
+        }]})
+        self.assertFalse(checks.errors)
+        self.assertTrue(any("episodes=0" in w for w in checks.warnings))
+
+    def test_western_year_gap_warning(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for year, western in (("2021", 2), ("2022", 0), ("2023", 1)):
+                p = root / "meta" / year
+                p.mkdir(parents=True)
+                works = [{"path": "x", "year": year, "genres": ["欧美"] if i < western else ["剧情"]}
+                         for i in range(60)]
+                (p / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({"works": works}).encode()))
+            warnings = ci_checks.western_year_gap_warnings(root)
+            self.assertTrue(any("meta/2022" in w and "genre=欧美 为 0" in w for w in warnings))
+
+
 class SeriesChecksTest(unittest.TestCase):
     def test_title_season_marker_with_no_series_fields_errors(self):
         checks = ci_checks.Checks(Path("."))

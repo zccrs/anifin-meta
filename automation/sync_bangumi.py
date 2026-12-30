@@ -74,6 +74,46 @@ def base_title(value):
     return re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十]+\s*[季部期]|Season\s*\d+).*$", "", str(value or ""), flags=re.I).strip()
 
 
+def season_label(number):
+    try:
+        n = int(number)
+    except (TypeError, ValueError):
+        return ""
+    if n <= 0 or n >= 100:
+        return ""
+    digits = ("零", "一", "二", "三", "四", "五", "六", "七", "八", "九")
+    if n < 10:
+        return f"第{digits[n]}季"
+    tens, ones = divmod(n, 10)
+    prefix = "十" if tens == 1 else digits[tens] + "十"
+    return "第" + prefix + (digits[ones] if ones else "") + "季"
+
+
+def work_season_numbers(work):
+    """Season numbers explicitly declared by catalog/title, falling back to seasons[]."""
+    explicit = set()
+    number = work.get("season_number")
+    try:
+        if number not in (None, "") and int(number) > 0:
+            explicit.add(int(number))
+    except (TypeError, ValueError):
+        pass
+    title_season = season_num(work.get("title") or "")
+    if title_season:
+        explicit.add(title_season)
+    if explicit:
+        return explicit
+    seasons = set()
+    for season in work.get("seasons") or []:
+        try:
+            value = int(season.get("season") or 1)
+        except (TypeError, ValueError, AttributeError):
+            value = 1
+        if value > 0:
+            seasons.add(value)
+    return seasons or {1}
+
+
 def safe_title(value):
     return re.sub(r'[\\/:*?"<>|\x00-\x1f]', "_", str(value or "")).strip(" .")[:80]
 
@@ -262,9 +302,14 @@ def xml_bytes(root, fields):
 
 
 def show_nfo(work, subject):
-    fields = [("title", work["title"]), ("originaltitle", subject.get("name")),
-              ("year", work["year"]), ("plot", work["plot"]), ("rating", work["rating"]),
-              ("bangumiid", subject["id"])]
+    fields = [("title", work["title"]), ("originaltitle", subject.get("name"))]
+    for key in ("season_label", "season_number", "series_title", "series_id"):
+        if work.get(key) not in ("", None):
+            fields.append((key, work[key]))
+    fields.extend([("year", work["year"]), ("plot", work["plot"]), ("rating", work["rating"]),
+                   ("bangumiid", subject["id"])])
+    if work.get("tmdb"):
+        fields.append(("tmdbid", work["tmdb"]))
     fields.extend(("genre", x) for x in work["genres"])
     return xml_bytes("tv", fields)
 
@@ -273,6 +318,8 @@ def movie_nfo(work, subject):
     fields = [("title", work["title"]), ("originaltitle", subject.get("name")),
               ("year", work["year"]), ("plot", work["plot"]), ("rating", work["rating"]),
               ("bangumiid", subject["id"])]
+    if work.get("tmdb"):
+        fields.append(("tmdbid", work["tmdb"]))
     fields.extend(("genre", x) for x in work["genres"])
     return xml_bytes("movie", fields)
 
@@ -396,8 +443,18 @@ def original_title(path):
     return show_identity(path)[0]
 
 
-def sync(root, api, today, tracked=None, periods=None):
+def sync(root, api, today, tracked=None, periods=None, required_tags=None, platforms=None):
     root = Path(root)
+    subject_mapping = {}
+    mapping_path = root / "bangumi_tmdb.json"
+    if mapping_path.is_file():
+        try:
+            loaded = json.loads(mapping_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                subject_mapping = loaded
+        except (OSError, ValueError):
+            subject_mapping = {}
+    allowed_platforms = tuple(platforms) if platforms else ("TV", "WEB", "剧场版")
     tracked = tracked if tracked is not None else tracked_files(root)
     state_path = root / STATE
     state = json.loads(state_path.read_text()) if state_path.exists() else {"subjects": {}}
@@ -457,9 +514,14 @@ def sync(root, api, today, tracked=None, periods=None):
             if i and i % 50 == 0:
                 print(f"{q}: inspected {i}/{len(subjects)}", flush=True)
             sid = str(subject.get("id") or "")
-            if (not sid.isdigit() or subject.get("nsfw") or subject.get("platform") not in ("TV", "WEB", "剧场版")
+            if (not sid.isdigit() or subject.get("nsfw") or subject.get("platform") not in allowed_platforms
                     or not str(subject.get("date") or "").startswith(str(year))):
                 continue
+            if required_tags:
+                subject_tags = {str(t.get("name") or "") for t in (subject.get("tags") or [])
+                                if isinstance(t, dict)}
+                if not set(required_tags).issubset(subject_tags):
+                    continue
             is_movie = subject.get("platform") == "剧场版"
             prov_entry = None
             aliases = {norm(subject.get(k)) for k in ("name_cn", "name")} - {""}
@@ -469,8 +531,14 @@ def sync(root, api, today, tracked=None, periods=None):
                 notes.append(f"skip missing mapped work: {sid}")
                 continue
             if not work:
-                matches = source_ids.get(sid, set()) or (
-                    set().union(*(names.get(a, set()) for a in aliases)) if aliases else set())
+                if source_ids.get(sid):
+                    matches = source_ids[sid]
+                else:
+                    raw_matches = (set().union(*(names.get(a, set()) for a in aliases))
+                                   if aliases else set())
+                    subject_season = season_num(subject.get("name_cn") or subject.get("name") or "") or 1
+                    matches = {wid for wid in raw_matches
+                               if wid in by_id and subject_season in work_season_numbers(by_id[wid])}
                 if len(matches) > 1:
                     notes.append(f"ambiguous: {sid}")
                     continue
@@ -499,30 +567,28 @@ def sync(root, api, today, tracked=None, periods=None):
                     if periods is None and (year, index) not in quarters(today)[1:]:
                         continue
                     _subj_title = str(subject.get("name_cn") or subject.get("name") or "")
-                    _target_sn = season_num(_subj_title)
+                    _raw_sn = season_num(_subj_title)
+                    _target_sn = _raw_sn or 1
                     _base_norm = norm(base_title(_subj_title))
-                    if _target_sn and _base_norm:
-                        _dup_season = False
+                    _siblings = []
+                    if not is_movie and _base_norm:
                         for _w in works:
-                            if norm(base_title(_w.get("title") or "")) != _base_norm:
+                            _w_base = norm(base_title(_w.get("title") or "")) or norm(_w.get("series_title") or "")
+                            if _w_base != _base_norm:
                                 continue
-                            _sns = set()
-                            for _se in _w.get("seasons") or []:
-                                try:
-                                    _sns.add(int(_se.get("season") or 1))
-                                except (TypeError, ValueError, AttributeError):
-                                    pass
-                            if (_target_sn in _sns
-                                    or (len(_sns) == 1 and _target_sn > max(_sns))):
-                                notes.append(f"skip duplicate season work: {sid}")
-                                _dup_season = True
-                                break
-                        if _dup_season:
+                            _siblings.append(_w)
+                    if _base_norm:
+                        if any(_target_sn in work_season_numbers(_w) for _w in _siblings):
+                            notes.append(f"skip duplicate season work: {sid}")
                             continue
                     title, title_pending = _translate_field(api, _subj_title)
                     title = safe_title(title)
                     if not title:
                         continue
+                    if not is_movie and _raw_sn > 1 and season_num(title) == 0:
+                        title = safe_title(f"{title} {season_label(_raw_sn)}")
+                    if not is_movie and _raw_sn == 0 and _siblings and season_num(title) == 0:
+                        title = safe_title(f"{title} {season_label(1)}")
                     if norm(title) in names:
                         notes.append(f"skip translated title collision: {sid}")
                         continue
@@ -535,23 +601,66 @@ def sync(root, api, today, tracked=None, periods=None):
                         raise ValueError("work ID collision")
                     rating = (subject.get("rating") or {}).get("score") or ""
                     plot, plot_pending = _translate_field(api, subject.get("summary") or "")
+                    target_entry = subject_mapping.get(sid) or {}
+                    tmdb_id = ""
+                    for target in target_entry.get("targets") or []:
+                        if not isinstance(target, dict) or target.get("type") != ("movie" if is_movie else "tv"):
+                            continue
+                        value = str(target.get("id") or "")
+                        if not value.isdigit():
+                            continue
+                        season_value = target.get("season")
+                        if not is_movie and season_value not in (None, ""):
+                            try:
+                                if int(season_value) != _target_sn:
+                                    continue
+                            except (TypeError, ValueError):
+                                pass
+                        tmdb_id = value
+                        break
+                    if not tmdb_id:
+                        for target in target_entry.get("targets") or []:
+                            if isinstance(target, dict) and target.get("type") == ("movie" if is_movie else "tv"):
+                                value = str(target.get("id") or "")
+                                if value.isdigit():
+                                    tmdb_id = value
+                                    break
+                    if not is_movie and not tmdb_id:
+                        for sibling in _siblings:
+                            if str(sibling.get("tmdb") or "").isdigit():
+                                tmdb_id = str(sibling["tmdb"])
+                                break
+                    series_title = base_title(title).strip() if not is_movie else ""
+                    series_id = f"tmdb:{tmdb_id}" if (not is_movie and tmdb_id) else ""
+                    if not is_movie:
+                        for sibling in _siblings:
+                            if not series_title and sibling.get("series_title"):
+                                series_title = sibling["series_title"]
+                            if not series_id and sibling.get("series_id"):
+                                candidate = str(sibling["series_id"])
+                                if candidate and not re.fullmatch(r"[0-9a-f]{12}", candidate, re.I):
+                                    series_id = candidate
                     if is_movie:
                         aired = str(subject.get("date") or "")
                         movie_ep = {"ep": 1, "name": title, "plot": plot, "aired": aired,
                                     "rating": str(rating), "thumb": ""}
                         work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
-                            "plot": plot, "tmdb": "", "imdb": "",
+                            "plot": plot, "tmdb": tmdb_id, "imdb": "",
                             "episodes": 1, "library": "电影", "groups": [], "quality": [],
                             "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
                             "seasons": [{"season": 1, "episodes": [movie_ep]}], "path": path, "quarters": [q],
                             "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
                     else:
                         work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
-                            "plot": plot, "tmdb": "", "imdb": "",
+                            "plot": plot, "tmdb": tmdb_id, "imdb": "",
                             "episodes": 0, "library": "动漫", "groups": [], "quality": [],
                             "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
-                            "seasons": [{"season": 1, "episodes": []}], "path": path, "quarters": [q],
+                            "seasons": [{"season": _target_sn, "episodes": []}], "path": path, "quarters": [q],
+                            "season_number": _target_sn, "season_label": season_label(_target_sn),
+                            "series_title": series_title,
                             "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
+                        if series_id:
+                            work["series_id"] = series_id
                     untranslated = []
                     if title_pending:
                         untranslated.append("title")
@@ -722,6 +831,10 @@ def main():
     parser.add_argument("--paths-file")
     parser.add_argument("--period", action="append", metavar="YEAR:QUARTER",
                         help="explicit Bangumi quarter (quarter is 1-4); may be repeated")
+    parser.add_argument("--require-tag", action="append", default=[],
+                        help="only import subjects carrying this Bangumi tag (may be repeated)")
+    parser.add_argument("--platform", action="append", default=[],
+                        help="only import the given platform (TV/WEB/剧场版; may be repeated)")
     args = parser.parse_args()
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
     api = API()
@@ -739,7 +852,9 @@ def main():
             period = (year, quarter_number - 1)
             if period not in periods:
                 periods.append(period)
-    writes, notes = sync(Path(args.root), api, today, periods=periods)
+    writes, notes = sync(Path(args.root), api, today, periods=periods,
+                         required_tags=args.require_tag or None,
+                         platforms=args.platform or None)
     notes = list(notes) + list(api.notes)
     for note in notes:
         print(note)

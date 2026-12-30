@@ -131,6 +131,32 @@ class RunMetadataSyncTest(unittest.TestCase):
         stat = json.loads(meta["common"]["cast/voice.webp.anifin-stat"])
         self.assertEqual(stat["path"], "anifin-media-common/cast/voice.webp")
 
+    def test_bangumi_only_passes_region_filters(self):
+        mod = load_tool()
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp)
+            calls = []
+            orig = mod.subprocess.run
+
+            def fake_run(cmd, cwd=None, env=None, check=True, text=True, stdout=None, stderr=None):
+                calls.append(cmd)
+                return subprocess.CompletedProcess(cmd, 0, "", "")
+
+            mod.subprocess.run = fake_run
+            try:
+                mod.run_sync(work, "collaboration", False, ["2025:1"], ["欧美"], ["TV"], True)
+            finally:
+                mod.subprocess.run = orig
+        self.assertEqual(len(calls), 1)
+        cmd = calls[0]
+        self.assertEqual(cmd[1], str(ROOT / "automation" / "sync_bangumi.py"))
+        self.assertIn("--period", cmd)
+        self.assertIn("2025:1", cmd)
+        self.assertIn("--require-tag", cmd)
+        self.assertIn("欧美", cmd)
+        self.assertIn("--platform", cmd)
+        self.assertIn("TV", cmd)
+
     def test_path_year_from_catalog(self):
         mod = load_tool()
         cat = {"works": [{"year": 2024, "path": "动漫/2024年-夏季番/作品 (2024)"}]}

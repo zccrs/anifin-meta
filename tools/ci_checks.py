@@ -7,6 +7,7 @@ Warnings are emitted as GitHub annotations; certain structural errors fail CI.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import gzip
 import json
 import re
@@ -309,6 +310,8 @@ class Checks:
             if nfo_season is not None and nfo_season != filename_season:
                 self.error(f"{rel}: NFO season {nfo_season:02d} does not match filename season S{filename_season:02d}")
         self._check_series(series_records)
+        if cat:
+            self._check_western_anime(cat)
 
         # Existing media references can be out-of-tree and some media gitlinks are not initialized.
         if cat:
@@ -416,6 +419,42 @@ class Checks:
             if any(rec["series_title"] == title and not rec["series_id"] for rec in records):
                 self.warn(f"series {title}: series_id allowlisted as unresolved: {reason}")
 
+    def _check_western_anime(self, cat: dict) -> None:
+        """Detect missing/misnumbered western (欧美) works and episodes."""
+        current_year = dt.date.today().year
+        for work in cat.get("works") or []:
+            if not isinstance(work, dict) or "欧美" not in (work.get("genres") or []):
+                continue
+            rel = str(work.get("path") or "").strip("/")
+            if self._changed_only and not self._changed(rel + "/tvshow.nfo"):
+                continue
+            year = str(work.get("year") or "").strip()
+            match = re.search(r"\((\d{4})\)(?: \{tmdb-\d+\})?$", rel)
+            if match and year.isdigit() and match.group(1) != year:
+                self.error(f"{rel}: 欧美作品 year {year} 与目录年份 {match.group(1)} 不一致")
+            elif not match and year.isdigit():
+                self.warn(f"{rel}: 欧美作品目录缺少年份标记，无法核对 year {year}")
+            try:
+                episodes = int(work.get("episodes") or 0)
+            except (TypeError, ValueError):
+                episodes = 0
+            numbers = []
+            for season in work.get("seasons") or []:
+                if not isinstance(season, dict):
+                    continue
+                for ep in season.get("episodes") or []:
+                    if isinstance(ep, dict) and str(ep.get("ep", "")).isdigit():
+                        numbers.append(int(ep["ep"]))
+            max_ep = max(numbers, default=0)
+            if episodes > 0 and max_ep > episodes:
+                self.error(f"{rel}: 欧美作品分集编号 {max_ep} 超过 episodes={episodes}")
+            if episodes > 0 and not numbers:
+                self.error(f"{rel}: 欧美作品 episodes={episodes} 但 seasons 中没有分集记录")
+            if year.isdigit() and int(year) < current_year and episodes <= 0:
+                self.warn(f"{rel}: 欧美作品已过播映年份但 episodes=0（可能漏集或未回填）")
+            if episodes > 0 and numbers and len(numbers) != episodes and max_ep == episodes:
+                self.warn(f"{rel}: 欧美作品分集记录 {len(numbers)} 条，与 episodes={episodes} 不一致")
+
     def _changed(self, rel: str) -> bool:
         if self._changed_files is not None:
             return rel in self._changed_files
@@ -434,6 +473,37 @@ class Checks:
         return rel in self._changed_files
 
 
+def western_year_gap_warnings(root: Path) -> list[str]:
+    """Warn about modern years whose catalog lost all western works."""
+    counts = {}
+    for year in sorted(p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]") if p.is_dir()):
+        catalog = year / "catalog.json.gz"
+        if not catalog.is_file():
+            continue
+        try:
+            data = json.loads(gzip.decompress(catalog.read_bytes()))
+        except (OSError, ValueError):
+            continue
+        works = [w for w in data.get("works") or [] if isinstance(w, dict)]
+        counts[year.name] = (len(works),
+                             sum("欧美" in (w.get("genres") or []) for w in works))
+    warnings = []
+    keys = sorted(counts)
+    for index, year in enumerate(keys):
+        total, western = counts[year]
+        if total < 50 or western:
+            continue
+        neighbors = []
+        for pos in (index - 1, index + 1):
+            if 0 <= pos < len(keys) and counts[keys[pos]][1] > 0:
+                neighbors.append(f"{keys[pos]}={counts[keys[pos]][1]}")
+        if neighbors:
+            warnings.append(
+                f"meta/{year}: catalog 有 {total} 部作品但 genre=欧美 为 0"
+                f"（相邻年份有 欧美: {', '.join(neighbors)}），疑似历史同步漏批次")
+    return warnings
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("root", "meta", "media"), nargs="?", default="root")
@@ -445,6 +515,8 @@ def main() -> int:
         failed = False
         for year in candidates:
             failed |= bool(Checks(year).run("meta", args.changed_only))
+        for warning in western_year_gap_warnings(root):
+            print(f"::warning::{warning}")
         return int(failed)
     return Checks(root).run(args.mode, args.changed_only)
 

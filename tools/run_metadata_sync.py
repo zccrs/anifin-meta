@@ -338,7 +338,8 @@ def parse_paths_file(path):
     return [x for x in Path(path).read_text().split("\0") if x]
 
 
-def run_sync(work: Path, mode: str, apply: bool, bangumi_periods=None):
+def run_sync(work: Path, mode: str, apply: bool, bangumi_periods=None,
+             bangumi_tags=None, bangumi_platforms=None, bangumi_only=False):
     env = os.environ.copy()
     env["PYTHONDONTWRITEBYTECODE"] = "1"
     py = sys.executable
@@ -349,14 +350,22 @@ def run_sync(work: Path, mode: str, apply: bool, bangumi_periods=None):
     if mode == "collaboration":
         bangumi_args = [arg for period in (bangumi_periods or [])
                         for arg in ("--period", period)]
+        for tag in bangumi_tags or []:
+            bangumi_args += ["--require-tag", tag]
+        for platform in bangumi_platforms or []:
+            bangumi_args += ["--platform", platform]
         if apply:
             call("sync_bangumi.py", "--root", str(work), "--apply", *bangumi_args)
+            if bangumi_only:
+                return
             call("video_sources.py", "--root", str(work), "--apply")
             call("sync_danmaku.py", "--root", str(work), "--apply")
             call("sync_platforms.py", "--meta-root", str(work), "--apply")
             call("sync_cast.py", "--root", str(work), "--apply")
         else:
             call("sync_bangumi.py", "--root", str(work), *bangumi_args)
+            if bangumi_only:
+                return
             call("video_sources.py", "--root", str(work))
             call("sync_danmaku.py", "--root", str(work))
             call("sync_platforms.py", "--meta-root", str(work))
@@ -386,6 +395,12 @@ def main():
                     help="limit meta/media repo updates to specific year(s)")
     ap.add_argument("--bangumi-period", action="append", metavar="YEAR:QUARTER",
                     help="limit Bangumi sync to explicit quarter(s), e.g. 2015:1")
+    ap.add_argument("--bangumi-tag", action="append", metavar="TAG",
+                    help="only import Bangumi subjects carrying this tag, e.g. 欧美")
+    ap.add_argument("--bangumi-platform", action="append", metavar="PLATFORM",
+                    help="only import the given Bangumi platform, e.g. TV or WEB")
+    ap.add_argument("--bangumi-only", action="store_true",
+                    help="only run Bangumi sync (skip other metadata scripts)")
     ap.add_argument("--root", type=Path, default=ROOT)
     args = ap.parse_args()
     root = args.root.resolve()
@@ -395,7 +410,8 @@ def main():
     work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
     try:
         years = assemble_work(root, work)
-        run_sync(work, args.mode, args.apply, args.bangumi_period)
+        run_sync(work, args.mode, args.apply, args.bangumi_period,
+                 args.bangumi_tag, args.bangumi_platform, args.bangumi_only)
         if not args.apply:
             print("dry-run complete; work tree kept at", work)
             return 0

@@ -29,6 +29,18 @@ on:
         description: '仅对指定年度仓库回填 B 站来源（2017/2018/2019/2020/2021/2027）'
         type: string
         default: ''
+      bangumi_tag:
+        description: '仅导入含指定 Bangumi 标签的作品（如 欧美；留空不限制）'
+        type: string
+        default: ''
+      bangumi_platforms:
+        description: '仅导入指定平台（逗号分隔，如 TV,WEB；留空沿用 TV/WEB/剧场版）'
+        type: string
+        default: ''
+      bangumi_only:
+        description: '仅运行 Bangumi 同步（用于按年限/地区补齐缺失作品）'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,7 +52,7 @@ concurrency:
 jobs:
   bootstrap-next-year:
     needs: sync
-    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.backfill_year == '' && inputs.backfill_bilibili_year == '')
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.backfill_year == '' && inputs.backfill_bilibili_year == '' && inputs.bangumi_tag == '' && inputs.bangumi_platforms == '' && inputs.bangumi_only != true)
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -97,6 +109,9 @@ jobs:
           INPUT_PUSH_ROOT: ${{ inputs.push_root }}
           INPUT_BACKFILL_YEAR: ${{ inputs.backfill_year }}
           INPUT_BACKFILL_BILIBILI_YEAR: ${{ inputs.backfill_bilibili_year }}
+          INPUT_BANGUMI_TAG: ${{ inputs.bangumi_tag }}
+          INPUT_BANGUMI_PLATFORMS: ${{ inputs.bangumi_platforms }}
+          INPUT_BANGUMI_ONLY: ${{ inputs.bangumi_only }}
         run: |
           set -euo pipefail
           git config --global user.name "anifin-sync"
@@ -155,5 +170,18 @@ jobs:
               y="${y//[[:space:]]/}"
               [[ -n "$y" ]] && args+=(--only-year "$y")
             done
+          fi
+          if [[ -n "${INPUT_BANGUMI_TAG}" ]]; then
+            args+=(--bangumi-tag "${INPUT_BANGUMI_TAG}")
+          fi
+          if [[ -n "${INPUT_BANGUMI_PLATFORMS}" ]]; then
+            IFS=',' read -ra platforms <<< "${INPUT_BANGUMI_PLATFORMS}"
+            for p in "${platforms[@]}"; do
+              p="${p//[[:space:]]/}"
+              [[ -n "$p" ]] && args+=(--bangumi-platform "$p")
+            done
+          fi
+          if [[ "${INPUT_BANGUMI_ONLY}" == "true" ]]; then
+            args+=(--bangumi-only)
           fi
           python3 tools/run_metadata_sync.py "${args[@]}"

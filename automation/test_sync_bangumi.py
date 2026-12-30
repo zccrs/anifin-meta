@@ -32,6 +32,110 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(S.quarter_dates(2026, 3), ("2026-10-01", "2027-01-01"))
         self.assertEqual(S.quarters(dt.date(2027, 1, 1)), [(2026, 3), (2027, 0), (2027, 1)])
 
+    def test_new_work_keeps_declared_season_number(self):
+        class SeasonAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 465871, "name": "Harley Quinn Season 5",
+                         "name_cn": "哈莉·奎茵 第五季", "platform": "WEB",
+                         "date": "2025-01-16", "summary": "简介",
+                         "tags": [{"name": "欧美"}], "rating": {},
+                         "images": {}, "nsfw": False}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, notes = S.sync(root, SeasonAPI(), dt.date(2026, 12, 30),
+                                   tracked=set(), periods=[(2025, 0)])
+            work = json.loads(gzip.decompress(writes[S.CAT]))["works"][0]
+            self.assertEqual(work["title"], "哈莉·奎茵 第五季")
+            self.assertEqual(work["season_number"], 5)
+            self.assertEqual(work["season_label"], "第五季")
+            self.assertEqual(work["series_title"], "哈莉·奎茵")
+            self.assertEqual([s["season"] for s in work["seasons"]], [5])
+            self.assertEqual([e["ep"] for e in work["seasons"][0]["episodes"]], [1, 2])
+            self.assertIn("动漫/2025年-冬季番/哈莉·奎茵 第五季 (2025)/Season 05/哈莉·奎茵 第五季 - S05E02.strm",
+                          writes)
+            self.assertFalse(any("skip season-number mismatch" in note for note in notes))
+
+    def test_s1_subject_is_not_merged_into_existing_s2_alias(self):
+        class S1API(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 533466, "name": "Common Side Effects",
+                         "name_cn": "常见副作用", "platform": "TV",
+                         "date": "2025-02-02", "summary": "简介",
+                         "tags": [{"name": "欧美"}], "rating": {},
+                         "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": i, "ep": i, "airdate": f"2025-02-{i + 1:02d}",
+                         "name": f"第{i}集", "desc": ""} for i in range(1, 11)]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            s2_path = "动漫/2027年-冬季番/常见副作用 第二季 (2027)"
+            s2 = {"id": "04b968bf2be4", "title": "常见副作用 第二季", "year": "2027",
+                  "path": s2_path, "episodes": 0, "tmdb": "228878",
+                  "series_id": "tmdb:228878", "series_title": "常见副作用",
+                  "season_number": 2, "season_label": "第二季",
+                  "genres": ["欧美"], "seasons": [{"season": 2, "episodes": []}]}
+            (root / S.CAT).write_bytes(gzip.compress(
+                json.dumps({"count": 1, "works": [s2]}).encode()))
+            (root / s2_path).mkdir(parents=True)
+            (root / s2_path / "tvshow.nfo").write_text(
+                "<tv><title>常见副作用 第二季</title><originaltitle>常见副作用</originaltitle>"
+                "<season_number>2</season_number><series_id>tmdb:228878</series_id>"
+                "<series_title>常见副作用</series_title><bangumiid>548866</bangumiid></tv>")
+            (root / "bangumi_tmdb.json").write_text(json.dumps({
+                "533466": {"targets": [{"type": "tv", "id": 228878, "season": 1}]},
+                "548866": {"targets": [{"type": "tv", "id": 228878, "season": 2}]},
+            }))
+            writes, notes = S.sync(root, S1API(), dt.date(2026, 12, 30),
+                                   tracked=set(), periods=[(2025, 0)])
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            added = next(w for w in cat["works"] if w["id"] != s2["id"])
+            path = "动漫/2025年-冬季番/常见副作用 第一季 (2025)"
+            self.assertEqual(added["path"], path)
+            self.assertEqual(added["title"], "常见副作用 第一季")
+            self.assertEqual(added["season_number"], 1)
+            self.assertEqual(added["season_label"], "第一季")
+            self.assertEqual(added["series_title"], "常见副作用")
+            self.assertEqual(added["series_id"], "tmdb:228878")
+            self.assertEqual(added["tmdb"], "228878")
+            self.assertEqual([s["season"] for s in added["seasons"]], [1])
+            self.assertEqual(len(added["seasons"][0]["episodes"]), 10)
+            nfo = writes[path + "/tvshow.nfo"].decode()
+            self.assertIn("<series_id>tmdb:228878</series_id>", nfo)
+            self.assertIn("<series_title>常见副作用</series_title>", nfo)
+            self.assertIn("<season_number>1</season_number>", nfo)
+            self.assertIn("<season_label>第一季</season_label>", nfo)
+            self.assertIn("<tmdbid>228878</tmdbid>", nfo)
+            self.assertIn(path + "/Season 01/常见副作用 - S01E10.strm", writes)
+            self.assertFalse(any("cross-quarter" in note for note in notes))
+
+    def test_require_tag_and_platform_filter(self):
+        class TagAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [
+                    {"id": 1, "name": "JP", "name_cn": "日本番", "platform": "TV",
+                     "date": "2025-01-01", "summary": "", "tags": [{"name": "日本"}],
+                     "rating": {}, "images": {}, "nsfw": False},
+                    {"id": 2, "name": "US", "name_cn": "欧美番", "platform": "TV",
+                     "date": "2025-01-02", "summary": "", "tags": [{"name": "欧美"}],
+                     "rating": {}, "images": {}, "nsfw": False},
+                    {"id": 3, "name": "Movie", "name_cn": "欧美电影", "platform": "剧场版",
+                     "date": "2025-01-03", "summary": "", "tags": [{"name": "欧美"}],
+                     "rating": {}, "images": {}, "nsfw": False},
+                ]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, _ = S.sync(root, TagAPI(), dt.date(2026, 12, 30), tracked=set(),
+                               periods=[(2025, 0)], required_tags={"欧美"},
+                               platforms={"TV"})
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            self.assertEqual([w["title"] for w in cat["works"]], ["欧美番"])
+
     def test_new_work_and_idempotence(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
