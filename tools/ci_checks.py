@@ -98,6 +98,7 @@ class Checks:
     def run(self, mode: str, changed_only: bool) -> int:
         cat = self.catalog() if mode != "media" else None
         series_records = []
+        episode_season_checks: list[tuple[Path, str, int, int | None]] = []
         for p in self.root.rglob("*"):
             if not p.is_file() or ".git" in p.parts or "media" in p.relative_to(self.root).parts[:1]:
                 continue
@@ -126,6 +127,12 @@ class Checks:
                                          if str(w.get("path") or "").strip("/") == nfo_dir), None)
                     if catalog_work and catalog_work.get("tmdb") and not fields.get("tmdbid"):
                         self.error(f"{rel}: catalog has TMDB id but NFO is missing <tmdbid>")
+                    if p.name == "tvshow.nfo" and catalog_work:
+                        for key in ("season_number", "season_label"):
+                            nfo_value = fields.get(key, "")
+                            catalog_value = catalog_work.get(key, "")
+                            if nfo_value not in (None, "") and catalog_value not in (None, "") and str(nfo_value) != str(catalog_value):
+                                self.error(f"{rel}: <{key}> {nfo_value!r} does not match catalog value {catalog_value!r}")
                 if p.name == "tvshow.nfo":
                     get = lambda tag: next(((n.text or "").strip() for n in tree.getroot().iter()
                                              if n.tag.lower() == tag), "")
@@ -142,8 +149,10 @@ class Checks:
                 else:
                     season_match = SEASON_DIR.fullmatch(p.parent.name)
                     episode_match = EPISODE_SEASON.search(p.name)
-                    if season_match and episode_match and int(season_match.group(1)) != int(episode_match.group(1)):
-                        self.error(f"{rel}: filename season S{episode_match.group(1)} does not match directory {p.parent.name}")
+                    if season_match and episode_match:
+                        nfo_season = fields.get("season", "")
+                        episode_season_checks.append((p, rel, int(episode_match.group(1)),
+                                                      int(nfo_season) if nfo_season.isdigit() else None))
                 if fields.get("tmdbid") and not fields["tmdbid"].isdigit():
                     self.error(f"{rel}: <tmdbid> must be numeric")
                 if fields.get("year") and not fields["year"].isdigit():
@@ -204,9 +213,27 @@ class Checks:
                     self.warn(f"分集文件名未匹配 <title> - SxxExx.*: {rel}")
                 season_match = SEASON_DIR.fullmatch(p.parent.name)
                 episode_match = EPISODE_SEASON.search(p.name)
-                if season_match and episode_match and int(season_match.group(1)) != int(episode_match.group(1)):
-                    self.error(f"{rel}: filename season S{episode_match.group(1)} does not match directory {p.parent.name}")
+                if season_match and episode_match:
+                    episode_season_checks.append((p, rel, int(episode_match.group(1)), None))
 
+        # A work may contain a single local Season 01 directory while its NFO and
+        # episode filenames use the series-wide season number (for example S04).
+        season_by_work = {rec["dir"]: int(rec["season_number"]) for rec in series_records
+                          if rec["season_number"].isdigit() and int(rec["season_number"]) > 0}
+        for p, rel, filename_season, nfo_season in episode_season_checks:
+            directory_match = SEASON_DIR.fullmatch(p.parent.name)
+            directory_season = int(directory_match.group(1)) if directory_match else None
+            show_season = None
+            for ancestor in p.parents:
+                if ancestor in season_by_work:
+                    show_season = season_by_work[ancestor]
+                    break
+            valid_seasons = {s for s in (directory_season, show_season) if s is not None}
+            if valid_seasons and filename_season not in valid_seasons:
+                expected = " or ".join(f"{s:02d}" for s in sorted(valid_seasons))
+                self.error(f"{rel}: filename season S{filename_season:02d} matches neither directory nor tvshow season ({expected})")
+            if nfo_season is not None and nfo_season != filename_season:
+                self.error(f"{rel}: NFO season {nfo_season:02d} does not match filename season S{filename_season:02d}")
         self._check_series(series_records)
 
         # Existing media references can be out-of-tree and some media gitlinks are not initialized.

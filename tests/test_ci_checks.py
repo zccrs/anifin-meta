@@ -1,7 +1,10 @@
 import importlib.util
+import gzip
+import json
 import tempfile
 import unittest
 from pathlib import Path
+import xml.etree.ElementTree as ET
 
 
 MODULE_PATH = Path(__file__).parents[1] / "tools" / "ci_checks.py"
@@ -53,7 +56,72 @@ class SeriesChecksTest(unittest.TestCase):
             (season / "Show - S01E01.nfo").write_text("<episodedetails><title>x</title></episodedetails>")
             checks = ci_checks.Checks(root)
             self.assertEqual(checks.run("meta", False), 1)
-            self.assertTrue(any("does not match directory Season 04" in e for e in checks.errors))
+            self.assertTrue(any("matches neither directory nor tvshow season (04)" in e for e in checks.errors))
+
+    def test_single_season_directory_uses_tvshow_series_season(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            show = root / "Show"
+            season = show / "Season 01"
+            season.mkdir(parents=True)
+            (show / "tvshow.nfo").write_text(
+                "<tv><title>Show Season 4</title><year>2026</year><plot>plot</plot>"
+                "<season_number>4</season_number><season_label>第四季</season_label></tv>"
+            )
+            (season / "Show - S04E01.nfo").write_text("<episodedetails><title>x</title><season>4</season></episodedetails>")
+            checks = ci_checks.Checks(root)
+            self.assertEqual(checks.run("meta", False), 0)
+            self.assertFalse(any("filename season" in e for e in checks.errors))
+
+    def test_catalog_season_number_must_match_tvshow_nfo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            show = root / "Show"
+            show.mkdir()
+            (show / "tvshow.nfo").write_text(
+                "<tv><title>Show Second Season</title><year>2026</year><plot>plot</plot>"
+                "<series_id>tmdb:123</series_id><season_number>2</season_number>"
+                "<season_label>第二季</season_label></tv>"
+            )
+            catalog = {"works": [{"id": "abc", "path": "Show", "title": "Show", "year": "2026",
+                                  "series_id": "tmdb:123", "season_number": 1, "season_label": "第一季"}]}
+            (root / "catalog.json.gz").write_bytes(gzip.compress(json.dumps(catalog).encode()))
+            checks = ci_checks.Checks(root)
+            self.assertEqual(checks.run("meta", False), 1)
+            self.assertTrue(any("<season_number> '2' does not match catalog value 1" in e for e in checks.errors))
+
+    def test_corrected_real_series_and_single_directory_metadata(self):
+        root = Path(__file__).parents[1] / "meta"
+        cases = [
+            ("2026", "动漫/2026年-冬季番/狂王 (2026)", "狂王 第二季", 2, "Season 02"),
+            ("2026", "动漫/2026年-秋季番/狂王 第2季 (2026)", "狂王 第一季", 1, "Season 01"),
+            ("2026", "动漫/2026年-冬季番/佐佐木与文鸟小哔 (2026)", "佐佐木与文鸟小哔 第二季", 2, "Season 02"),
+            ("2026", "动漫/2026年-秋季番/佐佐木与文鸟小哔 第二季 (2026)", "佐佐木与文鸟小哔 第一季", 1, "Season 01"),
+            ("2026", "动漫/2026年-冬季番/黑色五叶草 (2026)", "黑色五叶草 第二季", 2, "Season 02"),
+            ("2026", "动漫/2026年-秋季番/黑色五叶草 第二季 (2026)", "黑色五叶草 第一季", 1, "Season 01"),
+            ("2023", "动漫/2023年-夏季番/银砂糖师与黑妖精 第2部分 (2023)", "银砂糖师与黑妖精 第2部分", 2, "Season 02"),
+            ("2023", "动漫/2023年-春季番/鬼灭之刃 刀匠村篇 (2023)", "鬼灭之刃 刀匠村篇", 4, "Season 01"),
+            ("2024", "动漫/2024年-春季番/鬼灭之刃 柱训练篇 (2024)", "鬼灭之刃 柱训练篇", 5, "Season 01"),
+        ]
+        for year, rel, title, number, directory in cases:
+            with self.subTest(work=rel):
+                work = root / year / rel
+                nfo = {e.tag.lower(): (e.text or "").strip() for e in ET.parse(work / "tvshow.nfo").getroot().iter()}
+                self.assertEqual(nfo["title"], title)
+                self.assertEqual(nfo["season_number"], str(number))
+                self.assertEqual(nfo["season_label"], {1: "第一季", 2: "第二季", 4: "第四季", 5: "第五季"}[number])
+                self.assertTrue((work / directory).is_dir())
+                catalog = json.loads(gzip.decompress((root / year / "catalog.json.gz").read_bytes()))
+                item = next(w for w in catalog["works"] if w.get("path", "").strip("/") == rel)
+                self.assertEqual(item["title"], title)
+                self.assertEqual(int(item["season_number"]), number)
+                self.assertEqual(item["season_label"], nfo["season_label"])
+                episode = next((work / directory).glob("*.nfo"))
+                match = ci_checks.EPISODE_SEASON.search(episode.name)
+                self.assertIsNotNone(match)
+                self.assertEqual(int(match.group(1)), number)
+                episode_fields = {e.tag.lower(): (e.text or "").strip() for e in ET.parse(episode).getroot().iter()}
+                self.assertEqual(episode_fields["season"], str(number))
 
 
 if __name__ == "__main__":
