@@ -283,7 +283,7 @@ class RunMetadataSyncTest(unittest.TestCase):
         with patch.object(sys, "argv",
                           ["run_metadata_sync.py", "--mode", "collaboration",
                            "--apply", "--root", str(root)]), \
-             patch.dict(os.environ, {"META_SYNC_TOKEN": "tok"}), \
+             patch.dict(os.environ, {"GH_TOKEN": "tok"}, clear=False), \
              patch.object(mod, "assemble_work", side_effect=fake_assemble), \
              patch.object(mod, "run_sync"), \
              patch.object(mod, "classify_changes", side_effect=fake_classify), \
@@ -296,6 +296,42 @@ class RunMetadataSyncTest(unittest.TestCase):
             ("meta", "meta/2024", "c" * 40),
         ])
         self.assertFalse((root / "manifest.json").exists())
+
+    def test_allow_cross_repo_skip_only_writes_root_safe_files(self):
+        mod = load_tool()
+        root = self.make_root()
+        called_push = []
+
+        def fake_classify(root_, work):
+            return (
+                {"2024": {"catalog.json.gz": b"gz"}},
+                {"2024": {"poster.webp": b"img"}},
+                {
+                    "airing.json": b'{"ok":true}',
+                    "automation/video-source-state.json": b'{"dirty":true}',
+                },
+                {},
+            )
+
+        def fake_assemble(root_, work):
+            mod.git(work, "init", "-q", "-b", "main")
+            return ["2024"]
+
+        with patch.object(sys, "argv",
+                          ["run_metadata_sync.py", "--mode", "airing",
+                           "--apply", "--allow-cross-repo-skip", "--no-push-root",
+                           "--root", str(root)]), \
+             patch.dict(os.environ, {"GH_TOKEN": "tok"}, clear=False), \
+             patch.object(mod, "assemble_work", side_effect=fake_assemble), \
+             patch.object(mod, "run_sync"), \
+             patch.object(mod, "classify_changes", side_effect=fake_classify), \
+             patch.object(mod, "can_push_repo", return_value=False), \
+             patch.object(mod, "commit_media_via_api", side_effect=lambda *a, **k: called_push.append("media")), \
+             patch.object(mod, "update_meta_repo", side_effect=lambda *a, **k: called_push.append("meta")):
+            self.assertEqual(mod.main(), 0)
+        self.assertEqual(called_push, [])
+        self.assertEqual((root / "airing.json").read_bytes(), b'{"ok":true}')
+        self.assertFalse((root / "automation" / "video-source-state.json").exists())
 
 
 if __name__ == "__main__":

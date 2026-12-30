@@ -47,6 +47,7 @@ def github_owner():
         return raw.split("/", 1)[0]
     return "anifin"
 ROOT_SKIP = {"meta", ".git", "build_meta", "tools", "tests", ".github"}
+ROOT_SAFE_ONLY_FILES = {"airing.json", "platforms.json"}
 GLOBAL_FILES = [
     "platforms.json", "airing.json", "tmdb_ids.json",
     "bangumi_tmdb.json", "tmdb_pages.jsonl", "translation_cache.json",
@@ -309,6 +310,16 @@ def api_request(url, token, method="GET", body=None, raw=False):
     return out if raw else (json.loads(out) if out else None)
 
 
+def can_push_repo(repo: str, token: str) -> bool:
+    if not token:
+        return False
+    try:
+        data = api_request(f"https://api.github.com/repos/{github_owner()}/{repo}", token)
+    except Exception:  # noqa: BLE001
+        return False
+    return bool((data or {}).get("permissions", {}).get("push"))
+
+
 def commit_media_via_api(repo: str, files: dict, token: str, message: str):
     if not files:
         return None
@@ -391,6 +402,8 @@ def main():
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--no-push-root", action="store_true",
                     help="commit root changes locally without pushing HEAD:master")
+    ap.add_argument("--allow-cross-repo-skip", action="store_true",
+                    help="skip cross-repo meta/media pushes when token only has root repo access")
     ap.add_argument("--only-year", action="append", metavar="YEAR",
                     help="limit meta/media repo updates to specific year(s)")
     ap.add_argument("--bangumi-period", action="append", metavar="YEAR:QUARTER",
@@ -404,9 +417,9 @@ def main():
     ap.add_argument("--root", type=Path, default=ROOT)
     args = ap.parse_args()
     root = args.root.resolve()
-    token = os.environ.get("META_SYNC_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
     if args.apply and not token:
-        raise SystemExit("META_SYNC_TOKEN is required for --apply")
+        raise SystemExit("GH_TOKEN or GITHUB_TOKEN is required for --apply")
     work = Path(tempfile.mkdtemp(prefix="anifin-meta-work-"))
     try:
         years = assemble_work(root, work)
@@ -424,21 +437,48 @@ def main():
         message = "data: sync metadata via split repositories"
         changed_meta = {}
         changed_media = {}
+        skipped_cross_repo = {}
+        push_access_cache: dict[str, bool] = {}
+
+        def has_push_access(repo_name: str) -> bool:
+            if repo_name not in push_access_cache:
+                push_access_cache[repo_name] = can_push_repo(repo_name, token)
+            return push_access_cache[repo_name]
+
         for key in sorted(set(meta) | set(media)):
             # Order per year: media commit first, then its meta gitlink, then root.
             media_files = media.get(key) or {}
+            meta_changes = meta.get(key) or {}
+            media_repo = "anifin-media-common" if key == "common" else f"anifin-media-{key}"
+            meta_repo = "anifin-meta-common" if key == "common" else f"anifin-meta-{key}"
+            if args.allow_cross_repo_skip:
+                missing_access = []
+                if media_files and not has_push_access(media_repo):
+                    missing_access.append((media_repo, len(media_files)))
+                if (meta_changes or media_files) and not has_push_access(meta_repo):
+                    missing_access.append((meta_repo, len(meta_changes)))
+                if missing_access:
+                    for repo_name, count in missing_access:
+                        skipped_cross_repo[repo_name] = count
+                    continue
             media_sha = None
             if media_files:
-                repo = "anifin-media-common" if key == "common" else f"anifin-media-{key}"
-                media_sha = commit_media_via_api(repo, media_files, token, message)
+                media_sha = commit_media_via_api(media_repo, media_files, token, message)
                 if media_sha:
                     changed_media[key] = media_sha
-            meta_changes = meta.get(key) or {}
             if meta_changes or media_sha:
                 rel = "meta/common" if key == "common" else f"meta/{key}"
                 sha = update_meta_repo(root, rel, meta_changes, token, message,
                                        media_commit=media_sha)
                 changed_meta[key] = sha
+        if skipped_cross_repo:
+            summary = ", ".join(f"{repo} ({count} files)" for repo, count in sorted(skipped_cross_repo.items()))
+            print(
+                "::warning::Skipped cross-repo push without push permission for: "
+                f"{summary}. Repo-scoped GITHUB_TOKEN only writes to anifin-meta; "
+                "run tools/run_metadata_sync.py locally with gh auth to push annual/media updates."
+            )
+            root_changes = {k: v for k, v in root_changes.items() if k in ROOT_SAFE_ONLY_FILES}
         for path, data in root_changes.items():
             if data is None:
                 p = root / path

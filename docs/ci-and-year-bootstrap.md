@@ -20,21 +20,24 @@ repository.
 ## CI failure reporting
 
 When a metadata CI job fails or emits an `::error::` annotation, its reporting
-job uses `META_SYNC_TOKEN` to create or update an issue in
-`zccrs/anifin-meta` with the `ci-failure` label. The issue title identifies the
-source repository/year, and its body includes the failed Actions run link and
-an error-log summary truncated to 8 KB. There is one open issue per source
+job uses the built-in `GITHUB_TOKEN` (`github.token`) with minimal permissions
+(`issues: write`, `actions: read`, `contents: read`) to create or update an
+issue with the `ci-failure` label in its own repository (the root repository
+for root CI, or the annual repository for annual CI). The issue title identifies
+the source repository/year, and its body includes the failed Actions run link
+and an error-log summary truncated to 8 KB. There is one open issue per source
 repository; later failures add a comment to that issue. Successful runs leave
 the issue open so it remains visible to the repair queue.
 
-**CI failures are reported through GitHub Issues (`label=ci-failure`); Alma's
-10-minute poll reads them and dispatches repairs.**
+**CI failures are detected by Alma's scheduled poller (`gh run list` across
+`zccrs/anifin-meta` and `zccrs/anifin-meta-YYYY`, plus `gh issue list --label
+ci-failure`), which dispatches repairs without storing any personal PAT in
+GitHub Actions.**
 
-`META_SYNC_TOKEN` must be available to the root and annual metadata workflows
-and have Issues read/write access on `zccrs/anifin-meta`. The reporting job has
-`issues: write` (and `actions: read` to retrieve the run log artifact); the
-metadata check job only needs `contents: read`. If the secret is unavailable,
-the workflow emits a warning and preserves the CI result.
+No personal access token (`META_SYNC_TOKEN`) is stored in repository secrets.
+The metadata check job only needs `contents: read`. If `GITHUB_TOKEN` cannot
+write issues (for example on a fork pull request), the reporting script emits a
+warning and preserves the CI result so Alma's poller still sees the failed run.
 
 Root Metadata CI also checks each checked-out annual gitlink and compares it
 with that repository's remote `main`. Annual metadata repositories from 2010
@@ -91,10 +94,13 @@ not to judge translation quality.
 ## New-year bootstrap
 
 The `bootstrap-next-year` job in `collaboration.yml` runs after the `sync` job
-on scheduled and manually dispatched runs. It uses `META_SYNC_TOKEN` through
-the GitHub CLI (`GH_TOKEN`) and `tools/bootstrap_year.py`.
+on scheduled and manually dispatched runs. It uses the built-in `GITHUB_TOKEN`
+through the GitHub CLI (`GH_TOKEN`) and `tools/bootstrap_year.py`. Because
+`GITHUB_TOKEN` is scoped to `zccrs/anifin-meta`, it verifies existing annual
+repositories in Actions and emits a warning if a new year's repositories must
+be created locally with `gh auth`.
 
-The script:
+When run locally with `gh auth`, the script:
 
 1. Infers the GitHub owner from the root repository's `origin` URL and selects
    the next UTC calendar year (`current year + 1`).

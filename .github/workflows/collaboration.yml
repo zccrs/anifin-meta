@@ -60,13 +60,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          token: ${{ secrets.META_SYNC_TOKEN }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Create next annual repositories when missing
         env:
-          GH_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: python tools/bootstrap_year.py
 
   sync:
@@ -79,7 +78,7 @@ jobs:
       DANMAKU_FEED_URL: ${{ secrets.DANMAKU_FEED_URL }}
       DANMAKU_FEED_TOKEN: ${{ secrets.DANMAKU_FEED_TOKEN }}
       BILIBILI_COOKIES: ${{ secrets.BILIBILI_COOKIES }}
-      META_SYNC_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
       PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - name: Checkout (with year repositories)
@@ -87,7 +86,6 @@ jobs:
         with:
           fetch-depth: 1
           submodules: recursive
-          token: ${{ secrets.META_SYNC_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -132,7 +130,7 @@ jobs:
             else
               git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
               owner="${GITHUB_REPOSITORY_OWNER}"
-              push_url="https://x-access-token:${META_SYNC_TOKEN}@github.com/${owner}/anifin-meta-${year}.git"
+              push_url="https://x-access-token:${GH_TOKEN}@github.com/${owner}/anifin-meta-${year}.git"
               git -C "${meta_dir}" -c http.version=HTTP/1.1 push -q "${push_url}" HEAD:refs/heads/main
               echo "anifin-meta-${year} pushed: $(git -C "${meta_dir}" rev-parse HEAD)"
             fi
@@ -150,7 +148,7 @@ jobs:
             fi
             exit 0
           fi
-          args=(--mode collaboration)
+          args=(--mode collaboration --allow-cross-repo-skip)
           if [[ "${{ github.event_name }}" == "schedule" || "${INPUT_DRY_RUN}" == "false" ]]; then
             args+=(--apply)
           fi

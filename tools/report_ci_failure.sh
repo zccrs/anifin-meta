@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-issue_repo="zccrs/anifin-meta"
 source_repo="${GITHUB_REPOSITORY:?GITHUB_REPOSITORY is required}"
+issue_repo="${CI_ISSUE_REPO:-${source_repo}}"
 source_name="${source_repo#*/}"
 result="${CI_RESULT:-unknown}"
 log_file="${CI_LOG_FILE:-}"
@@ -23,7 +23,7 @@ if [[ "$result" == "success" && "$error_found" != true ]]; then
 fi
 
 if [[ -z "${GH_TOKEN:-}" ]]; then
-  echo "::warning::META_SYNC_TOKEN is unset; CI failure could not be reported to ${issue_repo}."
+  echo "::warning::GH_TOKEN is unset; CI failure could not be reported to ${issue_repo}."
   exit 0
 fi
 
@@ -50,23 +50,35 @@ EOF_BODY
 )"
 
 if ! gh api "repos/${issue_repo}/labels/ci-failure" >/dev/null 2>&1; then
-  gh api "repos/${issue_repo}/labels" --method POST \
+  if ! gh api "repos/${issue_repo}/labels" --method POST \
     -f name=ci-failure -f color=f85149 \
-    -f description='Metadata CI failures awaiting repair' >/dev/null
+    -f description='Metadata CI failures awaiting repair' >/dev/null 2>&1; then
+    echo "::warning::Unable to ensure ci-failure label in ${issue_repo}; Alma's poller will still detect this failed run via gh run list."
+    exit 0
+  fi
 fi
 
-existing="$(gh api --method GET \
-  "repos/${issue_repo}/issues?state=open&labels=ci-failure&per_page=100" \
+if ! existing="$(gh api --method GET \
+  "repos/${issue_repo}/issues?state=open&labels=ci-failure&per_page=100" 2>/dev/null \
   | jq -r --arg marker "$marker" \
-    '[.[] | select(.pull_request == null) | select((.body // "") | contains($marker)) | .number][0] // empty')"
+    '[.[] | select(.pull_request == null) | select((.body // "") | contains($marker)) | .number][0] // empty')"; then
+  echo "::warning::Unable to query issues in ${issue_repo}; Alma's poller will still detect this failed run via gh run list."
+  exit 0
+fi
 
 if [[ -n "$existing" ]]; then
-  gh api "repos/${issue_repo}/issues/${existing}/comments" --method POST -f body="$body" >/dev/null
-  echo "Updated ${issue_repo}#${existing} with this CI run."
+  if gh api "repos/${issue_repo}/issues/${existing}/comments" --method POST -f body="$body" >/dev/null 2>&1; then
+    echo "Updated ${issue_repo}#${existing} with this CI run."
+  else
+    echo "::warning::Unable to comment on ${issue_repo}#${existing}; Alma's poller will still detect this failed run via gh run list."
+  fi
 else
   payload="$(jq -n --arg title "$title" --arg body "$body" \
     '{title: $title, body: $body, labels: ["ci-failure"]}')"
-  issue_url="$(printf '%s' "$payload" | gh api "repos/${issue_repo}/issues" \
-    --method POST --input - --jq .html_url)"
-  echo "Created ${issue_url}."
+  if issue_url="$(printf '%s' "$payload" | gh api "repos/${issue_repo}/issues" \
+    --method POST --input - --jq .html_url 2>/dev/null)"; then
+    echo "Created ${issue_url}."
+  else
+    echo "::warning::Unable to create issue in ${issue_repo}; Alma's poller will still detect this failed run via gh run list."
+  fi
 fi

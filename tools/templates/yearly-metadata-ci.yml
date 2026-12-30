@@ -63,9 +63,9 @@ jobs:
         with:
           name: metadata-ci-log
           path: ci-artifact
-      - name: Report CI failure to the root repository
+      - name: Report CI failure
         env:
-          GH_TOKEN: ${{ secrets.META_SYNC_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           CI_RESULT: ${{ needs.metadata.result }}
           CI_LOG_FILE: ci-artifact/metadata-ci.log
         shell: bash

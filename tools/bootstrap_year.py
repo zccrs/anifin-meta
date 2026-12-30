@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Create next year's metadata/media repositories and register the meta gitlink.
 
-Requires gh authenticated with META_SYNC_TOKEN and a clean root worktree. This is
-called by the collaboration workflow; repository creation is idempotent.
+Requires gh authenticated with repository-creation permissions (run locally with
+`gh auth` when new annual repositories need to be created) and a clean root
+worktree. In GitHub Actions with repo-scoped GITHUB_TOKEN, this verifies existing
+repositories and warns instead of failing if new repositories must be created.
 """
 from __future__ import annotations
 
@@ -37,9 +39,16 @@ def create_repo(name: str) -> None:
 
 
 def push_seed(name: str, files: dict[str, str | bytes],
-              submodules: tuple[tuple[str, str], ...] = ()) -> None:
+              submodules: tuple[tuple[str, str], ...] = ()) -> bool:
     if main_exists(name):
-        return
+        return True
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        print(
+            f"::warning::Repository {OWNER}/{name} does not exist yet; "
+            "repo-scoped GITHUB_TOKEN cannot create or push cross-repo annual repositories. "
+            "Run tools/bootstrap_year.py locally with gh auth."
+        )
+        return False
     create_repo(name)
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp)
@@ -61,6 +70,7 @@ def push_seed(name: str, files: dict[str, str | bytes],
         run("git", "-C", tmp, "add", ".")
         run("git", "-C", tmp, "commit", "-m", "Initialize annual metadata repository")
         run("git", "-C", tmp, "push", "origin", "main")
+    return True
 
 
 def main() -> int:
@@ -77,13 +87,16 @@ def main() -> int:
         year = datetime.now(timezone.utc).year + 1
     meta_name, media_name = f"anifin-meta-{year}", f"anifin-media-{year}"
     # Seed only newly created repos. Existing yearly worktrees remain untouched.
-    push_seed(media_name, {"README.md": f"# anifin-media-{year}\n\nMedia assets for {year}.\n"})
-    push_seed(meta_name, {
+    media_ready = push_seed(media_name, {"README.md": f"# anifin-media-{year}\n\nMedia assets for {year}.\n"})
+    meta_ready = push_seed(meta_name, {
         ".gitignore": ".DS_Store\n",
         "catalog.json.gz": gzip.compress(b'{"count":0,"works":[]}', mtime=0),
         "README.md": f"# anifin-meta-{year}\n\nAnnual metadata repository.\n",
         ".github/workflows/metadata-ci.yml": Path("tools/templates/yearly-metadata-ci.yml").read_text(encoding="utf-8"),
     }, submodules=((media_name, "media"),))
+    if not (media_ready and meta_ready):
+        print(f"Year {year} repositories require local bootstrap; skipped in Actions")
+        return 0
     if not (Path("meta") / str(year)).exists():
         run("git", "submodule", "add", f"../{meta_name}.git", f"meta/{year}")
         run("git", "config", "-f", ".gitmodules", f"submodule.meta/{year}.branch", "main")

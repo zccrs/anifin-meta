@@ -10,8 +10,17 @@ class WorkflowTests(unittest.TestCase):
         for name in ("airing-refresh.yml", "collaboration.yml"):
             text = (WORKFLOWS / name).read_text(encoding="utf-8")
             self.assertIn("submodules: recursive", text, name)
-            self.assertIn("META_SYNC_TOKEN", text, name)
+            self.assertNotIn("META_SYNC_TOKEN", text, name)
+            self.assertIn("github.token", text, name)
             self.assertIn("tools/run_metadata_sync.py", text, name)
+
+    def test_no_workflow_or_template_uses_personal_meta_sync_token(self):
+        targets = list(WORKFLOWS.glob("*.yml")) + [
+            ROOT / "tools" / "templates" / "yearly-metadata-ci.yml",
+        ]
+        for path in targets:
+            text = path.read_text(encoding="utf-8")
+            self.assertNotIn("META_SYNC_TOKEN", text, str(path))
 
     def test_metadata_image_workflow_exists(self):
         text = (WORKFLOWS / "meta-image.yml").read_text(encoding="utf-8")

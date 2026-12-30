@@ -190,9 +190,9 @@ def main() -> int:
     if args.apply and remaining:
         raise SystemExit(f"translation incomplete: {remaining} fields remain; refusing to push")
     if args.apply and args.push:
-        token = os.environ.get("META_SYNC_TOKEN") or os.environ.get("GH_TOKEN") or ""
+        token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
         if not token:
-            raise SystemExit("META_SYNC_TOKEN or GH_TOKEN is required for --push")
+            raise SystemExit("GH_TOKEN or GITHUB_TOKEN is required for --push")
         sha = push_meta_repo(meta_dir, args.year, token, f"data: backfill AI translations for {args.year}")
         print(f"anifin-meta-{args.year} pushed: {sha}")
     return 0
