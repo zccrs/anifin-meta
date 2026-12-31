@@ -1,5 +1,5 @@
 {
-  "catalog_digest": "sha256:3c5c72e270890695e9e64afca130c76e59024c233cc888cb2c73dfe8214dd4e8",
+  "catalog_digest": "sha256:7ae65f5c3ae8329a9b2c25d6078215532601300bfe6626bd9f364d476f0b1e42",
   "cycle": "2026-12",
   "cycle_started_at": "2026-12-31T07:31:47Z",
   "schema": 1,
@@ -14,7 +14,7 @@
       "enabled": true
     },
     "bilibili": {
-      "cooldown_until": 1798730123.9628034,
+      "cooldown_until": 1798756185.9520369,
       "enabled": true
     },
     "dmhy": {
@@ -27,7 +27,7 @@
       "enabled": true
     }
   },
-  "updated_at": "2026-12-31T14:45:23Z",
+  "updated_at": "2026-12-31T21:59:45Z",
   "works": {
     "0000f80b7887": {
       "added": 0,
@@ -56,6 +56,20 @@
       "status": "ok_empty",
       "title": "猪猪侠之囧囧危机",
       "year": "2012"
+    },
+    "000456d57182": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/数码宝贝大冒险：最后的进化·羁绊 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "数码宝贝大冒险：最后的进化·羁绊",
+      "year": "2020"
     },
     "00051c4194e5": {
       "added": 0,
@@ -160,8 +174,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 13,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/灵异E接触 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -282,6 +296,20 @@
       "title": "变形金刚：领袖的挑战 第一季",
       "year": "2015"
     },
+    "015bb4e0ac34": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/整容液 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "整容液",
+      "year": "2020"
+    },
     "017accdc3b98": {
       "added": 0,
       "attempts": 0,
@@ -399,8 +427,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 44,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/纸箱战机 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -775,11 +803,11 @@
     },
     "03825631acb6": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798735523,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798797585,
       "path": "动漫/2011年-冬季番/红领巾侠 (2011)",
       "source_errors": [
         "anibt: HTTP 404",
@@ -788,6 +816,20 @@
       "status": "partial",
       "title": "红领巾侠",
       "year": "2011"
+    },
+    "03b2a501d1a5": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/音乐 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "音乐",
+      "year": "2020"
     },
     "03d46cb2141f": {
       "added": 0,
@@ -816,6 +858,20 @@
       "status": "ok_empty",
       "title": "天保水浒传NEO",
       "year": "2013"
+    },
+    "03f123c0375f": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/心理测量者3 FIRST INSPECTOR (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "心理测量者3 FIRST INSPECTOR",
+      "year": "2020"
     },
     "04064e591e42": {
       "added": 0,
@@ -1517,6 +1573,20 @@
       "title": "星际火狐：零 战斗开始",
       "year": "2016"
     },
+    "07e97cb13f14": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/亚卡里的奇妙之旅 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "亚卡里的奇妙之旅",
+      "year": "2020"
+    },
     "0803ec8aa98c": {
       "added": 0,
       "attempts": 0,
@@ -1533,11 +1603,11 @@
     },
     "08127d380d6b": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798735523,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798797585,
       "path": "动漫/2011年-冬季番/阿狸之信燕 (2011)",
       "source_errors": [
         "anibt: HTTP 404",
@@ -1664,8 +1734,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/魔法少女小圆 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -1721,8 +1791,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 2,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/食梦者玛利 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -1983,6 +2053,20 @@
       "title": "神奇动物侦探社 第四季",
       "year": "2024"
     },
+    "0a83b7cc377b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/鸣鸟不飞 The clouds gather (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "鸣鸟不飞 The clouds gather",
+      "year": "2020"
+    },
     "0a91fdfa1569": {
       "added": 0,
       "attempts": 0,
@@ -2038,6 +2122,20 @@
       "status": "ok_empty",
       "title": "我是大熊猫",
       "year": "2012"
+    },
+    "0aab4c989fe2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/顺其自然的日子 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "顺其自然的日子",
+      "year": "2020"
     },
     "0ad1c09e83c7": {
       "added": 0,
@@ -2164,6 +2262,20 @@
       "status": "ok_empty",
       "title": "另一个日本昔话",
       "year": "2016"
+    },
+    "0be4d4268534": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/武圣关公 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "武圣关公",
+      "year": "2020"
     },
     "0be5b055bfd7": {
       "added": 0,
@@ -2346,6 +2458,20 @@
       "status": "ok_empty",
       "title": "圣龙奇兵大冒险",
       "year": "2013"
+    },
+    "0c86f7d99c21": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/垃圾总动员 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "垃圾总动员",
+      "year": "2020"
     },
     "0c9c572657be": {
       "added": 0,
@@ -3554,11 +3680,11 @@
     },
     "14c5b32f4245": {
       "added": 1,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 1,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798735523,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798797585,
       "path": "动漫/2011年-冬季番/GOSICK (2011)",
       "source_errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
@@ -3905,6 +4031,20 @@
       "title": "哈喽！葡星人",
       "year": "2016"
     },
+    "17131f4080ed": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-秋季番/Droners (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "Droners",
+      "year": "2020"
+    },
     "172824b3ae32": {
       "added": 0,
       "attempts": 0,
@@ -3918,6 +4058,20 @@
       "status": "ok_empty",
       "title": "恋するシロクマ 「苦しい②」篇",
       "year": "2018"
+    },
+    "1729c0498c7b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/Օլիմպիկոս (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "Օլիմպիկոս",
+      "year": "2020"
     },
     "173c865e8bba": {
       "added": 0,
@@ -4465,6 +4619,20 @@
       "title": "黑森林蛋糕狂想曲",
       "year": "2018"
     },
+    "1a1754c5979e": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/奇妙王国之魔法奇缘 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "奇妙王国之魔法奇缘",
+      "year": "2020"
+    },
     "1a1bd0f1e3cb": {
       "added": 0,
       "attempts": 0,
@@ -4856,6 +5024,20 @@
       "status": "ok_empty",
       "title": "万界神主 第三季",
       "year": "2021"
+    },
+    "1bcc066b0203": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/工作细胞：细胞大作战 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "工作细胞：细胞大作战",
+      "year": "2020"
     },
     "1bce1a7984b6": {
       "added": 0,
@@ -5296,8 +5478,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 3,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -5431,6 +5613,20 @@
       "status": "ok_empty",
       "title": "攻壳机动队ARISE border_1 Ghost Pain",
       "year": "2013"
+    },
+    "1e2911593e68": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-夏季番/假面骑士01 短篇动画 每个人的日常生活 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "假面骑士01 短篇动画 每个人的日常生活",
+      "year": "2020"
     },
     "1e3be5748e3e": {
       "added": 0,
@@ -5740,6 +5936,20 @@
       "title": "棉花糖和云朵妈妈 “牛”转乾坤",
       "year": "2021"
     },
+    "1fc87f6c2aa7": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/WAVE!!～サーフィンやっぺ!!～ 第三章 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "WAVE!!～サーフィンやっぺ!!～ 第三章",
+      "year": "2020"
+    },
     "1ff6b150ab4c": {
       "added": 0,
       "attempts": 0,
@@ -5964,6 +6174,20 @@
       "title": "虫虫派",
       "year": "2016"
     },
+    "219a3e8da240": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/烟囱小镇的普佩 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "烟囱小镇的普佩",
+      "year": "2020"
+    },
     "219e868e8da2": {
       "added": 0,
       "attempts": 0,
@@ -6137,8 +6361,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 26,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -6399,6 +6623,20 @@
       "title": "宝可梦 欧米伽红宝石・阿尔法蓝宝石 超级特别动画",
       "year": "2014"
     },
+    "2486f2830d04": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 Fate_Grand Order 神圣圆桌领域卡美洛 前篇 漂泊的银之臂 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 Fate_Grand Order 神圣圆桌领域卡美洛 前篇 漂泊的银之臂",
+      "year": "2020"
+    },
     "2498c480c8c2": {
       "added": 0,
       "attempts": 0,
@@ -6426,6 +6664,20 @@
       "status": "ok_empty",
       "title": "白猩猩历险记",
       "year": "2011"
+    },
+    "24b47556bc09": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/闪闪小超人 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "闪闪小超人",
+      "year": "2020"
     },
     "24c073262240": {
       "added": 0,
@@ -7239,6 +7491,20 @@
       "title": "UN-GO episode_ 0 因果论",
       "year": "2011"
     },
+    "29b7a86a5bf1": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/星际大逃亡 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "星际大逃亡",
+      "year": "2020"
+    },
     "29cf0d2a5011": {
       "added": 0,
       "attempts": 0,
@@ -7785,6 +8051,20 @@
       "title": "山海伏魔录",
       "year": "2024"
     },
+    "2d6cca243c39": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/コードギアス 星追いのアスパルII (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "コードギアス 星追いのアスパルII",
+      "year": "2027"
+    },
     "2d78ab32cdc7": {
       "added": 0,
       "attempts": 0,
@@ -7868,6 +8148,20 @@
       "status": "ok_empty",
       "title": "王兄李兄没完没了的故事",
       "year": "2017"
+    },
+    "2dddf3bc9c5d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/绫镜少男 星光時尚秀 BEST10 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "绫镜少男 星光時尚秀 BEST10",
+      "year": "2020"
     },
     "2e10490618a9": {
       "added": 0,
@@ -8051,6 +8345,20 @@
       "title": "血战-C：最后的黑暗",
       "year": "2012"
     },
+    "2f67f12f592a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-冬季番/虫笼的卡伽斯特尔 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "虫笼的卡伽斯特尔",
+      "year": "2020"
+    },
     "2fcfe9ac766d": {
       "added": 0,
       "attempts": 0,
@@ -8106,6 +8414,20 @@
       "status": "ok_empty",
       "title": "科努和快乐的朋友们",
       "year": "2021"
+    },
+    "2fe74e32f43b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2027年-春季番/降世神通：七个避风港 第二季 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "降世神通：七个避风港 第二季",
+      "year": "2027"
     },
     "2fea3090150c": {
       "added": 0,
@@ -8503,6 +8825,20 @@
       "title": "以太之子",
       "year": "2017"
     },
+    "31b2879c8ba4": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-冬季番/Jay (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "Jay",
+      "year": "2020"
+    },
     "31c19f8fd29a": {
       "added": 0,
       "attempts": 0,
@@ -8855,6 +9191,20 @@
       "title": "闯堂兔",
       "year": "2011"
     },
+    "332054cf15c8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-秋季番/疯狂造物 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "疯狂造物",
+      "year": "2020"
+    },
     "332cd573e823": {
       "added": 0,
       "attempts": 0,
@@ -9009,6 +9359,20 @@
       "title": "良药",
       "year": "2027"
     },
+    "347e69d4628a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/名侦探柯南 灼热的银河铁道 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "名侦探柯南 灼热的银河铁道",
+      "year": "2020"
+    },
     "34899cfcdb82": {
       "added": 0,
       "attempts": 0,
@@ -9134,6 +9498,20 @@
       "status": "ok_empty",
       "title": "辛普森一家 第三十三季",
       "year": "2021"
+    },
+    "353ddcd030c2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/天堂谷大冒险 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "天堂谷大冒险",
+      "year": "2020"
     },
     "3542afb907b8": {
       "added": 0,
@@ -9303,6 +9681,20 @@
       "status": "ok_empty",
       "title": "冲啊！面包超人 一起玩节奏 面包超人与不可思议的阳伞",
       "year": "2012"
+    },
+    "361ce975c357": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/木兰：横空出世 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "木兰：横空出世",
+      "year": "2020"
     },
     "361ed8601e4d": {
       "added": 0,
@@ -9681,6 +10073,20 @@
       "status": "ok_empty",
       "title": "星船伞兵：入侵",
       "year": "2012"
+    },
+    "3821f1dfc699": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/飞奔去月球 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "飞奔去月球",
+      "year": "2020"
     },
     "382281a0342d": {
       "added": 0,
@@ -10340,6 +10746,34 @@
       "title": "海兽之子",
       "year": "2019"
     },
+    "3c2ffb334353": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/电影 光之美少女 Miracle Leap 与大家不可思议的一天 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "电影 光之美少女 Miracle Leap 与大家不可思议的一天",
+      "year": "2020"
+    },
+    "3c359ffb61f1": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/辩证法可否用来碎大石？(动画版） (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "辩证法可否用来碎大石？(动画版）",
+      "year": "2020"
+    },
     "3c3cef4cb93f": {
       "added": 0,
       "attempts": 0,
@@ -10620,6 +11054,20 @@
       "status": "ok_empty",
       "title": "名侦探柯南 星影的魔术师",
       "year": "2012"
+    },
+    "3d6a784ec063": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/地方守护神 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "地方守护神",
+      "year": "2020"
     },
     "3d7fe584546f": {
       "added": 0,
@@ -11001,6 +11449,20 @@
       "title": "安玲与史迪奇",
       "year": "2017"
     },
+    "3eb6fad94b5d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/鐵幕下的童年 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "鐵幕下的童年",
+      "year": "2020"
+    },
     "3ec6f82e0903": {
       "added": 0,
       "attempts": 0,
@@ -11042,6 +11504,20 @@
       "status": "ok_empty",
       "title": "地道战之英雄出少年",
       "year": "2015"
+    },
+    "3ef2d39bab39": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-春季番/元气食堂 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "元气食堂",
+      "year": "2020"
     },
     "3efc232cef74": {
       "added": 0,
@@ -11309,6 +11785,20 @@
       "title": "熊的故事",
       "year": "2014"
     },
+    "40ade2efa08d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/コードギアス 星追いのアスパルIII (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "コードギアス 星追いのアスパルIII",
+      "year": "2027"
+    },
     "40b02e17f0b9": {
       "added": 0,
       "attempts": 0,
@@ -11463,6 +11953,20 @@
       "title": "恐龙卡车：动能强化",
       "year": "2017"
     },
+    "42183dc38075": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/劇場版 ごん -GON THE LITTLE FOX- (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "劇場版 ごん -GON THE LITTLE FOX-",
+      "year": "2020"
+    },
     "4220b97ab8f3": {
       "added": 0,
       "attempts": 0,
@@ -11533,6 +12037,20 @@
       "title": "小野猫与斗牛犬",
       "year": "2019"
     },
+    "42d42b4b82d1": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/屁屁侦探 瓢虫遗迹之谜 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "屁屁侦探 瓢虫遗迹之谜",
+      "year": "2020"
+    },
     "42f367dc47cb": {
       "added": 0,
       "attempts": 0,
@@ -11602,6 +12120,20 @@
       "status": "ok_empty",
       "title": "新大头儿子和小头爸爸“牛”转乾坤",
       "year": "2021"
+    },
+    "4359a85ce061": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/Yakari, cœur de brave (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "Yakari, cœur de brave",
+      "year": "2027"
     },
     "43658381376b": {
       "added": 0,
@@ -11972,8 +12504,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-夏季番/BLOOD-C (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -11995,6 +12527,20 @@
       "status": "ok_empty",
       "title": "鬼寿司",
       "year": "2016"
+    },
+    "45a31a920a08": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/玛露露库的日常 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "玛露露库的日常",
+      "year": "2020"
     },
     "45a9916f5a27": {
       "added": 0,
@@ -12085,8 +12631,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-夏季番/Copihan (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -12431,6 +12977,20 @@
       "title": "百妖谱 第二季",
       "year": "2021"
     },
+    "4931ab29b21d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/コードギアス 星追いのアスパルIV (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "コードギアス 星追いのアスパルIV",
+      "year": "2027"
+    },
     "493217305ff6": {
       "added": 0,
       "attempts": 0,
@@ -12534,8 +13094,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 1,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/理欧 彩虹之门 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -12768,6 +13328,20 @@
       "title": "邋遢大王奇遇记 影院版",
       "year": "2012"
     },
+    "4a7b7f10b919": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/疯狂原始人2 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "疯狂原始人2",
+      "year": "2020"
+    },
     "4a86f349b1fe": {
       "added": 0,
       "attempts": 0,
@@ -12922,6 +13496,20 @@
       "title": "青之箱 第一季",
       "year": "2024"
     },
+    "4b8ceab4d52b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/荒野的寿飞行队 完全版 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "荒野的寿飞行队 完全版",
+      "year": "2020"
+    },
     "4baac98f94c0": {
       "added": 0,
       "attempts": 0,
@@ -13020,6 +13608,34 @@
       "title": "亡灵之城",
       "year": "2021"
     },
+    "4c4d12f25edd": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/恋途未卜 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "恋途未卜",
+      "year": "2020"
+    },
+    "4c8a115d0184": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/来自深渊 深沉灵魂的黎明 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "来自深渊 深沉灵魂的黎明",
+      "year": "2020"
+    },
     "4cae21677ce1": {
       "added": 0,
       "attempts": 0,
@@ -13075,6 +13691,20 @@
       "status": "ok_empty",
       "title": "鬼灭之刃 柱训练篇",
       "year": "2024"
+    },
+    "4d5f85c8c13b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/电影 GIVEN (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "电影 GIVEN",
+      "year": "2020"
     },
     "4d6487203955": {
       "added": 0,
@@ -13258,6 +13888,20 @@
       "title": "巴啦啦小魔仙之彩虹心石",
       "year": "2011"
     },
+    "4e8aacd81941": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/我的爸爸是森林之王2 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "我的爸爸是森林之王2",
+      "year": "2020"
+    },
     "4e967239ebc8": {
       "added": 0,
       "attempts": 0,
@@ -13389,8 +14033,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 21,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -13579,6 +14223,20 @@
       "source_errors": [],
       "status": "ok_empty",
       "title": "缠结",
+      "year": "2027"
+    },
+    "512fa1b41260": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2027年-春季番/药屋少女的呢喃 第三季 第2部分 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "药屋少女的呢喃 第三季 第2部分",
       "year": "2027"
     },
     "5168a580e59e": {
@@ -13944,6 +14602,20 @@
       "status": "ok_empty",
       "title": "愤怒的小鸟",
       "year": "2016"
+    },
+    "53defa457967": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/纳波 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "纳波",
+      "year": "2020"
     },
     "53fe66998294": {
       "added": 0,
@@ -14743,6 +15415,20 @@
       "title": "平成松江怪談",
       "year": "2015"
     },
+    "597c36e966f8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/今夕何夕3 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "今夕何夕3",
+      "year": "2020"
+    },
     "597f77aa73b8": {
       "added": 0,
       "attempts": 0,
@@ -14756,6 +15442,20 @@
       "status": "ok_empty",
       "title": "胖胖裤猪 新人登场",
       "year": "2017"
+    },
+    "5992c3436718": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/全露的金太狼 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "全露的金太狼",
+      "year": "2020"
     },
     "599d42fc6269": {
       "added": 0,
@@ -14790,8 +15490,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -15402,6 +16102,20 @@
       "title": "童话高中：斗龙大赛",
       "year": "2016"
     },
+    "5df400914441": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/心灵奇旅 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "心灵奇旅",
+      "year": "2020"
+    },
     "5e073161e96f": {
       "added": 0,
       "attempts": 0,
@@ -15697,6 +16411,20 @@
       "title": "星球大战：义军崛起 第二季",
       "year": "2015"
     },
+    "5f9893496ec4": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/这个世界的享受方式～Secret Story Film～ (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "这个世界的享受方式～Secret Story Film～",
+      "year": "2020"
+    },
     "5fa6168a4487": {
       "added": 0,
       "attempts": 0,
@@ -15710,6 +16438,34 @@
       "status": "ok_empty",
       "title": "芭比之完美圣诞",
       "year": "2011"
+    },
+    "5faaec22c411": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/梦境历险记 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "梦境历险记",
+      "year": "2020"
+    },
+    "5fb10faf843d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/モンスターストライク THE MOVIE ルシファー 絶望の夜明け (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "モンスターストライク THE MOVIE ルシファー 絶望の夜明け",
+      "year": "2020"
     },
     "5fb44debb2b3": {
       "added": 0,
@@ -15884,8 +16640,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 3,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/分形世界 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -16567,6 +17323,20 @@
       "title": "少年骇客10,010",
       "year": "2021"
     },
+    "659fc26707c8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-夏季番/猪猪侠之深海小英雄 2 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "猪猪侠之深海小英雄 2",
+      "year": "2020"
+    },
     "65b74e8f42d5": {
       "added": 0,
       "attempts": 0,
@@ -17127,6 +17897,20 @@
       "title": "吸血丸 第二期",
       "year": "2011"
     },
+    "695c717f72e0": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/诺亚方舟漂流记2 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "诺亚方舟漂流记2",
+      "year": "2020"
+    },
     "696c043160e1": {
       "added": 0,
       "attempts": 0,
@@ -17210,6 +17994,20 @@
       "status": "ok_empty",
       "title": "少女街11号",
       "year": "2019"
+    },
+    "6a134378eca8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 BEM ～BECOME HUMAN～ (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 BEM ～BECOME HUMAN～",
+      "year": "2020"
     },
     "6a1ca6eb2b8e": {
       "added": 0,
@@ -19116,6 +19914,20 @@
       "title": "宇宙奇妙生物小铁君",
       "year": "2021"
     },
+    "7514cefc540c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版排球少年 VS小巨人 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版排球少年 VS小巨人",
+      "year": "2027"
+    },
     "7531998f0529": {
       "added": 0,
       "attempts": 0,
@@ -19157,6 +19969,20 @@
       "status": "ok_empty",
       "title": "Penthouse - 飞往月球的出租车",
       "year": "2024"
+    },
+    "7547bc39aa64": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/史酷比狗 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "史酷比狗",
+      "year": "2020"
     },
     "754e8ab5c66e": {
       "added": 0,
@@ -19944,13 +20770,27 @@
       "title": "猪猪侠·不可思议的世界",
       "year": "2019"
     },
+    "79bc06012b51": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 紫罗兰永恒花园 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 紫罗兰永恒花园",
+      "year": "2020"
+    },
     "79dcbd3aaf47": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798735523,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798797585,
       "path": "动漫/2011年-冬季番/丹杠上 (2011)",
       "source_errors": [
         "anibt: HTTP 404",
@@ -20127,6 +20967,20 @@
       "status": "ok_empty",
       "title": "强袭魔女 剧场版 501部队起飞！",
       "year": "2019"
+    },
+    "7abefbf095a2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/海底小纵队：洞穴大冒险 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "海底小纵队：洞穴大冒险",
+      "year": "2020"
     },
     "7ad99247edab": {
       "added": 0,
@@ -20605,6 +21459,20 @@
       "title": "安全模式",
       "year": "2021"
     },
+    "7eb07db948d9": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 高校舰队 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 高校舰队",
+      "year": "2020"
+    },
     "7eb2267c0f47": {
       "added": 0,
       "attempts": 0,
@@ -20674,6 +21542,20 @@
       "status": "ok_empty",
       "title": "Code Geass 反叛的鲁路修 I 兴道",
       "year": "2017"
+    },
+    "7ef97aa2f74c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/小小星同伴 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "小小星同伴",
+      "year": "2027"
     },
     "7f3328d48586": {
       "added": 0,
@@ -20772,6 +21654,34 @@
       "status": "ok_empty",
       "title": "一拳超人 短篇动画剧场 『Go! Saitama』",
       "year": "2021"
+    },
+    "7ff4cdccdde7": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/1_2的魔法 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "1_2的魔法",
+      "year": "2020"
+    },
+    "80014d750194": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 Fate_stay night [Heaven's Feel] III.spring song (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 Fate_stay night [Heaven's Feel] III.spring song",
+      "year": "2020"
     },
     "80232a683fe9": {
       "added": 0,
@@ -20954,6 +21864,20 @@
       "status": "ok_empty",
       "title": "潘多拉和小哈欠 前篇",
       "year": "2019"
+    },
+    "80fae42d0bde": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/歌剧 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "歌剧",
+      "year": "2020"
     },
     "80feeef81f67": {
       "added": 0,
@@ -21464,8 +22388,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 59,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/恶魔奶爸 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -21739,6 +22663,20 @@
       "status": "ok_empty",
       "title": "精灵高中：鬼灵小队大冒险",
       "year": "2017"
+    },
+    "85bc36f82b75": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/姜子牙 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "姜子牙",
+      "year": "2020"
     },
     "85c9a6a17614": {
       "added": 0,
@@ -22146,6 +23084,20 @@
       "title": "蜜色之肤",
       "year": "2012"
     },
+    "87c3b50958a8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/名侦探柯南：两位名侦探 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "名侦探柯南：两位名侦探",
+      "year": "2027"
+    },
     "87db3b209c40": {
       "added": 0,
       "attempts": 0,
@@ -22510,6 +23462,20 @@
       "title": "山海经之小人国",
       "year": "2018"
     },
+    "89d3dcecba9d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/纳胡尔与魔法书 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "纳胡尔与魔法书",
+      "year": "2020"
+    },
     "89d44e54a740": {
       "added": 0,
       "attempts": 0,
@@ -22650,6 +23616,20 @@
       "title": "逗逗迪迪之美梦年年",
       "year": "2017"
     },
+    "8a858eb7f808": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-冬季番/ロノー先生の悪魔な神授業 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "ロノー先生の悪魔な神授業",
+      "year": "2020"
+    },
     "8a8a02041134": {
       "added": 0,
       "attempts": 0,
@@ -22747,6 +23727,20 @@
       "status": "ok_empty",
       "title": "零度战姬",
       "year": "2011"
+    },
+    "8b2748090655": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/小吸血鬼 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "小吸血鬼",
+      "year": "2020"
     },
     "8b7a59f51a0d": {
       "added": 0,
@@ -22971,6 +23965,20 @@
       "status": "ok_empty",
       "title": "剧场版 刀剑神域 进击篇 无星之夜的咏叹调",
       "year": "2021"
+    },
+    "8c9fdf2b9b7c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/真人快打传奇：蝎子的复仇 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "真人快打传奇：蝎子的复仇",
+      "year": "2020"
     },
     "8ca756dd3e1b": {
       "added": 0,
@@ -23350,6 +24358,20 @@
       "title": "鬼信使",
       "year": "2014"
     },
+    "8e89a67bbf25": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/哆啦A梦：大雄的新恐龙 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "哆啦A梦：大雄的新恐龙",
+      "year": "2020"
+    },
     "8e8dba3b4374": {
       "added": 0,
       "attempts": 0,
@@ -23406,6 +24428,20 @@
       "title": "剧场版 Fate_stay night [Heaven's Feel] II.lost butterfly",
       "year": "2019"
     },
+    "8ec2bf67bf96": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/恋するシロクマ 15話（仮） (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "恋するシロクマ 15話（仮）",
+      "year": "2020"
+    },
     "8ef02c7c5b8c": {
       "added": 0,
       "attempts": 0,
@@ -23461,6 +24497,20 @@
       "status": "ok_empty",
       "title": "今天开始做明星之天使情歌",
       "year": "2021"
+    },
+    "8f867208b5ad": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/洞穴 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "洞穴",
+      "year": "2020"
     },
     "8f8f59fa0908": {
       "added": 0,
@@ -23757,6 +24807,20 @@
       "status": "ok_empty",
       "title": "命运-冠位指定 -月光迷失之室-",
       "year": "2017"
+    },
+    "912d8c51c1f0": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/巨虫列岛 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "巨虫列岛",
+      "year": "2020"
     },
     "915310a098cc": {
       "added": 0,
@@ -24993,6 +26057,20 @@
       "title": "反斗小王子 第18季",
       "year": "2015"
     },
+    "9835c96736a6": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/咱们裸熊：电影版 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "咱们裸熊：电影版",
+      "year": "2020"
+    },
     "984098a99f08": {
       "added": 0,
       "attempts": 0,
@@ -25174,6 +26252,20 @@
       "status": "ok_empty",
       "title": "死宅之地",
       "year": "2016"
+    },
+    "98e39cac4081": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/花千谷之花魂之路 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "花千谷之花魂之路",
+      "year": "2020"
     },
     "99290cceeb1d": {
       "added": 0,
@@ -25370,6 +26462,20 @@
       "status": "ok_empty",
       "title": "巧虎魔法岛历险记",
       "year": "2021"
+    },
+    "9a854173fbcc": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/平吴大战 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "平吴大战",
+      "year": "2020"
     },
     "9a889dba3222": {
       "added": 0,
@@ -25947,6 +27053,20 @@
       "title": "机变苍穹 觉醒",
       "year": "2026"
     },
+    "9ded0f8facbd": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版宝可梦_ 可可 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版宝可梦_ 可可",
+      "year": "2020"
+    },
     "9dfada91c753": {
       "added": 0,
       "attempts": 0,
@@ -26508,6 +27628,20 @@
       "title": "阳光中的青时雨",
       "year": "2013"
     },
+    "a0a80415d571": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/人体のサバイバル！ (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "人体のサバイバル！",
+      "year": "2020"
+    },
     "a0be09a295ef": {
       "added": 0,
       "attempts": 0,
@@ -26787,6 +27921,20 @@
       "status": "ok_empty",
       "title": "我和吸铁石和一个死去的朋友",
       "year": "2019"
+    },
+    "a2a03bda6cb6": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/少女☆歌剧 Revue Starlight RONDO·RONDO·RONDO (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "少女☆歌剧 Revue Starlight RONDO·RONDO·RONDO",
+      "year": "2020"
     },
     "a2abdc398b4c": {
       "added": 0,
@@ -27180,6 +28328,20 @@
       "title": "玩具总动员之惊魂夜",
       "year": "2013"
     },
+    "a47b24b1182a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/丛林节拍大电影 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "丛林节拍大电影",
+      "year": "2020"
+    },
     "a4883990af0c": {
       "added": 0,
       "attempts": 0,
@@ -27493,8 +28655,8 @@
       "attempts": 1,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -27614,6 +28776,20 @@
       "status": "ok_empty",
       "title": "剧场版 温泉屋的小老板娘",
       "year": "2018"
+    },
+    "a74317f522df": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/蜡笔小新：激战！涂鸦王国和约四位勇士 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "蜡笔小新：激战！涂鸦王国和约四位勇士",
+      "year": "2020"
     },
     "a7439111d721": {
       "added": 0,
@@ -27797,6 +28973,20 @@
       "title": "巨怪猎人",
       "year": "2016"
     },
+    "a83eebfc8725": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/猫小姐寻真爱 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "猫小姐寻真爱",
+      "year": "2020"
+    },
     "a85254cb3c78": {
       "added": 0,
       "attempts": 0,
@@ -27880,6 +29070,20 @@
       "status": "ok_empty",
       "title": "剧场版宝可梦_ 大家的故事",
       "year": "2018"
+    },
+    "a896cb7386f6": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/宝可梦 旅途：极光的传讯 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "宝可梦 旅途：极光的传讯",
+      "year": "2020"
     },
     "a8a42c5f805f": {
       "added": 0,
@@ -27965,6 +29169,20 @@
       "title": "蜡笔小新：新婚旅行飓风之遗失的野原广志",
       "year": "2019"
     },
+    "a8ea18605e1e": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/怪物史莱克5 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "怪物史莱克5",
+      "year": "2027"
+    },
     "a8f99a730cc2": {
       "added": 0,
       "attempts": 0,
@@ -28034,6 +29252,20 @@
       "status": "ok_empty",
       "title": "新大头儿子和小头爸爸之秘密计划",
       "year": "2014"
+    },
+    "a93551a5186b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/映画 ねこねこ日本史 龍馬のはちゃめちゃタイムトラベルぜよ! (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "映画 ねこねこ日本史 龍馬のはちゃめちゃタイムトラベルぜよ!",
+      "year": "2020"
     },
     "a940740ba5d8": {
       "added": 0,
@@ -28525,6 +29757,20 @@
       "title": "怪物弹珠 THE MOVIE 空之彼方",
       "year": "2018"
     },
+    "abe7e460bce4": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/龙与魔女 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "龙与魔女",
+      "year": "2020"
+    },
     "ac3d5eb34bd6": {
       "added": 0,
       "attempts": 0,
@@ -28917,6 +30163,20 @@
       "title": "马拉松王子",
       "year": "2011"
     },
+    "ae644f2c50ec": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/动物特工局 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "动物特工局",
+      "year": "2020"
+    },
     "ae78fa2d1950": {
       "added": 0,
       "attempts": 0,
@@ -28972,6 +30232,20 @@
       "status": "ok_empty",
       "title": "新·哥斯拉 THE REAL 4D",
       "year": "2017"
+    },
+    "ae896f891aad": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 高达Reconguista in G Ⅱ 贝尔利出击 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 高达Reconguista in G Ⅱ 贝尔利出击",
+      "year": "2020"
     },
     "ae99a3fc10ea": {
       "added": 0,
@@ -29323,6 +30597,20 @@
       "title": "女神异闻录3 剧场版 第二章 仲夏骑士之梦",
       "year": "2014"
     },
+    "b10d48414211": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/少女乐队的呐喊 THE MOVIE (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "少女乐队的呐喊 THE MOVIE",
+      "year": "2027"
+    },
     "b1218251ea4f": {
       "added": 0,
       "attempts": 0,
@@ -29364,6 +30652,20 @@
       "status": "ok_empty",
       "title": "开心兔",
       "year": "2016"
+    },
+    "b12ca0573f8c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/剧场版 白箱 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "剧场版 白箱",
+      "year": "2020"
     },
     "b1330273ae63": {
       "added": 0,
@@ -29448,6 +30750,20 @@
       "status": "ok_empty",
       "title": "小龙大功夫之神龙战队",
       "year": "2015"
+    },
+    "b1c8b4cf677c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/乔西的虎与鱼 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "乔西的虎与鱼",
+      "year": "2020"
     },
     "b1f7d75d2bee": {
       "added": 0,
@@ -30009,6 +31325,20 @@
       "title": "斗龙战士4双龙核",
       "year": "2016"
     },
+    "b628b0f6f4b7": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/Fruitville (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "Fruitville",
+      "year": "2020"
+    },
     "b632422cbe9d": {
       "added": 0,
       "attempts": 0,
@@ -30232,6 +31562,20 @@
       "status": "ok_empty",
       "title": "临终一剪",
       "year": "2011"
+    },
+    "b707d8b0c290": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/杀掉它，然后离开这个小镇 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "杀掉它，然后离开这个小镇",
+      "year": "2020"
     },
     "b734292864fe": {
       "added": 0,
@@ -30457,6 +31801,20 @@
       "title": "怪兽娘（黑）～奥特怪兽拟人化计划～",
       "year": "2018"
     },
+    "b81a1d80fd55": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/哥布林杀手 哥布林的王冠 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "哥布林杀手 哥布林的王冠",
+      "year": "2020"
+    },
     "b84004ce5c98": {
       "added": 0,
       "attempts": 0,
@@ -30652,6 +32010,20 @@
       "status": "ok_empty",
       "title": "蓝精灵：寻找神秘村",
       "year": "2017"
+    },
+    "b8fe21ffcc4c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/WAVE!!～サーフィンやっぺ!!～ 第二章 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "WAVE!!～サーフィンやっぺ!!～ 第二章",
+      "year": "2020"
     },
     "b93c770b0157": {
       "added": 0,
@@ -30918,6 +32290,20 @@
       "status": "ok_empty",
       "title": "少年泰坦出击！大电影",
       "year": "2018"
+    },
+    "ba8ba58c886a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/芭比公主历险记 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "芭比公主历险记",
+      "year": "2020"
     },
     "bacc554058f1": {
       "added": 0,
@@ -32179,6 +33565,20 @@
       "title": "下姜村的绿水青山梦",
       "year": "2021"
     },
+    "c153db44a979": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/日本沉没2020 剧场剪辑版 -不沉的希望- (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "日本沉没2020 剧场剪辑版 -不沉的希望-",
+      "year": "2020"
+    },
     "c16e5da43738": {
       "added": 0,
       "attempts": 0,
@@ -32403,6 +33803,20 @@
       "title": "剧场版 前桥魔女",
       "year": "2026"
     },
+    "c338df8c03ac": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/海边的异邦人 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "海边的异邦人",
+      "year": "2020"
+    },
     "c356a406157e": {
       "added": 0,
       "attempts": 0,
@@ -32599,6 +34013,20 @@
       "title": "潜艇总动员2",
       "year": "2012"
     },
+    "c4a4ceee0cef": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/海绵宝宝：营救大冒险 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "海绵宝宝：营救大冒险",
+      "year": "2020"
+    },
     "c4a6399c57cf": {
       "added": 0,
       "attempts": 0,
@@ -32655,6 +34083,20 @@
       "title": "亚瑟·圣诞",
       "year": "2011"
     },
+    "c53cd2b794b5": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/修容镇 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "修容镇",
+      "year": "2020"
+    },
     "c586c4c6e3ba": {
       "added": 0,
       "attempts": 0,
@@ -32710,6 +34152,20 @@
       "status": "ok_empty",
       "title": "海绵宝宝 第十八季",
       "year": "2026"
+    },
+    "c5a2f0d4a0d3": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/爱情可以分割吗？ (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "爱情可以分割吗？",
+      "year": "2020"
     },
     "c5cfb9b2adce": {
       "added": 0,
@@ -33243,6 +34699,20 @@
       "title": "恋爱的白熊「要吃的话」篇",
       "year": "2017"
     },
+    "c98cded7389b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/世界第一初恋～求婚篇～ (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "世界第一初恋～求婚篇～",
+      "year": "2020"
+    },
     "c98db6b388cf": {
       "added": 0,
       "attempts": 0,
@@ -33396,6 +34866,20 @@
       "status": "ok_empty",
       "title": "我和米奇_一起运动吧",
       "year": "2026"
+    },
+    "cadc3355b641": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/妙先生 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "妙先生",
+      "year": "2020"
     },
     "cae9b3919104": {
       "added": 0,
@@ -33790,6 +35274,20 @@
       "title": "境界战机：极钢装鬼",
       "year": "2023"
     },
+    "ccc924f10bff": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/鼻子，或异见者的阴谋 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "鼻子，或异见者的阴谋",
+      "year": "2020"
+    },
     "ccd2dc97bd39": {
       "added": 0,
       "attempts": 0,
@@ -33823,8 +35321,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/麻衣的魔法和家庭日 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -34225,6 +35723,20 @@
       "title": "《魔物娘的同居日常》几乎每天○○！生动实拍视频～实录！魔物娘的60天～",
       "year": "2016"
     },
+    "cf8f98f425e2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/寻找见习魔女 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "寻找见习魔女",
+      "year": "2020"
+    },
     "cfa256e874f7": {
       "added": 0,
       "attempts": 0,
@@ -34421,6 +35933,20 @@
       "title": "那年那兔那些事儿——风雨百年",
       "year": "2021"
     },
+    "d0c1b4fa75c4": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-冬季番/Birds (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "Birds",
+      "year": "2020"
+    },
     "d0f167ec4396": {
       "added": 0,
       "attempts": 0,
@@ -34494,11 +36020,11 @@
     },
     "d12af4d24d9d": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798735523,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798797585,
       "path": "动漫/2011年-冬季番/少年正义联盟 第一季 (2011)",
       "source_errors": [
         "anibt: HTTP 404",
@@ -34859,6 +36385,20 @@
       "title": "海底总动员2：多莉去哪儿",
       "year": "2016"
     },
+    "d28be2dfd0c4": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/半透明水谜之忽然奢华 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "半透明水谜之忽然奢华",
+      "year": "2020"
+    },
     "d29a75efacc9": {
       "added": 0,
       "attempts": 0,
@@ -34984,6 +36524,20 @@
       "status": "ok_empty",
       "title": "金箍棒传奇",
       "year": "2012"
+    },
+    "d36b2e0215ea": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/来自巴黎的流浪狗 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "来自巴黎的流浪狗",
+      "year": "2020"
     },
     "d389536d51af": {
       "added": 0,
@@ -35256,8 +36810,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/金刚狼 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -36205,6 +37759,20 @@
       "title": "小猪佩奇·完美假期",
       "year": "2026"
     },
+    "d9e3e77d4e2c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-夏季番/届け！FM83〇！マンデーナイトシンフォニー！ (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "届け！FM83〇！マンデーナイトシンフォニー！",
+      "year": "2020"
+    },
     "d9f3e75afc94": {
       "added": 0,
       "attempts": 0,
@@ -36302,6 +37870,20 @@
       "status": "ok_empty",
       "title": "三名工人",
       "year": "2011"
+    },
+    "dac2aa16a18e": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/WAVE!!～サーフィンやっぺ!!～ 第一章 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "WAVE!!～サーフィンやっぺ!!～ 第一章",
+      "year": "2020"
     },
     "dac52417359c": {
       "added": 0,
@@ -37045,6 +38627,20 @@
       "title": "室内空间 INTERIOR",
       "year": "2011"
     },
+    "df1a142de188": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/魔发精灵2：世界之旅 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "魔发精灵2：世界之旅",
+      "year": "2020"
+    },
     "df28e2802426": {
       "added": 0,
       "attempts": 0,
@@ -37325,6 +38921,20 @@
       "title": "机动战士高达 雷霆宙域 DECEMBER SKY",
       "year": "2016"
     },
+    "e079a0d31bba": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/源头的故事 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "源头的故事",
+      "year": "2020"
+    },
     "e0904fb00fbf": {
       "added": 0,
       "attempts": 0,
@@ -37596,8 +39206,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-夏季番/R15 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -37622,11 +39232,11 @@
     },
     "e22743e9fdc0": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798735523,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798797585,
       "path": "动漫/2011年-冬季番/乐高幻影忍者 试播集 (2011)",
       "source_errors": [
         "anibt: HTTP 404",
@@ -38028,6 +39638,20 @@
       "title": "缝缝补补的记忆",
       "year": "2014"
     },
+    "e4f6820247f2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/进击的巨人 编年史 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "进击的巨人 编年史",
+      "year": "2020"
+    },
     "e4ff41e28fad": {
       "added": 0,
       "attempts": 0,
@@ -38069,6 +39693,20 @@
       "status": "ok_empty",
       "title": "纸或塑料",
       "year": "2019"
+    },
+    "e535e15d561d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/蜘蛛侠：超越宇宙 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "蜘蛛侠：超越宇宙",
+      "year": "2027"
     },
     "e545118ded2f": {
       "added": 0,
@@ -38616,6 +40254,20 @@
       "title": "后台偶像故事",
       "year": "2012"
     },
+    "e892b182b3ec": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/狼行者 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "狼行者",
+      "year": "2020"
+    },
     "e89a38296b36": {
       "added": 0,
       "attempts": 0,
@@ -38671,6 +40323,20 @@
       "status": "ok_empty",
       "title": "诡秘之主 无面人篇 上半部",
       "year": "2027"
+    },
+    "e8e333c8adbb": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/哆啦A梦：伴我同行2 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "哆啦A梦：伴我同行2",
+      "year": "2020"
     },
     "e90f88dee10e": {
       "added": 0,
@@ -38923,6 +40589,20 @@
       "status": "ok_empty",
       "title": "钢铁飞龙之再见奥特曼",
       "year": "2017"
+    },
+    "ea23e276c236": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/拓荒野女孩 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "拓荒野女孩",
+      "year": "2020"
     },
     "ea264b182999": {
       "added": 0,
@@ -39990,6 +41670,20 @@
       "title": "热血雷锋侠之激情营救",
       "year": "2016"
     },
+    "f03c4571dbe2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-冬季番/忍者之箱 新系列 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "忍者之箱 新系列",
+      "year": "2020"
+    },
     "f03cb56f8395": {
       "added": 0,
       "attempts": 0,
@@ -40550,6 +42244,20 @@
       "title": "铁锈骑士2",
       "year": "2017"
     },
+    "f3bbba86e1df": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/恋するシロクマ 「おしえてシャチさん」篇 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "恋するシロクマ 「おしえてシャチさん」篇",
+      "year": "2020"
+    },
     "f3c74c1b428a": {
       "added": 0,
       "attempts": 0,
@@ -40653,8 +42361,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -40676,6 +42384,20 @@
       "status": "ok_empty",
       "title": "一家之主 第15季",
       "year": "2026"
+    },
+    "f4366cdf94e7": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/何塞 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "何塞",
+      "year": "2020"
     },
     "f437f5b3f411": {
       "added": 0,
@@ -41046,8 +42768,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 11,
-      "last_checked_at": "2026-12-31T14:45:23Z",
-      "next_retry_at": 1798728923,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 1798754985,
       "path": "动漫/2011年-冬季番/放浪男孩 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -41588,6 +43310,20 @@
       "title": "童话高中：春天凋零",
       "year": "2015"
     },
+    "f97b224fe1da": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/你是彼方 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "你是彼方",
+      "year": "2020"
+    },
     "f9833855d084": {
       "added": 0,
       "attempts": 0,
@@ -41811,6 +43547,20 @@
       "status": "ok_empty",
       "title": "乌尔班",
       "year": "2021"
+    },
+    "fa8a6598e566": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "动漫/2020年-冬季番/FOOTBALL (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "FOOTBALL",
+      "year": "2020"
     },
     "fab38c42a8b2": {
       "added": 0,
@@ -42161,6 +43911,20 @@
       "status": "ok_empty",
       "title": "想在世界灭亡之前遇见你",
       "year": "2021"
+    },
+    "fce3e128a1b5": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_strm",
+      "files_written": 0,
+      "last_checked_at": "2026-12-31T21:59:45Z",
+      "next_retry_at": 0,
+      "path": "电影/飞哥与小佛大电影 飞越宇宙 (2020)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "飞哥与小佛大电影 飞越宇宙",
+      "year": "2020"
     },
     "fcec93691232": {
       "added": 0,

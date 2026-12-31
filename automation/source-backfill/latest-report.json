@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T14:45:23Z",
+  "generated_at": "2026-12-31T21:59:45Z",
   "cycle": "2026-12",
-  "catalog_digest": "sha256:3c5c72e270890695e9e64afca130c76e59024c233cc888cb2c73dfe8214dd4e8",
+  "catalog_digest": "sha256:7ae65f5c3ae8329a9b2c25d6078215532601300bfe6626bd9f364d476f0b1e42",
   "catalog": {
-    "total_works": 10134,
-    "target_works": 7091,
-    "exempt": 3043
+    "total_works": 10497,
+    "target_works": 7376,
+    "exempt": 3121
   },
   "cycle_coverage": {
-    "total": 10134,
+    "total": 10497,
     "covered": 0,
-    "exempt": 3043,
-    "inspected": 3043,
-    "pending": 7091,
+    "exempt": 3121,
+    "inspected": 3121,
+    "pending": 7376,
     "blocked": 0,
-    "ratio": 0.300276,
-    "missing_count": 7091,
+    "ratio": 0.297323,
+    "missing_count": 7376,
     "by_year": {
       "2010": {
         "total": 1,
@@ -89,10 +89,10 @@
         "blocked": 0
       },
       "2020": {
-        "total": 340,
+        "total": 691,
         "covered": 0,
-        "exempt": 46,
-        "pending": 294,
+        "exempt": 114,
+        "pending": 577,
         "blocked": 0
       },
       "2021": {
@@ -138,10 +138,10 @@
         "blocked": 0
       },
       "2027": {
-        "total": 103,
+        "total": 115,
         "covered": 0,
-        "exempt": 103,
-        "pending": 0,
+        "exempt": 113,
+        "pending": 2,
         "blocked": 0
       }
     },
@@ -225,7 +225,7 @@
       "disabled": true,
       "skipped_cooldown": 26,
       "skipped_dead": 0,
-      "cooldown_until": "2026-12-31T15:15:23Z"
+      "cooldown_until": "2026-12-31T22:29:45Z"
     }
   },
   "retry_queue": [
@@ -481,7 +481,7 @@
       "title": "灵异E接触",
       "path": "动漫/2011年-冬季番/灵异E接触 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -491,7 +491,7 @@
       "title": "纸箱战机",
       "path": "动漫/2011年-冬季番/纸箱战机 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -501,7 +501,7 @@
       "title": "魔法少女小圆",
       "path": "动漫/2011年-冬季番/魔法少女小圆 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -511,7 +511,7 @@
       "title": "食梦者玛利",
       "path": "动漫/2011年-冬季番/食梦者玛利 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -521,7 +521,7 @@
       "title": "神圣之门 Sacred Seven",
       "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -531,7 +531,7 @@
       "title": "罗小黑战记",
       "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -541,7 +541,7 @@
       "title": "血战-C",
       "path": "动漫/2011年-夏季番/BLOOD-C (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -551,7 +551,7 @@
       "title": "占卜姐妹 Copihan",
       "path": "动漫/2011年-夏季番/Copihan (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -561,7 +561,7 @@
       "title": "理欧 彩虹之门",
       "path": "动漫/2011年-冬季番/理欧 彩虹之门 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -571,7 +571,7 @@
       "title": "Suite 光之美少女♪",
       "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -581,7 +581,7 @@
       "title": "这个是僵尸吗？",
       "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -591,7 +591,7 @@
       "title": "分形世界",
       "path": "动漫/2011年-冬季番/分形世界 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -601,7 +601,7 @@
       "title": "恶魔奶爸",
       "path": "动漫/2011年-冬季番/恶魔奶爸 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -611,7 +611,7 @@
       "title": "快要坏掉的八音盒",
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "attempts": 1,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -621,7 +621,7 @@
       "title": "麻衣的魔法和家庭日",
       "path": "动漫/2011年-冬季番/麻衣的魔法和家庭日 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -631,7 +631,7 @@
       "title": "金刚狼",
       "path": "动漫/2011年-冬季番/金刚狼 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -641,7 +641,7 @@
       "title": "R-15 十五岁天才学园",
       "path": "动漫/2011年-夏季番/R15 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -651,7 +651,7 @@
       "title": "IS〈无限斯特拉托斯〉",
       "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -661,7 +661,7 @@
       "title": "放浪男孩",
       "path": "动漫/2011年-冬季番/放浪男孩 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T14:55:23Z",
+      "next_retry_at": "2026-12-31T22:09:45Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -670,8 +670,8 @@
       "work_id": "03825631acb6",
       "title": "红领巾侠",
       "path": "动漫/2011年-冬季番/红领巾侠 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T16:45:23Z",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T09:59:45Z",
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -681,8 +681,8 @@
       "work_id": "08127d380d6b",
       "title": "阿狸之信燕",
       "path": "动漫/2011年-冬季番/阿狸之信燕 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T16:45:23Z",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T09:59:45Z",
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -692,8 +692,8 @@
       "work_id": "14c5b32f4245",
       "title": "哥特萝莉侦探事件簿",
       "path": "动漫/2011年-冬季番/GOSICK (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T16:45:23Z",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T09:59:45Z",
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown",
@@ -704,8 +704,8 @@
       "work_id": "79dcbd3aaf47",
       "title": "丹杠上",
       "path": "动漫/2011年-冬季番/丹杠上 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T16:45:23Z",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T09:59:45Z",
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -715,8 +715,8 @@
       "work_id": "d12af4d24d9d",
       "title": "少年正义联盟 第一季",
       "path": "动漫/2011年-冬季番/少年正义联盟 第一季 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T16:45:23Z",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T09:59:45Z",
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -726,8 +726,8 @@
       "work_id": "e22743e9fdc0",
       "title": "乐高幻影忍者 试播集",
       "path": "动漫/2011年-冬季番/乐高幻影忍者 试播集 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T16:45:23Z",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T09:59:45Z",
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -735,7 +735,8 @@
     }
   ],
   "deferred_years": [
-    "2020"
+    "2025",
+    "2026"
   ],
   "missing_for_coverage": [
     {
@@ -788,7 +789,7 @@
       "path": "动漫/2011年-冬季番/红领巾侠 (2011)",
       "year": "2011",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -833,7 +834,7 @@
       "path": "动漫/2011年-冬季番/GOSICK (2011)",
       "year": "2011",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown",
@@ -901,7 +902,7 @@
       "path": "动漫/2011年-冬季番/少年正义联盟 第一季 (2011)",
       "year": "2011",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -946,7 +947,7 @@
       "path": "动漫/2011年-冬季番/丹杠上 (2011)",
       "year": "2011",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -958,7 +959,7 @@
       "path": "动漫/2011年-冬季番/阿狸之信燕 (2011)",
       "year": "2011",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
@@ -970,7 +971,7 @@
       "path": "动漫/2011年-冬季番/乐高幻影忍者 试播集 (2011)",
       "year": "2011",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
