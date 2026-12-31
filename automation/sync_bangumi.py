@@ -55,9 +55,18 @@ def norm(value):
     return re.sub(r"[\W_]+", "", str(value or "").casefold())
 
 
+def part_suffix(value):
+    """True for part/cour suffixes such as 第2部分 / Part 2 (not a season)."""
+    return bool(re.search(
+        r"(?:第\s*[0-9一二三四五六七八九十百]+\s*部分|\bPart\s*\d+)",
+        str(value or ""), re.I))
+
+
 def season_num(value):
     t = str(value or "")
-    m = re.search(r"第\s*([0-9一二三四五六七八九十]+)\s*[季部期]", t)
+    # "第2部分" denotes a second cour, not season 2. Remove it before season matching.
+    t = re.sub(r"第\s*[0-9一二三四五六七八九十百]+\s*部分", " ", t)
+    m = re.search(r"第\s*([0-9一二三四五六七八九十]+)\s*(?:季|期|部(?!分))", t)
     if not m:
         m = re.search(r"Season\s*(\d+)", t, re.I)
     if not m:
@@ -598,15 +607,21 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                             _siblings.append(_w)
                     if _base_norm:
                         if any(_target_sn in work_season_numbers(_w) for _w in _siblings):
-                            notes.append(f"skip duplicate season work: {sid}")
-                            continue
+                            distinct_part = (
+                                not is_movie and part_suffix(_subj_title)
+                                and all(norm(_w.get("title") or "") != norm(_subj_title)
+                                        for _w in _siblings))
+                            if not distinct_part:
+                                notes.append(f"skip duplicate season work: {sid}")
+                                continue
                     title, title_pending = _translate_field(api, _subj_title)
                     title = safe_title(title)
                     if not title:
                         continue
                     if not is_movie and _raw_sn > 1 and season_num(title) == 0:
                         title = safe_title(f"{title} {season_label(_raw_sn)}")
-                    if not is_movie and _raw_sn == 0 and _siblings and season_num(title) == 0:
+                    if (not is_movie and _raw_sn == 0 and _siblings
+                            and season_num(title) == 0 and not part_suffix(title)):
                         title = safe_title(f"{title} {season_label(1)}")
                     if norm(title) in names:
                         notes.append(f"skip translated title collision: {sid}")
@@ -650,12 +665,17 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                                 tmdb_id = str(sibling["tmdb"])
                                 break
                     series_work = (not is_movie) and (_raw_sn > 0 or bool(_siblings))
-                    series_title = base_title(title).strip() if series_work else ""
+                    explicit_series_title = ""
+                    for sibling in _siblings:
+                        candidate_title = str(sibling.get("series_title") or "").strip()
+                        if candidate_title:
+                            explicit_series_title = candidate_title
+                            break
+                    series_title = (explicit_series_title
+                                    or (base_title(title).strip() if series_work else ""))
                     series_id = f"tmdb:{tmdb_id}" if (series_work and tmdb_id) else ""
                     if series_work:
                         for sibling in _siblings:
-                            if not series_title and sibling.get("series_title"):
-                                series_title = sibling["series_title"]
                             if not series_id and sibling.get("series_id"):
                                 candidate = str(sibling["series_id"])
                                 if candidate and not re.fullmatch(r"[0-9a-f]{12}", candidate, re.I):

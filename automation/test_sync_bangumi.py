@@ -585,5 +585,62 @@ class SyncTest(unittest.TestCase):
         self.assertFalse(S.chinese(""))
 
 
+    def test_part_subject_is_same_season_part_not_new_season(self):
+        self.assertEqual(S.season_num("无职转生～到了异世界就拿出真本事～ 第2部分"), 0)
+        self.assertEqual(S.season_num("无职转生 第二季 ～到了异世界就拿出真本事～ 第2部分"), 2)
+
+        class PartAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 325585,
+                         "name": "無職転生 ～異世界行ったら本気だす～ 第2クール",
+                         "name_cn": "无职转生～到了异世界就拿出真本事～ 第2部分",
+                         "platform": "TV", "date": "2021-10-03", "summary": "简介",
+                         "tags": [{"name": "异世界"}], "rating": {"score": 8.3},
+                         "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": e, "ep": e, "sort": e + 11,
+                         "airdate": f"2021-10-{e * 2:02d}",
+                         "name": f"第{e}话", "desc": ""} for e in range(1, 13)]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old = {"id": "212bcb8bcc2f", "title": "无职转生～到了异世界就拿出真本事～",
+                   "year": "2021", "path": "动漫/2021年-冬季番/无职转生～到了异世界就拿出真本事～ (2021)",
+                   "tmdb": "94664", "series_id": "tmdb:94664",
+                   "series_title": "无职转生", "season_number": 1,
+                   "season_label": "第一季", "episodes": 11,
+                   "seasons": [{"season": 1, "episodes": [{"ep": e} for e in range(1, 12)]}]}
+            (root / S.CAT).write_bytes(gzip.compress(
+                json.dumps({"count": 1, "works": [old]}, ensure_ascii=False).encode()))
+            (root / "bangumi_tmdb.json").write_text(json.dumps({
+                "325585": {"bangumiId": 325585,
+                           "targets": [{"type": "tv", "id": 94664, "season": 1}]},
+            }))
+            writes, notes = S.sync(root, PartAPI(), dt.date(2026, 12, 30),
+                                   tracked=set(), periods=[(2021, 3)])
+            self.assertFalse(any("duplicate season work" in n for n in notes), notes)
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            work = next(w for w in cat["works"] if w["id"] != old["id"])
+            self.assertEqual(work["title"], "无职转生～到了异世界就拿出真本事～ 第2部分")
+            self.assertEqual(work["path"],
+                             "动漫/2021年-秋季番/无职转生～到了异世界就拿出真本事～ 第2部分 (2021)")
+            self.assertNotIn("第一季 ", work["title"])
+            self.assertEqual(work["season_number"], 1)
+            self.assertEqual(work["season_label"], "第一季")
+            self.assertEqual(work["series_title"], "无职转生")
+            self.assertEqual(work["series_id"], "tmdb:94664")
+            self.assertEqual(work["tmdb"], "94664")
+            self.assertEqual([s["season"] for s in work["seasons"]], [1])
+            self.assertEqual([e["ep"] for e in work["seasons"][0]["episodes"]],
+                             list(range(1, 13)))
+            prefix = work["path"] + "/Season 01/无职转生～到了异世界就拿出真本事～ 第2部分"
+            self.assertIn(prefix + " - S01E01.strm", writes)
+            self.assertIn(prefix + " - S01E12.strm", writes)
+            nfo = writes[work["path"] + "/tvshow.nfo"].decode()
+            self.assertIn("<season_number>1</season_number>", nfo)
+            self.assertIn("<series_title>无职转生</series_title>", nfo)
+
+
 if __name__ == "__main__":
     unittest.main()
