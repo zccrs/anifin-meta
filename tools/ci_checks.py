@@ -717,6 +717,7 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "万界仙踪": "No unique TMDB TV series ID is verified across Bangumi seasons 7 and 8; retained as an unresolved mapping.",
     "寻灵大冒险": "No unique TMDB TV series ID is verified across Bangumi seasons 2 and 3; retained as an unresolved mapping.",
     "香肠派对": "No unique TMDB TV series ID is verified across these existing Bangumi season records; retain the shared unresolved mapping until a canonical ID is confirmed.",
+    "path:meta/2018/动漫/2018年-秋季番/黄金神威 小剧场 第二季 (2018)/tvshow.nfo": "No unique TMDB series ID is verified for Bangumi 267437; the available TMDB match is the separate Golden Kamuy TV series. Retain unresolved mapping.",
 }
 
 def is_anime_series_path(path: str) -> bool:
