@@ -32,6 +32,8 @@ MIXIN = [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5,
          33, 9, 42, 19, 29, 28, 14, 39, 12, 38, 41, 13, 37, 48, 7, 16, 24, 55, 40, 61,
          26, 17, 0, 1, 60, 51, 30, 4, 22, 25, 54, 21, 56, 59, 6, 63, 57, 62, 11, 36,
          20, 34, 44, 52]
+# Risk-control cooldown after v_voucher / -412 / -352 / -509.
+BILI_BLOCKED_COOLDOWN = 1800
 _WBI = {"at": 0, "key": ""}
 _BUVID = {"at": 0, "cookies": ""}
 _LOCK = threading.Lock()
@@ -71,7 +73,12 @@ def _get_json(url, cookies=None, timeout=20):
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f"B站接口 HTTP {exc.code}") from None
     except Exception as exc:                          # noqa: BLE001
-        raise RuntimeError(f"B站接口请求失败：{str(exc)[:100]}") from None
+        text = str(exc)
+        if text.startswith("bilibili: skipped_"):
+            # Preserve skip markers (cooldown/dead/budget) so callers can
+            # classify the work as deferred instead of a source error.
+            raise RuntimeError(text.split(": ", 1)[1]) from None
+        raise RuntimeError(f"B站接口请求失败：{text[:100]}") from None
     try:
         return json.loads(raw)
     except Exception:
@@ -149,12 +156,12 @@ def _search_result(cookies, search_type, keyword, page=1):
         code = d.get("code")
         if code not in (0, None):
             if code in (-412, -352, -509):
-                gate.note_blocked("bilibili", 600)
+                gate.note_blocked("bilibili", BILI_BLOCKED_COOLDOWN)
                 raise RuntimeError(f"B站搜索风控({code})")
             raise RuntimeError(d.get("message") or "B站搜索失败")
         data = d.get("data") or {}
         if data.get("v_voucher"):
-            gate.note_blocked("bilibili", 600)
+            gate.note_blocked("bilibili", BILI_BLOCKED_COOLDOWN)
             raise RuntimeError("B站搜索触发风控(v_voucher)，可配置 cookies 后重试")
         return data.get("result") or []
     last = None
@@ -734,6 +741,10 @@ def collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=N
 
 def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=None,
                       log=None):
+    gate = get_gate()
+    if gate is not None and gate.is_dead("bilibili"):
+        reason = gate.skip_reason("bilibili") or "skipped_dead_host"
+        return {}, [f"bilibili: {reason}"]
     work_title = str(work.get("title") or work.get("name") or "")
     work_seasons = []
     allowed = set()
@@ -793,6 +804,9 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
             eps = season_episodes(cookies, sid)
         except Exception as exc:                      # noqa: BLE001
             errors.append(f"bilibili: {str(exc)[:100]}")
+            gate = get_gate()
+            if gate is not None and gate.is_dead("bilibili"):
+                break
             continue
         if not eps:
             continue
@@ -861,7 +875,10 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
             }
 
     vids = {}
+    stop_videos = False
     for q in queries:
+        if stop_videos:
+            break
         for page in (1, 2):
             try:
                 rows = search_videos(cookies, q, page=page)
@@ -869,6 +886,9 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
                     log(f"B站视频搜索 {q} p{page}: {len(rows)} 条")
             except Exception as exc:                  # noqa: BLE001
                 errors.append(f"bilibili: {str(exc)[:100]}")
+                gate = get_gate()
+                if gate is not None and gate.is_dead("bilibili"):
+                    stop_videos = True
                 break
             for v in rows:
                 bvid = str(v.get("bvid") or "")

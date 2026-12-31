@@ -97,6 +97,7 @@
 | `ok` | 所有启用来源都给出了确定性响应（有结果或明确 0 条），并完成合并 | 是 |
 | `ok_empty` | 该作品没有可映射分集目标（`no_episodes` / `no_strm` / `ambiguous_strm`），只做目录检查、不写 sidecar | 是（豁免，带原因） |
 | `partial` | 至少一个启用来源本次不可用（超时/429/403/熔断/风控），作品已查到的部分已写入，但需要重试 | 否，进重试队列 |
+| `deferred` | 至少一个来源本轮请求预算用尽（如 B 站 20 次/run），该来源跳过记 `skipped_budget`；其它来源结果已合并，不耗重试次数；下一轮重试（排在全新作品之后，避免阻塞进度） | 否，下轮重试 |
 | `error` | 作品级异常（解析/写盘失败等） | 否，进重试队列 |
 
 “全覆盖”指**检查动作**覆盖全库：`ok + ok_empty + partial + error` 都表示该作品
@@ -166,7 +167,7 @@
   继续）。站点级熔断导致的 `partial` 不增加作品尝试次数，等站点恢复后优先
   重试。
 - 来源冷却跨 run 持久化：B 站 `v_voucher`/`-412`、403/Cloudflare 等写入
-  `sources[site].cooldown_until`（例如 B 站 10 分钟、403 30 分钟）；冷却期内
+  `sources[site].cooldown_until`（B 站风控 30 分钟/1800s、403 30 分钟）；冷却期内
   该来源跳过请求，不 sleep 白耗 Actions 时长；受影响的待检查作品留在
   pending/重试队列，冷却结束后再查。
 
@@ -195,12 +196,13 @@
   速率、无风控、diff 形态后再把定时批量调到 40–60。
 - **周期时长估算（按串行实现修正）**：`collect_work()` 对所有来源串行执行，
   B 站单部作品最多约 6 次番剧搜索 + 6 次 season_episodes + 12 次视频搜索
-  （≈24 次请求）。按每来源最小间隔 2s、并发 1，仅 B 站就可能约 48s/作品；
-  加上 Mikan 3–5 次、DMHY/Nyaa 各最多 4–6 个别名、AnimeGarden/AniBT 各 1 次，
-  单部作品约 1–2 分钟（受最慢来源约束，首批演练实测校准）。因此：
-  90 分钟 run 约处理 50–100 部作品，默认 `limit=25` 约 20–50 分钟完成；
-  每天 12 次定时 run × 25 部 = 约 300 部/天，4,330 部目标作品约 15 天一个
-  完整周期；演练后可调到 40–60（约 480–720 部/天，约 6–9 天），站点压力仍低。
+  （≈24 次请求）。按 B 站 8s 最小间隔 + 0–20% 抖动、并发 1，仅 B 站就可能
+  约 200s/作品，但每轮 B 站有 20 次请求预算（见 §3.4），超出预算的作品记
+  `deferred` 不耗尝试次数，由后续 run 补齐；其它来源（Mikan 3–5 次、
+  DMHY/Nyaa 各最多 4–6 个别名、AnimeGarden/AniBT 各 1 次）按最小间隔 1.5–2s，
+  单部作品约 30–90s。因此 90 分钟 run 仍以 `limit=25` 为默认批量，
+  其它来源覆盖推进不受 B 站预算阻塞；B 站覆盖按 20 次/run × 12 run/天
+  逐步推进，优先保证不触发风控熔断（首批演练实测校准）。
 - **不一次跑全量**：单 job 永远有 `--max-minutes` 软截止和 `--limit` 硬上限；
   到截止时间不再领新作品，等当前作品完成后落盘退出。
 
@@ -220,6 +222,10 @@
   已完成覆盖。
 - 熔断/风控冷却写入状态文件的 `sources[site].cooldown_until`，跨 run 生效，
   进程内不 sleep 长等待。
+- per-source 每轮请求预算（`DEFAULT_RUN_BUDGETS`，默认仅 `bilibili: 20` 次/run，
+  下一轮重置）：预算用尽后该来源本轮剩余作品直接跳过（`skipped_budget`），
+  作品记 `deferred` 而不记 `partial` 错误、不耗尝试次数，也不影响其它来源的
+  `ok` 覆盖。统计在报告 `sources.<site>.skipped_budget` 与 `run.deferred_budget`。
 
 | 来源 | 现有入口/请求形态 | 现状问题 | backfill 策略 |
 | --- | --- | --- | --- |
@@ -229,7 +235,7 @@
 | Nyaa `nyaa` | `/?page=rss&q=&c=1_0` | 无节奏控制；Cloudflare 可能 403 | 最小间隔 2s，并发 1；最多 4 个别名；403 立即熔断 |
 | AnimeGarden `anime_garden` | `GET /resources?subject=<bgm_id>&pageSize=200&duplicate=false` | 按 Bangumi id 一次请求；无 pacing | 最小间隔 1.5s，并发 1；无 bgm_id 直接跳过并记录 |
 | AniBT `anibt` | `GET /api/anime/groups?bgmId=` | 同上 | 最小间隔 2s，并发 1 |
-| Bilibili `bilibili` | 搜索/番剧季/UGC 接口，wbi 签名 + 匿名 buvid | 每作品多次接口调用；`-412/-352/-509`/`v_voucher` 风控；重试间隔仅 0.35s | 最小间隔 2s，并发 1；启用 gate 时关闭 `_search_result` 内部 0.35s 短重试，遇 `v_voucher`/`-412` 立即熔断并写 `cooldown_until=now+600s`；`BILIBILI_COOKIES` 可选；同一 run 不并发打 B 站 |
+| Bilibili `bilibili` | 搜索/番剧季/UGC 接口，wbi 签名 + 匿名 buvid | 每作品多次接口调用；`-412/-352/-509`/`v_voucher` 风控；实测 2026-12-31 15:25Z 真实 run 仅 3 次请求即 v_voucher，25 部全 partial | 最小间隔 **8s**（0–20% 抖动），并发 1；启用 gate 时关闭 `_search_result` 内部 0.35s 短重试，遇 `v_voucher`/`-412` 立即熔断并写 `cooldown_until=now+1800s`（跨 run 持久化）；每轮请求预算 **20 次/run**（超出记 `skipped_budget`/`deferred`，不记 partial）；`BILIBILI_COOKIES` 可选；同一 run 不并发打 B 站 |
 
 ### 3.4.1 错误可观测契约（修改现有采集器，默认行为兼容）
 
@@ -345,13 +351,14 @@ sidecar 变更加白名单或改用专门的增量校验。
   },
   "run": {
     "selected": 25, "attempted": 25, "ok": 20, "ok_empty": 1,
-    "partial": 3, "error": 1, "skipped_budget": 0
+     "partial": 3, "error": 1, "skipped_budget": 0, "deferred": 0, "deferred_budget": 0
   },
   "added": {"candidates": 120, "files_created": 15, "files_updated": 30,
             "works_with_new": 18},
-  "sources": {
+   "sources": {
     "mikan_cn": {"requests": 90, "ok": 88, "empty": 10, "errors": 2, "rate_limited": 0, "disabled": false},
-    "nyaa": {"requests": 60, "ok": 58, "empty": 5, "errors": 2, "rate_limited": 1, "disabled": false}
+    "nyaa": {"requests": 60, "ok": 58, "empty": 5, "errors": 2, "rate_limited": 1, "disabled": false},
+    "bilibili": {"requests": 20, "ok": 18, "empty": 1, "errors": 1, "rate_limited": 0, "disabled": false, "skipped_budget": 4}
   },
   "retry_queue": [
     {"work_id": "...", "title": "...", "path": "...", "attempts": 1,
@@ -401,12 +408,16 @@ sidecar 变更加白名单或改用专门的增量校验。
    - 上传 report artifact 与 step summary；不引入 PAT。
 6. 测试 `automation/test_source_backfill.py`（不联网，mock 搜索/时钟）：
    - 状态/周期/豁免/覆盖率：全库计数、100% 校验、未覆盖清单、断点续跑、
+     `skipped_budget` 记 `deferred` 不耗尝试次数且不阻塞新作品、B 站风控冷却
+     默认 1800s、每轮请求预算在 gate 层硬截断、
      `catalog_digest` 变化不重置周期、`ambiguous_strm` 豁免、`pending/blocked`
      互斥计数；
    - 合并幂等：旧顺序与 `default_index` 保留、只追加、二次运行 0 写、不删候选；
    - 错误契约：站点静默异常不再算确定性 0 条，HTTP 403/429/5xx 带状态码触发
      熔断与 `partial`，B 站风控写跨 run `cooldown_until` 且不内部短重试；
-   - 限流：per-source 串行/最小间隔、429 退避、熔断后作品 `partial` 进重试；
+   - 限流：per-source 串行/最小间隔（B 站默认 8s + jitter）、429 退避、熔断后
+     作品 `partial` 进重试；per-source 每轮请求预算（B 站 20 次/run）用尽后
+     `skipped_budget` 记 `deferred` 且不耗尝试次数；B 站风控冷却默认 1800s；
    - outbox：合并发布保留其它年度 bundle、同年度冲突跳过且不记 `ok`、发布失败
      不推进状态、发布成功但根仓提交失败可幂等重扫；
    - 报告字段与 dry-run 不写盘。
@@ -423,6 +434,7 @@ sidecar 变更加白名单或改用专门的增量校验。
 - 覆盖：跑完一个完整周期后，`--verify-coverage` 输出 `covered + pending + blocked
   + exempt = total` 且 `pending=0, blocked=0`，按年度表与未覆盖清单为空；
   报告同时列出“无任何公开候选”的作品数量供人工复核（这些作品仍算已覆盖）。
-- 限流：Actions 日志/报告中每来源请求间隔符合配置，无 429/403 爆发；熔断事件
-  在报告与重试队列可见。
+- 限流：Actions 日志/报告中每来源请求间隔符合配置（B 站 ≥8s），无 429/403
+  爆发；熔断/风控冷却事件在报告、`sources.*.cooldown_until` 与重试队列可见；
+  B 站单轮请求数不超过预算（默认 20）。
 - 幂等：同一批作品连续跑两次，第二次 `files_created=0, files_updated=0`。

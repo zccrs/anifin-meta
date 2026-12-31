@@ -302,6 +302,14 @@ def _format_source_error(site, exc):
     return f"{site}: {type(exc).__name__}"
 
 
+SKIP_ERROR_MARKERS = ("skipped_dead_host", "skipped_cooldown", "skipped_budget")
+
+
+def _is_skip_error(message):
+    text = str(message or "")
+    return any(marker in text for marker in SKIP_ERROR_MARKERS)
+
+
 def _is_fatal_error(exc):
     if isinstance(exc, urllib.error.HTTPError):
         return exc.code in (401, 403, 429, 500, 502, 503, 504)
@@ -1085,12 +1093,11 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
         items = []
         trusted = False
         if site_health is not None and site_health.is_dead(site):
-            # 本轮内已证实宿主不可达：跳过但保留错误印记，避免被当成
-            # 「明确无公开候选」而拉长退避到 7 天。
-            reason = ("skipped_cooldown" if hasattr(site_health, "skip_reason")
-                      and site_health.skip_reason(site) == "skipped_cooldown"
-                      else "skipped_dead_host")
-            errors.append(f"{site}: {reason}")
+            # 本轮内已证实宿主不可达/冷却/预算用尽：跳过但保留错误印记，
+            # 避免被当成「明确无公开候选」而拉长退避到 7 天。
+            reason = (site_health.skip_reason(site)
+                      if hasattr(site_health, "skip_reason") else "")
+            errors.append(f"{site}: {reason or 'skipped_dead_host'}")
             continue
         special = False
         attempted = False
@@ -1215,7 +1222,9 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
                 fresh.append(c)
             found[key] = list(found.get(key) or []) + fresh
         errors.extend(bili_errors or [])
-        if bili_errors:
+        bili_skip_only = bool(bili_errors) and all(
+            _is_skip_error(e) for e in bili_errors)
+        if bili_errors and not bili_skip_only:
             if site_health is not None:
                 site_health.record_fatal("bilibili")
         elif site_health is not None:

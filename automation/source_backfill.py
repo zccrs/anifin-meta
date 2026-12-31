@@ -443,7 +443,7 @@ def _source_report(gate, enabled_sites, state):
     for site in enabled_sites:
         row = dict(stats.get(site) or {})
         for key in ("requests", "ok", "empty", "errors", "rate_limited",
-                    "skipped_cooldown", "skipped_dead"):
+                    "skipped_cooldown", "skipped_dead", "skipped_budget"):
             row.setdefault(key, 0)
         row.setdefault("disabled", False)
         until = cooldowns.get(site) or (state.get("sources", {}).get(site, {})
@@ -491,7 +491,8 @@ def build_report(state, works, root, run_stats, gate, enabled_sites,
 def _empty_run_stats():
     return {"selected": 0, "attempted": 0, "ok": 0, "partial": 0, "error": 0,
             "skipped_budget": 0, "added_candidates": 0, "files_created": 0,
-            "files_updated": 0, "works_with_new": 0, "deferred_cooldown": 0}
+            "files_updated": 0, "works_with_new": 0, "deferred_cooldown": 0,
+            "deferred": 0, "deferred_budget": 0}
 
 
 def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
@@ -569,9 +570,18 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                 if float(entry.get("next_retry_at") or 0) > now:
                     continue
         candidates.append((work, info["targets"]))
-    candidates.sort(key=lambda item: (_year_int(item[0]),
-                                      str(item[0].get("path") or ""),
-                                      str(item[0].get("id") or "")))
+
+    def _candidate_order(item):
+        work = item[0]
+        entry = entries.get(str(work.get("id") or ""))
+        # Budget-deferred works must not starve fresh works: they were already
+        # checked by the other sources this run, so retry them after new ones.
+        deferred_entry = (_entry_in_cycle(entry, state["cycle"])
+                          and (entry or {}).get("status") == "deferred")
+        return (1 if deferred_entry else 0, _year_int(work),
+                str(work.get("path") or ""), str(work.get("id") or ""))
+
+    candidates.sort(key=_candidate_order)
 
     stats = _empty_run_stats()
     selected = candidates[:limit] if limit and limit > 0 else candidates
@@ -628,16 +638,26 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
         added, created, updated, sidecar_errors = _apply_result(
             root, work, targets, found, errors, writes, prov_entries)
         all_errors = sorted(set(list(sidecar_errors or [])))
+        is_budget_skip = bool(all_errors) and all(
+            "skipped_budget" in e for e in all_errors)
         skip_only = bool(all_errors) and all(
-            ("skipped_dead_host" in e or "skipped_cooldown" in e) for e in all_errors)
+            ("skipped_dead_host" in e or "skipped_cooldown" in e
+             or "skipped_budget" in e) for e in all_errors)
         if sidecar_errors and any(e.startswith("invalid sidecar") for e in sidecar_errors):
             status = "error"
+        elif is_budget_skip:
+            # Per-source run budget exhausted: record deferred, not a partial
+            # source failure, and do not burn a retry attempt.
+            status = "deferred"
         elif all_errors:
             status = "partial"
         else:
             status = "ok"
         if status == "ok":
             attempts = 0
+            next_retry = 0
+        elif status == "deferred":
+            attempts = prev_attempts
             next_retry = 0
         else:
             attempts = prev_attempts + (0 if skip_only else 1)
@@ -670,7 +690,9 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                 continue
             if int((source_stats or {}).get(site) or 0) == 0:
                 gate.record_empty(site)
-        if skip_only:
+        if is_budget_skip:
+            stats["deferred_budget"] += 1
+        elif skip_only:
             stats["deferred_cooldown"] += 1
 
     stats_, cooldowns = gate.snapshot()

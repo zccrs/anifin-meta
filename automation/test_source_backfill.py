@@ -229,6 +229,44 @@ class CoverageAndStateTests(unittest.TestCase):
         self.assertGreaterEqual(report["run"]["skipped_budget"], 2)
         self.assertEqual(report["run"]["attempted"], len(called))
 
+    def test_budget_skip_is_deferred_and_does_not_starve_fresh_works(self):
+        root, _works = self._setup()
+        now = 2_200_000_000.0
+        seen = []
+
+        def fake_skip(root_, work, targets, active, gate):
+            seen.append(work["id"])
+            return {}, ["bilibili: skipped_budget"], {}
+
+        report, state = SB.run(root, limit=1, only_years=("2024",), now=now,
+                               apply=True, collect_fn=fake_skip,
+                               sources=("bilibili",), workers=1)
+        self.assertEqual(seen, ["w1"])
+        self.assertEqual(state["works"]["w1"]["status"], "deferred")
+        self.assertEqual(state["works"]["w1"]["attempts"], 0)
+        self.assertEqual(state["works"]["w1"]["next_retry_at"], 0)
+        self.assertEqual(report["run"]["deferred_budget"], 1)
+        self.assertEqual(report["run"]["partial"], 0)
+        self.assertEqual(report["run"]["deferred"], 1)
+        self.assertEqual(report["cycle_coverage"]["blocked"], 0)
+
+        seen.clear()
+
+        def fake_ok(root_, work, targets, active, gate):
+            seen.append(work["id"])
+            return {}, [], {"bilibili": 0}
+
+        # Deferred works sort after fresh works: w4 is checked next, w1 retried later.
+        SB.run(root, limit=1, only_years=("2024",), now=now + 1,
+               apply=True, collect_fn=fake_ok,
+               sources=("bilibili",), workers=1)
+        self.assertEqual(seen, ["w4"])
+        SB.run(root, limit=1, only_years=("2024",), now=now + 2,
+               apply=True, collect_fn=fake_ok,
+               sources=("bilibili",), workers=1)
+        self.assertEqual(seen, ["w4", "w1"])
+        self.assertEqual(seen.count("w1"), 1)
+
     def test_cooldown_persists_across_runs(self):
         root, _works = self._setup()
         now = 2_100_000_000.0
@@ -381,6 +419,53 @@ class GateTests(unittest.TestCase):
                 gate2.fetch("nyaa", "https://nyaa.si/y")
             op.assert_not_called()
 
+    def test_default_bilibili_pacing_and_run_budget(self):
+        self.assertEqual(SL.DEFAULT_MIN_INTERVALS["bilibili"], 8.0)
+        self.assertEqual(SL.DEFAULT_RUN_BUDGETS["bilibili"], 20)
+        self.assertEqual(SL.DEFAULT_MIN_INTERVALS["nyaa"], 2.0)
+        self.assertEqual(SL.DEFAULT_MIN_INTERVALS["anime_garden"], 1.5)
+        gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0.2)
+        self.assertEqual(gate.min_intervals["bilibili"], 0.0)
+        self.assertEqual(gate.run_budgets["bilibili"], 20)
+
+    def test_run_budget_caps_requests_and_reports_skipped_budget(self):
+        gate, _clock, _sleeps = self._gate(run_budgets={"nyaa": 2})
+        calls = []
+
+        class Resp:
+            def read(self, n=-1):
+                return b"ok"
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        def fake_open(req, timeout=0):
+            calls.append(req.full_url)
+            return Resp()
+
+        with mock.patch("urllib.request.urlopen", fake_open):
+            gate.fetch("nyaa", "https://nyaa.si/a")
+            gate.fetch("nyaa", "https://nyaa.si/b")
+            with self.assertRaises(SL.SourceError) as ctx:
+                gate.fetch("nyaa", "https://nyaa.si/c")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(ctx.exception.message, "skipped_budget")
+        self.assertFalse(ctx.exception.fatal)
+        self.assertTrue(gate.is_dead("nyaa"))
+        self.assertEqual(gate.skip_reason("nyaa"), "skipped_budget")
+        stats, _cooldowns = gate.snapshot()
+        self.assertEqual(stats["nyaa"]["requests"], 2)
+        self.assertEqual(stats["nyaa"]["skipped_budget"], 1)
+
+        # A fresh gate (= next run) gets its own budget again.
+        gate2, _c2, _s2 = self._gate(run_budgets={"nyaa": 2})
+        with mock.patch("urllib.request.urlopen", fake_open):
+            gate2.fetch("nyaa", "https://nyaa.si/a")
+        self.assertEqual(gate2.skip_reason("nyaa"), "")
+
     def test_blocked_and_circuit_breaker(self):
         gate, _clock, _sleeps = self._gate()
 
@@ -517,8 +602,23 @@ class ErrorContractTests(unittest.TestCase):
                     BS._search_result("ck", "video", "作品", page=1)
             self.assertTrue(gate.is_dead("bilibili"))
             self.assertEqual(gate.skip_reason("bilibili"), "skipped_cooldown")
+            self.assertEqual(gate.cooldown_until("bilibili"),
+                             1000.0 + BS.BILI_BLOCKED_COOLDOWN)
+            self.assertEqual(BS.BILI_BLOCKED_COOLDOWN, 1800)
         finally:
             BS.set_gate(None)
+
+    def test_bilibili_skips_collect_when_budget_exhausted(self):
+        gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0,
+                              run_budgets={"bilibili": 0},
+                              now_fn=lambda: 1000.0)
+        self.assertEqual(gate.skip_reason("bilibili"), "skipped_budget")
+        found, errors = BS.collect_for_work(
+            {"id": "w", "title": "作品", "seasons": [{"season": 1,
+             "episodes": [{"ep": 1}]}]},
+            aliases=["作品"], wanted={(1, 1)}, gate=gate)
+        self.assertEqual(found, {})
+        self.assertEqual(errors, ["bilibili: skipped_budget"])
 
 
 class OutboxMergeTests(unittest.TestCase):
