@@ -8,6 +8,7 @@ sync, app local refresh).
 """
 from __future__ import annotations
 
+import contextlib
 import random
 import socket
 import threading
@@ -33,8 +34,11 @@ DEFAULT_MIN_INTERVALS = {
 # Per-source, per-run request budget.  When a source exhausts its budget the
 # rest of the run skips requests to it (deferred, not an error); the budget
 # resets on the next run.  See docs/full-source-backfill.md §3.4.
+# Sized for convergence: 12 runs/day * 30-day cycle = 360 runs; worst case
+# ~30 requests/work * 4330 works = ~130k requests, so 400/run leaves headroom
+# (144k capacity) within CYCLE_MAX_AGE while pacing stays ~53 min at 8s+20%.
 DEFAULT_RUN_BUDGETS = {
-    "bilibili": 20,
+    "bilibili": 400,
 }
 RATE_LIMIT_CODES = (429, 500, 502, 503, 504)
 BLOCKED_CODES = (401, 403)
@@ -111,6 +115,9 @@ class RequestGate:
         self._fatal = {}
         self._dead = set()
         self._stats = {}
+        # Per-thread site leases: a work admitted before the budget was
+        # exhausted is allowed to finish its own request sequence.
+        self._local = threading.local()
 
     # ---------------- stats / health ----------------
     def _stat(self, site):
@@ -155,7 +162,12 @@ class RequestGate:
         until = self.cooldown_until(site)
         return until > 0 and self.now_fn() < until
 
+    def _budget_leased(self, site):
+        return site in getattr(self._local, "leased", ())
+
     def budget_exhausted(self, site):
+        if self._budget_leased(site):
+            return False
         budget = self.run_budgets.get(site)
         if budget is None or budget <= 0:
             return budget is not None
@@ -163,6 +175,22 @@ class RequestGate:
             row = self._stats.get(site)
             used = int(row.get("requests") or 0) if row else 0
         return used >= budget
+
+    @contextlib.contextmanager
+    def budget_lease(self, site):
+        """Let one admitted work finish even if it crosses the run budget."""
+        leased = getattr(self._local, "leased", None)
+        if leased is None:
+            leased = set()
+            self._local.leased = leased
+        added = site not in leased
+        if added:
+            leased.add(site)
+        try:
+            yield
+        finally:
+            if added:
+                leased.discard(site)
 
     def is_dead(self, site):
         with self._meta_lock:
@@ -187,6 +215,10 @@ class RequestGate:
             self._bump(site, "skipped_budget")
         else:
             self._bump(site, "skipped_dead")
+
+    def note_skip(self, site, reason):
+        """Record a top-level skip (caller short-circuited before fetch)."""
+        self._bump_skip(str(site or ""), str(reason or "skipped_dead_host"))
 
     def record_ok(self, site):
         with self._meta_lock:

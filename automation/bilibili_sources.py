@@ -732,6 +732,20 @@ def collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=N
     if gate is not None:
         set_gate(gate)
     try:
+        current = get_gate()
+        if current is not None and current.is_dead("bilibili"):
+            reason = current.skip_reason("bilibili") or "skipped_dead_host"
+            if hasattr(current, "note_skip"):
+                current.note_skip("bilibili", reason)
+            return {}, [f"bilibili: {reason}"]
+        if current is not None and hasattr(current, "budget_lease"):
+            # Budget gates admission, not an already-started work: otherwise
+            # a work needing more requests than the whole budget would be
+            # truncated at the same point on every retry and never finish.
+            with current.budget_lease("bilibili"):
+                return _collect_for_work(work, aliases=aliases, wanted=wanted,
+                                         cookies=cookies, quality_fn=quality_fn,
+                                         log=log)
         return _collect_for_work(work, aliases=aliases, wanted=wanted, cookies=cookies,
                                  quality_fn=quality_fn, log=log)
     finally:
@@ -741,10 +755,6 @@ def collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=N
 
 def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=None,
                       log=None):
-    gate = get_gate()
-    if gate is not None and gate.is_dead("bilibili"):
-        reason = gate.skip_reason("bilibili") or "skipped_dead_host"
-        return {}, [f"bilibili: {reason}"]
     work_title = str(work.get("title") or work.get("name") or "")
     work_seasons = []
     allowed = set()

@@ -1097,7 +1097,10 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             # 避免被当成「明确无公开候选」而拉长退避到 7 天。
             reason = (site_health.skip_reason(site)
                       if hasattr(site_health, "skip_reason") else "")
-            errors.append(f"{site}: {reason or 'skipped_dead_host'}")
+            reason = reason or "skipped_dead_host"
+            if hasattr(site_health, "note_skip"):
+                site_health.note_skip(site, reason)
+            errors.append(f"{site}: {reason}")
             continue
         special = False
         attempted = False
@@ -1127,7 +1130,8 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
         if special:
             errors.extend(site_errors)
             if site_errors:
-                if site_health is not None:
+                if site_health is not None and not all(
+                        _is_skip_error(e) for e in site_errors):
                     site_health.record_fatal(site)
             else:
                 if site_health is not None:
@@ -1143,9 +1147,12 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             except Exception as exc:                  # noqa: BLE001
                 msg = _format_source_error(site, exc)
                 errors.append(msg)
+                if _is_skip_error(msg):
+                    # Cooldown/dead/budget skip: stop this site's aliases but
+                    # never count it as a fatal request failure.
+                    break
                 fatal = _is_fatal_error(exc)
-                if gate is not None and (gate.is_dead(site)
-                                         or "skipped_" in str(exc)):
+                if gate is not None and gate.is_dead(site):
                     fatal = True
                 if fatal and site_health is not None:
                     site_health.record_fatal(site)
@@ -1224,8 +1231,8 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
         errors.extend(bili_errors or [])
         bili_skip_only = bool(bili_errors) and all(
             _is_skip_error(e) for e in bili_errors)
-        if bili_errors and not bili_skip_only:
-            if site_health is not None:
+        if bili_errors:
+            if not bili_skip_only and site_health is not None:
                 site_health.record_fatal("bilibili")
         elif site_health is not None:
             site_health.record_ok("bilibili")
