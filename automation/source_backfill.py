@@ -492,7 +492,7 @@ def build_report(state, works, root, run_stats, gate, enabled_sites,
 
 def _empty_run_stats():
     return {"selected": 0, "attempted": 0, "ok": 0, "partial": 0, "error": 0,
-            "skipped_budget": 0, "added_candidates": 0, "files_created": 0,
+            "not_started": 0, "added_candidates": 0, "files_created": 0,
             "files_updated": 0, "works_with_new": 0, "deferred_cooldown": 0}
 
 
@@ -620,7 +620,8 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                 break
             results.append(task(item))
             submitted += 1
-    stats["skipped_budget"] = len(selected) - submitted
+    # selected but not submitted before --max-minutes deadline (next run picks them).
+    stats["not_started"] = len(selected) - submitted
 
     for work, targets, (found, errors, source_stats) in results:
         wid = str(work.get("id") or "")

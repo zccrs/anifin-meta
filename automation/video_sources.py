@@ -1093,7 +1093,7 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
         items = []
         trusted = False
         if site_health is not None and site_health.is_dead(site):
-            # 本轮内已证实宿主不可达/冷却/预算用尽：跳过但保留错误印记，
+            # 本轮内已证实宿主不可达/冷却：跳过但保留错误印记，
             # 避免被当成「明确无公开候选」而拉长退避到 7 天。
             reason = (site_health.skip_reason(site)
                       if hasattr(site_health, "skip_reason") else "")

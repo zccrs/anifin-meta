@@ -348,34 +348,41 @@ sidecar 变更加白名单或改用专门的增量校验。
 
 ```json
 {
-  "run_id": "github-run-id-or-local-ts",
+  "schema": 1,
+  "generated_at": "2026-12-31T09:23:00Z",
   "cycle": "2026-12",
-  "started_at": "...", "finished_at": "...", "elapsed_seconds": 0,
+  "catalog_digest": "sha256:...",
   "catalog": {"total_works": 6878, "target_works": 4330, "exempt": 2548},
   "cycle_coverage": {
-    "total": 6878, "covered": 0, "pending": 6878, "blocked": 0,
-    "exempt": 2548, "ratio": 0.0, "by_year": {"2021": {"total": 762, "covered": 0}}
+    "total": 6878, "covered": 0, "exempt": 2548, "inspected": 2548,
+    "pending": 4330, "blocked": 0, "ratio": 0.3704, "missing_count": 4330,
+    "by_year": {"2021": {"total": 762, "covered": 0, "exempt": 0,
+                         "pending": 762, "blocked": 0}},
+    "cycle_rolled": false
   },
   "run": {
-    "selected": 25, "attempted": 12, "ok": 10, "ok_empty": 1,
-    "partial": 1, "error": 0, "skipped_budget": 13,
-    "deferred_cooldown": 0
+    "selected": 25, "attempted": 11, "ok": 9, "partial": 1, "error": 1,
+    "not_started": 14, "added_candidates": 80, "files_created": 9,
+    "files_updated": 20, "works_with_new": 11, "deferred_cooldown": 0
   },
-  "added": {"candidates": 80, "files_created": 9, "files_updated": 20,
-            "works_with_new": 11},
   "sources": {
     "mikan_cn": {"requests": 90, "ok": 88, "empty": 10, "errors": 2, "rate_limited": 0, "disabled": false, "skipped_cooldown": 0, "skipped_dead": 0, "cooldown_until": ""},
     "nyaa": {"requests": 60, "ok": 58, "empty": 5, "errors": 2, "rate_limited": 1, "disabled": false, "skipped_cooldown": 0, "skipped_dead": 0, "cooldown_until": ""},
-    "bilibili": {"requests": 263, "ok": 250, "empty": 10, "errors": 3, "rate_limited": 0, "disabled": false, "skipped_cooldown": 0, "skipped_dead": 0, "cooldown_until": ""}
+    "bilibili": {"requests": 263, "ok": 250, "empty": 10, "errors": 3, "rate_limited": 1, "disabled": false, "skipped_cooldown": 0, "skipped_dead": 0, "cooldown_until": "2026-12-31T09:53:00Z"}
   },
   "retry_queue": [
     {"work_id": "...", "title": "...", "path": "...", "attempts": 1,
-     "next_retry_at": "...", "errors": ["nyaa: HTTP 429"]}
+     "next_retry_at": "2026-12-31T11:23:00Z", "errors": ["nyaa: HTTP 429"]}
   ],
   "deferred_years": ["2021"],
   "missing_for_coverage": ["<work_id> ..."]
 }
 ```
+- 字段口径：顶层没有 `run_id/started_at/finished_at/elapsed_seconds`，时间见
+  `generated_at`；`run.attempted = ok + partial + error`，`selected = attempted +
+  not_started`（`not_started` 是本轮因 `--max-minutes` 到点未开始、留待下一轮的作品）；
+  候选与写盘统计平铺在 `run` 内（`added_candidates/files_created/files_updated/
+  works_with_new`），没有独立 `added` 对象。
 
 - `$GITHUB_STEP_SUMMARY` 展示本次跑了多少、补了多少、周期还剩多少、失败重试队列
   前 N 条与按年度覆盖表。
@@ -431,7 +438,9 @@ sidecar 变更加白名单或改用专门的增量校验。
      默认 1800s；`_get_json` 中途 skip 保留原始 marker；
    - outbox：合并发布保留其它年度 bundle、同年度冲突跳过且不记 `ok`、发布失败
      不推进状态、发布成功但根仓提交失败可幂等重扫；
-   - 报告字段与 dry-run 不写盘。
+   - 报告字段（真实 `build_report` 结构，含 `not_started`）与 dry-run 不写盘。
+   - 顶层 skip 统计：`skipped_cooldown`/`skipped_dead` 均计入 `sources.*` 且不触发
+     `record_fatal`。
    更新 `automation/test_workflows.py` 断言新 workflow 使用 submodule、outbox
    发布、无个人 token、默认 dry-run。
 7. 文档：`automation/README.md` 增加新 workflow 说明，`docs/ci-and-year-bootstrap.md`
@@ -447,7 +456,8 @@ sidecar 变更加白名单或改用专门的增量校验。
   报告同时列出“无任何公开候选”的作品数量供人工复核（这些作品仍算已覆盖）。
 - 限流：Actions 日志/报告中每来源请求间隔符合配置（B 站 ≥20s），无 429/403
   爆发；熔断/风控冷却事件在报告、`sources.*.cooldown_until` 与重试队列可见；
-  不设 B 站 per-run 请求预算，单轮耗时由 `--max-minutes 90` 软截止（≈270 次）。
+  不设 B 站 per-run 请求预算，单轮耗时由 `--max-minutes 90` 软截止（名义
+  ≈270 次、含 20% 抖动最坏约 226 次；未开始作品记 `run.not_started`）。
 - 周期收敛：默认配置（12 run/天、limit=25、B 站 20s、`CYCLE_MAX_AGE=60d`）
   一个周期内 `pending` 与 `blocked` 可清零，`--verify-coverage` 通过。
 - 幂等：同一批作品连续跑两次，第二次 `files_created=0, files_updated=0`。

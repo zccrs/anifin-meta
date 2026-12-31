@@ -204,7 +204,7 @@ class CoverageAndStateTests(unittest.TestCase):
             clock=lambda: clock["t"])
         self.assertEqual(called, ["w1"])
         self.assertEqual(report["run"]["attempted"], 1)
-        self.assertEqual(report["run"]["skipped_budget"], 1)
+        self.assertEqual(report["run"]["not_started"], 1)
         self.assertEqual(report["run"]["selected"], 2)
 
     def test_max_minutes_bounds_parallel_submission(self):
@@ -226,7 +226,7 @@ class CoverageAndStateTests(unittest.TestCase):
             apply=False, collect_fn=fake, sources=("nyaa",), workers=2,
             clock=lambda: clock["t"])
         self.assertLessEqual(len(called), 2)
-        self.assertGreaterEqual(report["run"]["skipped_budget"], 2)
+        self.assertGreaterEqual(report["run"]["not_started"], 2)
         self.assertEqual(report["run"]["attempted"], len(called))
 
     def test_cooldown_persists_across_runs(self):
@@ -388,7 +388,7 @@ class GateTests(unittest.TestCase):
         self.assertFalse(hasattr(SL, "DEFAULT_RUN_BUDGETS"))
         gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0.2)
         self.assertEqual(gate.min_intervals["bilibili"], 0.0)
-        # 20s interval + 20% jitter = at most 270 requests per 90-min run.
+        # 20s interval + 20% jitter = at most 226 requests per 90-min run.
         per_run = int(90 * 60 / (20.0 * 1.2)) + 1
         self.assertGreaterEqual(per_run, 225)
         # 12 runs/day * 60-day cycle capacity covers worst-case ~4330*30.
@@ -673,6 +673,32 @@ class ErrorContractTests(unittest.TestCase):
         self.assertEqual(errors, ["nyaa: skipped_cooldown"])
         stats, _cooldowns = gate.snapshot()
         self.assertEqual(stats["nyaa"]["skipped_cooldown"], 1)
+        self.assertEqual(stats["nyaa"]["requests"], 0)
+
+    def test_top_level_dead_skip_is_counted(self):
+        gate = SL.RequestGate(min_intervals={"nyaa": 0}, jitter=0,
+                              now_fn=lambda: 1000.0)
+        gate.record_fatal("nyaa")
+        gate.record_fatal("nyaa")
+        gate.record_fatal("nyaa")
+        self.assertEqual(gate.skip_reason("nyaa"), "skipped_dead_host")
+        with tempfile.TemporaryDirectory() as temp:
+            work = self._mini_work(temp)
+            work["title"] = "Show"
+            calls = []
+
+            def never(site, title):
+                calls.append((site, title))
+                return []
+
+            found, errors = VS.collect_work(
+                Path(temp), work, {(1, 1): "e"}, never,
+                site_health=gate, sites=["nyaa"])
+        self.assertEqual(found, {})
+        self.assertEqual(calls, [])
+        self.assertEqual(errors, ["nyaa: skipped_dead_host"])
+        stats, _cooldowns = gate.snapshot()
+        self.assertEqual(stats["nyaa"]["skipped_dead"], 1)
         self.assertEqual(stats["nyaa"]["requests"], 0)
 
     def test_end_to_end_report_counts_skipped_cooldown(self):
