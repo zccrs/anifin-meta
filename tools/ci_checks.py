@@ -1188,6 +1188,11 @@ TMDB_SPECIAL_EPISODE = re.compile(
 TMDB_UNTRUSTED_SOURCES = {"search", "search_orig", "tmdb-search", "fail"}
 TMDB_LONG_SERIES_EPISODES = 100
 TMDB_DEFICIT_TOLERANCE = 1
+# Explicit legacy coverage exceptions. Keep scoped by TMDB series ID and state
+# the observed deficit; all other series continue to fail the no-new-warning gate.
+SEASON_COVERAGE_ALLOWLIST = {
+    "78941": "职场小烈：2023 清单只补入 Season 5 的 10 集；TMDB series cache 有 20 集，缺少的 10 集属于真实旧季，按指示不补范围外旧季、不改既有作品、不生成占位集。",
+}
 TMDB_TITLE_PREFIX_MIN = 3
 
 
@@ -1455,6 +1460,9 @@ def season_coverage_warnings(root: Path, today: dt.date | None = None) -> list[s
         else:
             message = (f"series {name} (tmdb {tid}): 总集数 {effective_total}，"
                        f"TMDB {tmdb_total}（少 {deficit} 集）；疑似缺集")
+        exception = SEASON_COVERAGE_ALLOWLIST.get(tid)
+        if exception:
+            message += f"；显式季覆盖 allowlist：{exception}"
         warnings.append(message)
     return warnings
 
