@@ -1,5 +1,5 @@
 {
-  "count": 4202,
+  "count": 4204,
   "entries": [
     {
       "episode": 1,
@@ -60607,6 +60607,30 @@
       "source": "public-rss",
       "sources": 3,
       "work_id": "305ebdaea3f3"
+    },
+    {
+      "episode": 1,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/星门 (2026)/Season 01/星门 - S01E01.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "43f11051f327"
+    },
+    {
+      "episode": 2,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/星门 (2026)/Season 01/星门 - S01E02.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "43f11051f327"
     }
   ],
   "kind": "episode_sources",
