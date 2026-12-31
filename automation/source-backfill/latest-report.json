@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T07:26:32Z",
+  "generated_at": "2026-12-31T07:31:47Z",
   "cycle": "2026-12",
   "catalog_digest": "sha256:44c7d31adf6183b517e63812f5b64f2d57092104a042a11ff71b1a94c4dee3eb",
   "catalog": {
@@ -154,17 +154,17 @@
     "partial": 25,
     "error": 0,
     "skipped_budget": 0,
-    "added_candidates": 1355,
-    "files_created": 158,
-    "files_updated": 86,
+    "added_candidates": 2442,
+    "files_created": 228,
+    "files_updated": 13,
     "works_with_new": 16,
-    "deferred_cooldown": 19
+    "deferred_cooldown": 17
   },
   "sources": {
     "mikan_cn": {
-      "requests": 95,
-      "ok": 95,
-      "empty": 24,
+      "requests": 94,
+      "ok": 94,
+      "empty": 25,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -173,10 +173,10 @@
       "cooldown_until": ""
     },
     "dmhy": {
-      "requests": 48,
-      "ok": 47,
-      "empty": 11,
-      "errors": 1,
+      "requests": 53,
+      "ok": 53,
+      "empty": 12,
+      "errors": 0,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -184,9 +184,9 @@
       "cooldown_until": ""
     },
     "nyaa": {
-      "requests": 48,
-      "ok": 48,
-      "empty": 13,
+      "requests": 53,
+      "ok": 53,
+      "empty": 11,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -207,9 +207,9 @@
     },
     "anibt": {
       "requests": 24,
-      "ok": 19,
-      "empty": 19,
-      "errors": 5,
+      "ok": 17,
+      "empty": 17,
+      "errors": 7,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -223,139 +223,245 @@
       "errors": 0,
       "rate_limited": 0,
       "disabled": true,
-      "skipped_cooldown": 10,
-      "skipped_dead": 65,
-      "cooldown_until": "2026-12-31T07:56:32Z"
+      "skipped_cooldown": 11,
+      "skipped_dead": 68,
+      "cooldown_until": "2026-12-31T08:01:47Z"
     }
   },
   "retry_queue": [
     {
-      "work_id": "0083b5008ff7",
-      "title": "灵异E接触",
-      "path": "动漫/2011年-冬季番/灵异E接触 (2011)",
+      "work_id": "14852979d83f",
+      "title": "BRAVE10 真田十勇士",
+      "path": "动漫/2012年-冬季番/BRAVE10～真田十勇士～ (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
+      "errors": [
+        "bilibili: B站接口请求失败：bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "30349c6f514c",
+      "title": "Another 替身",
+      "path": "动漫/2012年-冬季番/Another (2012)",
+      "attempts": 0,
+      "next_retry_at": "2026-12-31T07:41:47Z",
+      "errors": [
+        "bilibili: B站接口请求失败：bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "31777a0e9d6f",
+      "title": "嘟嘟猫观察日记",
+      "path": "动漫/2012年-冬季番/嘟嘟猫观察日记 (2012)",
+      "attempts": 0,
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "01e6aa51ebed",
-      "title": "纸箱战机",
-      "path": "动漫/2011年-冬季番/纸箱战机 (2011)",
+      "work_id": "3550fc575074",
+      "title": "Smile 光之美少女！",
+      "path": "动漫/2012年-冬季番/Smile 光之美少女！ (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "091367441663",
-      "title": "魔法少女小圆",
-      "path": "动漫/2011年-冬季番/魔法少女小圆 (2011)",
+      "work_id": "3c5af5992846",
+      "title": "奥祖玛",
+      "path": "动漫/2012年-冬季番/奥祖玛 (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "09417296d44f",
-      "title": "食梦者玛利",
-      "path": "动漫/2011年-冬季番/食梦者玛利 (2011)",
+      "work_id": "5e0c85472646",
+      "title": "战姬绝唱SYMPHOGEAR",
+      "path": "动漫/2012年-冬季番/战姬绝唱SYMPHOGEAR (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "1d929c7c5818",
-      "title": "神圣之门 Sacred Seven",
-      "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
+      "work_id": "6296e66e7413",
+      "title": "听爸爸的话！",
+      "path": "动漫/2012年-冬季番/听爸爸的话！ (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "236175bcbe3c",
-      "title": "罗小黑战记",
-      "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
+      "work_id": "71152f33235a",
+      "title": "夏目友人帐 肆",
+      "path": "动漫/2012年-冬季番/夏目友人帐 肆 (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "4586aa9c2b17",
-      "title": "血战-C",
-      "path": "动漫/2011年-夏季番/BLOOD-C (2011)",
+      "work_id": "75897e51c512",
+      "title": "恶魔高校 D×D",
+      "path": "动漫/2012年-冬季番/恶魔高校 D×D (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "45d6c2d60813",
-      "title": "占卜姐妹 Copihan",
-      "path": "动漫/2011年-夏季番/Copihan (2011)",
+      "work_id": "77c5906b5171",
+      "title": "创圣的大天使EVOL",
+      "path": "动漫/2012年-冬季番/创圣的大天使EVOL (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "4999c16243ea",
-      "title": "理欧 彩虹之门",
-      "path": "动漫/2011年-冬季番/理欧 彩虹之门 (2011)",
+      "work_id": "7d3cda92f59b",
+      "title": "新网球王子",
+      "path": "动漫/2012年-冬季番/新网球王子 (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "502022bec155",
-      "title": "Suite 光之美少女♪",
-      "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
+      "work_id": "968b87c2bb93",
+      "title": "伪物语",
+      "path": "动漫/2012年-冬季番/伪物语 (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "59fa1e3c65dc",
-      "title": "这个是僵尸吗？",
-      "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
+      "work_id": "9fd8c2e8842d",
+      "title": "侦探歌剧 少女福尔摩斯 第二幕",
+      "path": "动漫/2012年-冬季番/侦探歌剧 少女福尔摩斯 第二幕 (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "610ba36d4987",
-      "title": "分形世界",
-      "path": "动漫/2011年-冬季番/分形世界 (2011)",
+      "work_id": "cba022b09e78",
+      "title": "恋研！~我们变成动画啦！~",
+      "path": "动漫/2012年-冬季番/恋研！~我们变成动画啦！~ (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
     {
-      "work_id": "83d53a5b8272",
-      "title": "恶魔奶爸",
-      "path": "动漫/2011年-冬季番/恶魔奶爸 (2011)",
+      "work_id": "d111275beede",
+      "title": "圣诞之吻SS+ plus",
+      "path": "动漫/2012年-冬季番/圣诞之吻SS+ plus (2012)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
+      "next_retry_at": "2026-12-31T07:41:47Z",
       "errors": [
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "d1c30024c12d",
+      "title": "在盛夏等待",
+      "path": "动漫/2012年-冬季番/在盛夏等待 (2012)",
+      "attempts": 0,
+      "next_retry_at": "2026-12-31T07:41:47Z",
+      "errors": [
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "d4ef8113536d",
+      "title": "妖狐×仆SS",
+      "path": "动漫/2012年-冬季番/妖狐×仆SS (2012)",
+      "attempts": 0,
+      "next_retry_at": "2026-12-31T07:41:47Z",
+      "errors": [
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "305ebdaea3f3",
+      "title": "日常",
+      "path": "动漫/2012年-冬季番/日常 ETV版 (2012)",
+      "attempts": 1,
+      "next_retry_at": "2026-12-31T09:31:47Z",
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "31c88ffc5726",
+      "title": "侠岚 振翼篇",
+      "path": "动漫/2012年-冬季番/侠岚 振翼篇 (2012)",
+      "attempts": 1,
+      "next_retry_at": "2026-12-31T09:31:47Z",
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "3e4e67d63acc",
+      "title": "拜访鲁迅恩师藤野先生的故乡·福井",
+      "path": "动漫/2012年-冬季番/拜访鲁迅恩师藤野先生的故乡·福井 (2012)",
+      "attempts": 1,
+      "next_retry_at": "2026-12-31T09:31:47Z",
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "90bf81000a86",
+      "title": "Fate/Zero 特别剪辑版",
+      "path": "动漫/2012年-冬季番/Fate_Zero Remix (2012)",
+      "attempts": 1,
+      "next_retry_at": "2026-12-31T09:31:47Z",
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "94e12528262c",
+      "title": "新光神话 帕鲁迪那之镜",
+      "path": "动漫/2012年-冬季番/新光神话 帕鲁迪那之镜 (2012)",
+      "attempts": 1,
+      "next_retry_at": "2026-12-31T09:31:47Z",
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
+      ]
+    },
+    {
+      "work_id": "9b9b26a388ae",
+      "title": "侠岚 云见篇",
+      "path": "动漫/2012年-冬季番/侠岚 云见篇 (2012)",
+      "attempts": 1,
+      "next_retry_at": "2026-12-31T09:31:47Z",
+      "errors": [
+        "anibt: HTTP 404",
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
       ]
     },
@@ -363,124 +469,19 @@
       "work_id": "a6b6ecb2af02",
       "title": "快要坏掉的八音盒",
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
-      "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_cooldown"
-      ]
-    },
-    {
-      "work_id": "cd1e14922b3d",
-      "title": "麻衣的魔法和家庭日",
-      "path": "动漫/2011年-冬季番/麻衣的魔法和家庭日 (2011)",
-      "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "d4abe3705ad1",
-      "title": "金刚狼",
-      "path": "动漫/2011年-冬季番/金刚狼 (2011)",
-      "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "e20c4ac0aa5e",
-      "title": "R-15 十五岁天才学园",
-      "path": "动漫/2011年-夏季番/R15 (2011)",
-      "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "f4077251880f",
-      "title": "IS〈无限斯特拉托斯〉",
-      "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
-      "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_cooldown"
-      ]
-    },
-    {
-      "work_id": "f677a7d0b7dd",
-      "title": "放浪男孩",
-      "path": "动漫/2011年-冬季番/放浪男孩 (2011)",
-      "attempts": 0,
-      "next_retry_at": "2026-12-31T07:36:32Z",
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "03825631acb6",
-      "title": "红领巾侠",
-      "path": "动漫/2011年-冬季番/红领巾侠 (2011)",
       "attempts": 1,
-      "next_retry_at": "2026-12-31T09:26:32Z",
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "08127d380d6b",
-      "title": "阿狸之信燕",
-      "path": "动漫/2011年-冬季番/阿狸之信燕 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T09:26:32Z",
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "14c5b32f4245",
-      "title": "哥特萝莉侦探事件簿",
-      "path": "动漫/2011年-冬季番/GOSICK (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T09:26:32Z",
+      "next_retry_at": "2026-12-31T09:31:47Z",
       "errors": [
         "bilibili: B站接口请求失败：bilibili: skipped_cooldown",
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
-        "dmhy: HTTP 400"
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ]
     },
     {
-      "work_id": "79dcbd3aaf47",
-      "title": "丹杠上",
-      "path": "动漫/2011年-冬季番/丹杠上 (2011)",
+      "work_id": "f027ef0752e4",
+      "title": "乌龙小子",
+      "path": "动漫/2012年-冬季番/乌龙小子 (2012)",
       "attempts": 1,
-      "next_retry_at": "2026-12-31T09:26:32Z",
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "d12af4d24d9d",
-      "title": "少年正义联盟 第一季",
-      "path": "动漫/2011年-冬季番/少年正义联盟 第一季 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T09:26:32Z",
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
-    },
-    {
-      "work_id": "e22743e9fdc0",
-      "title": "乐高幻影忍者 试播集",
-      "path": "动漫/2011年-冬季番/乐高幻影忍者 试播集 (2011)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T09:26:32Z",
+      "next_retry_at": "2026-12-31T09:31:47Z",
       "errors": [
         "anibt: HTTP 404",
         "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
@@ -488,6 +489,7 @@
     }
   ],
   "deferred_years": [
+    "2011",
     "2021",
     "2023",
     "2024",
@@ -500,9 +502,10 @@
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "year": "2010",
       "status": "partial",
-      "attempts": 0,
+      "attempts": 1,
       "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_cooldown"
+        "bilibili: B站接口请求失败：bilibili: skipped_cooldown",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ]
     },
     {
@@ -510,227 +513,180 @@
       "title": "分形世界",
       "path": "动漫/2011年-冬季番/分形世界 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "f677a7d0b7dd",
       "title": "放浪男孩",
       "path": "动漫/2011年-冬季番/放浪男孩 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "09417296d44f",
       "title": "食梦者玛利",
       "path": "动漫/2011年-冬季番/食梦者玛利 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "03825631acb6",
       "title": "红领巾侠",
       "path": "动漫/2011年-冬季番/红领巾侠 (2011)",
       "year": "2011",
-      "status": "partial",
-      "attempts": 1,
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "status": "unchecked",
+      "attempts": 0,
+      "errors": []
     },
     {
       "work_id": "091367441663",
       "title": "魔法少女小圆",
       "path": "动漫/2011年-冬季番/魔法少女小圆 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "59fa1e3c65dc",
       "title": "这个是僵尸吗？",
       "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "83d53a5b8272",
       "title": "恶魔奶爸",
       "path": "动漫/2011年-冬季番/恶魔奶爸 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "14c5b32f4245",
       "title": "哥特萝莉侦探事件簿",
       "path": "动漫/2011年-冬季番/GOSICK (2011)",
       "year": "2011",
-      "status": "partial",
-      "attempts": 1,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_cooldown",
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
-        "dmhy: HTTP 400"
-      ]
+      "status": "unchecked",
+      "attempts": 0,
+      "errors": []
     },
     {
       "work_id": "f4077251880f",
       "title": "IS〈无限斯特拉托斯〉",
       "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_cooldown"
-      ]
+      "errors": []
     },
     {
       "work_id": "d4abe3705ad1",
       "title": "金刚狼",
       "path": "动漫/2011年-冬季番/金刚狼 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "0083b5008ff7",
       "title": "灵异E接触",
       "path": "动漫/2011年-冬季番/灵异E接触 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "4999c16243ea",
       "title": "理欧 彩虹之门",
       "path": "动漫/2011年-冬季番/理欧 彩虹之门 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "cd1e14922b3d",
       "title": "麻衣的魔法和家庭日",
       "path": "动漫/2011年-冬季番/麻衣的魔法和家庭日 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "d12af4d24d9d",
       "title": "少年正义联盟 第一季",
       "path": "动漫/2011年-冬季番/少年正义联盟 第一季 (2011)",
       "year": "2011",
-      "status": "partial",
-      "attempts": 1,
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "status": "unchecked",
+      "attempts": 0,
+      "errors": []
     },
     {
       "work_id": "502022bec155",
       "title": "Suite 光之美少女♪",
       "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "01e6aa51ebed",
       "title": "纸箱战机",
       "path": "动漫/2011年-冬季番/纸箱战机 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "236175bcbe3c",
       "title": "罗小黑战记",
       "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
       "year": "2011",
-      "status": "partial",
+      "status": "unchecked",
       "attempts": 0,
-      "errors": [
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "errors": []
     },
     {
       "work_id": "79dcbd3aaf47",
       "title": "丹杠上",
       "path": "动漫/2011年-冬季番/丹杠上 (2011)",
       "year": "2011",
-      "status": "partial",
-      "attempts": 1,
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "status": "unchecked",
+      "attempts": 0,
+      "errors": []
     },
     {
       "work_id": "08127d380d6b",
       "title": "阿狸之信燕",
       "path": "动漫/2011年-冬季番/阿狸之信燕 (2011)",
       "year": "2011",
-      "status": "partial",
-      "attempts": 1,
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "status": "unchecked",
+      "attempts": 0,
+      "errors": []
     },
     {
       "work_id": "e22743e9fdc0",
       "title": "乐高幻影忍者 试播集",
       "path": "动漫/2011年-冬季番/乐高幻影忍者 试播集 (2011)",
       "year": "2011",
-      "status": "partial",
-      "attempts": 1,
-      "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站接口请求失败：bilibili: skipped_dead_host"
-      ]
+      "status": "unchecked",
+      "attempts": 0,
+      "errors": []
     },
     {
       "work_id": "db30147eada6",
