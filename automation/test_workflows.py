@@ -50,6 +50,19 @@ class WorkflowTests(unittest.TestCase):
         ci = (WORKFLOWS / "metadata-ci.yml").read_text(encoding="utf-8")
         self.assertIn('echo "::error::meta/$year gitlink', ci)
 
+    def test_source_backfill_workflow_is_small_batch_and_outbox_based(self):
+        text = (WORKFLOWS / "source-backfill.yml").read_text(encoding="utf-8")
+        self.assertIn("submodules: recursive", text)
+        self.assertIn("tools/run_source_backfill.py", text)
+        self.assertIn("test_source_backfill", text)
+        self.assertNotIn("META_SYNC_TOKEN", text)
+        self.assertNotIn("issues: write", text)
+        self.assertIn("source-backfill-${{ github.ref }}", text)
+        self.assertIn("timeout-minutes: 120", text)
+        self.assertIn("default: true", text)          # dry_run
+        self.assertIn("default: '10'", text)          # small manual batch
+        self.assertIn("--apply --limit 25 --max-minutes 90", text)
+
 
 if __name__ == "__main__":
     unittest.main()

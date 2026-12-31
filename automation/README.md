@@ -30,6 +30,35 @@ New missing episodes are eligible immediately. Unsuccessful searches are retried
 after six hours when a site failed, or seven days when no candidates were found.
 Progress and retry times are stored in `video-source-state.json`. Site blocking,
 changed RSS formats and unavailable releases can leave episodes without sources.
+
+## Full source backfill (查漏补缺)
+
+`source-backfill.yml` is a separate scheduled workflow for historical/catalog
+coverage. It does not replace the Airing refresh. Each bounded run selects a
+small batch of works (scheduled default 25, manual dispatch default dry-run
+with 10) and rescans all of their `.strm` episode targets, appending only new
+candidates to existing `.sources.json` files (existing order, `default_index`,
+`batch`/`bili_ep` and unknown fields are preserved; nothing is deleted).
+See [docs/full-source-backfill.md](../docs/full-source-backfill.md) for the
+full design.
+
+- State/cursor: `automation/source-backfill/state.json` in the root repo;
+  report: `automation/source-backfill/latest-report.json` plus the Actions
+  artifact and step summary. State is the single source of truth for the
+  cycle, per-work status/attempts/next retry and source cooldowns.
+- Coverage: every catalog work is classified as covered (`ok`), exempt
+  (`no_episodes`/`no_strm`/`ambiguous_strm`), pending or blocked.
+  `python3 tools/run_source_backfill.py --verify-coverage` fails unless
+  `pending == 0 && blocked == 0` and prints per-year counts and missing IDs.
+- Pacing: `automation/source_limits.py` enforces one in-flight request per
+  source with a minimum interval (mikan/dmhy/nyaa/anibt/bilibili 2s,
+  anime_garden 1.5s), exponential backoff/Retry-After on 429/5xx, and
+  per-source cooldowns persisted across runs. `acg_rip` is an opt-in source
+  (`--sources ...` or workflow input) and is not enabled in Airing sync.
+- Publishing: annual sidecars go through the merged `sync-outbox` publisher
+  first; the root state/report commit happens only after a successful outbox
+  publish. Years with an unconsumed outbox bundle are deferred to a later run.
+
 ## Danmaku
 
 The workflow matches works against the Bilibili season index and stores

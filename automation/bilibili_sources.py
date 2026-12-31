@@ -35,6 +35,16 @@ MIXIN = [46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5,
 _WBI = {"at": 0, "key": ""}
 _BUVID = {"at": 0, "cookies": ""}
 _LOCK = threading.Lock()
+_GATE_LOCAL = threading.local()
+
+
+def set_gate(gate):
+    """Install an optional request gate for the current thread (or None)."""
+    _GATE_LOCAL.gate = gate
+
+
+def get_gate():
+    return getattr(_GATE_LOCAL, "gate", None)
 
 
 def configured_cookies(explicit=None):
@@ -51,9 +61,13 @@ def _get_json(url, cookies=None, timeout=20):
     if url.startswith(SEARCH):
         # 搜索接口对 Referer 敏感：www 页会触发 v_voucher 风控，搜索页可用。
         h["Referer"] = "https://search.bilibili.com/"
-    rq = urllib.request.Request(url, headers=h)
+    gate = get_gate()
     try:
-        raw = urllib.request.urlopen(rq, timeout=timeout).read()
+        if gate is not None:
+            raw = gate.fetch("bilibili", url, headers=h, timeout=timeout)
+        else:
+            rq = urllib.request.Request(url, headers=h)
+            raw = urllib.request.urlopen(rq, timeout=timeout).read()
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f"B站接口 HTTP {exc.code}") from None
     except Exception as exc:                          # noqa: BLE001
@@ -61,6 +75,8 @@ def _get_json(url, cookies=None, timeout=20):
     try:
         return json.loads(raw)
     except Exception:
+        if gate is not None:
+            gate.record_error("bilibili")
         raise RuntimeError("B站接口返回不是 JSON（可能触发风控）") from None
 
 
@@ -123,6 +139,24 @@ def _wbi_key(cookies):
 def _search_result(cookies, search_type, keyword, page=1):
     base_ck = str(cookies or "")
     ck = base_ck or anonymous_cookies()
+    gate = get_gate()
+    if gate is not None:
+        # Gate mode: no internal 0.35-0.45s retries.  Risk-control responses
+        # immediately set a cross-run cooldown and surface as an error.
+        d = _get_json(SEARCH + "?" + _signed(
+            {"search_type": search_type, "keyword": keyword, "page": int(page)},
+            _wbi_key(ck)), ck)
+        code = d.get("code")
+        if code not in (0, None):
+            if code in (-412, -352, -509):
+                gate.note_blocked("bilibili", 600)
+                raise RuntimeError(f"B站搜索风控({code})")
+            raise RuntimeError(d.get("message") or "B站搜索失败")
+        data = d.get("data") or {}
+        if data.get("v_voucher"):
+            gate.note_blocked("bilibili", 600)
+            raise RuntimeError("B站搜索触发风控(v_voucher)，可配置 cookies 后重试")
+        return data.get("result") or []
     last = None
     for attempt in range(3):
         try:
@@ -480,7 +514,7 @@ def _target_season(title, work_title, work_seasons, declared=None):
     return None
 
 
-def _season_candidates(cookies, titles, declared, work_seasons=None):
+def _season_candidates(cookies, titles, declared, work_seasons=None, errors=None):
     found = {}
     explicit_found = False
     for query in titles:
@@ -488,7 +522,12 @@ def _season_candidates(cookies, titles, declared, work_seasons=None):
             continue
         try:
             rows = search_bangumi(cookies, str(query))
-        except Exception:
+        except Exception as exc:                      # noqa: BLE001
+            if errors is not None:
+                errors.append(f"bilibili: {str(exc)[:100]}")
+            gate = get_gate()
+            if gate is not None and gate.is_dead("bilibili"):
+                break
             continue
         for row in rows:
             xt = str(row.get("title") or "")
@@ -680,8 +719,21 @@ def _iso_from_ts(value):
 
 
 def collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=None,
-                     log=None):
+                     log=None, gate=None):
     """Return ``({(season, ep): [candidates]}, errors)`` for one work."""
+    prev = get_gate()
+    if gate is not None:
+        set_gate(gate)
+    try:
+        return _collect_for_work(work, aliases=aliases, wanted=wanted, cookies=cookies,
+                                 quality_fn=quality_fn, log=log)
+    finally:
+        if gate is not None:
+            set_gate(prev)
+
+
+def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=None,
+                      log=None):
     work_title = str(work.get("title") or work.get("name") or "")
     work_seasons = []
     allowed = set()
@@ -725,7 +777,8 @@ def collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=N
     official_target = None
     observed = set()
 
-    candidates = _season_candidates(cookies, titles, declared, work_seasons)
+    candidates = _season_candidates(cookies, titles, declared, work_seasons,
+                                    errors=errors)
     best_official = None
     for row, seasonless, _sn, bscore in candidates[:6]:
         sid = int(row.get("season_id") or 0)

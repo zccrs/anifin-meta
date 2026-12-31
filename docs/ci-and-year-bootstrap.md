@@ -13,6 +13,7 @@ repository.
 | `anifin-meta` | `Metadata CI` (`.github/workflows/metadata-ci.yml`) | Push/PR affecting workflow, checker, or `meta/**`; daily schedule; manual | Runs the reusable checker against every checked out year and checks annual/media gitlinks. |
 | `anifin-meta` | `Metadata collaboration` (`collaboration.yml`) | Every two hours; manual | Runs metadata synchronization, commits root global files, and publishes per-repository fast-forward bundles to the `sync-outbox` branch. After a successful scheduled or manual sync, verifies the next-year repositories exist. |
 | `anifin-meta` | `Airing metadata refresh` (`airing-refresh.yml`) | Twice hourly; manual | Refreshes airing metadata and publishes the resulting per-repository bundles to `sync-outbox`. |
+| `anifin-meta` | `Full source backfill` (`source-backfill.yml`) | Every two hours (offset); manual (default dry-run small batch) | Rescans a bounded batch of catalog works, appends missing `.sources.json` candidates, persists cycle/coverage/retry state in the root repo and publishes annual bundles through the merged `sync-outbox` publisher. Design: `docs/full-source-backfill.md`. |
 | `anifin-meta` | `Align metadata gitlinks` (`align-gitlinks.yml`) | Every two hours (offset); manual | Advances root `meta/YYYY` gitlinks to each annual repository's remote `main` tip after bundles are applied. |
 | `anifin-meta` | `Build metadata image` (`meta-image.yml`) | Push to `master`; manual | Builds and publishes the metadata container image. |
 | `anifin-meta-2010`–`anifin-meta-2027` | `Metadata CI` (`.github/workflows/metadata-ci.yml`) | Push/PR; daily schedule; manual | Downloads the shared checker from the root repository and checks that annual repository. Workflows use `tools/templates/yearly-metadata-ci.yml`. |
@@ -25,9 +26,10 @@ No personal access token is stored in GitHub Actions secrets. All workflows use
 the built-in `GITHUB_TOKEN` with minimal permissions:
 
 - Root `Metadata CI` / annual `Metadata CI`: `contents: read`.
-- `Metadata collaboration`, `Airing metadata refresh`, `Align metadata
-  gitlinks`, and the annual/media `Apply metadata outbox` workflows:
-  `contents: write` (write only to the repository running the workflow).
+- `Metadata collaboration`, `Airing metadata refresh`, `Full source backfill`,
+  `Align metadata gitlinks`, and the annual/media `Apply metadata outbox`
+  workflows: `contents: write` (write only to the repository running the
+  workflow).
 - `Build metadata image`: `contents: read`, `packages: write`.
 
 `GITHUB_TOKEN` is scoped to a single repository, so root workflows cannot push

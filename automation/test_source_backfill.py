@@ -1,0 +1,609 @@
+import base64
+import gzip
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+import urllib.error
+from pathlib import Path
+from unittest import mock
+
+import bilibili_sources as BS
+import source_backfill as SB
+import source_limits as SL
+import video_sources as VS
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+import outbox  # noqa: E402
+import run_source_backfill as RSB  # noqa: E402
+
+
+def _work(wid, year, path, episodes=1):
+    return {
+        "id": wid, "title": f"作品{wid}", "year": str(year), "path": path,
+        "seasons": [{"season": 1, "episodes": [{"ep": n} for n in range(1, episodes + 1)]}],
+    }
+
+
+def _make_root(temp, works, files=None):
+    root = Path(temp)
+    for rel, content in (files or {}).items():
+        p = root / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(content, encoding="utf-8")
+    (root / VS.CATALOG).write_bytes(
+        gzip.compress(json.dumps({"count": len(works), "works": works}).encode()))
+    return root
+
+
+def _strm(path, season=1, ep=1):
+    return f"{path}/Season {season:02d}/Show - S{season:02d}E{ep:02d}.strm"
+
+
+def _sidecar(path, season=1, ep=1):
+    return f"{path}/Season {season:02d}/Show - S{season:02d}E{ep:02d}.sources.json"
+
+
+def _cand(source="nyaa", title="Show - 01 [1080p]", magnet="magnet:?xt=urn:btih:"
+          + "a" * 40, score=500, **extra):
+    out = {"source": source, "season": 1, "episode": 1, "release_title": title,
+           "magnet": magnet, "infohash": "", "torrent_url": "", "size": 100,
+           "score": score, "quality": {}}
+    out.update(extra)
+    return out
+
+
+class CoverageAndStateTests(unittest.TestCase):
+    def _setup(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        works = [
+            _work("w1", 2024, "动漫/2024年-冬季番/A", 2),
+            _work("w2", 2024, "动漫/2024年-冬季番/B", 1),
+            _work("w3", 2024, "动漫/2024年-冬季番/C", 0),
+            _work("w4", 2024, "动漫/2024年-冬季番/D", 1),
+            _work("w5", 2024, "动漫/2024年-冬季番/E", 1),
+        ]
+        files = {
+            _strm("动漫/2024年-冬季番/A", 1, 1): "p",
+            _strm("动漫/2024年-冬季番/A", 1, 2): "p",
+            _strm("动漫/2024年-冬季番/D", 1, 1): "p",
+            _strm("动漫/2024年-冬季番/E", 1, 1): "p",
+            _strm("动漫/2024年-冬季番/E", 1, 1).replace(".strm", " v2.strm"): "p",
+        }
+        root = _make_root(temp.name, works, files)
+        return root, works
+
+    def test_full_coverage_resume_retry_and_digest(self):
+        root, works = self._setup()
+        mode = {"w4_fail": True}
+        calls = []
+
+        def fake(root_, work, targets, active, gate):
+            calls.append(work["id"])
+            if work["id"] == "w4" and mode["w4_fail"]:
+                return {}, ["nyaa: HTTP 429"], {}
+            if work["id"] == "w1":
+                return {(1, 1): [_cand(title="Show - 01")],
+                        (1, 2): [_cand(title="Show - 02")]}, [], {"nyaa": 2}
+            return {}, [], {"nyaa": 0}
+
+        now = 1_800_000_000.0
+        report, state = SB.run(
+            root, limit=1, now=now, apply=True, collect_fn=fake,
+            sources=("nyaa",), workers=1)
+        self.assertEqual(report["run"]["attempted"], 1)
+        self.assertEqual(report["run"]["ok"], 1)
+        self.assertEqual(report["run"]["added_candidates"], 2)
+        self.assertEqual(report["run"]["files_created"], 2)
+        self.assertTrue((root / _sidecar("动漫/2024年-冬季番/A", 1, 1)).is_file())
+        self.assertEqual(state["works"]["w1"]["status"], "ok")
+        self.assertNotIn("retry_queue", state)
+        cov = report["cycle_coverage"]
+        self.assertEqual(cov["total"], 5)
+        self.assertEqual(cov["exempt"], 3)       # no_strm, no_episodes, ambiguous_strm
+        self.assertEqual(cov["covered"], 1)
+        self.assertEqual(cov["pending"], 1)
+        self.assertEqual(cov["ratio"], round(4 / 5, 6))
+        ok, _ = SB.verify_coverage(root, now=now)
+        self.assertFalse(ok)
+
+        report2, state2 = SB.run(
+            root, limit=10, now=now + 1, apply=True, collect_fn=fake,
+            sources=("nyaa",), workers=1)
+        self.assertEqual(report2["run"]["partial"], 1)
+        self.assertEqual(state2["works"]["w4"]["status"], "partial")
+        self.assertEqual(state2["works"]["w4"]["attempts"], 1)
+        self.assertEqual(len(report2["retry_queue"]), 1)
+        self.assertEqual(calls.count("w4"), 1)
+
+        # catalog_digest change mid-cycle must not reset the cycle.
+        cycle_before = state2["cycle"]
+        works.append(_work("w6", 2024, "动漫/2024年-冬季番/F", 1))
+        (root / _strm("动漫/2024年-冬季番/F", 1, 1)).parent.mkdir(parents=True, exist_ok=True)
+        (root / _strm("动漫/2024年-冬季番/F", 1, 1)).write_text("p", encoding="utf-8")
+        (root / VS.CATALOG).write_bytes(
+            gzip.compress(json.dumps({"count": len(works), "works": works}).encode()))
+        report3, state3 = SB.run(
+            root, limit=10, now=now + 2, apply=True, collect_fn=fake,
+            sources=("nyaa",), workers=1)
+        self.assertEqual(state3["cycle"], cycle_before)
+        self.assertEqual(state3["works"]["w6"]["status"], "ok")
+        self.assertEqual(state3["works"]["w4"]["status"], "partial")  # retry not due yet
+
+        # Advance past the retry window; w4 succeeds and coverage reaches 100%.
+        mode["w4_fail"] = False
+        report4, state4 = SB.run(
+            root, limit=10, now=now + 7201, apply=True, collect_fn=fake,
+            sources=("nyaa",), workers=1)
+        self.assertEqual(state4["works"]["w4"]["status"], "ok")
+        cov4 = report4["cycle_coverage"]
+        self.assertEqual(cov4["pending"], 0)
+        self.assertEqual(cov4["blocked"], 0)
+        self.assertEqual(cov4["ratio"], 1.0)
+        ok, cov = SB.verify_coverage(root, now=now + 7201)
+        self.assertTrue(ok)
+        self.assertEqual(cov["totals"]["inspected"], cov["totals"]["total"])
+
+    def test_dry_run_does_not_write(self):
+        root, _works = self._setup()
+
+        def fake(root_, work, targets, active, gate):
+            return {(1, 1): [_cand()]}, [], {"nyaa": 1}
+
+        report, _state = SB.run(root, limit=10, now=1000, apply=False,
+                                collect_fn=fake, sources=("nyaa",), workers=1)
+        self.assertEqual(report["run"]["added_candidates"], 2)
+        self.assertFalse((root / _sidecar("动漫/2024年-冬季番/A", 1, 1)).exists())
+        self.assertFalse((root / SB.STATE).exists())
+
+    def test_blocked_after_max_attempts_and_skip_cooldown_does_not_burn_attempts(self):
+        root, _works = self._setup()
+
+        def fake_fail(root_, work, targets, active, gate):
+            return {}, ["nyaa: HTTP 429"], {}
+
+        now = 2_000_000_000.0
+        state = None
+        for i in range(3):
+            _r, state = SB.run(root, limit=1, only_years=("2024",), now=now + i * 100000,
+                               apply=True, collect_fn=fake_fail,
+                               sources=("nyaa",), workers=1)
+        # w1 got 3 attempts -> blocked; next run picks w4 etc.
+        cov = SB.compute_coverage(SB.load_catalog(root), state, root=root)
+        self.assertGreaterEqual(cov["totals"]["blocked"], 1)
+
+        def fake_skip(root_, work, targets, active, gate):
+            gate.record_fatal("nyaa")
+            gate.record_fatal("nyaa")
+            gate.record_fatal("nyaa")
+            return {}, ["nyaa: skipped_dead_host"], {}
+
+        root2, _ = self._setup()
+        _r, st = SB.run(root2, limit=1, only_years=("2024",), now=now,
+                        apply=True, collect_fn=fake_skip,
+                        sources=("nyaa",), workers=1)
+        self.assertEqual(st["works"]["w1"]["status"], "partial")
+        self.assertEqual(st["works"]["w1"]["attempts"], 0)
+        self.assertGreater(st["works"]["w1"]["next_retry_at"], now)
+
+    def test_max_minutes_stops_before_next_work(self):
+        root, _works = self._setup()
+        called = []
+        clock = {"t": 0.0}
+
+        def fake(root_, work, targets, active, gate):
+            called.append(work["id"])
+            clock["t"] += 100.0
+            return {}, [], {"nyaa": 0}
+
+        report, _state = SB.run(
+            root, limit=10, max_minutes=1, now=1_700_000_000,
+            apply=False, collect_fn=fake, sources=("nyaa",), workers=1,
+            clock=lambda: clock["t"])
+        self.assertEqual(called, ["w1"])
+        self.assertEqual(report["run"]["attempted"], 1)
+        self.assertEqual(report["run"]["skipped_budget"], 1)
+        self.assertEqual(report["run"]["selected"], 2)
+
+    def test_max_minutes_bounds_parallel_submission(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        works = [_work(f"p{i}", 2024, f"动漫/2024年-冬季番/P{i}", 1) for i in range(4)]
+        files = {_strm(f"动漫/2024年-冬季番/P{i}", 1, 1): "p" for i in range(4)}
+        root = _make_root(temp.name, works, files)
+        called = []
+        clock = {"t": 0.0}
+
+        def fake(root_, work, targets, active, gate):
+            called.append(work["id"])
+            clock["t"] += 100.0
+            return {}, [], {"nyaa": 0}
+
+        report, _state = SB.run(
+            root, limit=10, max_minutes=1, now=1_700_000_000,
+            apply=False, collect_fn=fake, sources=("nyaa",), workers=2,
+            clock=lambda: clock["t"])
+        self.assertLessEqual(len(called), 2)
+        self.assertGreaterEqual(report["run"]["skipped_budget"], 2)
+        self.assertEqual(report["run"]["attempted"], len(called))
+
+    def test_cooldown_persists_across_runs(self):
+        root, _works = self._setup()
+        now = 2_100_000_000.0
+
+        def fake_block(root_, work, targets, active, gate):
+            gate.note_blocked("bilibili", 600)
+            return {}, ["bilibili: v_voucher"], {}
+
+        _r, state = SB.run(root, limit=1, only_years=("2024",), now=now,
+                           apply=True, collect_fn=fake_block,
+                           sources=("bilibili",), workers=1)
+        until = state["sources"]["bilibili"]["cooldown_until"]
+        self.assertEqual(until, now + 600)
+
+        seen = {}
+
+        def fake_check(root_, work, targets, active, gate):
+            seen["dead"] = gate.is_dead("bilibili")
+            seen["reason"] = gate.skip_reason("bilibili")
+            return {}, [], {}
+
+        SB.run(root, limit=1, only_years=("2024",), now=now + 10,
+               apply=False, collect_fn=fake_check, sources=("bilibili",),
+               workers=1)
+        self.assertTrue(seen["dead"])
+        self.assertEqual(seen["reason"], "skipped_cooldown")
+
+
+class MergeTests(unittest.TestCase):
+    def test_append_only_preserves_order_default_and_unknown_fields(self):
+        work = _work("w1", 2024, "动漫/2024年-冬季番/A")
+        old_a = _cand(source="dmhy", title="Old A", score=100,
+                      magnet="magnet:?xt=urn:btih:" + "1" * 40)
+        old_b = _cand(source="dmhy", title="Old B", score=50,
+                      magnet="magnet:?xt=urn:btih:" + "2" * 40)
+        existing = {
+            "schema": 1, "work_id": "w1", "title": "作品w1", "year": "2024",
+            "path": work["path"], "season": 1, "episode": 1, "default_index": 0,
+            "custom": {"keep": True},
+            "provenance": {"source": "public-rss", "sites": ["dmhy"]},
+            "sources": [old_a, old_b],
+        }
+        new = [
+            _cand(source="nyaa", title="New C", score=900,
+                  magnet="magnet:?xt=urn:btih:" + "3" * 40),
+            _cand(source="dmhy", title="New D", score=200,
+                  magnet="magnet:?xt=urn:btih:" + "4" * 40),
+            # Duplicate by identity (same source/title/url).
+            dict(old_a),
+            # Duplicate by same-source normalized infohash (base32 vs hex).
+            _cand(source="dmhy", title="Old B alternate", score=999,
+                  magnet="magnet:?xt=urn:btih:"
+                  + base64.b32encode(bytes.fromhex("2" * 40)).decode()),
+        ]
+        doc, added = SB.merge_missing_sources(existing, work, 1, 1, new)
+        self.assertEqual(added, 2)
+        self.assertEqual([c["release_title"] for c in doc["sources"]],
+                         ["Old A", "Old B", "New C", "New D"])
+        self.assertEqual(doc["default_index"], 0)
+        self.assertEqual(doc["custom"], {"keep": True})
+        self.assertEqual(doc["provenance"]["sites"], ["dmhy", "nyaa"])
+        again, added2 = SB.merge_missing_sources(doc, work, 1, 1, new)
+        self.assertIsNone(again)
+        self.assertEqual(added2, 0)
+
+    def test_missing_sidecar_created_sorted_and_bili_deduped(self):
+        work = _work("w1", 2024, "动漫/2024年-冬季番/A")
+        b1 = _cand(source="bilibili", title="Bili 1", score=500,
+                   magnet="", page_url="https://www.bilibili.com/video/BV1",
+                   direct=True, bili_ep={"bvid": "BV1"})
+        b2 = _cand(source="bilibili", title="Bili 1 alt", score=900,
+                   magnet="", page_url="https://www.bilibili.com/video/BV1",
+                   direct=True, bili_ep={"bvid": "BV1"})
+        low = _cand(source="nyaa", title="Low", score=100,
+                    magnet="magnet:?xt=urn:btih:" + "5" * 40)
+        doc, added = SB.merge_missing_sources(None, work, 1, 1, [low, b1, b2])
+        self.assertEqual(added, 2)
+        self.assertEqual([c["release_title"] for c in doc["sources"]],
+                         ["Bili 1 alt", "Low"])
+        self.assertEqual(doc["schema"], 1)
+        self.assertIn("license", doc)
+        self.assertEqual(doc["provenance"]["source"], "public-rss")
+
+
+class GateTests(unittest.TestCase):
+    def _gate(self, **kwargs):
+        clock = {"t": 0.0}
+        sleeps = []
+
+        def sleep(sec):
+            sleeps.append(sec)
+            clock["t"] += sec
+
+        params = dict(
+            min_intervals={"nyaa": 2.0}, jitter=0.0, max_retries=2,
+            backoff=(5.0, 15.0), now_fn=lambda: 1000.0 + clock["t"],
+            clock=lambda: clock["t"], sleep=sleep,
+        )
+        params.update(kwargs)
+        return SL.RequestGate(**params), clock, sleeps
+
+    def test_per_source_interval_and_retry_after(self):
+        gate, clock, sleeps = self._gate()
+        calls = []
+
+        class Resp:
+            def __init__(self, data=b"ok"):
+                self.data = data
+
+            def read(self, n=-1):
+                return self.data
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        def fake_open(req, timeout=0):
+            calls.append(req.full_url)
+            return Resp()
+
+        with mock.patch("urllib.request.urlopen", fake_open):
+            gate.fetch("nyaa", "https://nyaa.si/a")
+            gate.fetch("nyaa", "https://nyaa.si/b")
+        self.assertAlmostEqual(sleeps[0], 2.0)
+        stats, _cooldowns = gate.snapshot()
+        self.assertEqual(stats["nyaa"]["requests"], 2)
+        self.assertEqual(stats["nyaa"]["ok"], 2)
+
+        gate2, clock2, sleeps2 = self._gate()
+        attempts = {"n": 0}
+
+        def limited(req, timeout=0):
+            attempts["n"] += 1
+            raise urllib.error.HTTPError(req.full_url, 429, "Too Many",
+                                         {"Retry-After": "3"}, None)
+
+        with mock.patch("urllib.request.urlopen", limited):
+            with self.assertRaises(SL.SourceError) as ctx:
+                gate2.fetch("nyaa", "https://nyaa.si/x")
+        self.assertEqual(ctx.exception.status, 429)
+        self.assertEqual(attempts["n"], 3)
+        self.assertIn(3.0, sleeps2)
+        self.assertTrue(gate2.is_dead("nyaa"))
+        self.assertEqual(gate2.skip_reason("nyaa"), "skipped_cooldown")
+        op = mock.Mock(side_effect=limited)
+        with mock.patch("urllib.request.urlopen", op):
+            with self.assertRaises(SL.SourceError):
+                gate2.fetch("nyaa", "https://nyaa.si/y")
+            op.assert_not_called()
+
+    def test_blocked_and_circuit_breaker(self):
+        gate, _clock, _sleeps = self._gate()
+
+        def forbidden(req, timeout=0):
+            raise urllib.error.HTTPError(req.full_url, 403, "Forbidden", {}, None)
+
+        with mock.patch("urllib.request.urlopen", forbidden):
+            with self.assertRaises(SL.SourceError):
+                gate.fetch("dmhy", "https://www.dmhy.org/x")
+        self.assertTrue(gate.is_dead("dmhy"))
+        self.assertEqual(gate.skip_reason("dmhy"), "skipped_cooldown")
+
+        gate2, _c, _s = self._gate(dead_threshold=2)
+        gate2.record_fatal("nyaa")
+        self.assertFalse(gate2.is_dead("nyaa"))
+        gate2.record_fatal("nyaa")
+        self.assertTrue(gate2.is_dead("nyaa"))
+        self.assertEqual(gate2.skip_reason("nyaa"), "skipped_dead_host")
+
+
+class ErrorContractTests(unittest.TestCase):
+    def _mini_work(self, root):
+        path = "动漫/2024年-冬季番/Example Show 第二季 (2024)"
+        folder = Path(root) / path / "Season 01"
+        folder.mkdir(parents=True)
+        (folder / "Example Show - S01E01.nfo").write_text("<episode/>")
+        return {"id": "abc", "title": "Example Show 第二季", "path": path,
+                "year": "2024", "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}
+
+    def test_anime_garden_and_anibt_record_errors(self):
+        errs = []
+        with mock.patch("urllib.request.urlopen", side_effect=TimeoutError()):
+            items = VS._anime_garden_items("123", errors=errs)
+        self.assertEqual(items, [])
+        self.assertTrue(any("anime_garden" in e and "TimeoutError" in e for e in errs))
+        errs2 = []
+        with mock.patch("urllib.request.urlopen", side_effect=TimeoutError()):
+            items = VS._anibt_items("123", errors=errs2)
+        self.assertEqual(items, [])
+        self.assertTrue(any("anibt" in e and "TimeoutError" in e for e in errs2))
+
+    def test_mikan_records_errors_instead_of_silent_empty(self):
+        errs = []
+        with mock.patch.object(VS, "_mikan_html_items", side_effect=TimeoutError()):
+            items = VS._mikan_bangumi_items(["测试"], "2024", errors=errs)
+        self.assertEqual(items, [])
+        self.assertTrue(any("mikan_cn" in e and "TimeoutError" in e for e in errs))
+
+    def test_collect_work_keeps_http_status_and_marks_fatal(self):
+        with tempfile.TemporaryDirectory() as temp:
+            work = self._mini_work(temp)
+            health = VS.SiteHealth(threshold=1)
+
+            def limited(site, title):
+                raise urllib.error.HTTPError("https://nyaa.si/x", 429, "Too Many",
+                                             {}, None)
+
+            found, errors = VS.collect_work(
+                Path(temp), work, {(1, 1): "e"}, limited,
+                site_health=health, sites=["nyaa"])
+        self.assertEqual(found, {})
+        self.assertEqual(errors, ["nyaa: HTTP 429"])
+        self.assertIn("nyaa", health.dead)
+
+    def test_mikan_mirror_fallback_success_is_not_partial(self):
+        page = ('<a class="subgroup-name" data-anchor="#1">G</a><h2 id="1"></h2>'
+                '<tbody><tr>'
+                '<a class="magnet-link-wrap">[G] Show - 01 [1080p]</a>'
+                '<span>2024/01/01</span>'
+                '<button data-clipboard-text="magnet:?xt=urn:btih:aaa"></button>'
+                '</tr></tbody>')
+
+        class Resp:
+            def read(self):
+                return page.encode()
+
+        def fake_html(base, query):
+            if "mikanani.me" in base:
+                raise TimeoutError()
+            if query == "Show":
+                return '<a href="/Home/Bangumi/1">Show</a>'
+            return page
+
+        errs = []
+        with mock.patch.object(VS, "_mikan_html_items", side_effect=fake_html), \
+             mock.patch.object(VS, "_pick_mikan_entry", return_value={
+                 "id": "1", "title": "Show", "href": "/Home/Bangumi/1"}), \
+             mock.patch("urllib.request.urlopen", return_value=Resp()):
+            items = VS._mikan_bangumi_items(["Show"], "2024", errors=errs)
+        self.assertTrue(items)
+        self.assertEqual(errs, [])
+
+        # And collect_work must not count the failed mirror as a fatal site error.
+        with tempfile.TemporaryDirectory() as temp:
+            work = self._mini_work(temp)
+            work["title"] = "Show"
+            health = VS.SiteHealth(threshold=1)
+            with mock.patch.object(VS, "_mikan_html_items", side_effect=fake_html), \
+                 mock.patch.object(VS, "_pick_mikan_entry", return_value={
+                     "id": "1", "title": "Show", "href": "/Home/Bangumi/1"}), \
+                 mock.patch("urllib.request.urlopen", return_value=Resp()):
+                found, errors = VS.collect_work(
+                    Path(temp), work, {(1, 1): "e"}, VS.search,
+                    site_health=health, sites=["mikan_cn"])
+        self.assertTrue(found)
+        self.assertEqual(errors, [])
+        self.assertEqual(health.dead, set())
+
+    def test_bilibili_gate_restored_after_collect(self):
+        gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0,
+                              now_fn=lambda: 1000.0)
+        seen = {}
+
+        def fake_collect(work, aliases=None, wanted=None, cookies=None,
+                         quality_fn=None, log=None):
+            seen["gate"] = BS.get_gate()
+            return {}, []
+
+        BS.set_gate(None)
+        with mock.patch.object(BS, "_collect_for_work", side_effect=fake_collect):
+            BS.collect_for_work({}, gate=gate)
+        self.assertIs(seen["gate"], gate)
+        self.assertIsNone(BS.get_gate())
+
+    def test_bilibili_gate_short_circuits_voucher_and_sets_cooldown(self):
+        gate = SL.RequestGate(
+            min_intervals={"bilibili": 0}, jitter=0, now_fn=lambda: 1000.0)
+        BS.set_gate(gate)
+        try:
+            with mock.patch.object(BS, "_wbi_key", return_value="k"), \
+                 mock.patch.object(BS, "_get_json",
+                                   return_value={"code": 0, "data": {"v_voucher": "x"}}):
+                with self.assertRaises(RuntimeError):
+                    BS._search_result("ck", "video", "作品", page=1)
+            self.assertTrue(gate.is_dead("bilibili"))
+            self.assertEqual(gate.skip_reason("bilibili"), "skipped_cooldown")
+        finally:
+            BS.set_gate(None)
+
+
+class OutboxMergeTests(unittest.TestCase):
+    def test_merged_publish_preserves_existing_and_reports_conflict(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base = Path(temp)
+            bare = base / "remote.git"
+            root = base / "root"
+            subprocess.run(["git", "init", "-q", "--bare", str(bare)], check=True)
+            subprocess.run(["git", "init", "-q", "-b", "master", str(root)], check=True)
+            for key, value in (("user.name", "t"), ("user.email", "t@example.com")):
+                subprocess.run(["git", "-C", str(root), "config", key, value], check=True)
+            (root / "README").write_text("x")
+            subprocess.run(["git", "-C", str(root), "add", "README"], check=True)
+            subprocess.run(["git", "-C", str(root), "commit", "-q", "-m", "init"], check=True)
+            subprocess.run(["git", "-C", str(root), "remote", "add", "origin", str(bare)], check=True)
+            subprocess.run(["git", "-C", str(root), "push", "-q", "origin", "master"], check=True)
+
+            first = base / "out1"
+            first.mkdir()
+            (first / "anifin-meta-2021.bundle").write_bytes(b"old-2021")
+            self.assertTrue(outbox.publish_outbox(root, first, "first"))
+
+            second = base / "out2"
+            second.mkdir()
+            (second / "anifin-meta-2021.bundle").write_bytes(b"new-2021")
+            (second / "anifin-meta-2022.bundle").write_bytes(b"new-2022")
+            res = outbox.publish_outbox_merged(root, second, "second",
+                                               protect_existing=True)
+            self.assertEqual(res["skipped_conflicts"], ["anifin-meta-2021"])
+            self.assertEqual(res["published_repos"], ["anifin-meta-2022"])
+            self.assertTrue(res["published"])
+            self.assertEqual(outbox.pending_meta_years(root), {"2021", "2022"})
+            files = subprocess.check_output(
+                ["git", "-C", str(root), "ls-tree", "-r", "--name-only",
+                 "origin/sync-outbox"], text=True).splitlines()
+            self.assertIn("outbox/anifin-meta-2021.bundle", files)
+            self.assertIn("outbox/anifin-meta-2022.bundle", files)
+            old = subprocess.check_output(
+                ["git", "-C", str(root), "show",
+                 "origin/sync-outbox:outbox/anifin-meta-2021.bundle"])
+            self.assertEqual(old, b"old-2021")
+
+
+class RunnerConflictTests(unittest.TestCase):
+    def test_validate_meta_changes_rejects_deletion_and_non_sidecar(self):
+        with self.assertRaises(RuntimeError):
+            RSB._validate_meta_changes({"2024": {"a.sources.json": None}}, {}, {})
+        with self.assertRaises(RuntimeError):
+            RSB._validate_meta_changes({"2024": {"a.nfo": b"x"}}, {}, {})
+        with self.assertRaises(RuntimeError):
+            RSB._validate_meta_changes({}, {"2024": {"poster.webp": b"x"}}, {})
+        RSB._validate_meta_changes({"2024": {"a.sources.json": b"{}"}}, {}, {})
+
+    def test_revert_years_restores_previous_state_and_report(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = _make_root(temp, [_work("w1", 2024, "动漫/2024年-冬季番/A")],
+                              {_strm("动漫/2024年-冬季番/A", 1, 1): "p"})
+            state_path = root / SB.STATE
+            report_path = root / SB.REPORT
+            state_path.parent.mkdir(parents=True, exist_ok=True)
+            state_path.write_text(json.dumps({
+                "schema": 1, "cycle": "2026-12", "cycle_started_at": "2026-12-01T00:00:00Z",
+                "works": {"w1": {"cycle": "2026-12", "status": "ok", "year": "2024",
+                                 "attempts": 0, "added": 1, "files_written": 1}},
+                "sources": {},
+            }), encoding="utf-8")
+            report_path.write_text(json.dumps({
+                "cycle": "2026-12",
+                "cycle_coverage": {"total": 1, "covered": 1, "exempt": 0,
+                                   "inspected": 1, "pending": 0, "blocked": 0,
+                                   "ratio": 1.0, "missing_count": 0, "by_year": {}},
+                "retry_queue": [], "deferred_years": [],
+                "missing_for_coverage": [],
+            }), encoding="utf-8")
+            prev = {"works": {}}
+            RSB._revert_years(root, SB.STATE, SB.REPORT, prev, {"2024"})
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            self.assertNotIn("w1", state["works"])
+            report = json.loads(report_path.read_text(encoding="utf-8"))
+            self.assertIn("2024", report["deferred_years"])
+            self.assertIn("2024", report["outbox_conflicts"])
+            self.assertEqual(report["cycle_coverage"]["covered"], 0)
+            self.assertEqual(report["cycle_coverage"]["pending"], 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -194,6 +194,13 @@ UA = "AnifinMetadata/1.0 (+https://github.com/zccrs/anifin-meta)"
 
 
 EXTRA_SITES = ("anime_garden", "anibt")
+# Optional sites are never enabled by the default SITES/EXTRA_SITES scan, so
+# Airing refresh and collaboration sync behavior stays unchanged.  They are
+# only queried when a caller explicitly passes them in ``sites``.
+OPTIONAL_SITES = ("acg_rip",)
+OPTIONAL_SITE_URLS = {
+    "acg_rip": ("https://acg.rip/.xml?term={query}",),
+}
 
 
 # 一个站点在本轮扫描里连续失败这么多次（非 HTTPError 的宿主级错误），
@@ -268,21 +275,60 @@ def rss_items(data):
 
 def search_urls(site, title):
     query = urllib.parse.quote(title, safe="")
-    return [template.format(query=query) for template in SITES[site]]
+    templates = SITES.get(site) or OPTIONAL_SITE_URLS.get(site)
+    if not templates:
+        raise KeyError(site)
+    return [template.format(query=query) for template in templates]
 
 
-def search(site, title):
+def _open_bytes(site, url, headers=None, timeout=20, gate=None):
+    """Fetch URL bytes through the optional request gate (or plain urlopen)."""
+    hdr = {"User-Agent": UA, "Accept": "*/*"}
+    if headers:
+        hdr.update(headers)
+    if gate is not None:
+        return gate.fetch(site, url, headers=hdr, timeout=timeout)
+    req = urllib.request.Request(url, headers=hdr)
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        return response.read(8_000_001)
+
+
+def _format_source_error(site, exc):
+    text = str(exc)
+    if text.startswith(site + ":"):
+        return text
+    if isinstance(exc, urllib.error.HTTPError):
+        return f"{site}: HTTP {exc.code}"
+    return f"{site}: {type(exc).__name__}"
+
+
+def _is_fatal_error(exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code in (401, 403, 429, 500, 502, 503, 504)
+    fatal = getattr(exc, "fatal", None)
+    if fatal is not None:
+        return bool(fatal)
+    return True
+
+
+def search(site, title, gate=None):
     last = None
+    headers = {"Accept": "application/rss+xml, application/xml, text/xml, */*"}
     for url in search_urls(site, title):
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
         try:
-            with urllib.request.urlopen(req, timeout=20) as response:
-                data = response.read(8_000_001)
+            data = _open_bytes(site, url, headers=headers, timeout=20, gate=gate)
             if len(data) > 8_000_000:
                 raise ValueError("RSS response too large")
             return rss_items(data)
         except (TimeoutError, socket.timeout, urllib.error.URLError, OSError, ValueError) as exc:
             last = exc
+            continue
+        except Exception as exc:                      # noqa: BLE001
+            last = exc
+            if gate is not None and (gate.is_dead(site) or "skipped_" in str(exc)):
+                break
+            if gate is not None and getattr(exc, "fatal", False) and getattr(exc, "blocked", False):
+                break
             continue
     raise last if last is not None else RuntimeError("no mirror configured for " + site)
 
@@ -676,11 +722,11 @@ def aliases_for(root, work):
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
 
 
-def _mikan_html_items(base, searchstr):
-    import urllib.request
+def _mikan_html_items(base, searchstr, gate=None):
     url = base.rstrip("/") + "/Home/Search?searchstr=" + urllib.parse.quote(searchstr)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,*/*"})
-    return urllib.request.urlopen(req, timeout=25).read().decode("utf-8", "ignore")
+    data = _open_bytes("mikan_cn", url, headers={"Accept": "text/html,*/*"},
+                       timeout=25, gate=gate)
+    return data.decode("utf-8", "ignore")
 
 
 def _mikan_entries(html_text):
@@ -742,8 +788,14 @@ def _pick_mikan_entry(entries, aliases):
             best, best_score = e, score
     return best if best_score >= 40 else None
 
-def _mikan_bangumi_items(aliases, year=None):
+def _mikan_bangumi_items(aliases, year=None, errors=None, gate=None):
     """Port Ani-RSS Mikan lookup: search HTML -> /Home/Bangumi/<id> -> all subgroup rows/magnets."""
+    local_errors = []
+
+    def _err(msg):
+        # Errors from a failed mirror/fallback query are only surfaced when no
+        # mirror returned usable items; a successful fallback is not partial.
+        local_errors.append(msg)
     bases = []
     for tpl in SITES.get("mikan_cn", ()):
         b = tpl.split("/RSS/", 1)[0]
@@ -755,18 +807,34 @@ def _mikan_bangumi_items(aliases, year=None):
         try:
             entries = None
             for q in [a for a in aliases if a][:4]:
-                entries = _mikan_entries(_mikan_html_items(base, q))
+                try:
+                    html = (_mikan_html_items(base, q) if gate is None
+                            else _mikan_html_items(base, q, gate=gate))
+                except Exception as exc:              # noqa: BLE001
+                    _err(_format_source_error("mikan_cn", exc))
+                    if gate is not None and (gate.is_dead("mikan_cn") or "skipped_" in str(exc)):
+                        break
+                    continue
+                entries = _mikan_entries(html)
                 if entries:
                     break
+            if gate is not None and gate.is_dead("mikan_cn"):
+                break
             if not entries:
                 continue
             ent = _pick_mikan_entry(entries, aliases)
             if not ent:
                 continue
             try:
-                page = urllib.request.urlopen(urllib.request.Request(
-                    base + ent["href"], headers={"User-Agent": UA, "Accept": "text/html,*/*"}), timeout=20).read().decode("utf-8", "ignore")
-            except Exception:
+                if gate is None:
+                    page = urllib.request.urlopen(urllib.request.Request(
+                        base + ent["href"], headers={"User-Agent": UA, "Accept": "text/html,*/*"}), timeout=20).read().decode("utf-8", "ignore")
+                else:
+                    page = _open_bytes("mikan_cn", base + ent["href"],
+                                       headers={"Accept": "text/html,*/*"},
+                                       timeout=20, gate=gate).decode("utf-8", "ignore")
+            except Exception as exc:                  # noqa: BLE001
+                _err(_format_source_error("mikan_cn", exc))
                 page = ""
             out = []
             for gm in re.finditer(r'<a[^>]*class="subgroup-name[^"]*"[^>]*data-anchor="#(\d+)"[^>]*>(.*?)</a>', page, re.S):
@@ -815,8 +883,10 @@ def _mikan_bangumi_items(aliases, year=None):
                         _seenq.add(_q); _queries.append(_q)
             for q in _queries[:2]:
                 try:
-                    sp = _mikan_html_items(base, q)
-                except Exception:
+                    sp = (_mikan_html_items(base, q) if gate is None
+                          else _mikan_html_items(base, q, gate=gate))
+                except Exception as exc:              # noqa: BLE001
+                    _err(_format_source_error("mikan_cn", exc))
                     continue
                 for row in re.findall(r"<tr[^>]*>(.*?)</tr>", sp, re.S):
                     title_m = re.search(r'<a[^>]*class="magnet-link-wrap"[^>]*>(.*?)</a>', row, re.S)
@@ -852,8 +922,14 @@ def _mikan_bangumi_items(aliases, year=None):
                                 "pub": pub, "subgroup": ""})
             if out:
                 return out
-        except Exception:
+        except Exception as exc:                      # noqa: BLE001
+            _err(_format_source_error("mikan_cn", exc))
+            if gate is not None and (gate.is_dead("mikan_cn") or "skipped_" in str(exc)):
+                break
             continue
+    if errors is not None and local_errors:
+        for msg in dict.fromkeys(local_errors):
+            errors.append(msg)
     return []
 
 
@@ -920,17 +996,25 @@ def _work_bgm_id(root, work):
     return _mapped_bgm_id(root, work)
 
 
-def _anime_garden_items(bgm_id, api_host="https://api.animes.garden"):
+def _anime_garden_items(bgm_id, api_host="https://api.animes.garden",
+                        errors=None, gate=None):
     if not bgm_id:
         return []
     # GET + query string is required: POST form currently ignores `subject`
     # and returns the global latest feed (polluting every work with random titles).
     query = urllib.parse.urlencode({"subject": str(bgm_id), "pageSize": "200", "duplicate": "false"})
-    req = urllib.request.Request(api_host.rstrip("/") + "/resources?" + query,
-                                 headers={"User-Agent": UA, "Accept": "application/json"})
+    url = api_host.rstrip("/") + "/resources?" + query
     try:
-        d = json.loads(urllib.request.urlopen(req, timeout=20).read() or b"{}")
-    except Exception:
+        if gate is None:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            raw = urllib.request.urlopen(req, timeout=20).read()
+        else:
+            raw = gate.fetch("anime_garden", url,
+                             headers={"Accept": "application/json"}, timeout=20)
+        d = json.loads(raw or b"{}")
+    except Exception as exc:                          # noqa: BLE001
+        if errors is not None:
+            errors.append(_format_source_error("anime_garden", exc))
         return []
     out = []
     for x in d.get("resources") or []:
@@ -947,14 +1031,21 @@ def _anime_garden_items(bgm_id, api_host="https://api.animes.garden"):
     return out
 
 
-def _anibt_items(bgm_id, host="https://anibt.net"):
+def _anibt_items(bgm_id, host="https://anibt.net", errors=None, gate=None):
     if not bgm_id:
         return []
     url = host.rstrip("/") + "/api/anime/groups?" + urllib.parse.urlencode({"bgmId": str(bgm_id)})
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-        d = json.loads(urllib.request.urlopen(req, timeout=20).read() or b"{}")
-    except Exception:
+        if gate is None:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            raw = urllib.request.urlopen(req, timeout=20).read()
+        else:
+            raw = gate.fetch("anibt", url,
+                             headers={"Accept": "application/json"}, timeout=20)
+        d = json.loads(raw or b"{}")
+    except Exception as exc:                          # noqa: BLE001
+        if errors is not None:
+            errors.append(_format_source_error("anibt", exc))
         return []
     data = d.get("data") if isinstance(d.get("data"), dict) else {}
     out = []
@@ -975,8 +1066,8 @@ def _anibt_items(bgm_id, host="https://anibt.net"):
 
 
 def collect_work(root, work, missing, search_fn=search, site_health=None,
-                 sites=None, bilibili_fn=None, bili_cookies=None):
-
+                 sites=None, bilibili_fn=None, bili_cookies=None,
+                 gate=None, source_stats=None):
 
     aliases = aliases_for(root, work)
     found = {}
@@ -987,7 +1078,8 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
     offset = episode_offset(root, work, bgm_id)
     active_sites = (set(sites) if sites is not None
                     else set(SITES) | set(EXTRA_SITES) | {"bilibili"})
-    for site in list(SITES) + list(EXTRA_SITES):
+    kept_by_site = {}
+    for site in list(SITES) + list(EXTRA_SITES) + list(OPTIONAL_SITES):
         if site not in active_sites:
             continue
         items = []
@@ -995,30 +1087,59 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
         if site_health is not None and site_health.is_dead(site):
             # 本轮内已证实宿主不可达：跳过但保留错误印记，避免被当成
             # 「明确无公开候选」而拉长退避到 7 天。
-            errors.append(f"{site}: skipped_dead_host")
+            reason = ("skipped_cooldown" if hasattr(site_health, "skip_reason")
+                      and site_health.skip_reason(site) == "skipped_cooldown"
+                      else "skipped_dead_host")
+            errors.append(f"{site}: {reason}")
             continue
+        special = False
+        attempted = False
+        site_errors = []
         if site == "mikan_cn" and search_fn is search:
-            items = _mikan_bangumi_items(aliases, work.get("year"))
+            items = _mikan_bangumi_items(aliases, work.get("year"),
+                                         errors=site_errors, gate=gate)
             aliases_to_search = []
             trusted = True
+            special = True
+            attempted = True
         elif site == "anime_garden" and search_fn is search:
-            items = _anime_garden_items(bgm_id)
+            items = _anime_garden_items(bgm_id, errors=site_errors, gate=gate)
             aliases_to_search = []
             trusted = True
+            special = True
+            attempted = bool(bgm_id)
         elif site == "anibt" and search_fn is search:
-            items = _anibt_items(bgm_id)
+            items = _anibt_items(bgm_id, errors=site_errors, gate=gate)
             aliases_to_search = []
             trusted = True
+            special = True
+            attempted = bool(bgm_id)
         else:
             aliases_to_search = aliases[:6]
+            attempted = bool(aliases_to_search)
+        if special:
+            errors.extend(site_errors)
+            if site_errors:
+                if site_health is not None:
+                    site_health.record_fatal(site)
+            else:
+                if site_health is not None:
+                    site_health.record_ok(site)
         for alias in aliases_to_search:
             got = []
             try:
-                got = search_fn(site, alias)
+                if gate is not None and search_fn is search:
+                    got = search_fn(site, alias, gate=gate)
+                else:
+                    got = search_fn(site, alias)
                 items.extend(got)
-            except Exception as exc:
-                errors.append(f"{site}: {type(exc).__name__}")
-                fatal = not isinstance(exc, urllib.error.HTTPError)
+            except Exception as exc:                  # noqa: BLE001
+                msg = _format_source_error(site, exc)
+                errors.append(msg)
+                fatal = _is_fatal_error(exc)
+                if gate is not None and (gate.is_dead(site)
+                                         or "skipped_" in str(exc)):
+                    fatal = True
                 if fatal and site_health is not None:
                     site_health.record_fatal(site)
                 # A dead host (DNS/TLS/timeout) fails for every alias; only an
@@ -1028,6 +1149,7 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             else:
                 if site_health is not None:
                     site_health.record_ok(site)
+        kept = 0
         for item in items:
             title = str(item.get("title") or "")
             if not trusted and not matches_title(title, aliases):
@@ -1043,6 +1165,9 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             candidate = candidate_from_item({"id": site}, item, ep, season=season)
             if candidate:
                 found.setdefault((season, ep), []).append(candidate)
+                kept += 1
+        if attempted:
+            kept_by_site[site] = kept
     run_bili = ("bilibili" in active_sites
                 and (bilibili_fn is not None or search_fn is search))
     bili_found, bili_errors = {}, []
@@ -1054,7 +1179,7 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
             else:
                 bili_found, bili_errors = BS.collect_for_work(
                     work, aliases=aliases, wanted=set(missing),
-                    cookies=bili_cookies, quality_fn=quality_info)
+                    cookies=bili_cookies, quality_fn=quality_info, gate=gate)
         except Exception as exc:                      # noqa: BLE001
             bili_found, bili_errors = {}, [f"bilibili: {str(exc)[:100]}"]
     for key, candidates in found.items():
@@ -1090,6 +1215,17 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
                 fresh.append(c)
             found[key] = list(found.get(key) or []) + fresh
         errors.extend(bili_errors or [])
+        if bili_errors:
+            if site_health is not None:
+                site_health.record_fatal("bilibili")
+        elif site_health is not None:
+            site_health.record_ok("bilibili")
+        if source_stats is not None:
+            source_stats["bilibili"] = sum(
+                len(v or []) for v in (bili_found or {}).values())
+    if source_stats is not None:
+        for site, count in kept_by_site.items():
+            source_stats[site] = count
     return found, sorted(set(errors))
 
 

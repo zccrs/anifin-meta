@@ -1,0 +1,146 @@
+name: Full source backfill
+
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅演练，不写盘/不提交（默认小批量）'
+        type: boolean
+        default: true
+      limit:
+        description: '本次最多检查作品数'
+        type: string
+        default: '10'
+      max_minutes:
+        description: '软截止分钟数（到点后不再领新作品）'
+        type: string
+        default: '30'
+      only_year:
+        description: '仅指定年份（逗号分隔，如 2021；留空则全库）'
+        type: string
+        default: ''
+      sources:
+        description: '来源列表（逗号分隔；留空用默认，acg_rip 需显式开启）'
+        type: string
+        default: ''
+      verify_coverage:
+        description: '只读校验当前周期覆盖率'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: source-backfill-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      BILIBILI_COOKIES: ${{ secrets.BILIBILI_COOKIES }}
+    steps:
+      - name: Checkout (with year repositories)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          submodules: recursive
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Test backfill helpers
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd automation
+          python -m unittest test_source_backfill test_workflows -q
+
+      - name: Run source backfill batch
+        shell: bash
+        env:
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_LIMIT: ${{ inputs.limit }}
+          INPUT_MAX_MINUTES: ${{ inputs.max_minutes }}
+          INPUT_ONLY_YEAR: ${{ inputs.only_year }}
+          INPUT_SOURCES: ${{ inputs.sources }}
+          INPUT_VERIFY_COVERAGE: ${{ inputs.verify_coverage }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          args=(--artifact-report /tmp/source-backfill-report.json)
+          if [[ "$EVENT_NAME" == "schedule" ]]; then
+            args+=(--apply --limit 25 --max-minutes 90)
+          else
+            if [[ "${INPUT_VERIFY_COVERAGE:-false}" == "true" ]]; then
+              args+=(--verify-coverage)
+            else
+              args+=(--limit "${INPUT_LIMIT:-10}" --max-minutes "${INPUT_MAX_MINUTES:-30}")
+              if [[ "${INPUT_DRY_RUN:-true}" == "false" ]]; then
+                args+=(--apply)
+              fi
+            fi
+          fi
+          if [[ -n "${INPUT_ONLY_YEAR:-}" ]]; then
+            IFS=',' read -ra years <<< "${INPUT_ONLY_YEAR}"
+            for y in "${years[@]}"; do
+              y="${y//[[:space:]]/}"
+              [[ -n "$y" ]] && args+=(--only-year "$y")
+            done
+          fi
+          if [[ -n "${INPUT_SOURCES:-}" ]]; then
+            args+=(--sources "${INPUT_SOURCES}")
+          fi
+          python3 tools/run_source_backfill.py "${args[@]}"
+
+      - name: Write run summary
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+          path = "/tmp/source-backfill-report.json"
+          if not os.path.isfile(path):
+              raise SystemExit(0)
+          r = json.load(open(path, encoding="utf-8"))
+          cov = r.get("cycle_coverage") or {}
+          run = r.get("run") or {}
+          lines = [
+              "### Full source backfill",
+              f"- cycle: `{r.get('cycle', '')}`",
+              f"- run: selected={run.get('selected', 0)} attempted={run.get('attempted', 0)} "
+              f"ok={run.get('ok', 0)} partial={run.get('partial', 0)} error={run.get('error', 0)}",
+              f"- added: candidates={run.get('added_candidates', 0)} "
+              f"files_created={run.get('files_created', 0)} files_updated={run.get('files_updated', 0)}",
+              f"- coverage: {cov.get('inspected', 0)}/{cov.get('total', 0)} "
+              f"(covered={cov.get('covered', 0)} exempt={cov.get('exempt', 0)}) "
+              f"pending={cov.get('pending', 0)} blocked={cov.get('blocked', 0)} "
+              f"ratio={cov.get('ratio', 0)}",
+              f"- retry queue: {len(r.get('retry_queue') or [])}; deferred years: "
+              f"{','.join(r.get('deferred_years') or []) or '-'}",
+              "",
+              "| source | requests | ok | empty | errors | 429 | cooldown |",
+              "| --- | --- | --- | --- | --- | --- | --- |",
+          ]
+          for site, row in sorted((r.get("sources") or {}).items()):
+              lines.append(f"| {site} | {row.get('requests', 0)} | {row.get('ok', 0)} | "
+                           f"{row.get('empty', 0)} | {row.get('errors', 0)} | "
+                           f"{row.get('rate_limited', 0)} | {row.get('cooldown_until', '') or '-'} |")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+              fh.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-backfill-report
+          path: /tmp/source-backfill-report.json
+          if-no-files-found: ignore
