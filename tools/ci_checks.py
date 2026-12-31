@@ -716,8 +716,6 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2023/动漫/2023年-秋季番/风雪山神庙 (2023) (2023)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 736786 (风雪山神庙 (2023)); retained as an unresolved mapping.",
     "万界仙踪": "No unique TMDB TV series ID is verified across Bangumi seasons 7 and 8; retained as an unresolved mapping.",
     "寻灵大冒险": "No unique TMDB TV series ID is verified across Bangumi seasons 2 and 3; retained as an unresolved mapping.",
-    "香肠派对": "No unique TMDB TV series ID is verified across these existing Bangumi season records; retain the shared unresolved mapping until a canonical ID is confirmed.",
-    "path:meta/2018/动漫/2018年-秋季番/黄金神威 小剧场 第二季 (2018)/tvshow.nfo": "No unique TMDB series ID is verified for Bangumi 267437; the available TMDB match is the separate Golden Kamuy TV series. Retain unresolved mapping.",
     "path:动漫/2024年-冬季番/爆笑虫子之火星冒险 (2024)/tvshow.nfo": "No unique TMDB TV series ID is verified for this 2024 Bangumi work (爆笑虫子之火星冒险); retained as an explicitly unresolved mapping.",
     "path:meta/2024/动漫/2024年-冬季番/爆笑虫子之火星冒险 (2024)/tvshow.nfo": "No unique TMDB TV series ID is verified for this 2024 Bangumi work (爆笑虫子之火星冒险); retained as an explicitly unresolved mapping.",
     "path:动漫/2024年-冬季番/一人之下·锈铁重现 (2024)/tvshow.nfo": "No unique TMDB TV series ID is verified for this 2024 Bangumi work (一人之下·锈铁重现); retained as an explicitly unresolved mapping.",
