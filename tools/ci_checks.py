@@ -928,6 +928,8 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2024/动漫/2024年-秋季番/欢乐好声音：战栗 (2024)/tvshow.nfo": "No unique TMDB TV series ID is verified for this 2024 Bangumi work (欢乐好声音：战栗); retained as an explicitly unresolved mapping.",
     "寻梦泡泡岛": "No unique TMDB TV series ID is verified across the 2024 Bangumi season records; retain these as unresolved mappings.",
     "椰瓜巷": "No unique TMDB TV series ID is verified across the 2023–2024 Bangumi season records; retain these as unresolved mappings.",
+    "探险时光：支线任务": "Existing 第二季 (2026) lacks a verified series_id; new 第一季 maps to tmdb:256694; existing work retained untouched as an unresolved mapping.",
+    "海绵宝宝": "Existing 第十八季 (2026) lacks a verified series_id; new 第十七季 maps to tmdb:387; existing work retained untouched as an unresolved mapping.",
 }
 
 def is_anime_series_path(path: str) -> bool:
