@@ -5163,10 +5163,9 @@
         "anibt: HTTP 404",
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "last_attempt": 1798722623,
-      "last_refresh": 1798722623,
+      "last_attempt": 1798724663,
       "missing": [],
-      "retry_after": 1798744223
+      "retry_after": 1798746263
     },
     "1f958fbeff05": {
       "attempts": 4,
@@ -23397,13 +23396,10 @@
     },
     "70201945e2f8": {
       "attempts": 0,
-      "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
-      ],
-      "last_attempt": 1798722623,
-      "last_refresh": 1798722623,
+      "errors": [],
+      "last_attempt": 1798724663,
       "missing": [],
-      "retry_after": 1798744223
+      "retry_after": 1799329463
     },
     "708c95a8eba2": {
       "errors": [
