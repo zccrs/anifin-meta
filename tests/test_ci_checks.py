@@ -1,3 +1,4 @@
+import datetime as dt
 import importlib.util
 import gzip
 import json
@@ -260,6 +261,167 @@ class SeriesChecksTest(unittest.TestCase):
                 self.assertEqual(int(match.group(1)), number)
                 episode_fields = {e.tag.lower(): (e.text or "").strip() for e in ET.parse(episode).getroot().iter()}
                 self.assertEqual(episode_fields["season"], str(number))
+
+
+class SeasonCoverageWarningsTest(unittest.TestCase):
+    TODAY = dt.date(2026, 12, 31)
+
+    def _work(self, title, tmdb="", series_id="", season=1, episodes=12,
+              series_title="", work_id=""):
+        return {
+            "id": work_id or title[:12].ljust(12, "x"),
+            "title": title,
+            "year": "2024",
+            "tmdb": tmdb,
+            "series_id": series_id,
+            "series_title": series_title,
+            "season_number": season,
+            "episodes": episodes,
+        }
+
+    def _pages(self, rows):
+        return [{"tid": tid, "sn": sn, "eps": eps} for tid, sn, eps in rows]
+
+    def _eps(self, count, date="", name=""):
+        return [{"ep": i, "name": name or f"ep{i}", "date": date}
+                for i in range(1, count + 1)]
+
+    def _root(self, works, pages, tmdb_ids=None, bangumi=None):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        year = root / "meta" / "2024"
+        year.mkdir(parents=True)
+        (year / "catalog.json.gz").write_bytes(
+            gzip.compress(json.dumps({"works": works}, ensure_ascii=False).encode()))
+        (root / "tmdb_pages.jsonl").write_text(
+            "\n".join(json.dumps(row, ensure_ascii=False) for row in pages) + "\n",
+            encoding="utf-8")
+        if tmdb_ids is not None:
+            (root / "tmdb_ids.json").write_text(json.dumps(tmdb_ids), encoding="utf-8")
+        if bangumi is not None:
+            (root / "bangumi_tmdb.json").write_text(json.dumps(bangumi), encoding="utf-8")
+        return root
+
+    def _warnings(self, root):
+        return ci_checks.season_coverage_warnings(root, self.TODAY)
+
+    def test_short_season_warns(self):
+        root = self._root(
+            [self._work("无职转生", tmdb="94664", series_id="tmdb:94664",
+                        season=1, episodes=11, series_title="无职转生"),
+             self._work("无职转生 第二季", tmdb="94664", series_id="tmdb:94664",
+                        season=2, episodes=24, series_title="无职转生")],
+            self._pages([("94664", 1, self._eps(23)), ("94664", 2, self._eps(24))]),
+        )
+        warnings = self._warnings(root)
+        self.assertEqual(len(warnings), 1)
+        self.assertIn("series 无职转生 (tmdb 94664)", warnings[0])
+        self.assertIn("Season 1 只有 11 集，TMDB 23 集", warnings[0])
+        self.assertIn("总集数 35 vs TMDB 47", warnings[0])
+
+    def test_equal_counts_do_not_warn(self):
+        root = self._root(
+            [self._work("作品", series_id="tmdb:123", season=1, episodes=12)],
+            self._pages([("123", 1, self._eps(12))]),
+        )
+        self.assertEqual(self._warnings(root), [])
+
+    def test_missing_whole_season_warns(self):
+        root = self._root(
+            [self._work("作品", series_id="tmdb:123", season=1, episodes=12)],
+            self._pages([("123", 1, self._eps(12)), ("123", 2, self._eps(12))]),
+        )
+        warnings = self._warnings(root)
+        self.assertEqual(len(warnings), 1)
+        self.assertIn("缺少 Season 2（TMDB 12 集）", warnings[0])
+        self.assertIn("总集数 12 vs TMDB 24", warnings[0])
+
+    def test_split_cour_and_part_splits_are_normalized_by_series_total(self):
+        split_cour = self._root(
+            [self._work("作品 第一季", series_id="tmdb:200", season=1, episodes=12),
+             self._work("作品 第二季", series_id="tmdb:200", season=2, episodes=12)],
+            self._pages([("200", 1, self._eps(24))]),
+        )
+        self.assertEqual(self._warnings(split_cour), [])
+        part_split = self._root(
+            [self._work("作品 第二季", series_id="tmdb:201", season=2, episodes=12),
+             self._work("作品 第二季 第2部分", series_id="tmdb:201", season=2, episodes=12)],
+            self._pages([("201", 2, self._eps(24))]),
+        )
+        self.assertEqual(self._warnings(part_split), [])
+
+    def test_cumulative_season_one_uses_catalog_series_total(self):
+        root = self._root(
+            [self._work("东京复仇者 三天战争篇", series_id="tmdb:105009",
+                        season=1, episodes=13, series_title="东京复仇者 三天战争篇"),
+             self._work("东京复仇者", series_id="", season=None, episodes=24),
+             self._work("东京复仇者 天竺篇", series_id="", season=None, episodes=13),
+             self._work("东京复仇者 圣夜决战篇", series_id="", season=None, episodes=13)],
+            self._pages([("105009", 1, self._eps(63))]),
+        )
+        self.assertEqual(self._warnings(root), [])
+
+    def test_specials_and_future_episodes_are_excluded(self):
+        episodes = (self._eps(12, date="2024 年 04 月 01 日")
+                    + [{"ep": 13, "name": "总集篇", "date": "2024 年 06 月 01 日"}]
+                    + self._eps(2, date="2027 年 01 月 01 日"))
+        for index, item in enumerate(episodes[13:], 13):
+            item["ep"] = index
+        root = self._root(
+            [self._work("作品", series_id="tmdb:123", season=1, episodes=12)],
+            self._pages([("123", 1, episodes)]),
+        )
+        self.assertEqual(self._warnings(root), [])
+
+    def test_long_running_series_is_exempt(self):
+        root = self._root(
+            [self._work("长篇", series_id="tmdb:123", season=1, episodes=1)],
+            self._pages([("123", 1, self._eps(232))]),
+        )
+        self.assertEqual(self._warnings(root), [])
+
+    def test_single_episode_tolerance_and_overcount_do_not_warn(self):
+        short_by_one = self._root(
+            [self._work("作品", series_id="tmdb:123", season=1, episodes=11)],
+            self._pages([("123", 1, self._eps(12))]),
+        )
+        self.assertEqual(self._warnings(short_by_one), [])
+        overcount = self._root(
+            [self._work("作品", series_id="tmdb:123", season=1, episodes=25)],
+            self._pages([("123", 1, self._eps(24))]),
+        )
+        self.assertEqual(self._warnings(overcount), [])
+
+    def test_empty_tmdb_page_uses_bangumi_rules(self):
+        root = self._root(
+            [self._work("无职转生", series_id="tmdb:94664", season=1, episodes=11,
+                        series_title="无职转生")],
+            self._pages([("94664", 1, [])]),
+            bangumi={"277554": {"rules": [
+                {"tmdbId": 94664, "season": 1, "end": 23, "start": 1}]}},
+        )
+        warnings = self._warnings(root)
+        self.assertEqual(len(warnings), 1)
+        self.assertIn("总集数 11，TMDB 23", warnings[0])
+
+    def test_tmdb_ids_mapping_requires_trusted_source(self):
+        works = [self._work("作品", series_id="", season=1, episodes=11,
+                            work_id="0123456789ab")]
+        trusted = self._root(
+            works,
+            self._pages([("555", 1, self._eps(23))]),
+            tmdb_ids={"0123456789ab": {"tmdb": "555", "source": "validated"}},
+        )
+        warnings = self._warnings(trusted)
+        self.assertEqual(len(warnings), 1)
+        self.assertIn("(tmdb 555)", warnings[0])
+        untrusted = self._root(
+            works,
+            self._pages([("555", 1, self._eps(23))]),
+            tmdb_ids={"0123456789ab": {"tmdb": "555", "source": "search"}},
+        )
+        self.assertEqual(self._warnings(untrusted), [])
 
 
 class XiaoyaMatchRuleTest(unittest.TestCase):

@@ -564,6 +564,284 @@ class Checks:
         return rel in self._changed_files
 
 
+TMDB_DATE = re.compile(r"(\d{4})\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日")
+ISO_DATE = re.compile(r"(?<!\d)(\d{4})-(\d{1,2})-(\d{1,2})(?!\d)")
+TMDB_SPECIAL_EPISODE = re.compile(
+    r"总集篇|総集編|总集|番外|特别篇|特別編|特別篇|recap", re.IGNORECASE)
+TMDB_UNTRUSTED_SOURCES = {"search", "search_orig", "tmdb-search", "fail"}
+TMDB_LONG_SERIES_EPISODES = 100
+TMDB_DEFICIT_TOLERANCE = 1
+TMDB_TITLE_PREFIX_MIN = 3
+
+
+def _parse_tmdb_date(value: str) -> dt.date | None:
+    text = str(value or "")
+    for pattern in (TMDB_DATE, ISO_DATE):
+        match = pattern.search(text)
+        if not match:
+            continue
+        try:
+            return dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
+        except ValueError:
+            return None
+    return None
+
+
+def _tmdb_aired_episode_count(episodes, today: dt.date) -> int:
+    count = 0
+    for episode in episodes or []:
+        if not isinstance(episode, dict):
+            count += 1
+            continue
+        if TMDB_SPECIAL_EPISODE.search(str(episode.get("name") or "")):
+            continue
+        date = _parse_tmdb_date(episode.get("date") or "")
+        if date is not None and date > today:
+            continue
+        count += 1
+    return count
+
+
+def _bangumi_tmdb_rule_counts(root: Path) -> dict[tuple[str, int], int]:
+    """Episode totals from bangumi_tmdb rules, used only to fill empty tmdb_pages rows."""
+    path = root / "bangumi_tmdb.json"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    counts: dict[tuple[str, int], int] = {}
+    if not isinstance(data, dict):
+        return counts
+    for row in data.values():
+        if not isinstance(row, dict):
+            continue
+        for rule in row.get("rules") or []:
+            if not isinstance(rule, dict):
+                continue
+            tid = str(rule.get("tmdbId") or "")
+            season = rule.get("season")
+            end = rule.get("end")
+            if (not tid.isdigit() or not isinstance(season, int)
+                    or isinstance(end, bool) or not isinstance(end, int) or end <= 0):
+                continue
+            key = (tid, season)
+            counts[key] = max(counts.get(key, 0), end)
+    return counts
+
+
+def _tmdb_page_counts(root: Path, today: dt.date) -> dict[str, dict[int, int]]:
+    path = root / "tmdb_pages.jsonl"
+    if not path.is_file():
+        return {}
+    rule_counts = _bangumi_tmdb_rule_counts(root)
+    pages: dict[str, dict[int, int]] = {}
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return {}
+    for line in lines:
+        if not line.strip():
+            continue
+        try:
+            row = json.loads(line)
+        except ValueError:
+            continue
+        if not isinstance(row, dict):
+            continue
+        key = str(row.get("key") or "")
+        tid = str(row.get("tid") or (key.split("|", 1)[0] if "|" in key else ""))
+        if not tid.isdigit():
+            continue
+        season_value = row.get("sn")
+        if season_value is None and "|" in key:
+            season_value = key.split("|", 1)[1]
+        if isinstance(season_value, bool):
+            continue
+        try:
+            season = int(season_value)
+        except (TypeError, ValueError):
+            continue
+        episodes = row.get("eps")
+        if not isinstance(episodes, list):
+            episodes = []
+        count = _tmdb_aired_episode_count(episodes, today)
+        if not episodes:
+            count = rule_counts.get((tid, season), count)
+        pages.setdefault(tid, {})[season] = count
+    return pages
+
+
+def _normalized_title(value: object) -> str:
+    return re.sub(r"[\s·・—\-_:：!！?？.。,，()（）\[\]【】「」『』《》~～]+",
+                  "", str(value or ""))
+
+
+
+def _catalog_works(root: Path) -> list[dict]:
+    year_dirs = sorted(p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]") if p.is_dir())
+    if year_dirs:
+        sources = [p / "catalog.json.gz" for p in year_dirs]
+    else:
+        sources = [root / "catalog.json.gz"]
+    works: list[dict] = []
+    for path in sources:
+        if not path.is_file():
+            continue
+        try:
+            data = json.loads(gzip.decompress(path.read_bytes()))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(data, dict):
+            continue
+        for work in data.get("works") or []:
+            if isinstance(work, dict):
+                works.append(work)
+    return works
+
+
+def _series_tmdb_id(work: dict, tmdb_map: dict) -> str:
+    series_id = str(work.get("series_id") or "").strip()
+    if series_id.lower().startswith("tmdb:"):
+        value = series_id.split(":", 1)[1].strip()
+        if value.isdigit():
+            return value
+    tmdb = str(work.get("tmdb") or "").strip()
+    if tmdb.isdigit():
+        return tmdb
+    row = tmdb_map.get(str(work.get("id") or ""))
+    if isinstance(row, dict):
+        tmdb = str(row.get("tmdb") or "").strip()
+        source = str(row.get("source") or "").strip()
+        if tmdb.isdigit() and source not in TMDB_UNTRUSTED_SOURCES:
+            return tmdb
+    return ""
+
+
+def season_coverage_warnings(root: Path, today: dt.date | None = None) -> list[str]:
+    """Warn about series whose catalog coverage is short of TMDB totals.
+
+    Compares series-wide episode totals and unambiguous multi-season pages
+    against ``tmdb_pages.jsonl`` and ``tmdb_ids.json``; never errors.
+    """
+    today = today or dt.date.today()
+    pages = _tmdb_page_counts(root, today)
+    if not pages:
+        return []
+    works = _catalog_works(root)
+    if not works:
+        return []
+    try:
+        loaded = json.loads((root / "tmdb_ids.json").read_text(encoding="utf-8"))
+        tmdb_map = loaded if isinstance(loaded, dict) else {}
+    except (OSError, ValueError):
+        tmdb_map = {}
+
+    titles: list[str] = []
+    series_titles: list[str] = []
+    episodes: list[int] = []
+    prefix_index: dict[str, set[int]] = {}
+    exact_index: dict[str, set[int]] = {}
+    for index, work in enumerate(works):
+        title = _normalized_title(work.get("title"))
+        series_title = _normalized_title(work.get("series_title"))
+        titles.append(title)
+        series_titles.append(series_title)
+        try:
+            episode_count = int(work.get("episodes") or 0)
+        except (TypeError, ValueError):
+            episode_count = 0
+        episodes.append(max(episode_count, 0))
+        for normalized in (title, series_title):
+            if not normalized:
+                continue
+            exact_index.setdefault(normalized, set()).add(index)
+            if len(normalized) >= TMDB_TITLE_PREFIX_MIN:
+                prefix_index.setdefault(normalized[:TMDB_TITLE_PREFIX_MIN], set()).add(index)
+
+    series_works: dict[str, list[tuple[int, int, int]]] = {}
+    for index, work in enumerate(works):
+        tid = _series_tmdb_id(work, tmdb_map)
+        if not tid:
+            continue
+        season_value = work.get("season_number")
+        if isinstance(season_value, bool):
+            season_value = 1
+        if season_value in (None, ""):
+            season_value = 1
+        try:
+            season = int(season_value)
+        except (TypeError, ValueError):
+            season = 1
+        if season <= 0:
+            season = 1
+        series_works.setdefault(tid, []).append((season, episodes[index], index))
+
+    warnings: list[str] = []
+    for tid in sorted(series_works):
+        mapped = series_works[tid]
+        page_seasons = pages.get(tid) or {}
+        nonempty = {season: count for season, count in page_seasons.items() if count > 0}
+        tmdb_total = sum(nonempty.values())
+        if tmdb_total <= 0 or tmdb_total >= TMDB_LONG_SERIES_EPISODES:
+            continue
+
+        mapped_indices = {index for _, _, index in mapped}
+        mapped_norms = set()
+        for _, _, index in mapped:
+            if titles[index]:
+                mapped_norms.add(titles[index])
+            if series_titles[index]:
+                mapped_norms.add(series_titles[index])
+
+        effective_indices = set(mapped_indices)
+        for normalized in mapped_norms:
+            effective_indices.update(exact_index.get(normalized, ()))
+            if len(normalized) >= TMDB_TITLE_PREFIX_MIN:
+                effective_indices.update(prefix_index.get(normalized[:TMDB_TITLE_PREFIX_MIN], ()))
+        effective_total = sum(episodes[index] for index in effective_indices)
+        deficit = tmdb_total - effective_total
+        if deficit <= TMDB_DEFICIT_TOLERANCE:
+            continue
+
+        season_counts: dict[int, int] = {}
+        for season, count, _ in mapped:
+            season_counts[season] = season_counts.get(season, 0) + count
+        detail: list[tuple[int, int, int]] = []
+        missing: list[tuple[int, int]] = []
+        # A single TMDB season page (usually Season 1) is often the series-wide
+        # cumulative total, so only compare per-season numbers when TMDB has an
+        # unambiguous multi-season breakdown.
+        if len(nonempty) >= 2:
+            for season, count in sorted(nonempty.items()):
+                ours = season_counts.get(season, 0)
+                if ours == 0 and count > 1:
+                    missing.append((season, count))
+                elif ours > 0 and ours < count - TMDB_DEFICIT_TOLERANCE:
+                    detail.append((season, ours, count))
+
+        names = [works[index].get("series_title") for _, _, index in mapped
+                 if works[index].get("series_title")]
+        if names:
+            name = max(set(names), key=lambda item: (names.count(item), -names.index(item)))
+        else:
+            name = str(works[mapped[0][2]].get("title") or tid)
+
+        parts = [f"Season {season} 只有 {ours} 集，TMDB {count} 集"
+                 for season, ours, count in detail]
+        parts.extend(f"缺少 Season {season}（TMDB {count} 集）"
+                     for season, count in missing)
+        if parts:
+            message = (f"series {name} (tmdb {tid}): {'；'.join(parts)}；"
+                       f"总集数 {effective_total} vs TMDB {tmdb_total}；疑似缺作品或集数不完整")
+        else:
+            message = (f"series {name} (tmdb {tid}): 总集数 {effective_total}，"
+                       f"TMDB {tmdb_total}（少 {deficit} 集）；疑似缺集")
+        warnings.append(message)
+    return warnings
+
+
 def western_year_gap_warnings(root: Path) -> list[str]:
     """Warn about modern years whose catalog lost all western works."""
     counts = {}
@@ -607,6 +885,8 @@ def main() -> int:
         for year in candidates:
             failed |= bool(Checks(year).run("meta", args.changed_only))
         for warning in western_year_gap_warnings(root):
+            print(f"::warning::{warning}")
+        for warning in season_coverage_warnings(root):
             print(f"::warning::{warning}")
         xiaoya = root / "xiaoya_matches.json"
         if xiaoya.exists():

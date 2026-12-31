@@ -117,6 +117,57 @@ signals:
   `作品名 - SxxExx.*` pattern, produce warnings.
 - A year gitlink that differs from the remote `main` tip, an unavailable
   gitlink target, or a missing media gitlink produces a warning.
+- Series whose catalog episode totals are below the TMDB reference produce one
+  `::warning::` per series (never an error; never blocks CI). This check runs in
+  the root repository, where `tmdb_pages.jsonl` and `tmdb_ids.json` are
+  available; annual repositories without those files skip it. Rules and output
+  are described below.
+
+### Season/episode coverage rules (`season_coverage_warnings`)
+
+The check reads every `meta/YYYY/catalog.json.gz`, aggregates works by TMDB
+series, and compares them with the local TMDB reference:
+
+- **Series key and season count.** A work belongs to `tmdb:<id>` from its
+  `series_id` first. Works without a `tmdb:` series ID fall back to a numeric
+  catalog `tmdb` field, then to `tmdb_ids.json[work.id].tmdb` when the mapping
+  source is verified (sources `search`, `search_orig`, `tmdb-search`, and
+  `fail` are not trusted). Missing or non-positive `season_number` counts as
+  Season 1; episode totals use the catalog work's `episodes` value.
+- **TMDB reference.** `tmdb_pages.jsonl` rows (`tid|sn` → `eps`) provide the
+  per-season counts. Episodes dated after the CI run date are excluded so
+  future/ongoing episodes do not create false gaps. Episodes whose titles are
+  recaps/specials (matching `总集篇`, `総集編`, `总集`, `番外`, `特别篇`,
+  `特別編`, or `recap`) are excluded. When a TMDB page row has an empty `eps`
+  list, its count falls back to the maximum rule `end` in
+  `bangumi_tmdb.json` for that `(tmdbId, season)` (this fills known empty pages
+  such as `94664|1` = 23); the fallback is never used for seasons that are
+  absent from `tmdb_pages.jsonl`.
+- **Series-total comparison instead of hard per-season comparison.** The
+  catalog-side total is the sum of works in the TMDB series group plus other
+  catalog works whose normalized title shares a prefix of at least three
+  characters with a mapped work title/series title, or whose `series_title`
+  matches exactly. This normalizes split-cour/part records (`12+12` vs TMDB
+  Season 1 `24`), part splits sharing one season number, duplicate season
+  records, and sequel seasons that TMDB folds into a cumulative Season 1 page
+  (for example a single Season 1 page of 63 episodes). A series is only warned
+  when its effective total is below the sum of TMDB season counts by more than
+  the one-episode tolerance (covers ±1 specials/recaps/off-by-one differences).
+  Over-counts are never warned.
+- **Ambiguous single-season pages.** When TMDB has only one non-empty season
+  page (usually a cumulative Season 1 total), only the series total is
+  compared; no per-season or missing-season detail is reported. Per-season
+  detail (`Season S 只有 N 集，TMDB M 集`) and whole-season warnings
+  (`缺少 Season S（TMDB M 集）`, TMDB count > 1) are emitted only when TMDB has
+  at least two non-empty season pages and the series-total deficit exceeds the
+  tolerance.
+- **Long-running exemption.** Series whose TMDB total is 100 episodes or more
+  (e.g. 哆啦A梦, 名侦探柯南, 吉伊卡哇) are skipped because catalog records cover
+  only a subset/yearly window and TMDB often keeps one cumulative page.
+- **Warnings only.** Output is a GitHub `::warning::` annotation per series
+  (for example `series 无职转生 (tmdb 94664): Season 1 只有 11 集，TMDB 23 集；
+  总集数 50 vs TMDB 61；疑似缺作品或集数不完整`). Missing seasons/episodes
+  never become `::error::` annotations and never fail the job.
 
 Translation detection is a heuristic. Mixed Chinese and Latin text is allowed;
 the check is intended to flag obvious untranslated titles and plots for review,
