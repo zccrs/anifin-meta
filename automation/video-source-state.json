@@ -5159,11 +5159,12 @@
     },
     "1f922d2e6f58": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: HTTP 404"
+      ],
+      "last_attempt": 1798719679,
       "missing": [],
-      "retry_after": 1799266946
+      "retry_after": 1798741279
     },
     "1f958fbeff05": {
       "attempts": 4,
@@ -13834,14 +13835,15 @@
     "43f11051f327": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798717620,
+      "last_attempt": 1798719679,
+      "last_refresh": 1798719679,
       "missing": [
         [
           1,
           3
         ]
       ],
-      "retry_after": 1799322420
+      "retry_after": 1799324479
     },
     "4415644cc0a1": {
       "attempts": 3,
@@ -23393,13 +23395,10 @@
     },
     "70201945e2f8": {
       "attempts": 0,
-      "errors": [
-        "anibt: skipped_dead_host"
-      ],
-      "last_attempt": 1798717620,
-      "last_refresh": 1798717620,
+      "errors": [],
+      "last_attempt": 1798719679,
       "missing": [],
-      "retry_after": 1798739220
+      "retry_after": 1799324479
     },
     "708c95a8eba2": {
       "errors": [
