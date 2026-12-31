@@ -6866,12 +6866,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E05.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -6880,12 +6878,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -6894,12 +6890,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -6908,12 +6902,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -6922,12 +6914,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -6936,12 +6926,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -7823,7 +7811,7 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "mikan_cn"
+        "bilibili"
       ],
       "source": "public-rss",
       "sources": 9,
@@ -7836,11 +7824,10 @@
       "season": 1,
       "sites": [
         "anibt",
-        "anime_garden",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
-      "sources": 10,
+      "sources": 8,
       "work_id": "4ed9a9aadbb5"
     },
     {
@@ -7850,11 +7837,10 @@
       "season": 1,
       "sites": [
         "anibt",
-        "anime_garden",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
-      "sources": 10,
+      "sources": 8,
       "work_id": "4ed9a9aadbb5"
     },
     {
@@ -7865,10 +7851,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "mikan_cn"
+        "bilibili"
       ],
       "source": "public-rss",
-      "sources": 10,
+      "sources": 9,
       "work_id": "4ed9a9aadbb5"
     },
     {
@@ -7878,11 +7864,10 @@
       "season": 1,
       "sites": [
         "anibt",
-        "anime_garden",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
-      "sources": 9,
+      "sources": 8,
       "work_id": "4ed9a9aadbb5"
     },
     {
@@ -7893,7 +7878,7 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "mikan_cn"
+        "bilibili"
       ],
       "source": "public-rss",
       "sources": 9,
@@ -7906,10 +7891,11 @@
       "season": 1,
       "sites": [
         "anibt",
-        "anime_garden"
+        "anime_garden",
+        "bilibili"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 9,
       "work_id": "4ed9a9aadbb5"
     },
     {
@@ -8892,13 +8878,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 42,
+      "sources": 38,
       "work_id": "e31badd8f92d"
     },
     {
@@ -9136,12 +9121,11 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 4,
       "work_id": "b5ebbf1f3f10"
     },
     {
@@ -22495,7 +22479,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 32,
+      "sources": 26,
       "work_id": "411901a41ead"
     },
     {
@@ -22511,7 +22495,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 19,
       "work_id": "411901a41ead"
     },
     {
@@ -22520,7 +22504,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E03.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -22528,7 +22511,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 20,
       "work_id": "411901a41ead"
     },
     {
@@ -22537,7 +22520,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E04.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -22545,7 +22527,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 20,
       "work_id": "411901a41ead"
     },
     {
@@ -22554,7 +22536,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E05.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -22562,7 +22543,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 20,
       "work_id": "411901a41ead"
     },
     {
@@ -22571,7 +22552,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E06.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -22579,7 +22559,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 20,
       "work_id": "411901a41ead"
     },
     {
@@ -22588,7 +22568,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E07.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -22597,7 +22576,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 26,
+      "sources": 21,
       "work_id": "411901a41ead"
     },
     {
@@ -22606,7 +22585,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E08.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -22614,7 +22592,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 20,
       "work_id": "411901a41ead"
     },
     {
@@ -22623,15 +22601,15 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E09.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 21,
       "work_id": "411901a41ead"
     },
     {
@@ -22640,7 +22618,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E10.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -22649,7 +22626,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 26,
+      "sources": 21,
       "work_id": "411901a41ead"
     },
     {
@@ -22658,7 +22635,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E11.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -22667,7 +22643,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 26,
+      "sources": 21,
       "work_id": "411901a41ead"
     },
     {
@@ -22676,7 +22652,6 @@
       "path": "动漫/2026年-冬季番/野生的大魔王出现了！第二季 (2026)/Season 02/野生的大魔王出现了！ 第二季 - S02E12.sources.json",
       "season": 2,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -22685,7 +22660,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 21,
       "work_id": "411901a41ead"
     },
     {
@@ -27746,12 +27721,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27804,11 +27777,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 14,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27836,7 +27808,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27850,7 +27822,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27864,7 +27836,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27878,7 +27850,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27892,7 +27864,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27906,7 +27878,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27920,7 +27892,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27934,7 +27906,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 18,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27948,7 +27920,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27962,7 +27934,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27976,7 +27948,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -27990,7 +27962,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -28001,10 +27973,11 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 17,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -28015,10 +27988,11 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 17,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -28033,7 +28007,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -28048,7 +28022,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -28063,7 +28037,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -28078,7 +28052,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 13,
+      "sources": 10,
       "work_id": "a2d0a1d79f57"
     },
     {
@@ -44474,7 +44448,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 65,
+      "sources": 62,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44490,7 +44464,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 74,
+      "sources": 71,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44506,7 +44480,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 88,
+      "sources": 83,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44517,12 +44491,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 91,
+      "sources": 88,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44538,7 +44513,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 85,
+      "sources": 82,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44554,7 +44529,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 85,
+      "sources": 82,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44570,7 +44545,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 90,
+      "sources": 87,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44581,13 +44556,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 91,
+      "sources": 87,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44596,41 +44570,6 @@
       "path": "动漫/2026年-秋季番/FX战士久留美 (2026)/Season 01/FX战士久留美 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 83,
-      "work_id": "49917a0bf4dc"
-    },
-    {
-      "episode": 10,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/FX战士久留美 (2026)/Season 01/FX战士久留美 - S01E10.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 70,
-      "work_id": "49917a0bf4dc"
-    },
-    {
-      "episode": 11,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/FX战士久留美 (2026)/Season 01/FX战士久留美 - S01E11.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -44639,7 +44578,41 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 72,
+      "sources": 81,
+      "work_id": "49917a0bf4dc"
+    },
+    {
+      "episode": 10,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/FX战士久留美 (2026)/Season 01/FX战士久留美 - S01E10.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 68,
+      "work_id": "49917a0bf4dc"
+    },
+    {
+      "episode": 11,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/FX战士久留美 (2026)/Season 01/FX战士久留美 - S01E11.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 69,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44648,15 +44621,15 @@
       "path": "动漫/2026年-秋季番/FX战士久留美 (2026)/Season 01/FX战士久留美 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 53,
+      "sources": 56,
       "work_id": "49917a0bf4dc"
     },
     {
@@ -44672,7 +44645,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44687,7 +44660,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 12,
+      "sources": 11,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44702,7 +44675,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 13,
+      "sources": 12,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44717,7 +44690,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 13,
+      "sources": 12,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44732,7 +44705,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 14,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44747,7 +44720,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 14,
+      "sources": 13,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44758,6 +44731,7 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
@@ -44777,7 +44751,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 15,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44792,7 +44766,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 14,
       "work_id": "34dc14db29eb"
     },
     {
@@ -44803,6 +44777,7 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
@@ -44822,7 +44797,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 14,
       "work_id": "34dc14db29eb"
     },
     {
@@ -45469,12 +45444,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E01.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -45483,12 +45456,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E02.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -45497,12 +45468,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E03.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -45511,12 +45480,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -45525,12 +45492,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E06.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -45539,12 +45504,10 @@
       "path": "动漫/2026年-秋季番/乱马1_2 第三季 (2026)/Season 01/乱马1_2 第三季 - S01E07.sources.json",
       "season": 1,
       "sites": [
-        "dmhy",
-        "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 5,
+      "sources": 2,
       "work_id": "6f5fbcbceec9"
     },
     {
@@ -45560,7 +45523,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 21,
       "work_id": "f85e5afed08e"
     },
     {
@@ -45569,7 +45532,86 @@
       "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E02.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 22,
+      "work_id": "f85e5afed08e"
+    },
+    {
+      "episode": 3,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E03.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "f85e5afed08e"
+    },
+    {
+      "episode": 4,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E04.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "f85e5afed08e"
+    },
+    {
+      "episode": 5,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E05.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "f85e5afed08e"
+    },
+    {
+      "episode": 6,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E06.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "f85e5afed08e"
+    },
+    {
+      "episode": 7,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E07.sources.json",
+      "season": 1,
+      "sites": [
         "anibt",
         "anime_garden",
         "dmhy",
@@ -45581,97 +45623,11 @@
       "work_id": "f85e5afed08e"
     },
     {
-      "episode": 3,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E03.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "f85e5afed08e"
-    },
-    {
-      "episode": 4,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E04.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "f85e5afed08e"
-    },
-    {
-      "episode": 5,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E05.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "f85e5afed08e"
-    },
-    {
-      "episode": 6,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E06.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "f85e5afed08e"
-    },
-    {
-      "episode": 7,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E07.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 28,
-      "work_id": "f85e5afed08e"
-    },
-    {
       "episode": 8,
       "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
       "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -45679,7 +45635,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 30,
+      "sources": 27,
       "work_id": "f85e5afed08e"
     },
     {
@@ -45688,7 +45644,6 @@
       "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -45696,7 +45651,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 30,
+      "sources": 27,
       "work_id": "f85e5afed08e"
     },
     {
@@ -45705,7 +45660,6 @@
       "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -45713,7 +45667,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 30,
+      "sources": 27,
       "work_id": "f85e5afed08e"
     },
     {
@@ -45722,7 +45676,6 @@
       "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -45730,7 +45683,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 30,
+      "sources": 27,
       "work_id": "f85e5afed08e"
     },
     {
@@ -45739,9 +45692,9 @@
       "path": "动漫/2026年-秋季番/你好，我是受心上人所托来做恋爱药的魔女。 (2026)/Season 01/你好，我是受心上人所托来做恋爱药的魔女。 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
@@ -46294,7 +46247,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46309,7 +46262,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46324,7 +46277,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46335,11 +46288,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46350,11 +46302,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46365,11 +46316,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46380,11 +46330,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46395,11 +46344,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46411,11 +46359,10 @@
         "anibt",
         "anime_garden",
         "bilibili",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 14,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46426,11 +46373,10 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46442,11 +46388,10 @@
         "anibt",
         "anime_garden",
         "bilibili",
-        "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 14,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46461,7 +46406,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 14,
+      "sources": 11,
       "work_id": "d526a2bcea29"
     },
     {
@@ -46472,6 +46417,7 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
@@ -46494,7 +46440,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46511,7 +46457,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46522,12 +46468,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46544,7 +46491,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46555,12 +46502,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 20,
       "work_id": "febd567d0474"
     },
     {
@@ -46571,12 +46519,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46593,7 +46542,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46610,7 +46559,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46627,7 +46576,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46644,7 +46593,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 18,
       "work_id": "febd567d0474"
     },
     {
@@ -46661,7 +46610,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 14,
       "work_id": "febd567d0474"
     },
     {
@@ -46867,15 +46816,13 @@
       "path": "动漫/2026年-秋季番/弹珠汽水瓶里的千岁同学 第2部分 (2026)/Season 01/弹珠汽水瓶里的千岁同学 第2部分 - S01E01.sources.json",
       "season": 1,
       "sites": [
-        "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 35,
+      "sources": 31,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46886,13 +46833,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 37,
+      "sources": 36,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46903,13 +46849,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 41,
+      "sources": 37,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46920,13 +46865,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 42,
+      "sources": 38,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46937,13 +46881,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 44,
+      "sources": 40,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46954,13 +46897,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 43,
+      "sources": 39,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46971,13 +46913,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 45,
+      "sources": 41,
       "work_id": "e31badd8f92d"
     },
     {
@@ -46988,13 +46929,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 45,
+      "sources": 41,
       "work_id": "e31badd8f92d"
     },
     {
@@ -47011,7 +46951,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 45,
+      "sources": 42,
       "work_id": "e31badd8f92d"
     },
     {
@@ -47022,13 +46962,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 48,
+      "sources": 44,
       "work_id": "e31badd8f92d"
     },
     {
@@ -47044,7 +46983,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47053,7 +46992,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E02.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47061,7 +46999,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47070,7 +47008,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E03.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47078,7 +47015,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47087,7 +47024,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47095,7 +47031,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47104,7 +47040,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E05.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47112,7 +47047,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47121,7 +47056,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E06.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47129,7 +47063,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47138,7 +47072,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E07.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47146,7 +47079,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47155,7 +47088,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -47163,7 +47095,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 6,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47172,15 +47104,15 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 8,
+      "sources": 7,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47189,7 +47121,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47198,7 +47129,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 9,
+      "sources": 7,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47207,7 +47138,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47216,7 +47146,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 9,
+      "sources": 7,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47225,7 +47155,6 @@
       "path": "动漫/2026年-秋季番/战车椅子 (2026)/Season 01/战车椅子 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47234,7 +47163,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 9,
+      "sources": 7,
       "work_id": "69f467c3d4a3"
     },
     {
@@ -47406,11 +47335,12 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 15,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47425,7 +47355,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47440,7 +47370,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47455,7 +47385,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47470,7 +47400,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47485,7 +47415,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47500,7 +47430,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47515,7 +47445,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47526,11 +47456,12 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 18,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47546,7 +47477,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 18,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47562,7 +47493,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 18,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47571,7 +47502,6 @@
       "path": "动漫/2026年-秋季番/来自远方 (2026)/Season 01/来自远方 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47579,7 +47509,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 12,
       "work_id": "b32e01cafb18"
     },
     {
@@ -47593,7 +47523,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "6908971106a6"
     },
     {
@@ -47607,7 +47537,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 15,
       "work_id": "6908971106a6"
     },
     {
@@ -47621,7 +47551,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47635,7 +47565,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47649,7 +47579,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47663,7 +47593,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47677,7 +47607,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47691,7 +47621,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47705,7 +47635,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47719,7 +47649,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 19,
+      "sources": 16,
       "work_id": "6908971106a6"
     },
     {
@@ -47733,7 +47663,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 13,
       "work_id": "6908971106a6"
     },
     {
@@ -47742,14 +47672,12 @@
       "path": "动漫/2026年-秋季番/极致软弱千金小姐，不小心答应了精明未婚夫的赌局 (2026)/Season 01/极致软弱千金小姐，不小心答应了精明未婚夫的赌局 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
-        "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 13,
       "work_id": "6908971106a6"
     },
     {
@@ -47839,7 +47767,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 19,
       "work_id": "71820269dd4b"
     },
     {
@@ -47855,7 +47783,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 18,
       "work_id": "71820269dd4b"
     },
     {
@@ -47866,13 +47794,12 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "71820269dd4b"
     },
     {
@@ -47889,7 +47816,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 23,
+      "sources": 21,
       "work_id": "71820269dd4b"
     },
     {
@@ -47906,7 +47833,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 25,
       "work_id": "71820269dd4b"
     },
     {
@@ -47923,7 +47850,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 25,
       "work_id": "71820269dd4b"
     },
     {
@@ -47940,7 +47867,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 25,
       "work_id": "71820269dd4b"
     },
     {
@@ -47949,7 +47876,6 @@
       "path": "动漫/2026年-秋季番/用【循环利息】强制收回借出的魔力 (2026)/Season 01/用【循环利息】强制收回借出的魔力 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47958,7 +47884,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 25,
       "work_id": "71820269dd4b"
     },
     {
@@ -47967,7 +47893,6 @@
       "path": "动漫/2026年-秋季番/用【循环利息】强制收回借出的魔力 (2026)/Season 01/用【循环利息】强制收回借出的魔力 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47976,7 +47901,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 25,
       "work_id": "71820269dd4b"
     },
     {
@@ -47985,7 +47910,6 @@
       "path": "动漫/2026年-秋季番/用【循环利息】强制收回借出的魔力 (2026)/Season 01/用【循环利息】强制收回借出的魔力 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -47994,7 +47918,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 27,
+      "sources": 25,
       "work_id": "71820269dd4b"
     },
     {
@@ -48003,7 +47927,6 @@
       "path": "动漫/2026年-秋季番/用【循环利息】强制收回借出的魔力 (2026)/Season 01/用【循环利息】强制收回借出的魔力 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48012,7 +47935,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 22,
       "work_id": "71820269dd4b"
     },
     {
@@ -48021,7 +47944,6 @@
       "path": "动漫/2026年-秋季番/用【循环利息】强制收回借出的魔力 (2026)/Season 01/用【循环利息】强制收回借出的魔力 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48030,7 +47952,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 19,
       "work_id": "71820269dd4b"
     },
     {
@@ -48072,7 +47994,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 29,
+      "sources": 27,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48083,12 +48005,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 24,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48104,7 +48027,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 23,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48115,12 +48038,13 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 24,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48129,7 +48053,6 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E05.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -48137,7 +48060,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 23,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48146,15 +48069,15 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E06.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 24,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48163,15 +48086,15 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E07.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 24,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48180,15 +48103,15 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 14,
+      "sources": 13,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48197,7 +48120,6 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48206,7 +48128,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48215,7 +48137,6 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48224,7 +48145,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48233,7 +48154,6 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48242,7 +48162,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48251,7 +48171,6 @@
       "path": "动漫/2026年-秋季番/罗梅莉亚战记 (2026)/Season 01/罗梅莉亚战记 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48260,7 +48179,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 12,
+      "sources": 10,
       "work_id": "7a0df88b94b8"
     },
     {
@@ -48276,7 +48195,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 23,
+      "sources": 20,
       "work_id": "61f823218e23"
     },
     {
@@ -48292,7 +48211,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "61f823218e23"
     },
     {
@@ -48308,7 +48227,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 26,
+      "sources": 23,
       "work_id": "61f823218e23"
     },
     {
@@ -48324,7 +48243,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 26,
+      "sources": 23,
       "work_id": "61f823218e23"
     },
     {
@@ -48340,7 +48259,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 25,
+      "sources": 22,
       "work_id": "61f823218e23"
     },
     {
@@ -48356,7 +48275,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 26,
+      "sources": 23,
       "work_id": "61f823218e23"
     },
     {
@@ -48365,97 +48284,6 @@
       "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E07.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "bilibili",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "61f823218e23"
-    },
-    {
-      "episode": 8,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E08.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "bilibili",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "61f823218e23"
-    },
-    {
-      "episode": 9,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E09.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "bilibili",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "61f823218e23"
-    },
-    {
-      "episode": 10,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E10.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "bilibili",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "61f823218e23"
-    },
-    {
-      "episode": 11,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E11.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "bilibili",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 27,
-      "work_id": "61f823218e23"
-    },
-    {
-      "episode": 12,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E12.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48468,198 +48296,11 @@
       "work_id": "61f823218e23"
     },
     {
-      "episode": 1,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E01.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 14,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 2,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E02.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 12,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 3,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E03.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 13,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 4,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E04.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 14,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 5,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E05.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 14,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 6,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E06.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 14,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 7,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E07.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 15,
-      "work_id": "88f691f65d48"
-    },
-    {
       "episode": 8,
       "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E08.sources.json",
+      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 12,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 9,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E09.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 12,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 10,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E10.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 11,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 11,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E11.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 11,
-      "work_id": "88f691f65d48"
-    },
-    {
-      "episode": 12,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E12.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48668,7 +48309,259 @@
         "nyaa"
       ],
       "source": "public-rss",
+      "sources": 24,
+      "work_id": "61f823218e23"
+    },
+    {
+      "episode": 9,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E09.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "61f823218e23"
+    },
+    {
+      "episode": 10,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E10.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "61f823218e23"
+    },
+    {
+      "episode": 11,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E11.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 24,
+      "work_id": "61f823218e23"
+    },
+    {
+      "episode": 12,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/至高之力 (2026)/Season 01/至高之力 - S01E12.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 21,
+      "work_id": "61f823218e23"
+    },
+    {
+      "episode": 1,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E01.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
       "sources": 12,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 2,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E02.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 10,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 3,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E03.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 12,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 4,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E04.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 12,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 5,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E05.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 12,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 6,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E06.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 13,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 7,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E07.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 13,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 8,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E08.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 15,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 9,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E09.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 14,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 10,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E10.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 9,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 11,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E11.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 9,
+      "work_id": "88f691f65d48"
+    },
+    {
+      "episode": 12,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/苍蓝传承 威尔什&榭达 (2026)/Season 01/苍蓝传承 威尔什&榭达 - S01E12.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 10,
       "work_id": "88f691f65d48"
     },
     {
@@ -48858,15 +48751,15 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E01.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 19,
       "work_id": "74fa1f17a073"
     },
     {
@@ -48875,15 +48768,15 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E02.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 20,
       "work_id": "74fa1f17a073"
     },
     {
@@ -48892,7 +48785,6 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E03.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "dmhy",
@@ -48900,7 +48792,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "74fa1f17a073"
     },
     {
@@ -48909,7 +48801,55 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
+        "anibt",
+        "anime_garden",
+        "bilibili",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 18,
+      "work_id": "74fa1f17a073"
+    },
+    {
+      "episode": 5,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E05.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 19,
+      "work_id": "74fa1f17a073"
+    },
+    {
+      "episode": 6,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E06.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "anime_garden",
+        "dmhy",
+        "mikan_cn",
+        "nyaa"
+      ],
+      "source": "public-rss",
+      "sources": 20,
+      "work_id": "74fa1f17a073"
+    },
+    {
+      "episode": 7,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E07.sources.json",
+      "season": 1,
+      "sites": [
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48922,63 +48862,11 @@
       "work_id": "74fa1f17a073"
     },
     {
-      "episode": 5,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E05.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 22,
-      "work_id": "74fa1f17a073"
-    },
-    {
-      "episode": 6,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E06.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 23,
-      "work_id": "74fa1f17a073"
-    },
-    {
-      "episode": 7,
-      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
-      "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E07.sources.json",
-      "season": 1,
-      "sites": [
-        "acg_rip",
-        "anibt",
-        "anime_garden",
-        "dmhy",
-        "mikan_cn",
-        "nyaa"
-      ],
-      "source": "public-rss",
-      "sources": 23,
-      "work_id": "74fa1f17a073"
-    },
-    {
       "episode": 8,
       "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -48987,7 +48875,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 21,
       "work_id": "74fa1f17a073"
     },
     {
@@ -48996,7 +48884,6 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -49005,7 +48892,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 21,
       "work_id": "74fa1f17a073"
     },
     {
@@ -49014,7 +48901,6 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -49023,7 +48909,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 21,
       "work_id": "74fa1f17a073"
     },
     {
@@ -49032,7 +48918,6 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -49041,7 +48926,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 21,
       "work_id": "74fa1f17a073"
     },
     {
@@ -49050,7 +48935,6 @@
       "path": "动漫/2026年-秋季番/装备我最强 (2026)/Season 01/装备我最强 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
@@ -49059,7 +48943,7 @@
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 24,
+      "sources": 21,
       "work_id": "74fa1f17a073"
     },
     {
@@ -49563,12 +49447,11 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 14,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -50117,14 +50000,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E01.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 21,
+      "sources": 18,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50133,14 +50015,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E02.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50149,13 +50030,12 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E03.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 14,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50164,13 +50044,12 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50179,14 +50058,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E05.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50195,13 +50073,12 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E06.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 14,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50210,13 +50087,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E07.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
+        "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 17,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50225,14 +50102,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E08.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50241,14 +50117,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E09.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50257,14 +50132,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E10.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50273,14 +50147,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E11.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -50289,14 +50162,13 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 (2026)/Season 01/黑暗召唤师在地下恋爱中 - S01E12.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt",
         "anime_garden",
         "bilibili",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 14,
+      "sources": 11,
       "work_id": "6f91c8d289a5"
     },
     {
@@ -54599,12 +54471,11 @@
       "season": 1,
       "sites": [
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 14,
+      "sources": 11,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54618,7 +54489,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 13,
+      "sources": 11,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54632,7 +54503,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 13,
+      "sources": 11,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54646,7 +54517,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 14,
+      "sources": 12,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54660,7 +54531,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54674,7 +54545,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54688,7 +54559,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 15,
+      "sources": 13,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54698,11 +54569,12 @@
       "season": 1,
       "sites": [
         "anime_garden",
+        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 16,
+      "sources": 15,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54713,12 +54585,11 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 18,
+      "sources": 15,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54733,7 +54604,7 @@
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 22,
+      "sources": 19,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54744,12 +54615,11 @@
       "sites": [
         "anibt",
         "anime_garden",
-        "bilibili",
         "dmhy",
         "mikan_cn"
       ],
       "source": "public-rss",
-      "sources": 20,
+      "sources": 17,
       "work_id": "8a3a24d40ea8"
     },
     {
@@ -54758,11 +54628,10 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 迷你动画剧场 (2026)/Season 01/黑暗召唤师在地下恋爱中 迷你动画剧场 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "79114c976956"
     },
     {
@@ -54771,11 +54640,10 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 迷你动画剧场 (2026)/Season 01/黑暗召唤师在地下恋爱中 迷你动画剧场 - S01E05.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "79114c976956"
     },
     {
@@ -54784,11 +54652,10 @@
       "path": "动漫/2026年-秋季番/黑暗召唤师在地下恋爱中 迷你动画剧场 (2026)/Season 01/黑暗召唤师在地下恋爱中 迷你动画剧场 - S01E06.sources.json",
       "season": 1,
       "sites": [
-        "acg_rip",
         "anibt"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "79114c976956"
     },
     {

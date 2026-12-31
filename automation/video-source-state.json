@@ -7684,16 +7684,19 @@
       "retry_after": 1798502599
     },
     "270e0ffa591d": {
-      "attempts": 2,
-      "errors": [],
-      "last_attempt": 1798687124,
+      "attempts": 3,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
           1
         ]
       ],
-      "retry_after": 1798708724
+      "retry_after": 1798731152
     },
     "271a7b242a56": {
       "attempts": 3,
@@ -11010,6 +11013,14 @@
       ],
       "retry_after": 1798216212
     },
+    "34dc14db29eb": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "3567b2539d23": {
       "attempts": 3,
       "errors": [
@@ -13213,6 +13224,14 @@
       ],
       "retry_after": 1798049712
     },
+    "411901a41ead": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "411eae8b8a50": {
       "attempts": 0,
       "errors": [],
@@ -15267,6 +15286,14 @@
       ],
       "retry_after": 1798211712
     },
+    "49917a0bf4dc": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "49937c2458cf": {
       "errors": [],
       "last_attempt": 1797980955,
@@ -16116,12 +16143,12 @@
       "retry_after": 1798024512
     },
     "4ed9a9aadbb5": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1798087512,
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [],
-      "retry_after": 1798109112
+      "retry_after": 1799314352
     },
     "4f8cbff23cad": {
       "attempts": 4,
@@ -16853,9 +16880,10 @@
       "retry_after": 1798002555
     },
     "513ac382b569": {
-      "attempts": 5,
+      "attempts": 6,
       "errors": [],
-      "last_attempt": 1798290778,
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
@@ -16866,7 +16894,7 @@
           2
         ]
       ],
-      "retry_after": 1798895578
+      "retry_after": 1799314352
     },
     "51dc96923c65": {
       "attempts": 3,
@@ -20191,6 +20219,14 @@
       ],
       "retry_after": 1798214412
     },
+    "61f823218e23": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "6207d4173e7a": {
       "attempts": 3,
       "errors": [
@@ -22219,6 +22255,14 @@
       ],
       "retry_after": 1798216212
     },
+    "6908971106a6": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "694d2cc203a1": {
       "errors": [
         "acg_rip: URLError"
@@ -22510,6 +22554,14 @@
       ],
       "retry_after": 1798215312
     },
+    "69f467c3d4a3": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "6a1784b3cb2b": {
       "attempts": 4,
       "errors": [
@@ -22573,16 +22625,20 @@
       "retry_after": 1798205412
     },
     "6b44ff9f6b2f": {
-      "attempts": 1,
-      "errors": [],
-      "last_attempt": 1798687124,
+      "attempts": 0,
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
           3
         ]
       ],
-      "retry_after": 1798708724
+      "retry_after": 1798731152
     },
     "6b96770e5519": {
       "errors": [
@@ -22656,9 +22712,12 @@
       "retry_after": 1797920436
     },
     "6cd8ca156ee9": {
-      "attempts": 5,
-      "errors": [],
-      "last_attempt": 1798290778,
+      "attempts": 6,
+      "errors": [
+        "anibt: HTTP 404"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
@@ -22678,6 +22737,10 @@
         ],
         [
           1,
+          5
+        ],
+        [
+          1,
           6
         ],
         [
@@ -22686,10 +22749,34 @@
         ],
         [
           1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
           14
         ]
       ],
-      "retry_after": 1798895578
+      "retry_after": 1798731152
     },
     "6cddd74999fa": {
       "errors": [
@@ -22816,36 +22903,22 @@
       "retry_after": 1798214412
     },
     "6f5fbcbceec9": {
-      "attempts": 5,
-      "errors": [],
-      "last_attempt": 1798290778,
-      "missing": [
-        [
-          1,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          3
-        ],
-        [
-          1,
-          4
-        ],
-        [
-          1,
-          6
-        ],
-        [
-          1,
-          7
-        ]
+      "attempts": 0,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "retry_after": 1798895578
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1798731152
+    },
+    "6f91c8d289a5": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
     },
     "6f9acf2c0618": {
       "attempts": 2,
@@ -23980,6 +24053,14 @@
       "missing": [],
       "retry_after": 1798015512
     },
+    "71820269dd4b": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "7187e8f460dd": {
       "attempts": 3,
       "errors": [
@@ -24808,6 +24889,14 @@
       ],
       "retry_after": 1797920436
     },
+    "74fa1f17a073": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "74fc2bd7986d": {
       "attempts": 4,
       "errors": [
@@ -25463,9 +25552,10 @@
       "retry_after": 1798047012
     },
     "79114c976956": {
-      "attempts": 5,
+      "attempts": 0,
       "errors": [],
-      "last_attempt": 1798282052,
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
@@ -25486,9 +25576,25 @@
         [
           1,
           8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
         ]
       ],
-      "retry_after": 1798886852
+      "retry_after": 1799314352
     },
     "7923804f1600": {
       "attempts": 4,
@@ -25659,6 +25765,14 @@
         ]
       ],
       "retry_after": 1797920436
+    },
+    "7a0df88b94b8": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
     },
     "7a52fe4de24e": {
       "errors": [
@@ -28701,6 +28815,16 @@
       ],
       "retry_after": 1798205412
     },
+    "88f691f65d48": {
+      "attempts": 0,
+      "errors": [
+        "dmhy: HTTP 400"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1798731152
+    },
     "8913e6af2c2b": {
       "attempts": 4,
       "errors": [
@@ -28940,12 +29064,12 @@
       "retry_after": 1797920436
     },
     "8a3a24d40ea8": {
-      "errors": [
-        "acg_rip: URLError"
-      ],
-      "last_attempt": 1797985812,
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [],
-      "retry_after": 1798007412
+      "retry_after": 1799314352
     },
     "8a8ab325ee27": {
       "errors": [
@@ -31160,9 +31284,12 @@
       "retry_after": 1797920436
     },
     "97064ae81ba6": {
-      "attempts": 5,
-      "errors": [],
-      "last_attempt": 1798282052,
+      "attempts": 6,
+      "errors": [
+        "anibt: HTTP 404"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
@@ -31182,6 +31309,10 @@
         ],
         [
           1,
+          5
+        ],
+        [
+          1,
           6
         ],
         [
@@ -31193,7 +31324,7 @@
           8
         ]
       ],
-      "retry_after": 1798886852
+      "retry_after": 1798731152
     },
     "972cd40aafe0": {
       "attempts": 3,
@@ -33517,32 +33648,12 @@
       "retry_after": 1797922075
     },
     "a2d0a1d79f57": {
-      "attempts": 5,
+      "attempts": 0,
       "errors": [],
-      "last_attempt": 1798290778,
-      "missing": [
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          3
-        ],
-        [
-          1,
-          4
-        ],
-        [
-          1,
-          5
-        ],
-        [
-          1,
-          6
-        ]
-      ],
-      "retry_after": 1798895578
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
     },
     "a31991910cc7": {
       "errors": [
@@ -37396,6 +37507,14 @@
       ],
       "retry_after": 1797922075
     },
+    "b32e01cafb18": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "b333778d71f0": {
       "attempts": 3,
       "errors": [
@@ -38139,9 +38258,12 @@
       "retry_after": 1798209912
     },
     "b5ebbf1f3f10": {
-      "attempts": 1,
-      "errors": [],
-      "last_attempt": 1798687124,
+      "attempts": 0,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
@@ -38176,7 +38298,7 @@
           20
         ]
       ],
-      "retry_after": 1798708724
+      "retry_after": 1798731152
     },
     "b5f96ae916a3": {
       "errors": [
@@ -39525,40 +39647,63 @@
       "retry_after": 1798218013
     },
     "bd45b5d5f1d2": {
-      "attempts": 5,
-      "errors": [],
-      "last_attempt": 1798272275,
+      "attempts": 6,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
-          1,
+          3,
           1
         ],
         [
-          1,
+          3,
           2
         ],
         [
-          1,
+          3,
           3
         ],
         [
-          1,
+          3,
           4
         ],
         [
-          1,
+          3,
+          5
+        ],
+        [
+          3,
           6
         ],
         [
-          1,
+          3,
           7
         ],
         [
-          1,
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
           12
         ]
       ],
-      "retry_after": 1798877075
+      "retry_after": 1798731152
     },
     "bd4b48fb6478": {
       "attempts": 3,
@@ -45558,6 +45703,14 @@
       "missing": [],
       "retry_after": 1798038912
     },
+    "d526a2bcea29": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "d5dec63cdfae": {
       "errors": [
         "acg_rip: URLError",
@@ -46820,12 +46973,11 @@
       "retry_after": 1798200012
     },
     "d9b921e6febd": {
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "last_attempt": 1798670314,
-      "last_refresh": 1798670314,
+      "last_attempt": 1798709552,
       "missing": [
         [
           1,
@@ -46845,38 +46997,14 @@
         ],
         [
           1,
-          5
-        ],
-        [
-          1,
-          6
-        ],
-        [
-          1,
           7
-        ],
-        [
-          1,
-          8
-        ],
-        [
-          1,
-          9
-        ],
-        [
-          1,
-          10
-        ],
-        [
-          1,
-          11
         ],
         [
           1,
           12
         ]
       ],
-      "retry_after": 1798691914
+      "retry_after": 1798731152
     },
     "d9cbab6d8878": {
       "errors": [
@@ -46998,9 +47126,12 @@
       "retry_after": 1798217112
     },
     "da3cd480811d": {
-      "attempts": 5,
-      "errors": [],
-      "last_attempt": 1798290778,
+      "attempts": 6,
+      "errors": [
+        "anibt: HTTP 404"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [
         [
           1,
@@ -47020,14 +47151,38 @@
         ],
         [
           1,
+          5
+        ],
+        [
+          1,
           6
         ],
         [
           1,
           7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
         ]
       ],
-      "retry_after": 1798895578
+      "retry_after": 1798731152
     },
     "daa128e425ae": {
       "attempts": 3,
@@ -49583,10 +49738,13 @@
     },
     "e31badd8f92d": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798272275,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
       "missing": [],
-      "retry_after": 1798877075
+      "retry_after": 1798731152
     },
     "e3272ee3666a": {
       "attempts": 3,
@@ -53936,6 +54094,14 @@
       ],
       "retry_after": 1798204512
     },
+    "f85e5afed08e": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
+    },
     "f8c590704f9d": {
       "attempts": 3,
       "errors": [
@@ -55116,6 +55282,14 @@
         ]
       ],
       "retry_after": 1798212612
+    },
+    "febd567d0474": {
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798709552,
+      "last_refresh": 1798709552,
+      "missing": [],
+      "retry_after": 1799314352
     },
     "fef9ec951c24": {
       "attempts": 3,
