@@ -75,8 +75,8 @@ def _get_json(url, cookies=None, timeout=20):
     except Exception as exc:                          # noqa: BLE001
         text = str(exc)
         if text.startswith("bilibili: skipped_"):
-            # Preserve skip markers (cooldown/dead/budget) so callers can
-            # classify the work as deferred instead of a source error.
+            # Preserve skip markers (cooldown/dead) so callers can classify
+            # the work as a skip instead of a source error.
             raise RuntimeError(text.split(": ", 1)[1]) from None
         raise RuntimeError(f"B站接口请求失败：{text[:100]}") from None
     try:
@@ -738,14 +738,6 @@ def collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=N
             if hasattr(current, "note_skip"):
                 current.note_skip("bilibili", reason)
             return {}, [f"bilibili: {reason}"]
-        if current is not None and hasattr(current, "budget_lease"):
-            # Budget gates admission, not an already-started work: otherwise
-            # a work needing more requests than the whole budget would be
-            # truncated at the same point on every retry and never finish.
-            with current.budget_lease("bilibili"):
-                return _collect_for_work(work, aliases=aliases, wanted=wanted,
-                                         cookies=cookies, quality_fn=quality_fn,
-                                         log=log)
         return _collect_for_work(work, aliases=aliases, wanted=wanted, cookies=cookies,
                                  quality_fn=quality_fn, log=log)
     finally:

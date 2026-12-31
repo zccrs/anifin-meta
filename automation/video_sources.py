@@ -302,7 +302,7 @@ def _format_source_error(site, exc):
     return f"{site}: {type(exc).__name__}"
 
 
-SKIP_ERROR_MARKERS = ("skipped_dead_host", "skipped_cooldown", "skipped_budget")
+SKIP_ERROR_MARKERS = ("skipped_dead_host", "skipped_cooldown")
 
 
 def _is_skip_error(message):
@@ -1148,7 +1148,7 @@ def collect_work(root, work, missing, search_fn=search, site_health=None,
                 msg = _format_source_error(site, exc)
                 errors.append(msg)
                 if _is_skip_error(msg):
-                    # Cooldown/dead/budget skip: stop this site's aliases but
+                    # Cooldown/dead skip: stop this site's aliases but
                     # never count it as a fatal request failure.
                     break
                 fatal = _is_fatal_error(exc)

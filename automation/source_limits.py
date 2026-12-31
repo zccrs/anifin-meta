@@ -8,7 +8,6 @@ sync, app local refresh).
 """
 from __future__ import annotations
 
-import contextlib
 import random
 import socket
 import threading
@@ -27,18 +26,10 @@ DEFAULT_MIN_INTERVALS = {
     "acg_rip": 2.0,
     "anime_garden": 1.5,
     "anibt": 2.0,
-    # Bilibili risk-controls aggressively (v_voucher after a few calls);
-    # 8s minimum gap with 0-20% jitter stays well below that threshold.
-    "bilibili": 8.0,
-}
-# Per-source, per-run request budget.  When a source exhausts its budget the
-# rest of the run skips requests to it (deferred, not an error); the budget
-# resets on the next run.  See docs/full-source-backfill.md §3.4.
-# Sized for convergence: 12 runs/day * 30-day cycle = 360 runs; worst case
-# ~30 requests/work * 4330 works = ~130k requests, so 400/run leaves headroom
-# (144k capacity) within CYCLE_MAX_AGE while pacing stays ~53 min at 8s+20%.
-DEFAULT_RUN_BUDGETS = {
-    "bilibili": 400,
+    # Bilibili risk-controls aggressively (v_voucher after a few calls).
+    # 2026-12-31 口径: default 20s minimum gap with 0-20% jitter, no hurry;
+    # --max-minutes 90 is the only soft cutoff (no per-run request budget).
+    "bilibili": 20.0,
 }
 RATE_LIMIT_CODES = (429, 500, 502, 503, 504)
 BLOCKED_CODES = (401, 403)
@@ -80,15 +71,12 @@ class RequestGate:
     def __init__(self, min_intervals=None, jitter=0.2, max_retries=2,
                  backoff=(5.0, 15.0, 45.0), cooldowns=None,
                  dead_threshold=3, blocked_cooldown=1800.0,
-                 rate_limit_cooldown=600.0, run_budgets=None,
+                 rate_limit_cooldown=600.0,
                  now_fn=time.time, clock=time.monotonic, sleep=time.sleep,
                  rng=None):
         self.min_intervals = dict(DEFAULT_MIN_INTERVALS)
         if min_intervals:
             self.min_intervals.update({str(k): float(v) for k, v in min_intervals.items()})
-        self.run_budgets = dict(DEFAULT_RUN_BUDGETS)
-        if run_budgets:
-            self.run_budgets.update({str(k): int(v) for k, v in run_budgets.items()})
         self.jitter = max(0.0, float(jitter))
         self.max_retries = max(0, int(max_retries))
         self.backoff = tuple(float(x) for x in (backoff or ()))
@@ -115,9 +103,6 @@ class RequestGate:
         self._fatal = {}
         self._dead = set()
         self._stats = {}
-        # Per-thread site leases: a work admitted before the budget was
-        # exhausted is allowed to finish its own request sequence.
-        self._local = threading.local()
 
     # ---------------- stats / health ----------------
     def _stat(self, site):
@@ -128,7 +113,6 @@ class RequestGate:
                     "requests": 0, "ok": 0, "empty": 0, "errors": 0,
                     "rate_limited": 0, "disabled": False,
                     "skipped_cooldown": 0, "skipped_dead": 0,
-                    "skipped_budget": 0,
                 }
                 self._stats[site] = row
             return row
@@ -141,7 +125,6 @@ class RequestGate:
                     "requests": 0, "ok": 0, "empty": 0, "errors": 0,
                     "rate_limited": 0, "disabled": False,
                     "skipped_cooldown": 0, "skipped_dead": 0,
-                    "skipped_budget": 0,
                 }
                 self._stats[site] = row
             row[key] = row.get(key, 0) + amount
@@ -162,40 +145,10 @@ class RequestGate:
         until = self.cooldown_until(site)
         return until > 0 and self.now_fn() < until
 
-    def _budget_leased(self, site):
-        return site in getattr(self._local, "leased", ())
-
-    def budget_exhausted(self, site):
-        if self._budget_leased(site):
-            return False
-        budget = self.run_budgets.get(site)
-        if budget is None or budget <= 0:
-            return budget is not None
-        with self._meta_lock:
-            row = self._stats.get(site)
-            used = int(row.get("requests") or 0) if row else 0
-        return used >= budget
-
-    @contextlib.contextmanager
-    def budget_lease(self, site):
-        """Let one admitted work finish even if it crosses the run budget."""
-        leased = getattr(self._local, "leased", None)
-        if leased is None:
-            leased = set()
-            self._local.leased = leased
-        added = site not in leased
-        if added:
-            leased.add(site)
-        try:
-            yield
-        finally:
-            if added:
-                leased.discard(site)
-
     def is_dead(self, site):
         with self._meta_lock:
             dead = site in self._dead
-        return dead or self._in_cooldown(site) or self.budget_exhausted(site)
+        return dead or self._in_cooldown(site)
 
     def skip_reason(self, site):
         with self._meta_lock:
@@ -204,15 +157,11 @@ class RequestGate:
             return "skipped_dead_host"
         if self._in_cooldown(site):
             return "skipped_cooldown"
-        if self.budget_exhausted(site):
-            return "skipped_budget"
         return ""
 
     def _bump_skip(self, site, reason):
         if reason == "skipped_cooldown":
             self._bump(site, "skipped_cooldown")
-        elif reason == "skipped_budget":
-            self._bump(site, "skipped_budget")
         else:
             self._bump(site, "skipped_dead")
 

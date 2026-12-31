@@ -229,57 +229,19 @@ class CoverageAndStateTests(unittest.TestCase):
         self.assertGreaterEqual(report["run"]["skipped_budget"], 2)
         self.assertEqual(report["run"]["attempted"], len(called))
 
-    def test_budget_skip_is_deferred_and_does_not_starve_fresh_works(self):
-        root, _works = self._setup()
-        now = 2_200_000_000.0
-        seen = []
-
-        def fake_skip(root_, work, targets, active, gate):
-            seen.append(work["id"])
-            return {}, ["bilibili: skipped_budget"], {}
-
-        report, state = SB.run(root, limit=1, only_years=("2024",), now=now,
-                               apply=True, collect_fn=fake_skip,
-                               sources=("bilibili",), workers=1)
-        self.assertEqual(seen, ["w1"])
-        self.assertEqual(state["works"]["w1"]["status"], "deferred")
-        self.assertEqual(state["works"]["w1"]["attempts"], 0)
-        self.assertEqual(state["works"]["w1"]["next_retry_at"], 0)
-        self.assertEqual(report["run"]["deferred_budget"], 1)
-        self.assertEqual(report["run"]["partial"], 0)
-        self.assertEqual(report["run"]["deferred"], 1)
-        self.assertEqual(report["cycle_coverage"]["blocked"], 0)
-
-        seen.clear()
-
-        def fake_ok(root_, work, targets, active, gate):
-            seen.append(work["id"])
-            return {}, [], {"bilibili": 0}
-
-        # Deferred works sort after fresh works: w4 is checked next, w1 retried later.
-        SB.run(root, limit=1, only_years=("2024",), now=now + 1,
-               apply=True, collect_fn=fake_ok,
-               sources=("bilibili",), workers=1)
-        self.assertEqual(seen, ["w4"])
-        SB.run(root, limit=1, only_years=("2024",), now=now + 2,
-               apply=True, collect_fn=fake_ok,
-               sources=("bilibili",), workers=1)
-        self.assertEqual(seen, ["w4", "w1"])
-        self.assertEqual(seen.count("w1"), 1)
-
     def test_cooldown_persists_across_runs(self):
         root, _works = self._setup()
         now = 2_100_000_000.0
 
         def fake_block(root_, work, targets, active, gate):
-            gate.note_blocked("bilibili", 600)
+            gate.note_blocked("bilibili", BS.BILI_BLOCKED_COOLDOWN)
             return {}, ["bilibili: v_voucher"], {}
 
         _r, state = SB.run(root, limit=1, only_years=("2024",), now=now,
                            apply=True, collect_fn=fake_block,
                            sources=("bilibili",), workers=1)
         until = state["sources"]["bilibili"]["cooldown_until"]
-        self.assertEqual(until, now + 600)
+        self.assertEqual(until, now + 1800)
 
         seen = {}
 
@@ -419,78 +381,19 @@ class GateTests(unittest.TestCase):
                 gate2.fetch("nyaa", "https://nyaa.si/y")
             op.assert_not_called()
 
-    def test_default_bilibili_pacing_and_run_budget(self):
-        self.assertEqual(SL.DEFAULT_MIN_INTERVALS["bilibili"], 8.0)
-        self.assertEqual(SL.DEFAULT_RUN_BUDGETS["bilibili"], 400)
+    def test_default_bilibili_pacing_and_no_run_budget(self):
+        self.assertEqual(SL.DEFAULT_MIN_INTERVALS["bilibili"], 20.0)
         self.assertEqual(SL.DEFAULT_MIN_INTERVALS["nyaa"], 2.0)
         self.assertEqual(SL.DEFAULT_MIN_INTERVALS["anime_garden"], 1.5)
+        self.assertFalse(hasattr(SL, "DEFAULT_RUN_BUDGETS"))
         gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0.2)
         self.assertEqual(gate.min_intervals["bilibili"], 0.0)
-        self.assertEqual(gate.run_budgets["bilibili"], 400)
-        # Cycle capacity check: 12 runs/day * 30-day cycle * 400 >= worst-case
-        # 4330 works * 30 Bilibili requests/work.
+        # 20s interval + 20% jitter = at most 270 requests per 90-min run.
+        per_run = int(90 * 60 / (20.0 * 1.2)) + 1
+        self.assertGreaterEqual(per_run, 225)
+        # 12 runs/day * 60-day cycle capacity covers worst-case ~4330*30.
         self.assertGreaterEqual(
-            SL.DEFAULT_RUN_BUDGETS["bilibili"] * 12 * 30, 4330 * 30)
-
-    def test_run_budget_caps_requests_and_reports_skipped_budget(self):
-        gate, _clock, _sleeps = self._gate(run_budgets={"nyaa": 2})
-        calls = []
-
-        class Resp:
-            def read(self, n=-1):
-                return b"ok"
-
-            def __enter__(self):
-                return self
-
-            def __exit__(self, *a):
-                return False
-
-        def fake_open(req, timeout=0):
-            calls.append(req.full_url)
-            return Resp()
-
-        with mock.patch("urllib.request.urlopen", fake_open):
-            gate.fetch("nyaa", "https://nyaa.si/a")
-            gate.fetch("nyaa", "https://nyaa.si/b")
-            with self.assertRaises(SL.SourceError) as ctx:
-                gate.fetch("nyaa", "https://nyaa.si/c")
-        self.assertEqual(len(calls), 2)
-        self.assertEqual(ctx.exception.message, "skipped_budget")
-        self.assertFalse(ctx.exception.fatal)
-        self.assertTrue(gate.is_dead("nyaa"))
-        self.assertEqual(gate.skip_reason("nyaa"), "skipped_budget")
-        stats, _cooldowns = gate.snapshot()
-        self.assertEqual(stats["nyaa"]["requests"], 2)
-        self.assertEqual(stats["nyaa"]["skipped_budget"], 1)
-
-        # A fresh gate (= next run) gets its own budget again.
-        gate2, _c2, _s2 = self._gate(run_budgets={"nyaa": 2})
-        with mock.patch("urllib.request.urlopen", fake_open):
-            gate2.fetch("nyaa", "https://nyaa.si/a")
-        self.assertEqual(gate2.skip_reason("nyaa"), "")
-
-    def test_budget_lease_lets_admitted_work_exceed_budget(self):
-        gate, _clock, _sleeps = self._gate(
-            run_budgets={"bilibili": 20})
-        # First work was admitted before exhaustion: it may run 25 requests.
-        with gate.budget_lease("bilibili"):
-            for i in range(25):
-                gate.request("bilibili", lambda i=i: i)
-        stats, _cooldowns = gate.snapshot()
-        self.assertEqual(stats["bilibili"]["requests"], 25)
-        self.assertEqual(stats["bilibili"]["skipped_budget"], 0)
-        # Next work is not admitted and is deferred without issuing a request.
-        with self.assertRaises(SL.SourceError) as ctx:
-            gate.request("bilibili", lambda: None)
-        self.assertEqual(ctx.exception.message, "skipped_budget")
-        self.assertFalse(ctx.exception.fatal)
-        stats, _cooldowns = gate.snapshot()
-        self.assertEqual(stats["bilibili"]["requests"], 25)
-        self.assertEqual(stats["bilibili"]["skipped_budget"], 1)
-        # The lease is per simulation thread, but budget state is global.
-        self.assertTrue(gate.budget_exhausted("bilibili"))
-        self.assertEqual(gate.skip_reason("bilibili"), "skipped_budget")
+            per_run * 12 * (SB.CYCLE_MAX_AGE / 86400), 4330 * 30)
 
     def test_blocked_and_circuit_breaker(self):
         gate, _clock, _sleeps = self._gate()
@@ -634,35 +537,34 @@ class ErrorContractTests(unittest.TestCase):
         finally:
             BS.set_gate(None)
 
-    def test_bilibili_skips_collect_when_budget_exhausted(self):
+    def test_bilibili_skips_collect_when_cooling(self):
         gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0,
-                              run_budgets={"bilibili": 0},
                               now_fn=lambda: 1000.0)
-        self.assertEqual(gate.skip_reason("bilibili"), "skipped_budget")
+        gate.note_blocked("bilibili", BS.BILI_BLOCKED_COOLDOWN)
+        self.assertEqual(gate.skip_reason("bilibili"), "skipped_cooldown")
         found, errors = BS.collect_for_work(
             {"id": "w", "title": "作品", "seasons": [{"season": 1,
              "episodes": [{"ep": 1}]}]},
             aliases=["作品"], wanted={(1, 1)}, gate=gate)
         self.assertEqual(found, {})
-        self.assertEqual(errors, ["bilibili: skipped_budget"])
+        self.assertEqual(errors, ["bilibili: skipped_cooldown"])
         stats, _cooldowns = gate.snapshot()
-        self.assertEqual(stats["bilibili"]["skipped_budget"], 1)
+        self.assertEqual(stats["bilibili"]["skipped_cooldown"], 1)
 
-    def test_bilibili_work_within_lease_can_exceed_budget(self):
+    def test_bilibili_work_over_20_requests_completes_without_budget(self):
         clock = {"t": 0.0}
 
         def sleep(sec):
             clock["t"] += sec
 
         gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0,
-                              run_budgets={"bilibili": 1},
                               clock=lambda: clock["t"], sleep=sleep,
                               now_fn=lambda: 1000.0)
         calls = []
 
         def fake_season(cookies, titles, declared, work_seasons=None,
                         errors=None):
-            for _ in range(3):
+            for _ in range(25):
                 calls.append(gate.request("bilibili", lambda: "ok"))
             return []
 
@@ -673,20 +575,21 @@ class ErrorContractTests(unittest.TestCase):
              mock.patch.object(BS, "search_videos", return_value=[]):
             found, errors = BS.collect_for_work(
                 work, aliases=["作品"], wanted={(1, 1)}, gate=gate)
-        self.assertEqual(len(calls), 3)
+        self.assertEqual(len(calls), 25)
         self.assertEqual(found, {})
         self.assertEqual(errors, [])
-        # Budget was 1, yet the admitted work completed all 3 requests.
         stats, _cooldowns = gate.snapshot()
-        self.assertEqual(stats["bilibili"]["requests"], 3)
-        # A later work starts fresh and is skipped, not truncated mid-way.
+        self.assertEqual(stats["bilibili"]["requests"], 25)
+        # A second work is not blocked either: max-minutes is the only cutoff.
         with mock.patch.object(BS, "_season_candidates",
-                               side_effect=fake_season):
+                               side_effect=fake_season), \
+             mock.patch.object(BS, "search_videos", return_value=[]):
             found2, errors2 = BS.collect_for_work(
                 work, aliases=["作品"], wanted={(1, 1)}, gate=gate)
-        self.assertEqual(found2, {})
-        self.assertEqual(errors2, ["bilibili: skipped_budget"])
-        self.assertEqual(len(calls), 3)
+        self.assertEqual(len(calls), 50)
+        self.assertEqual(errors2, [])
+        stats, _cooldowns = gate.snapshot()
+        self.assertEqual(stats["bilibili"]["requests"], 50)
 
     def test_get_json_preserves_skip_marker(self):
         gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0,
@@ -696,10 +599,10 @@ class ErrorContractTests(unittest.TestCase):
             with mock.patch.object(
                     gate, "fetch",
                     side_effect=SL.SourceError(
-                        "bilibili", "skipped_budget", fatal=False)):
+                        "bilibili", "skipped_cooldown", fatal=False)):
                 with self.assertRaises(RuntimeError) as ctx:
                     BS._get_json(BS.SEASON + "?season_id=1", "")
-            self.assertEqual(str(ctx.exception), "skipped_budget")
+            self.assertEqual(str(ctx.exception), "skipped_cooldown")
         finally:
             BS.set_gate(None)
 
@@ -725,7 +628,7 @@ class ErrorContractTests(unittest.TestCase):
 
             def fake_mikan(aliases, year, errors=None, gate=None):
                 if errors is not None:
-                    errors.append("mikan_cn: skipped_budget")
+                    errors.append("mikan_cn: skipped_cooldown")
                 return []
 
             with mock.patch.object(VS, "_mikan_bangumi_items",
@@ -734,7 +637,7 @@ class ErrorContractTests(unittest.TestCase):
                     Path(temp), work, {(1, 1): "e"}, VS.search,
                     site_health=health, sites=["mikan_cn"])
             self.assertEqual(found2, {})
-            self.assertIn("mikan_cn: skipped_budget", errors2)
+            self.assertIn("mikan_cn: skipped_cooldown", errors2)
             self.assertEqual(health._fatal, {})
             self.assertEqual(health.dead, set())
 
@@ -743,15 +646,15 @@ class ErrorContractTests(unittest.TestCase):
             health2.record_fatal("bilibili")
             found3, errors3 = VS.collect_work(
                 Path(temp), work, {(1, 1): "e"},
-                bilibili_fn=lambda *a: ({}, ["bilibili: skipped_budget"]),
+                bilibili_fn=lambda *a: ({}, ["bilibili: skipped_cooldown"]),
                 site_health=health2, sites=["bilibili"])
             self.assertEqual(found3, {})
-            self.assertEqual(errors3, ["bilibili: skipped_budget"])
+            self.assertEqual(errors3, ["bilibili: skipped_cooldown"])
             self.assertEqual(health2._fatal.get("bilibili"), 1)
 
     def test_top_level_skip_is_counted_in_gate_stats(self):
         gate = SL.RequestGate(min_intervals={"nyaa": 0}, jitter=0,
-                              run_budgets={"nyaa": 0},
+                              cooldowns={"nyaa": 2000.0},
                               now_fn=lambda: 1000.0)
         with tempfile.TemporaryDirectory() as temp:
             work = self._mini_work(temp)
@@ -767,12 +670,12 @@ class ErrorContractTests(unittest.TestCase):
                 site_health=gate, sites=["nyaa"])
         self.assertEqual(found, {})
         self.assertEqual(calls, [])
-        self.assertEqual(errors, ["nyaa: skipped_budget"])
+        self.assertEqual(errors, ["nyaa: skipped_cooldown"])
         stats, _cooldowns = gate.snapshot()
-        self.assertEqual(stats["nyaa"]["skipped_budget"], 1)
+        self.assertEqual(stats["nyaa"]["skipped_cooldown"], 1)
         self.assertEqual(stats["nyaa"]["requests"], 0)
 
-    def test_end_to_end_report_counts_skipped_budget(self):
+    def test_end_to_end_report_counts_skipped_cooldown(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         works = [
@@ -784,35 +687,30 @@ class ErrorContractTests(unittest.TestCase):
             _strm("动漫/2024年-冬季番/B", 1, 1): "p",
         }
         root = _make_root(temp.name, works, files)
-        clock = {"t": 0.0}
-
-        def sleep(sec):
-            clock["t"] += sec
-
         gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0,
-                              run_budgets={"bilibili": 1},
-                              clock=lambda: clock["t"], sleep=sleep,
+                              cooldowns={"bilibili": 1_700_001_800.0},
                               now_fn=lambda: 1_700_000_000.0)
 
         def fake(root_, work, targets, active, g):
-            try:
-                g.request("bilibili", lambda: {"ok": True})
-            except SL.SourceError as exc:
-                return {}, [f"bilibili: {exc.message}"], {}
+            if g.is_dead("bilibili"):
+                reason = g.skip_reason("bilibili") or "skipped_dead_host"
+                g.note_skip("bilibili", reason)
+                return {}, [f"bilibili: {reason}"], {}
             return {}, [], {"bilibili": 1}
 
-        report, _state = SB.run(
+        report, state = SB.run(
             root, limit=2, only_years=("2024",), now=1_700_000_000.0,
             apply=True, collect_fn=fake, sources=("bilibili",), workers=1,
             gate=gate)
-        self.assertEqual(report["run"]["deferred_budget"], 1)
-        self.assertEqual(report["run"]["deferred"], 1)
-        self.assertEqual(report["run"]["partial"], 0)
-        self.assertEqual(report["run"]["ok"], 1)
+        self.assertEqual(report["run"]["deferred_cooldown"], 2)
+        self.assertEqual(report["run"]["partial"], 2)
+        self.assertEqual(report["run"]["attempted"], 2)
+        self.assertEqual(state["works"]["w1"]["status"], "partial")
+        self.assertEqual(state["works"]["w1"]["attempts"], 0)
         bili = report["sources"]["bilibili"]
-        self.assertEqual(bili["requests"], 1)
-        self.assertEqual(bili["skipped_budget"], 1)
-        self.assertTrue(bili["cooldown_until"] == "")
+        self.assertEqual(bili["requests"], 0)
+        self.assertEqual(bili["skipped_cooldown"], 2)
+        self.assertEqual(bili["cooldown_until"], "2023-11-14T22:43:20Z")
 
 
 class OutboxMergeTests(unittest.TestCase):
