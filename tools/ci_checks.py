@@ -716,6 +716,7 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2023/动漫/2023年-秋季番/风雪山神庙 (2023) (2023)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 736786 (风雪山神庙 (2023)); retained as an unresolved mapping.",
     "万界仙踪": "No unique TMDB TV series ID is verified across Bangumi seasons 7 and 8; retained as an unresolved mapping.",
     "寻灵大冒险": "No unique TMDB TV series ID is verified across Bangumi seasons 2 and 3; retained as an unresolved mapping.",
+    "香肠派对": "No unique TMDB TV series ID is verified across these existing Bangumi season records; retain the shared unresolved mapping until a canonical ID is confirmed.",
 }
 
 def is_anime_series_path(path: str) -> bool:
