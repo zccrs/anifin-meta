@@ -1,5 +1,5 @@
 {
-  "count": 26,
+  "count": 29,
   "entries": [
     {
       "actors": 18,
@@ -234,11 +234,38 @@
       "subject_id": 385317,
       "with_image": 7,
       "work_id": "09a5cd8288e1"
+    },
+    {
+      "actors": 11,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2017年-春季番/雏子的笔记 (2017)/cast.json",
+      "source": "bangumi",
+      "subject_id": 190907,
+      "with_image": 11,
+      "work_id": "0f60fa580e21"
+    },
+    {
+      "actors": 16,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2017年-夏季番/妖怪公寓的优雅日常 (2017)/cast.json",
+      "source": "bangumi",
+      "subject_id": 211802,
+      "with_image": 16,
+      "work_id": "0f9f2e408c14"
+    },
+    {
+      "actors": 18,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2014年-冬季番/摸索吧！部活剧 再来一个 (2014)/cast.json",
+      "source": "bangumi",
+      "subject_id": 91987,
+      "with_image": 18,
+      "work_id": "0ffb0fba9e91"
     }
   ],
   "kind": "bangumi_cast",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
