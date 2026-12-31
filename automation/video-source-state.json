@@ -2461,12 +2461,12 @@
     "0ec395887dbc": {
       "attempts": 0,
       "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798670314,
-      "last_refresh": 1798670314,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1798691914
+      "retry_after": 1798782569
     },
     "0f2d9e161f9e": {
       "errors": [],
@@ -4788,17 +4788,19 @@
       "retry_after": 1798212612
     },
     "1d12676692e2": {
-      "attempts": 6,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "attempts": 7,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
           1
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "1d57951a0d1b": {
       "errors": [],
@@ -5174,11 +5176,12 @@
     "1f922d2e6f58": {
       "attempts": 0,
       "errors": [
-        "anibt: HTTP 404"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798743338,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1798764938
+      "retry_after": 1798782569
     },
     "1f958fbeff05": {
       "attempts": 4,
@@ -6787,15 +6790,13 @@
       "retry_after": 1798209012
     },
     "23c5fcb254e0": {
-      "attempts": 7,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "attempts": 0,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
-        [
-          1,
-          1
-        ],
         [
           1,
           2
@@ -6805,7 +6806,7 @@
           3
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "23cbb95fb684": {
       "errors": [
@@ -7655,11 +7656,12 @@
     },
     "270e0ffa591d": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798743338,
-      "last_refresh": 1798743338,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
       "missing": [],
-      "retry_after": 1798764938
+      "retry_after": 1798782569
     },
     "271a7b242a56": {
       "attempts": 3,
@@ -12596,16 +12598,18 @@
     },
     "3f1f83c81491": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           3,
           16
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "3f1f9cb6e69d": {
       "attempts": 3,
@@ -13211,11 +13215,13 @@
     },
     "411eae8b8a50": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "413d0aec586a": {
       "attempts": 3,
@@ -16381,10 +16387,9 @@
     "500f8b45666e": {
       "attempts": 0,
       "errors": [
-        "anibt: HTTP 404"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798743338,
-      "last_refresh": 1798743338,
+      "last_attempt": 1798760969,
       "missing": [
         [
           1,
@@ -16395,7 +16400,7 @@
           27
         ]
       ],
-      "retry_after": 1798764938
+      "retry_after": 1798782569
     },
     "50723be1c15e": {
       "attempts": 7,
@@ -17000,11 +17005,14 @@
     "523bede378be": {
       "attempts": 0,
       "errors": [
-        "anibt: HTTP 404"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798743338,
-      "last_refresh": 1798743338,
+      "last_attempt": 1798760969,
       "missing": [
+        [
+          1,
+          1
+        ],
         [
           1,
           2
@@ -17066,7 +17074,7 @@
           25
         ]
       ],
-      "retry_after": 1798764938
+      "retry_after": 1798782569
     },
     "5244243761c8": {
       "errors": [],
@@ -17984,17 +17992,19 @@
       "retry_after": 1798053312
     },
     "55bbd082d895": {
-      "attempts": 6,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "attempts": 7,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
           1
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "56073e5d14e6": {
       "attempts": 0,
@@ -19847,11 +19857,13 @@
     },
     "5ee192601f9d": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "5f2a2e57ee9f": {
       "errors": [
@@ -20274,11 +20286,18 @@
     },
     "615679b7ad53": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
-      "missing": [],
-      "retry_after": 1799266946
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
+      "missing": [
+        [
+          1,
+          1
+        ]
+      ],
+      "retry_after": 1798782569
     },
     "61914f0e1489": {
       "attempts": 3,
@@ -22704,12 +22723,12 @@
     "6a4bc2338a8e": {
       "attempts": 0,
       "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798670314,
-      "last_refresh": 1798670314,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1798691914
+      "retry_after": 1798782569
     },
     "6af1b17370b1": {
       "attempts": 3,
@@ -22732,19 +22751,19 @@
       "retry_after": 1798205412
     },
     "6b44ff9f6b2f": {
-      "attempts": 1,
+      "attempts": 0,
       "errors": [
-        "anibt: HTTP 404",
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798740355,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
           3
         ]
       ],
-      "retry_after": 1798761955
+      "retry_after": 1798782569
     },
     "6b96770e5519": {
       "errors": [
@@ -22864,10 +22883,12 @@
       "retry_after": 1798021812
     },
     "6d9f3417b9f0": {
-      "attempts": 7,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "attempts": 8,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
@@ -22886,7 +22907,7 @@
           4
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "6dc6d66c875a": {
       "attempts": 0,
@@ -24861,6 +24882,121 @@
         ]
       ],
       "retry_after": 1797920436
+    },
+    "766733a6fbf6": {
+      "attempts": 1,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
+      "missing": [
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          4,
+          25
+        ],
+        [
+          4,
+          26
+        ]
+      ],
+      "retry_after": 1798782569
     },
     "766a49c00cb9": {
       "errors": [
@@ -30431,9 +30567,12 @@
     },
     "949ebcf899d2": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
@@ -30460,7 +30599,7 @@
           30
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "94bbc1980fc8": {
       "attempts": 3,
@@ -30579,12 +30718,12 @@
     "950e63632237": {
       "attempts": 0,
       "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798670314,
-      "last_refresh": 1798670314,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1798691914
+      "retry_after": 1798782569
     },
     "9533b90a9333": {
       "attempts": 4,
@@ -31327,11 +31466,13 @@
     },
     "998816ef76f8": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "999dcab71384": {
       "errors": [
@@ -34512,12 +34653,11 @@
     "a696a6a94652": {
       "attempts": 0,
       "errors": [
-        "anibt: HTTP 404"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798743338,
-      "last_refresh": 1798743338,
+      "last_attempt": 1798760969,
       "missing": [],
-      "retry_after": 1798764938
+      "retry_after": 1798782569
     },
     "a69ac4095136": {
       "errors": [
@@ -34691,9 +34831,12 @@
     },
     "a7c2d6ee1e97": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
@@ -34712,7 +34855,7 @@
           26
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "a7c7905bca4d": {
       "attempts": 3,
@@ -34858,12 +35001,12 @@
     "a88e576f012c": {
       "attempts": 0,
       "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798670314,
-      "last_refresh": 1798670314,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1798691914
+      "retry_after": 1798782569
     },
     "a9133d5e9e61": {
       "attempts": 4,
@@ -38979,11 +39122,13 @@
     },
     "bb3de9b0acc4": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "bba71e05e5f5": {
       "errors": [
@@ -42211,11 +42356,14 @@
     },
     "c86d1be275ae": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "c8e2ef23fd2d": {
       "attempts": 3,
@@ -45652,12 +45800,13 @@
     "d6f1f3c974bf": {
       "attempts": 0,
       "errors": [
-        "dmhy: HTTPError"
+        "anibt: skipped_dead_host",
+        "dmhy: HTTP 400"
       ],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [],
-      "retry_after": 1798683746
+      "retry_after": 1798782569
     },
     "d724ac5fc7d5": {
       "attempts": 2,
@@ -46675,11 +46824,12 @@
       "retry_after": 1798200012
     },
     "d9b921e6febd": {
-      "attempts": 1,
+      "attempts": 0,
       "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "anibt: skipped_dead_host"
       ],
-      "last_attempt": 1798740355,
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
@@ -46699,14 +46849,34 @@
         ],
         [
           1,
+          5
+        ],
+        [
+          1,
           7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
         ],
         [
           1,
           12
         ]
       ],
-      "retry_after": 1798761955
+      "retry_after": 1798782569
     },
     "d9cbab6d8878": {
       "errors": [
@@ -49486,9 +49656,12 @@
     },
     "e3aae26d111f": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: HTTP 404",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           1,
@@ -49536,6 +49709,10 @@
         ],
         [
           1,
+          19
+        ],
+        [
+          1,
           20
         ],
         [
@@ -49555,7 +49732,7 @@
           24
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "e3c243aa2e5a": {
       "attempts": 3,
@@ -50083,9 +50260,12 @@
     },
     "e5bbf4e96c27": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "errors": [
+        "anibt: skipped_dead_host",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
         [
           7,
@@ -50136,7 +50316,7 @@
           24
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "e5e2c0313fc4": {
       "attempts": 3,
@@ -51262,11 +51442,30 @@
       "retry_after": 1799284411
     },
     "ec7338cbcb70": {
-      "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798662146,
-      "last_refresh": 1798662146,
+      "attempts": 1,
+      "errors": [
+        "anibt: skipped_dead_host",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
       "missing": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
         [
           1,
           5
@@ -51300,7 +51499,7 @@
           12
         ]
       ],
-      "retry_after": 1799266946
+      "retry_after": 1798782569
     },
     "ec7552f0fa2e": {
       "errors": [
@@ -54316,6 +54515,197 @@
         ]
       ],
       "retry_after": 1798209012
+    },
+    "fb627ed3e130": {
+      "attempts": 1,
+      "errors": [
+        "anibt: skipped_dead_host"
+      ],
+      "last_attempt": 1798760969,
+      "last_refresh": 1798760969,
+      "missing": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          16
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          18
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          22
+        ],
+        [
+          1,
+          23
+        ],
+        [
+          1,
+          24
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          26
+        ],
+        [
+          1,
+          27
+        ],
+        [
+          1,
+          28
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          1,
+          31
+        ],
+        [
+          1,
+          32
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          34
+        ],
+        [
+          1,
+          35
+        ],
+        [
+          1,
+          36
+        ],
+        [
+          1,
+          37
+        ],
+        [
+          1,
+          38
+        ],
+        [
+          1,
+          39
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          1,
+          41
+        ],
+        [
+          1,
+          42
+        ],
+        [
+          1,
+          43
+        ],
+        [
+          1,
+          44
+        ],
+        [
+          1,
+          45
+        ]
+      ],
+      "retry_after": 1798782569
     },
     "fb7a05215fb1": {
       "errors": [
