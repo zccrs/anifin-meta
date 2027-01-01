@@ -480,6 +480,8 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2022/动漫/2022年-秋季番/小蓝和他的朋友 (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 402198 (小蓝和他的朋友); retain this unresolved mapping in the allowlist.",
     "path:动漫/2022年-秋季番/黄金神威 小剧场 第四季 (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 403801 (黄金神威 小剧场 第四季); retain this unresolved mapping in the allowlist.",
     "path:meta/2022/动漫/2022年-秋季番/黄金神威 小剧场 第四季 (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 403801 (黄金神威 小剧场 第四季); retain this unresolved mapping in the allowlist.",
+    "path:动漫/2018年-秋季番/黄金神威 小剧场 第二季 (2018)/tvshow.nfo": "Standalone Golden Kamuy short (Bangumi 267437); no verified shared TMDB TV-series ID; retain unresolved mapping in the allowlist.",
+    "path:meta/2018/动漫/2018年-秋季番/黄金神威 小剧场 第二季 (2018)/tvshow.nfo": "Standalone Golden Kamuy short (Bangumi 267437); no verified shared TMDB TV-series ID; retain unresolved mapping in the allowlist.",
     "path:动漫/2022年-秋季番/1000万回ハグなんだ (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 404617 (1000万回ハグなんだ); retain this unresolved mapping in the allowlist.",
     "path:meta/2022/动漫/2022年-秋季番/1000万回ハグなんだ (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 404617 (1000万回ハグなんだ); retain this unresolved mapping in the allowlist.",
     "path:动漫/2022年-秋季番/赛马娘 PAKA☆AGE↑MIX (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 406283 (赛马娘 PAKA☆AGE↑MIX); retain this unresolved mapping in the allowlist.",
@@ -1507,12 +1509,11 @@ class Checks:
                     continue
             known = set(season_pages)
             if int(season) not in known:
-                message = (f"{rec['path']}: season_number {season} is absent from TMDB seasons "
-                           f"{sorted(known)} for series {tid}")
-                if not self._changed_only or not self._changed(rec["path"]):
-                    self.warn(message)
-                else:
-                    self.error(message)
+                # tmdb_pages.jsonl is a partial local snapshot; absence is not
+                # proof of a wrong season. Only date-inferred conflicts above
+                # are authoritative errors.
+                self.warn(f"{rec['path']}: season_number {season} is absent from TMDB seasons "
+                          f"{sorted(known)} for series {tid}")
 
     def _check_western_anime(self, cat: dict) -> None:
         """Detect missing/misnumbered western (欧美) works and episodes."""
@@ -1563,10 +1564,12 @@ class Checks:
             base = subprocess.run(["git", "rev-parse", "--verify", "HEAD^"], cwd=self.root,
                                   capture_output=True, text=True, check=False)
             if base.returncode == 0:
-                result = subprocess.run(["git", "diff", "--name-only", "HEAD^", "HEAD", "--", rel], cwd=self.root,
+                result = subprocess.run(["git", "-c", "core.quotepath=false", "diff",
+                                         "--name-only", "HEAD^", "HEAD"], cwd=self.root,
                                         capture_output=True, text=True, check=False)
             else:
-                result = subprocess.run(["git", "show", "--format=", "--name-only", "HEAD", "--", rel], cwd=self.root,
+                result = subprocess.run(["git", "-c", "core.quotepath=false", "show",
+                                         "--format=", "--name-only", "HEAD"], cwd=self.root,
                                         capture_output=True, text=True, check=False)
             self._changed_files = set(result.stdout.splitlines())
         except OSError:

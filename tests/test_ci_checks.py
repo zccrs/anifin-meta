@@ -161,17 +161,44 @@ class SeriesChecksTest(unittest.TestCase):
         ])
         self.assertTrue(any("duplicate season_number 2" in error for error in checks.errors))
 
-    def test_tmdb_page_season_mismatch_is_error(self):
+    def test_tmdb_partial_snapshot_absent_season_warns_only(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / "tmdb_pages.jsonl").write_text(
-                '{"key":"123|4","tid":"123","sn":4,"eps":[]}\n', encoding="utf-8")
+                '{"key":"76757|1","tid":"76757","sn":1,"eps":[]}\n'
+                '{"key":"76757|4","tid":"76757","sn":4,"eps":[]}\n'
+                '{"key":"76757|5","tid":"76757","sn":5,"eps":[]}\n', encoding="utf-8")
             checks = ci_checks.Checks(root)
             checks._changed_only = True
-            checks._changed_files = {"a/tvshow.nfo"}
-            checks._check_tmdb_seasons([{"path": "a/tvshow.nfo", "tmdb_id": "123",
-                                         "catalog_season": 5, "season_number": "5"}])
-            self.assertTrue(any("absent from TMDB seasons [4]" in error for error in checks.errors))
+            path = "动漫/2018年-秋季番/黄金神威 小剧场 第二季 (2018)/tvshow.nfo"
+            checks._changed_files = {path}
+            checks._check_tmdb_seasons([{"path": path, "tmdb_id": "76757",
+                                         "catalog_season": 2, "season_number": "2"}])
+            self.assertFalse(checks.errors)
+            self.assertTrue(any("absent from TMDB seasons [1, 4, 5]" in warning
+                                for warning in checks.warnings))
+
+    def test_tmdb_season_conflict_parses_catalog_iso_and_tmdb_chinese_dates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            row = {"key": "123|5", "tid": "123", "sn": 5, "eps": [
+                {"ep": 1, "date": "2026 年 01 月 05 日"},
+                {"ep": 2, "date": "2026 年 01 月 12 日"},
+            ]}
+            (root / "tmdb_pages.jsonl").write_text(
+                json.dumps(row, ensure_ascii=False) + "\n", encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks._changed_only = True
+            path = "动漫/2026年-冬季番/作品 (2026)/tvshow.nfo"
+            checks._changed_files = {path}
+            checks._check_tmdb_seasons([{
+                "path": path, "tmdb_id": "123", "catalog_season": 4,
+                "season_number": "4",
+                "catalog_episode_dates": ["2026-01-05", "2026-01-12"],
+            }])
+            self.assertTrue(any("TMDB season 5 inferred from episode air dates" in error
+                                for error in checks.errors))
+            self.assertFalse(checks.warnings)
 
     def test_title_season_marker_with_no_series_fields_errors(self):
         checks = ci_checks.Checks(Path("."))
@@ -209,6 +236,64 @@ class SeriesChecksTest(unittest.TestCase):
         checks._check_series([{"path": "old/tvshow.nfo", "series_id": "", "series_title": "",
                                "season_number": "", "season_label": "", "title": "Unknown 第二季"}])
         self.assertFalse(checks.errors)
+
+    def test_changed_only_handles_chinese_paths_from_git(self):
+        rel = "动漫/2018年-秋季番/作品 第二季 (2018)/tvshow.nfo"
+        for commits in (1, 2):
+            with self.subTest(commits=commits), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                target = root / rel
+                target.parent.mkdir(parents=True)
+                target.write_text(
+                    "<tv><title>作品 第二季</title><year>2018</year><plot>plot</plot></tv>",
+                    encoding="utf-8")
+                def git(*args):
+                    subprocess.run(
+                        ["git", "-C", str(root), "-c", "core.quotepath=true",
+                         "-c", "user.name=test", "-c", "user.email=test@example.invalid",
+                         *args], check=True, capture_output=True, text=True)
+                git("init", "-q")
+                git("add", rel)
+                git("commit", "-q", "-m", "add")
+                if commits == 2:
+                    target.write_text(
+                        "<tv><title>作品 第二季</title><year>2018</year><plot>updated</plot></tv>",
+                        encoding="utf-8")
+                    git("add", rel)
+                    git("commit", "-q", "-m", "change")
+                checks = ci_checks.Checks(root)
+                self.assertFalse(checks._changed(
+                    "动漫/2018年-秋季番/未变更 (2018)/tvshow.nfo"))
+                self.assertTrue(checks._changed(rel))
+                checks = ci_checks.Checks(root)
+                checks._changed_only = True
+                checks._check_series([{"path": rel, "series_id": "", "series_title": "",
+                                       "season_number": "", "season_label": "",
+                                       "title": "作品 第二季"}])
+                self.assertTrue(any("title contains season marker" in error
+                                    for error in checks.errors))
+
+    def test_special_season_zero_allows_runaway_train_arc(self):
+        base = {"series_id": "tmdb:76757", "series_title": "黄金神威"}
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {**base, "path": "meta/2026/动漫/2026年-冬季番/黄金神威 最终章 (2026)/tvshow.nfo",
+             "season_number": "5", "season_label": "第五季", "title": "黄金神威 最终章"},
+            {**base, "path": "meta/2027/动漫/2027年-夏季番/黄金神威 最终章 暴走列車編 (2027)/tvshow.nfo",
+             "season_number": "0", "season_label": "暴走列車編",
+             "title": "黄金神威 最终章 暴走列車編"},
+        ])
+        self.assertFalse(checks.errors)
+
+        checks = ci_checks.Checks(Path("."))
+        checks._check_series([
+            {**base, "path": "a/tvshow.nfo", "season_number": "5",
+             "season_label": "第五季", "title": "黄金神威 最终章"},
+            {**base, "path": "b/tvshow.nfo", "season_number": "0",
+             "season_label": "最终章", "title": "黄金神威 最终章"},
+        ])
+        self.assertTrue(any("missing/invalid season_number" in error
+                            for error in checks.errors))
 
     def test_allowlisted_missing_title_season_fields_warns_with_reason(self):
         path = "legacy/tvshow.nfo"
