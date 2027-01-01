@@ -2575,9 +2575,10 @@ def main() -> int:
     if args.mode == "root":
         candidates = [p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]") if p.is_dir()]
         failed = False
-        for error in legacy_root_layout_errors(root):
+        legacy_errors = legacy_root_layout_errors(root)
+        for error in legacy_errors:
             print(f"::error::{error}")
-        failed |= bool(legacy_root_layout_errors(root))
+        failed |= bool(legacy_errors)
         quality_baseline = load_metadata_quality_baseline(root)
         for year in candidates:
             failed |= bool(Checks(year, quality_baseline, f"meta/{year.name}/")

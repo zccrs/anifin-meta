@@ -45,6 +45,9 @@ class WorkflowTests(unittest.TestCase):
             "airing.json",
             "tests/**",
             "automation/test_workflows.py",
+            "动漫/**",
+            "电影/**",
+            "电视剧/**",
         ):
             self.assertIn(f"'{path}'", ci)
 
