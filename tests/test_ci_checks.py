@@ -265,6 +265,71 @@ class SeriesChecksTest(unittest.TestCase):
                 self.assertEqual(episode_fields["season"], str(number))
 
 
+class ImdbConsistencyChecksTest(unittest.TestCase):
+    def _root(self, catalog_imdb="", nfo_imdb="", unique_imdb=None):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        show = root / "Show"
+        show.mkdir()
+        parts = ["<tv><title>Show</title><year>2026</year><plot>plot</plot>"]
+        if nfo_imdb:
+            parts.append(f"<imdbid>{nfo_imdb}</imdbid>")
+        for value in unique_imdb if unique_imdb is not None else (
+                [nfo_imdb] if nfo_imdb else []):
+            parts.append(f'<uniqueid type="imdb">{value}</uniqueid>')
+        parts.append("</tv>")
+        (show / "tvshow.nfo").write_text("".join(parts), encoding="utf-8")
+        catalog = {"works": [{"id": "abc", "path": "Show", "title": "Show",
+                              "year": "2026", "imdb": catalog_imdb}]}
+        (root / "catalog.json.gz").write_bytes(
+            gzip.compress(json.dumps(catalog).encode()))
+        return root
+
+    def test_matching_imdb_passes(self):
+        checks = ci_checks.Checks(self._root("tt1234567", "tt1234567"))
+        self.assertEqual(checks.run("meta", False), 0)
+        self.assertFalse(checks.errors)
+
+    def test_nfo_imdb_must_match_catalog(self):
+        checks = ci_checks.Checks(self._root("", "tt1234567"))
+        self.assertEqual(checks.run("meta", False), 1)
+        self.assertTrue(any("does not match catalog value" in e for e in checks.errors))
+
+    def test_nfo_uniqueid_must_match_imdbid(self):
+        checks = ci_checks.Checks(self._root("tt1234567", "tt1234567", ["tt7654321"]))
+        self.assertEqual(checks.run("meta", False), 1)
+        self.assertTrue(any("does not match <imdbid>" in e for e in checks.errors))
+
+    def test_invalid_imdb_format_errors(self):
+        checks = ci_checks.Checks(self._root("", "nm123", ["nm123"]))
+        self.assertEqual(checks.run("meta", False), 1)
+        self.assertTrue(any("must match tt<digits>" in e for e in checks.errors))
+
+    def test_2025_three_works_have_no_stale_imdb(self):
+        root = Path(__file__).parents[1] / "meta" / "2025"
+        rels = [
+            "动漫/2025年-春季番/そろ谷のけいばっち シーズン2 (2025)",
+            "动漫/2025年-春季番/师兄啊师兄 年番2 (2025)",
+            "动漫/2025年-春季番/葬送的芙莉莲 ～●●的魔法～2期 (2025)",
+        ]
+        catalog = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+        by_path = {str(w.get("path") or "").strip("/"): w for w in catalog["works"]}
+        for rel in rels:
+            with self.subTest(work=rel):
+                self.assertIn(rel, by_path)
+                self.assertEqual(str(by_path[rel].get("imdb") or "").strip(), "")
+                tree = ET.parse(root / rel / "tvshow.nfo")
+                fields = {node.tag.lower(): (node.text or "").strip()
+                          for node in tree.getroot().iter()}
+                self.assertEqual(fields.get("imdbid", ""), "")
+                unique = [(node.text or "").strip()
+                          for node in tree.getroot().iter()
+                          if node.tag.lower() == "uniqueid"
+                          and (node.attrib.get("type") or "").lower() == "imdb"]
+                self.assertEqual(unique, [])
+
+
 class SeasonCoverageWarningsTest(unittest.TestCase):
     TODAY = dt.date(2026, 12, 31)
 

@@ -34,6 +34,7 @@ EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
 EPISODE_SEASON = re.compile(r" - S(\d{2})E(\d{2,3})\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
 WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
+IMDB_ID = re.compile(r"^tt\d{6,10}$")
 PART_OR_SPECIAL = re.compile(r"(?:第\s*[一二三四五六七八九十\d]+\s*部(?:分)?|part\s*\d+|上篇|下篇|上部|下部|NHK|序章|EXTRA|额外|えくすとら|(?:秘境|妖剑)篇|特别篇|特別編|ミニアニメ)", re.IGNORECASE)
 SEASON_LABEL_NUMBER = re.compile(r"第\s*([0-9一二三四五六七八九十]+)\s*季")
 TITLE_SEASON_HINT = re.compile(r"(?:第\s*[0-9一二三四五六七八九十]+\s*(?:季|期|部分)|\bSeason\s*\d+\b|\bS\d{1,2}\b)", re.IGNORECASE)
@@ -1062,6 +1063,9 @@ class Checks:
             if rel in paths:
                 self.error(f"{p}: duplicate work path {rel}")
             paths.add(rel)
+            imdb = str(work.get("imdb") or "").strip()
+            if imdb and not IMDB_ID.fullmatch(imdb):
+                self.error(f"{p}: works[{i}] invalid imdb {imdb!r}")
             self.catalog_works.append(work)
             if rel and not (self.root / rel).is_dir():
                 self.error(f"{p}: work path does not exist: {rel}")
@@ -1113,6 +1117,24 @@ class Checks:
                                          if str(w.get("path") or "").strip("/") == nfo_dir), None)
                     if catalog_work and catalog_work.get("tmdb") and not fields.get("tmdbid"):
                         self.error(f"{rel}: catalog has TMDB id but NFO is missing <tmdbid>")
+                    imdb_tag = fields.get("imdbid", "")
+                    imdb_unique = [(node.text or "").strip()
+                                   for node in tree.getroot().iter()
+                                   if node.tag.lower() == "uniqueid"
+                                   and (node.attrib.get("type") or "").lower() == "imdb"]
+                    if imdb_tag and not IMDB_ID.fullmatch(imdb_tag):
+                        self.error(f"{rel}: <imdbid> must match tt<digits>")
+                    for value in imdb_unique:
+                        if value and not IMDB_ID.fullmatch(value):
+                            self.error(f"{rel}: <uniqueid type=\"imdb\"> must match tt<digits>")
+                    if imdb_unique and not imdb_tag:
+                        self.error(f"{rel}: <uniqueid type=\"imdb\"> is present but <imdbid> is missing")
+                    elif imdb_tag and imdb_unique and imdb_unique != [imdb_tag]:
+                        self.error(f"{rel}: <uniqueid type=\"imdb\"> {imdb_unique!r} does not match <imdbid> {imdb_tag!r}")
+                    if catalog_work is not None and imdb_tag:
+                        catalog_imdb = str(catalog_work.get("imdb") or "").strip()
+                        if catalog_imdb != imdb_tag:
+                            self.error(f"{rel}: <imdbid> {imdb_tag!r} does not match catalog value {catalog_imdb!r}")
                     if p.name == "tvshow.nfo" and catalog_work:
                         for key in ("season_number", "season_label"):
                             nfo_value = fields.get(key, "")
