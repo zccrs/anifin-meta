@@ -481,11 +481,91 @@ class MetadataQualityChecksTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             episode = self._episode_fixture(root)
-            checks = ci_checks.Checks(root / "meta" / "2027")
+            checks = ci_checks.Checks(root / "meta" / "2027", {})
             checks._changed_files = {episode.relative_to(root / "meta" / "2027").as_posix()}
             checks.run("media", changed_only=True)
             self.assertTrue(any("翻译疑似未完成 (title)" in error for error in checks.errors))
             self.assertTrue(any("missing required <episode>" in error for error in checks.errors))
+
+    def test_annual_mode_without_root_baseline_skips_quality_checks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            episode = self._episode_fixture(root)
+            year_root = root / "meta" / "2027"
+            checks = ci_checks.Checks(year_root)
+            checks._changed_files = {episode.relative_to(year_root).as_posix()}
+            checks.run("media", changed_only=True)
+            self.assertFalse(any("翻译疑似未完成" in error for error in checks.errors))
+            self.assertFalse(any("missing required <episode>" in error for error in checks.errors))
+
+    def test_annual_mode_resolves_meta_prefixed_quality_baseline_keys(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            year_root = root / "meta" / "2027"
+            rel = "动漫/2027年-冬季番/作品 (2027)/Season 01/作品 - S01E01.nfo"
+            episode = year_root / rel
+            episode.parent.mkdir(parents=True)
+            episode.write_text(
+                "<episodedetails><title>English Only Title</title><episode>1</episode></episodedetails>",
+                encoding="utf-8",
+            )
+            digest = ci_checks.hashlib.sha256(b"English Only Title").hexdigest()
+            baseline = {f"meta/2027/{rel}::title": {"sha256": digest}}
+            checks = ci_checks.Checks(year_root, baseline, "")
+            checks._changed_files = {rel}
+            checks.run("media", changed_only=True)
+            self.assertFalse(any("翻译疑似未完成" in error for error in checks.errors))
+
+    def test_shallow_clone_changed_only_deepens_parent_commit(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            work = base / "work"
+            work.mkdir()
+            rel = "动漫/2027年-冬季番/作品 (2027)"
+            nfo = work / rel / "tvshow.nfo"
+            nfo.parent.mkdir(parents=True)
+            nfo.write_text(
+                "<tv><title>作品 第一季</title><year>2027</year><plot>plot</plot></tv>",
+                encoding="utf-8",
+            )
+            (work / "catalog.json.gz").write_bytes(gzip.compress(json.dumps({
+                "works": [{"id": "w1", "title": "作品 第一季", "year": "2027",
+                           "path": rel, "seasons": []}],
+            }, ensure_ascii=False).encode("utf-8")))
+
+            def git(repo, *args):
+                subprocess.run(
+                    ["git", "-C", str(repo), "-c", "user.name=test",
+                     "-c", "user.email=test@example.invalid", *args],
+                    check=True, capture_output=True, text=True)
+
+            git(work, "init", "-q")
+            git(work, "add", "-A")
+            git(work, "commit", "-q", "-m", "parent with legacy gap")
+            sidecar = work / rel / "Season 01" / "作品 - S01E01.sources.json"
+            sidecar.parent.mkdir(parents=True)
+            sidecar.write_text(json.dumps({
+                "schema": 1, "season": 1, "episode": 1,
+                "default_index": 0, "sources": [],
+            }), encoding="utf-8")
+            git(work, "add", "-A")
+            git(work, "commit", "-q", "-m", "child adds sources sidecar")
+            bare = base / "remote.git"
+            subprocess.run(["git", "clone", "-q", "--bare", str(work), str(bare)],
+                           check=True, capture_output=True, text=True)
+            shallow = base / "shallow"
+            subprocess.run(["git", "clone", "-q", "--depth", "1", bare.as_uri(), str(shallow)],
+                           check=True, capture_output=True, text=True)
+            is_shallow = subprocess.run(
+                ["git", "-C", str(shallow), "rev-parse", "--is-shallow-repository"],
+                capture_output=True, text=True, check=True).stdout.strip()
+            self.assertEqual(is_shallow, "true")
+            result = subprocess.run(
+                [sys.executable, str(MODULE_PATH), "meta", "--changed-only"],
+                cwd=shallow, capture_output=True, text=True, check=False)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertNotIn("::error::", result.stdout)
+            self.assertNotIn("title contains season marker", result.stdout)
 
     def test_changed_only_honors_exact_title_baseline_and_rejects_changed_text(self):
         with tempfile.TemporaryDirectory() as tmp:
