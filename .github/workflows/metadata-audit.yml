@@ -27,6 +27,7 @@ jobs:
       - name: Audit every checked out year
         run: python tools/audit_metadata.py --out metadata-audit.csv.gz
       - name: Write audit summary
+        continue-on-error: true
         run: |
           python - <<'PY_SUMMARY'
           import csv
