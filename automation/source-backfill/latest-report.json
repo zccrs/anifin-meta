@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T06:53:26Z",
+  "generated_at": "2027-01-01T12:59:06Z",
   "cycle": "2026-12",
-  "catalog_digest": "sha256:b66c4e12e724c83844953308121fd53f76ead01d6416dba85094832b14e0ad30",
+  "catalog_digest": "sha256:70ef0c17f63ccb2b61c79f48c3927326ecf1e2cc061e219c8bd7231b16c0cfdb",
   "catalog": {
-    "total_works": 10497,
+    "total_works": 10499,
     "target_works": 7400,
-    "exempt": 3097
+    "exempt": 3099
   },
   "cycle_coverage": {
-    "total": 10497,
+    "total": 10499,
     "covered": 1,
-    "exempt": 3097,
-    "inspected": 3098,
+    "exempt": 3099,
+    "inspected": 3100,
     "pending": 7399,
     "blocked": 0,
-    "ratio": 0.295132,
+    "ratio": 0.295266,
     "missing_count": 7399,
     "by_year": {
       "2010": {
@@ -138,9 +138,9 @@
         "blocked": 0
       },
       "2027": {
-        "total": 117,
+        "total": 119,
         "covered": 0,
-        "exempt": 114,
+        "exempt": 116,
         "pending": 3,
         "blocked": 0
       }
@@ -148,84 +148,84 @@
     "cycle_rolled": false
   },
   "run": {
-    "selected": 0,
-    "attempted": 0,
+    "selected": 100,
+    "attempted": 100,
     "ok": 0,
-    "partial": 0,
+    "partial": 100,
     "error": 0,
     "not_started": 0,
-    "added_candidates": 0,
-    "files_created": 0,
+    "added_candidates": 1911,
+    "files_created": 848,
     "files_updated": 0,
-    "works_with_new": 0,
-    "deferred_cooldown": 0
+    "works_with_new": 36,
+    "deferred_cooldown": 94
   },
   "sources": {
     "mikan_cn": {
-      "requests": 0,
-      "ok": 0,
-      "empty": 0,
+      "requests": 344,
+      "ok": 344,
+      "empty": 100,
       "errors": 0,
       "rate_limited": 0,
+      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
-      "disabled": false,
       "cooldown_until": ""
     },
     "dmhy": {
-      "requests": 0,
-      "ok": 0,
-      "empty": 0,
-      "errors": 0,
+      "requests": 168,
+      "ok": 162,
+      "empty": 70,
+      "errors": 6,
       "rate_limited": 0,
+      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
-      "disabled": false,
       "cooldown_until": ""
     },
     "nyaa": {
-      "requests": 0,
-      "ok": 0,
-      "empty": 0,
-      "errors": 0,
+      "requests": 169,
+      "ok": 168,
+      "empty": 84,
+      "errors": 1,
       "rate_limited": 0,
+      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
-      "disabled": false,
       "cooldown_until": ""
     },
     "anime_garden": {
-      "requests": 0,
-      "ok": 0,
-      "empty": 0,
+      "requests": 93,
+      "ok": 93,
+      "empty": 93,
       "errors": 0,
       "rate_limited": 0,
+      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
-      "disabled": false,
       "cooldown_until": ""
     },
     "anibt": {
-      "requests": 0,
-      "ok": 0,
-      "empty": 0,
-      "errors": 0,
+      "requests": 93,
+      "ok": 52,
+      "empty": 91,
+      "errors": 41,
       "rate_limited": 0,
+      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
-      "disabled": false,
       "cooldown_until": ""
     },
     "bilibili": {
-      "requests": 0,
-      "ok": 0,
+      "requests": 5,
+      "ok": 5,
       "empty": 0,
       "errors": 0,
       "rate_limited": 0,
-      "skipped_cooldown": 0,
+      "disabled": true,
+      "skipped_cooldown": 100,
       "skipped_dead": 0,
-      "disabled": false,
-      "cooldown_until": ""
+      "cooldown_until": "2027-01-01T13:29:06Z"
     }
   },
   "retry_queue": [
@@ -785,6 +785,946 @@
       ]
     },
     {
+      "work_id": "04874ca70ff8",
+      "title": "战斗陀螺金属对决4D",
+      "path": "动漫/2011年-春季番/战斗陀螺金属对决4D (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "075a71cd3f9a",
+      "title": "美妙旋律 Rainbow Live",
+      "path": "动漫/2013年-春季番/美妙旋律 Rainbow Live (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "0c2ecde8df21",
+      "title": "我的朋友猪迪克",
+      "path": "动漫/2014年-冬季番/我的朋友猪迪克 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "124cbbe73c84",
+      "title": "万界神主 第五季",
+      "path": "动漫/2022年-冬季番/万界神主 第五季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "126117575b4d",
+      "title": "我靠充值当武帝",
+      "path": "动漫/2022年-夏季番/我靠充值当武帝 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "128061f76bbe",
+      "title": "数码宝贝合体战争～穿越时空的少年猎人们～",
+      "path": "动漫/2011年-秋季番/数码宝贝合体战争～穿越时空的少年猎人们～ (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "12ceccbdadc7",
+      "title": "歌牌情缘",
+      "path": "动漫/2011年-秋季番/歌牌情缘 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "1421858dd38e",
+      "title": "剑骨",
+      "path": "动漫/2023年-春季番/剑骨 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "15646944c87a",
+      "title": "防御全开",
+      "path": "动漫/2022年-秋季番/防御全开 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "1b14cfd808e7",
+      "title": "忍者乱太郎 第33季",
+      "path": "动漫/2025年-冬季番/忍者乱太郎 第33季 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "1b468e087f6c",
+      "title": "喜羊羊与灰太狼之遨游神秘洋",
+      "path": "动漫/2023年-夏季番/喜羊羊与灰太狼之遨游神秘洋 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "1f928da8dc68",
+      "title": "气球狗迪尼",
+      "path": "动漫/2014年-夏季番/气球狗迪尼 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "229757fdf121",
+      "title": "百炼飞升录",
+      "path": "动漫/2023年-冬季番/百炼飞升录 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "22d096e630ff",
+      "title": "笑林功夫",
+      "path": "动漫/2014年-秋季番/笑林功夫 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "23056a7f2653",
+      "title": "宝石宠物 Happiness",
+      "path": "动漫/2013年-春季番/宝石宠物 Happiness (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "24d5192549e8",
+      "title": "洪荒灵尊",
+      "path": "动漫/2023年-夏季番/洪荒灵尊 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "25872a12e6f3",
+      "title": "奶龙",
+      "path": "动漫/2022年-冬季番/奶龙 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "2d4e1562f27c",
+      "title": "宅酱们",
+      "path": "动漫/2023年-冬季番/宅酱们 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "2d5bd0998cba",
+      "title": "卡片战斗先导者 链环傀儡篇",
+      "path": "动漫/2013年-冬季番/卡片战斗先导者 链环傀儡篇 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "2f5050138077",
+      "title": "爆漫王。2",
+      "path": "动漫/2011年-秋季番/爆漫王。2 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "320c5fa2ebea",
+      "title": "铁人28号GAO！",
+      "path": "动漫/2013年-春季番/铁人28号GAO！ (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "333d6343c77a",
+      "title": "武碎星河",
+      "path": "动漫/2025年-夏季番/武碎星河 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "3a77b78bacc1",
+      "title": "回转企鹅罐",
+      "path": "动漫/2011年-夏季番/回转企鹅罐 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "3d0bc522dd0c",
+      "title": "宝可梦XY",
+      "path": "动漫/2013年-秋季番/宝可梦XY (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "3f76badcbf38",
+      "title": "偶像活动! 第二年",
+      "path": "动漫/2013年-秋季番/偶像活动! 第二年 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "41f3fe62b8b6",
+      "title": "一念永恒 第二季",
+      "path": "动漫/2022年-夏季番/一念永恒 第二季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "421cbc3a13f9",
+      "title": "秦时明月之君临天下",
+      "path": "动漫/2014年-秋季番/秦时明月之君临天下 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "48efae2abe18",
+      "title": "CROSS FIGHT 弹珠人",
+      "path": "动漫/2011年-秋季番/CROSS FIGHT 弹珠人 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "4ac80a8fb0f3",
+      "title": "加油！长州君",
+      "path": "动漫/2022年-夏季番/加油！长州君 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "4af2f565be50",
+      "title": "老马与小白",
+      "path": "动漫/2025年-春季番/老马与小白 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "4b50c67b2562",
+      "title": "反斗小王子 第25季",
+      "path": "动漫/2022年-春季番/反斗小王子 第25季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "4bcdd4940a7e",
+      "title": "功夫鸡",
+      "path": "动漫/2014年-夏季番/功夫鸡 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "4d9d984a4d6c",
+      "title": "万界仙踪 第六季",
+      "path": "动漫/2022年-夏季番/万界仙踪 第六季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "50132d8eaaff",
+      "title": "机动战士高达SEED DESTINY HD重制版",
+      "path": "动漫/2013年-春季番/机动战士高达SEED DESTINY HD重制版 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "5080f770f9d7",
+      "title": "喜羊羊与灰太狼之奇侠大营救",
+      "path": "动漫/2025年-冬季番/喜羊羊与灰太狼之奇侠大营救 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "50eca2b9ddcf",
+      "title": "书灵记 第三季",
+      "path": "动漫/2022年-春季番/书灵记 第三季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "54a4f45b4c59",
+      "title": "喜羊羊与灰太狼之奇妙大营救",
+      "path": "动漫/2022年-夏季番/喜羊羊与灰太狼之奇妙大营救 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "58ff55450860",
+      "title": "每日一暴",
+      "path": "动漫/2014年-春季番/每日一暴 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "5c459afe480b",
+      "title": "星河至尊 第三季",
+      "path": "动漫/2022年-夏季番/星河至尊 第三季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "5d9a72a4c2df",
+      "title": "无上神帝 第五季",
+      "path": "动漫/2025年-夏季番/无上神帝 第五季 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "5e46919f7d24",
+      "title": "小鲨鱼去郊游",
+      "path": "动漫/2023年-夏季番/小鲨鱼去郊游 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "5ec1e043ded4",
+      "title": "47都道府犬",
+      "path": "动漫/2011年-春季番/47都道府犬 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6115410039b3",
+      "title": "灵剑尊 第五季",
+      "path": "动漫/2022年-春季番/灵剑尊 第五季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6695623dc1a6",
+      "title": "小哥斯拉的逆袭 系列最新作",
+      "path": "动漫/2025年-夏季番/小哥斯拉的逆袭 系列最新作 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "66dc74d03a58",
+      "title": "勉强不算坏的绵芽",
+      "path": "动漫/2022年-冬季番/勉强不算坏的绵芽 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "675d7d45742a",
+      "title": "忍者乱太郎 第30季",
+      "path": "动漫/2022年-春季番/忍者乱太郎 第30季 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "683212750a01",
+      "title": "おじゃる丸 第26シリーズ",
+      "path": "动漫/2023年-春季番/おじゃる丸 第26シリーズ (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6d341c1b7316",
+      "title": "おじゃる丸 第28シリーズ",
+      "path": "动漫/2025年-冬季番/おじゃる丸 第28シリーズ (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6d5f08304595",
+      "title": "真的存在！灵媒老师",
+      "path": "动漫/2011年-春季番/真的存在！灵媒老师 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6d702a34886f",
+      "title": "复仇者联盟：光盘战争",
+      "path": "动漫/2014年-春季番/复仇者联盟：光盘战争 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6e3d320b475a",
+      "title": "Phi-Brain～神之谜题",
+      "path": "动漫/2011年-秋季番/Phi-Brain～神之谜题 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6fc89b12e397",
+      "title": "魔神之骨",
+      "path": "动漫/2014年-春季番/魔神之骨 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "7617c361cabf",
+      "title": "喜羊羊与灰太狼之狂野新宇宙",
+      "path": "动漫/2025年-夏季番/喜羊羊与灰太狼之狂野新宇宙 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "78b093577058",
+      "title": "小小光之美少女～Precure Fairies～",
+      "path": "动漫/2025年-春季番/小小光之美少女～Precure Fairies～ (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "7dc7fbcd3a61",
+      "title": "霸旋陀螺 极限突破",
+      "path": "动漫/2023年-秋季番/霸旋陀螺 极限突破 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "88c6360adac7",
+      "title": "神魄",
+      "path": "动漫/2013年-夏季番/神魄 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "8affe9642a52",
+      "title": "卡里麦罗",
+      "path": "动漫/2014年-秋季番/卡里麦罗 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "8d46bf0e7052",
+      "title": "Lady 宝石宠物",
+      "path": "动漫/2014年-春季番/Lady 宝石宠物 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "953345a8bf4d",
+      "title": "住宅区友夫",
+      "path": "动漫/2013年-春季番/住宅区友夫 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "9b1a6a21e292",
+      "title": "未来日记",
+      "path": "动漫/2011年-秋季番/未来日记 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "a1c52c16bf16",
+      "title": "武神主宰 虚空篇",
+      "path": "动漫/2025年-春季番/武神主宰 虚空篇 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "a275c16e2eb9",
+      "title": "47都道府犬R",
+      "path": "动漫/2014年-冬季番/47都道府犬R (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "a81413d5d421",
+      "title": "星游记",
+      "path": "动漫/2011年-秋季番/星游记 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "aa7750321ce9",
+      "title": "仙墓",
+      "path": "动漫/2022年-夏季番/仙墓 (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "b3ba5b6d3f9b",
+      "title": "群星收藏！",
+      "path": "动漫/2022年-冬季番/群星收藏！ (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "b4de6a46eca8",
+      "title": "口水三国",
+      "path": "动漫/2014年-夏季番/口水三国 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "b549a0b5067c",
+      "title": "迷你迷你 minini",
+      "path": "动漫/2025年-冬季番/ミニミニ minini (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "b6b63893d8c3",
+      "title": "无上神帝 第四季",
+      "path": "动漫/2023年-冬季番/无上神帝 第四季 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "bee5873a7174",
+      "title": "赌博默示录 破戒录篇",
+      "path": "动漫/2011年-春季番/赌博默示录 破戒录篇 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "c04c3910412e",
+      "title": "奶龙和暴暴龙",
+      "path": "动漫/2025年-夏季番/奶龙和暴暴龙 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "c0a1a31fd5c8",
+      "title": "心跳！光之美少女",
+      "path": "动漫/2013年-冬季番/心跳！光之美少女 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "c18dec5824c1",
+      "title": "斗破苍穹 年番4",
+      "path": "动漫/2025年-夏季番/斗破苍穹 年番4 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "c325b0af3de3",
+      "title": "猫投手",
+      "path": "动漫/2014年-春季番/猫投手 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "c399b9fbf96d",
+      "title": "双生武魂",
+      "path": "动漫/2025年-夏季番/双生武魂 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "c43eb009c0c9",
+      "title": "喵翻滚 ~贤Pro学园~",
+      "path": "动漫/2013年-秋季番/喵翻滚 ~贤Pro学园~ (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "d0f361d567e8",
+      "title": "偶像活动! 第三年",
+      "path": "动漫/2014年-秋季番/偶像活动! 第三年 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "d550945b6e4f",
+      "title": "吞噬星空 宇宙篇",
+      "path": "动漫/2023年-秋季番/吞噬星空 宇宙篇 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "d63b8045251b",
+      "title": "游戏王 Go Rush！！",
+      "path": "动漫/2022年-春季番/游戏王 Go Rush！！ (2022)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "d6c5f664a1b9",
+      "title": "宝石宠物 Sunshine",
+      "path": "动漫/2011年-春季番/宝石宠物 Sunshine (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "d8d1f4b5bfc1",
+      "title": "万界仙踪 第八季",
+      "path": "动漫/2023年-秋季番/万界仙踪 第八季 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "dca6ef2c4c55",
+      "title": "I.CINNAMOROLL 动画",
+      "path": "动漫/2023年-秋季番/I.CINNAMOROLL Animation (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "dcde6363024c",
+      "title": "迷你偶像 2期",
+      "path": "动漫/2014年-春季番/迷你偶像 2期 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "e18d6ad836b9",
+      "title": "正能量企鹅",
+      "path": "动漫/2025年-春季番/正能量企鹅 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "e6e02634fa3d",
+      "title": "忍者乱太郎 第31季",
+      "path": "动漫/2023年-春季番/忍者乱太郎 第31季 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "e8f0d951db51",
+      "title": "西行纪年番",
+      "path": "动漫/2023年-夏季番/西行纪年番 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "eac1f79bf4a4",
+      "title": "喜羊羊与灰太狼之勇闯四季城",
+      "path": "动漫/2023年-冬季番/喜羊羊与灰太狼之勇闯四季城 (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "ec1fc43f5395",
+      "title": "美妙旋律 极光之梦",
+      "path": "动漫/2011年-春季番/美妙旋律 极光之梦 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "f23306b77c2c",
+      "title": "保佐丸",
+      "path": "动漫/2023年-春季番/ぼさにまる (2023)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "f4745976acb6",
+      "title": "仙逆 年番2",
+      "path": "动漫/2025年-冬季番/仙逆 年番2 (2025)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "f4fe736fc036",
+      "title": "童话高中",
+      "path": "动漫/2013年-春季番/童话高中 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "f58d3c636c6b",
+      "title": "决斗大师 Victory V3",
+      "path": "动漫/2013年-春季番/决斗大师 Victory V3 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "f9ac7086bda8",
+      "title": "龙珠改 魔人布欧篇",
+      "path": "动漫/2014年-春季番/龙珠改 魔人布欧篇 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "fbcc8ea4fbd4",
+      "title": "最强银河究极ZERO 战斗之魂",
+      "path": "动漫/2013年-夏季番/最强银河究极ZERO 战斗之魂 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "fbe588c447c9",
+      "title": "卡片战斗先导者 双斗盟友篇",
+      "path": "动漫/2014年-冬季番/卡片战斗先导者 双斗盟友篇 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T13:09:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
       "work_id": "a6b6ecb2af02",
       "title": "快要坏掉的八音盒",
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
@@ -794,9 +1734,86 @@
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown"
       ]
+    },
+    {
+      "work_id": "6d4b6460e4ab",
+      "title": "探险托里兰托 1000年的真宝",
+      "path": "动漫/2013年-春季番/探险托里兰托 1000年的真宝 (2013)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T14:59:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400"
+      ]
+    },
+    {
+      "work_id": "809d8caa9b4e",
+      "title": "最终流放-银翼的飞梦-",
+      "path": "动漫/2011年-秋季番/最终流放-银翼的飞梦- (2011)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T14:59:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400"
+      ]
+    },
+    {
+      "work_id": "854b583239e1",
+      "title": "迷你偶像",
+      "path": "动漫/2013年-冬季番/迷你偶像 (2013)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T14:59:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400"
+      ]
+    },
+    {
+      "work_id": "acb0608a8ad5",
+      "title": "老虎和兔子",
+      "path": "动漫/2011年-春季番/TIGER & BUNNY (2011)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T14:59:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400"
+      ]
+    },
+    {
+      "work_id": "be0a84e89a72",
+      "title": "离线LINE - 上班族 -",
+      "path": "动漫/2013年-冬季番/离线LINE - 上班族 - (2013)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T14:59:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400"
+      ]
+    },
+    {
+      "work_id": "c88deb4c2bc0",
+      "title": "魔法小恶魔！",
+      "path": "动漫/2011年-秋季番/魔法小恶魔！ (2011)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T14:59:06Z",
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ]
     }
   ],
-  "deferred_years": [],
+  "deferred_years": [
+    "2012",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2024",
+    "2026",
+    "2027"
+  ],
   "missing_for_coverage": [
     {
       "work_id": "a6b6ecb2af02",
@@ -1159,9 +2176,12 @@
       "title": "老虎和兔子",
       "path": "动漫/2011年-春季番/TIGER & BUNNY (2011)",
       "year": "2011",
-      "status": "unchecked",
-      "attempts": 0,
-      "errors": []
+      "status": "partial",
+      "attempts": 1,
+      "errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400"
+      ]
     },
     {
       "work_id": "9aa9654c0416",
@@ -1258,9 +2278,11 @@
       "title": "美妙旋律 极光之梦",
       "path": "动漫/2011年-春季番/美妙旋律 极光之梦 (2011)",
       "year": "2011",
-      "status": "unchecked",
+      "status": "partial",
       "attempts": 0,
-      "errors": []
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
     },
     {
       "work_id": "dd671d1cae7c",
@@ -1285,9 +2307,11 @@
       "title": "赌博默示录 破戒录篇",
       "path": "动漫/2011年-春季番/赌博默示录 破戒录篇 (2011)",
       "year": "2011",
-      "status": "unchecked",
+      "status": "partial",
       "attempts": 0,
-      "errors": []
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
     },
     {
       "work_id": "f0ba00cd1cc3",
@@ -1301,9 +2325,9 @@
   ],
   "backlog": {
     "pending_by_gap": {
-      "whole_season_zero": 5831,
-      "episode_gaps": 317,
-      "complete": 1252
+      "whole_season_zero": 5826,
+      "episode_gaps": 318,
+      "complete": 1256
     },
     "top_gaps": [
       {
@@ -1411,14 +2435,6 @@
         "missing_episodes": 52
       },
       {
-        "work_id": "1b18073238ed",
-        "title": "名侦探光之美少女！",
-        "year": "2026",
-        "path": "动漫/2026年-冬季番/名侦探光之美少女！ (2026)",
-        "whole_seasons": 1,
-        "missing_episodes": 47
-      },
-      {
         "work_id": "fb627ed3e130",
         "title": "仙逆 年番3",
         "year": "2026",
@@ -1463,6 +2479,14 @@
         "title": "北海动物",
         "year": "2026",
         "path": "动漫/2026年-春季番/ほっかいどうぶつ (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 40
+      },
+      {
+        "work_id": "af8816daf270",
+        "title": "都市古医仙2",
+        "year": "2026",
+        "path": "动漫/2026年-秋季番/都市古医仙2 (2026)",
         "whole_seasons": 1,
         "missing_episodes": 40
       }
