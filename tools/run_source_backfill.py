@@ -28,7 +28,8 @@ import source_backfill as SB  # noqa: E402
 
 
 def _revert_years(work: Path, state_rel: str, report_rel: str,
-                  prev_state: dict, conflict_years: set):
+                  prev_state: dict, conflict_years: set,
+                  prev_provenance: dict | None = None):
     state_path = work / state_rel
     try:
         state = json.loads(state_path.read_text(encoding="utf-8"))
@@ -55,7 +56,8 @@ def _revert_years(work: Path, state_rel: str, report_rel: str,
     except (OSError, ValueError):
         return
     catalog = SB.load_catalog(work)
-    # Drop provenance entries for sidecars that were not published.
+    # Restore only entries for sidecars that were not published. Removing every
+    # entry under a conflicting year erased provenance from earlier runs too.
     conflict_paths = []
     for w in catalog:
         if str(w.get("year") or "") in conflict_years:
@@ -66,9 +68,18 @@ def _revert_years(work: Path, state_rel: str, report_rel: str,
     if conflict_paths and prov_path.is_file():
         try:
             prov = json.loads(prov_path.read_text(encoding="utf-8"))
-            entries = [e for e in (prov.get("entries") or [])
-                       if not any(str(e.get("path") or "").startswith(p)
-                                  for p in conflict_paths)]
+            previous = ((prev_provenance or {}).get("entries") or [])
+            current = prov.get("entries") or []
+            affected = [e for e in current
+                        if any(str(e.get("path") or "").startswith(p)
+                               for p in conflict_paths)]
+            affected_paths = {str(e.get("path") or "") for e in affected}
+            entries = [e for e in current if e not in affected]
+            entries.extend(e for e in previous
+                           if str(e.get("path") or "") in affected_paths)
+            # A provenance entry may have been added by this run without being
+            # in the old document; it correctly stays removed on conflict.
+            entries.sort(key=lambda e: str(e.get("path") or ""))
             prov["entries"] = entries
             prov["count"] = len(entries)
             prov_path.write_text(json.dumps(prov, ensure_ascii=False, sort_keys=True,
@@ -153,6 +164,12 @@ def main(argv=None):
                 print("pending outbox bundles; deferring years:",
                       ",".join(sorted(pending_years)), flush=True)
         prev_state = SB.load_state(work, args.state)
+        prev_provenance_path = work / "provenance" / "episode_sources.json"
+        try:
+            prev_provenance = json.loads(
+                prev_provenance_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            prev_provenance = {"entries": []}
         sources = [x.strip() for x in str(args.sources or "").split(",") if x.strip()]
         report, state = SB.run(
             work, limit=args.limit, max_minutes=args.max_minutes,
@@ -203,7 +220,8 @@ def main(argv=None):
             if not res["published"] and not conflicts:
                 raise RuntimeError("outbox publish failed; refusing to advance state")
             if conflicts:
-                _revert_years(work, args.state, args.report, prev_state, conflicts)
+                _revert_years(work, args.state, args.report, prev_state, conflicts,
+                              prev_provenance)
                 RMS.git(work, "add", "-A")
                 _meta2, _media2, root_changes, _nc = RMS.classify_changes(root, work)
                 if (work / args.report).is_file():

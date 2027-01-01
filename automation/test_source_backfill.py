@@ -448,6 +448,41 @@ class GateTests(unittest.TestCase):
 
 
 class ErrorContractTests(unittest.TestCase):
+    def test_frieren_mini_alias_and_aggregate_page_mapping(self):
+        work = {"title": "葬送的芙莉莲 ～●●的魔法～2期",
+                "originaltitle": "葬送のフリーレン ～●●の魔法～2期",
+                "season_number": 2, "plot": "ミニアニメ", "episodes": 11}
+        aliases = BS._query_aliases(work)
+        self.assertTrue(any("迷你动画" in value for value in aliases))
+        self.assertFalse(BS._spinoff_conflict("葬送的芙莉莲 迷你动画合集 2期", aliases))
+        self.assertTrue(BS._title_base_matches(
+            "葬送的芙莉莲 迷你动画合集 2期", aliases))
+        self.assertEqual(BS._page_episode_number(12, 2, 11, 22), 1)
+        self.assertEqual(BS._page_episode_number(22, 2, 11, 22), 11)
+        self.assertIsNone(BS._page_episode_number(5, 2, 11, 22))
+
+    def test_collect_work_expands_frieren_ugc_pages_p12_to_p22(self):
+        work = {"title": "葬送的芙莉莲 ～●●的魔法～2期",
+                "originaltitle": "葬送のフリーレン ～●●の魔法～2期",
+                "season_number": 2, "plot": "ミニアニメ", "episodes": 11,
+                "seasons": [{"season": 2,
+                             "episodes": [{"ep": n} for n in range(1, 12)]}]}
+        video = {"bvid": "BV1XrCjzhEfY",
+                 "title": "葬送的芙莉莲 迷你动画合集 2期",
+                 "duration": 300, "play": 1000, "author": "uploader"}
+        pages = [{"page": n, "part": f"第{n}集", "duration": 300}
+                 for n in range(1, 23)]
+        with mock.patch.object(BS, "search_bangumi", return_value=[]), \
+                mock.patch.object(BS, "search_videos", return_value=[video]), \
+                mock.patch.object(BS, "_video_pages", return_value=pages):
+            found, errors = BS.collect_for_work(
+                work, wanted={(2, n) for n in range(1, 12)})
+        self.assertEqual(errors, [])
+        self.assertEqual(set(found), {(2, n) for n in range(1, 12)})
+        self.assertTrue(all(c["bili_ep"]["page"] == ep + 11
+                            for (sn, ep), rows in found.items()
+                            for c in rows if sn == 2))
+
     def _mini_work(self, root):
         path = "动漫/2024年-冬季番/Example Show 第二季 (2024)"
         folder = Path(root) / path / "Season 01"
@@ -852,8 +887,17 @@ class RunnerConflictTests(unittest.TestCase):
                 "retry_queue": [], "deferred_years": [],
                 "missing_for_coverage": [],
             }), encoding="utf-8")
+            prov_path = root / "provenance" / "episode_sources.json"
+            prov_path.parent.mkdir(parents=True, exist_ok=True)
+            old_entry = {"path": "动漫/2024年-冬季番/A/old.sources.json",
+                         "sites": ["nyaa"]}
+            new_entry = {"path": "动漫/2024年-冬季番/A/new.sources.json",
+                         "sites": ["dmhy"]}
+            prov_path.write_text(json.dumps({"entries": [old_entry, new_entry],
+                                             "count": 2}), encoding="utf-8")
             prev = {"works": {}}
-            RSB._revert_years(root, SB.STATE, SB.REPORT, prev, {"2024"})
+            RSB._revert_years(root, SB.STATE, SB.REPORT, prev, {"2024"},
+                              {"entries": [old_entry]})
             state = json.loads(state_path.read_text(encoding="utf-8"))
             self.assertNotIn("w1", state["works"])
             report = json.loads(report_path.read_text(encoding="utf-8"))
@@ -861,6 +905,9 @@ class RunnerConflictTests(unittest.TestCase):
             self.assertIn("2024", report["outbox_conflicts"])
             self.assertEqual(report["cycle_coverage"]["covered"], 0)
             self.assertEqual(report["cycle_coverage"]["pending"], 1)
+            restored = json.loads(prov_path.read_text(encoding="utf-8"))
+            self.assertEqual(restored["entries"], [old_entry])
+            self.assertEqual(restored["count"], 1)
 
 
 if __name__ == "__main__":

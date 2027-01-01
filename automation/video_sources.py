@@ -413,7 +413,11 @@ def title_season(work):
     m = re.search(r"\b(?:Season|Part)\s*(\d+)", title, re.I)
     if m:
         return int(m.group(1))
-    m = re.search(r"(?<!\d)(\d{1,2})\s*期", title)
+    # Bare Arabic "2期" is used as a season marker in catalog titles, but
+    # occurs as ordinary text in episode/program names too. Count it only as
+    # a terminal title marker; numbered phrases in the middle are not season
+    # drift evidence.
+    m = re.search(r"(?<!\d)(\d{1,2})\s*期\s*$", title)
     if m:
         return int(m.group(1))
     m = re.search(r"\bS(\d{1,2})\b", title, re.I)
@@ -726,6 +730,12 @@ def aliases_for(root, work):
     # the bare franchise name so search can find releases with either order.
     for sep in ("～", "〜", "~"):
         if sep in title:
+            compact = re.sub(r"[～〜~][^～〜~]*[～〜~]", " ", title)
+            compact = re.sub(r"\s+", " ", compact).strip()
+            # Retain a season-qualified form after stripping a subtitle.
+            # A bare parent franchise alias remains intentionally excluded.
+            if compact and title_season({"title": compact}) is not None:
+                aliases.append(compact)
             head = title.split(sep, 1)[0].strip()
             # Only add the prefix before a subtitle when it carries its own
             # season marker (e.g. "无职转生 第二季 ～...～").  Otherwise the

@@ -60,6 +60,7 @@ class SourcesTests(unittest.TestCase):
     def test_title_season_parses_digit_qi(self):
         self.assertEqual(vs.title_season({"title": "某作品 2期"}), 2)
         self.assertEqual(vs.season_mapping({"title": "某作品 2期"}, {1}), {2: 1})
+        self.assertIsNone(vs.title_season({"title": "某作品 2期联动特别企划"}))
 
     def test_spinoff_subtitle_does_not_use_parent_title_alias(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -83,6 +84,13 @@ class SourcesTests(unittest.TestCase):
                     "torrent": "magnet:?xt=urn:btih:bad"}
             writes = vs.plan(root, [], 100, 10, lambda *_: [item], all_works=True)
             self.assertEqual([p for p in writes if p.endswith(".sources.json")], [])
+
+    def test_subtitle_stripping_keeps_season_qualified_alias(self):
+        work = {"title": "葬送的芙莉莲 ～●●的魔法～2期",
+                "path": "动漫/2025年-春季番/Frieren"}
+        aliases = vs.aliases_for(Path("/nonexistent"), work)
+        self.assertIn("葬送的芙莉莲 2期", aliases)
+        self.assertNotIn("葬送的芙莉莲", aliases)
 
     def test_plan_maps_files_when_catalog_season_differs(self):
         with tempfile.TemporaryDirectory() as temp:
