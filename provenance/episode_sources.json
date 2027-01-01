@@ -1,5 +1,5 @@
 {
-  "count": 4630,
+  "count": 4631,
   "entries": [
     {
       "episode": 1,
@@ -65005,12 +65005,13 @@
       "path": "动漫/2026年-秋季番/物语系列 外传季&怪物季：业物语 火怜逢我 (2026)/Season 01/物语系列 外传季&怪物季：业物语 火怜逢我 - S01E01.sources.json",
       "season": 1,
       "sites": [
+        "anibt",
         "bilibili",
         "dmhy",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 3,
+      "sources": 6,
       "work_id": "270e0ffa591d"
     },
     {
@@ -65801,11 +65802,24 @@
       "source": "public-rss",
       "sources": 1,
       "work_id": "500f8b45666e"
+    },
+    {
+      "episode": 2,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-秋季番/物语系列 外传季&怪物季：业物语 火怜逢我 (2026)/Season 01/物语系列 外传季&怪物季：业物语 火怜逢我 - S01E02.sources.json",
+      "season": 1,
+      "sites": [
+        "anibt",
+        "bilibili"
+      ],
+      "source": "public-rss",
+      "sources": 3,
+      "work_id": "270e0ffa591d"
     }
   ],
   "kind": "episode_sources",
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "schema": 1,
   "source": "public-rss",
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
