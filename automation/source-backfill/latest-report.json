@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T02:54:46Z",
+  "generated_at": "2027-01-01T06:53:26Z",
   "cycle": "2026-12",
-  "catalog_digest": "sha256:5b276a1008c742a1a85703f3c9539522d1cc701231d8dce94cce6d4e3d0632e6",
+  "catalog_digest": "sha256:b66c4e12e724c83844953308121fd53f76ead01d6416dba85094832b14e0ad30",
   "catalog": {
-    "total_works": 10496,
+    "total_works": 10497,
     "target_works": 7400,
-    "exempt": 3096
+    "exempt": 3097
   },
   "cycle_coverage": {
-    "total": 10496,
-    "covered": 0,
-    "exempt": 3096,
-    "inspected": 3096,
-    "pending": 7400,
+    "total": 10497,
+    "covered": 1,
+    "exempt": 3097,
+    "inspected": 3098,
+    "pending": 7399,
     "blocked": 0,
-    "ratio": 0.29497,
-    "missing_count": 7400,
+    "ratio": 0.295132,
+    "missing_count": 7399,
     "by_year": {
       "2010": {
         "total": 1,
@@ -33,45 +33,45 @@
         "blocked": 0
       },
       "2012": {
-        "total": 428,
+        "total": 427,
         "covered": 0,
         "exempt": 251,
-        "pending": 177,
+        "pending": 176,
         "blocked": 0
       },
       "2013": {
-        "total": 468,
+        "total": 465,
         "covered": 0,
-        "exempt": 260,
-        "pending": 208,
+        "exempt": 259,
+        "pending": 206,
         "blocked": 0
       },
       "2014": {
-        "total": 530,
+        "total": 534,
         "covered": 0,
-        "exempt": 254,
-        "pending": 276,
+        "exempt": 255,
+        "pending": 279,
         "blocked": 0
       },
       "2015": {
-        "total": 458,
+        "total": 457,
         "covered": 0,
         "exempt": 183,
-        "pending": 275,
+        "pending": 274,
         "blocked": 0
       },
       "2016": {
-        "total": 702,
+        "total": 701,
         "covered": 0,
         "exempt": 321,
-        "pending": 381,
+        "pending": 380,
         "blocked": 0
       },
       "2017": {
-        "total": 699,
+        "total": 701,
         "covered": 0,
         "exempt": 339,
-        "pending": 360,
+        "pending": 362,
         "blocked": 0
       },
       "2018": {
@@ -96,136 +96,136 @@
         "blocked": 0
       },
       "2021": {
-        "total": 763,
+        "total": 756,
         "covered": 0,
-        "exempt": 429,
-        "pending": 334,
+        "exempt": 423,
+        "pending": 333,
         "blocked": 0
       },
       "2022": {
-        "total": 750,
+        "total": 757,
         "covered": 0,
-        "exempt": 4,
-        "pending": 746,
+        "exempt": 10,
+        "pending": 747,
         "blocked": 0
       },
       "2023": {
         "total": 813,
-        "covered": 0,
+        "covered": 1,
         "exempt": 7,
-        "pending": 806,
+        "pending": 805,
         "blocked": 0
       },
       "2024": {
-        "total": 764,
+        "total": 763,
         "covered": 0,
         "exempt": 86,
-        "pending": 678,
+        "pending": 677,
         "blocked": 0
       },
       "2025": {
-        "total": 700,
+        "total": 701,
         "covered": 0,
         "exempt": 16,
-        "pending": 684,
+        "pending": 685,
         "blocked": 0
       },
       "2026": {
-        "total": 686,
+        "total": 685,
         "covered": 0,
         "exempt": 110,
-        "pending": 576,
+        "pending": 575,
         "blocked": 0
       },
       "2027": {
-        "total": 115,
+        "total": 117,
         "covered": 0,
-        "exempt": 113,
-        "pending": 2,
+        "exempt": 114,
+        "pending": 3,
         "blocked": 0
       }
     },
     "cycle_rolled": false
   },
   "run": {
-    "selected": 25,
-    "attempted": 25,
+    "selected": 0,
+    "attempted": 0,
     "ok": 0,
-    "partial": 25,
+    "partial": 0,
     "error": 0,
     "not_started": 0,
-    "added_candidates": 2065,
-    "files_created": 193,
-    "files_updated": 98,
-    "works_with_new": 19,
-    "deferred_cooldown": 23
+    "added_candidates": 0,
+    "files_created": 0,
+    "files_updated": 0,
+    "works_with_new": 0,
+    "deferred_cooldown": 0
   },
   "sources": {
     "mikan_cn": {
-      "requests": 97,
-      "ok": 97,
-      "empty": 24,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "dmhy": {
-      "requests": 50,
-      "ok": 50,
-      "empty": 8,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "nyaa": {
-      "requests": 50,
-      "ok": 50,
-      "empty": 9,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "anime_garden": {
-      "requests": 24,
-      "ok": 24,
-      "empty": 24,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "anibt": {
-      "requests": 24,
-      "ok": 23,
-      "empty": 23,
-      "errors": 1,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "bilibili": {
-      "requests": 4,
-      "ok": 4,
+      "requests": 0,
+      "ok": 0,
       "empty": 0,
       "errors": 0,
       "rate_limited": 0,
-      "disabled": true,
-      "skipped_cooldown": 26,
+      "skipped_cooldown": 0,
       "skipped_dead": 0,
-      "cooldown_until": "2027-01-01T03:24:46Z"
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "dmhy": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "nyaa": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "anime_garden": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "anibt": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "bilibili": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
     }
   },
   "retry_queue": [
@@ -796,10 +796,7 @@
       ]
     }
   ],
-  "deferred_years": [
-    "2025",
-    "2026"
-  ],
+  "deferred_years": [],
   "missing_for_coverage": [
     {
       "work_id": "a6b6ecb2af02",
@@ -1301,5 +1298,174 @@
       "attempts": 0,
       "errors": []
     }
-  ]
+  ],
+  "backlog": {
+    "pending_by_gap": {
+      "whole_season_zero": 5831,
+      "episode_gaps": 317,
+      "complete": 1252
+    },
+    "top_gaps": [
+      {
+        "work_id": "8c42af835ad1",
+        "title": "在遍地都是丧尸的世界里唯独我不被袭击",
+        "year": "2027",
+        "path": "动漫/2027年-冬季番/在遍地都是丧尸的世界里唯独我不被袭击 (2027)",
+        "whole_seasons": 1,
+        "missing_episodes": 1
+      },
+      {
+        "work_id": "13787106d383",
+        "title": "我们这一家NEXT 新系列",
+        "year": "2027",
+        "path": "动漫/2027年-冬季番/我们这一家NEXT 新系列 (2027)",
+        "whole_seasons": 1,
+        "missing_episodes": 1
+      },
+      {
+        "work_id": "33d73c53244d",
+        "title": "绝世战魂 第二季",
+        "year": "2026",
+        "path": "动漫/2026年-春季番/绝世战魂 第2季 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 80
+      },
+      {
+        "work_id": "118da1a76311",
+        "title": "喜羊羊与灰太狼之古古怪界有古怪",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/喜羊羊与灰太狼之古古怪界有古怪 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 60
+      },
+      {
+        "work_id": "a31dcb1475e7",
+        "title": "灵不灵",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/灵不灵 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 60
+      },
+      {
+        "work_id": "af224004f139",
+        "title": "喜羊羊与灰太狼之破界山海诀",
+        "year": "2026",
+        "path": "动漫/2026年-夏季番/喜羊羊与灰太狼之破界山海诀 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 60
+      },
+      {
+        "work_id": "19afeaecffb3",
+        "title": "莫夫沙",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/mofusand (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "6950ebafa410",
+        "title": "有这样的事吗？",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/こんなこいるかな (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "6b0cf074879b",
+        "title": "大主宰 年番2",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/大主宰 年番2 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "dccddde9a89c",
+        "title": "光阴之外2",
+        "year": "2026",
+        "path": "动漫/2026年-春季番/光阴之外2 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "c4e1ff2e476e",
+        "title": "逆天邪神 年番",
+        "year": "2026",
+        "path": "动漫/2026年-春季番/逆天邪神 年番 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "45c5d8438f3d",
+        "title": "The Marsupilamis",
+        "year": "2026",
+        "path": "动漫/2026年-秋季番/The Marsupilamis (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "fa704014e873",
+        "title": "赵琳的探险日记3",
+        "year": "2026",
+        "path": "动漫/2026年-秋季番/赵琳的探险日记3 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 52
+      },
+      {
+        "work_id": "1b18073238ed",
+        "title": "名侦探光之美少女！",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/名侦探光之美少女！ (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 47
+      },
+      {
+        "work_id": "fb627ed3e130",
+        "title": "仙逆 年番3",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/仙逆 年番3 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 45
+      },
+      {
+        "work_id": "8068833482ec",
+        "title": "修仙者大战超能力",
+        "year": "2026",
+        "path": "动漫/2026年-冬季番/修仙者大战超能力 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 40
+      },
+      {
+        "work_id": "7ca23e6cda2e",
+        "title": "太古神尊",
+        "year": "2026",
+        "path": "动漫/2026年-夏季番/太古神尊 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 40
+      },
+      {
+        "work_id": "4471fe98ca7c",
+        "title": "掌门低调点",
+        "year": "2026",
+        "path": "动漫/2026年-夏季番/掌门低调点 (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 40
+      },
+      {
+        "work_id": "e8dcfe37475d",
+        "title": "雪王来了！",
+        "year": "2026",
+        "path": "动漫/2026年-夏季番/雪王来了！ (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 40
+      },
+      {
+        "work_id": "3a6cf4e6a299",
+        "title": "北海动物",
+        "year": "2026",
+        "path": "动漫/2026年-春季番/ほっかいどうぶつ (2026)",
+        "whole_seasons": 1,
+        "missing_episodes": 40
+      }
+    ]
+  }
 }

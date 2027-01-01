@@ -2342,6 +2342,49 @@ def _health_message(finding: dict) -> str:
     return f"meta/{finding['year']}/{finding['path']}: {finding['detail']}"
 
 
+HEALTH_KIND_ORDER = (
+    HEALTH_TV_SEASON, HEALTH_TV_EPISODE, HEALTH_TV_OUTLIER,
+    HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB,
+)
+
+
+def _health_finding_priority(finding: dict) -> tuple:
+    kind = str(finding.get("kind") or "")
+    rank = HEALTH_KIND_ORDER.index(kind) if kind in HEALTH_KIND_ORDER else len(
+        HEALTH_KIND_ORDER)
+    year = str(finding.get("year") or "")
+    year_num = int(year) if year.isdigit() else 0
+    return (rank, -year_num, str(finding.get("path") or ""),
+            str(finding.get("season") or ""))
+
+
+def metadata_health_backlog(findings: list[dict], top: int = 20) -> dict:
+    """Summarise legacy gaps by category with whole-season gaps first."""
+    counts = collections.Counter()
+    works: set[str] = set()
+    whole: list[dict] = []
+    for finding in findings:
+        kind = str(finding.get("kind") or "")
+        counts[kind] += 1
+        works.add(str(finding.get("key") or ""))
+        if kind == HEALTH_TV_SEASON:
+            whole.append(finding)
+    whole.sort(key=lambda f: (
+        -(int(f["year"]) if str(f.get("year") or "").isdigit() else 0),
+        -len(f.get("missing_episodes") or []),
+        str(f.get("path") or ""),
+        str(f.get("season") or ""),
+    ))
+    by_year = collections.Counter(str(f.get("year") or "") for f in whole)
+    return {
+        "total": len(findings),
+        "works": len(works),
+        "counts": dict(counts),
+        "whole_season_by_year": dict(sorted(by_year.items())),
+        "top_whole_season": whole[:max(0, int(top))],
+    }
+
+
 def metadata_health_checks(root: Path, today: dt.date | None = None,
                            baseline: dict | None = None,
                            allowlist: dict[str, str] | None = None) -> dict:
@@ -2691,8 +2734,23 @@ def main() -> int:
         for finding in top_findings:
             print(f"metadata health top: [{finding.get('status', '')}] "
                   f"{_health_message(finding)}")
+        backlog = metadata_health_backlog(health["findings"])
+        counts = backlog["counts"]
+        print(f"metadata health: backlog total={backlog['total']} "
+              f"works={backlog['works']} "
+              f"whole_season_no_source={counts.get(HEALTH_TV_SEASON, 0)} "
+              f"episode_gaps={counts.get(HEALTH_TV_EPISODE, 0)} "
+              f"low_source_outliers={counts.get(HEALTH_TV_OUTLIER, 0)} "
+              f"movie_no_source={counts.get(HEALTH_MOVIE_SOURCES, 0)} "
+              f"movie_no_thumb={counts.get(HEALTH_MOVIE_THUMB, 0)}")
+        print("metadata health: backlog whole-season by year: "
+              + (", ".join(f"{year}={count}" for year, count in
+                           backlog["whole_season_by_year"].items()) or "-"))
+        for finding in backlog["top_whole_season"]:
+            print(f"metadata health: backlog top whole-season: "
+                  f"{_health_message(finding)}")
         if args.health_report:
-            for finding in health["findings"]:
+            for finding in sorted(health["findings"], key=_health_finding_priority):
                 print(f"metadata health finding: {_health_message(finding)}")
                 print("metadata health issue: " + json.dumps(
                     _health_issue_record(finding), ensure_ascii=False, sort_keys=True))

@@ -196,11 +196,14 @@ checked):
   workflow `health` input) to print the full `meta/<year>/<work>: <missing>`
   list as `metadata health finding:` lines plus machine-readable
   `metadata health issue: {json}` records (`status`, `kind`, `year`, `path`,
-  `title`, `season`, episode/source counts, median, threshold, basis). Every run
-  prints `metadata health top:` lines for the highest-priority findings
-  (errors, warnings, then known low-source outliers); the workflow step summary
-  keeps `metadata health:` summary lines capped at 120 and prints up to 20
-  `metadata health top:` findings.
+  `title`, `season`, episode/source counts, median, threshold, basis). Findings
+  are sorted whole-season gaps first, then episode gaps, low-source outliers,
+  movie sources and movie covers. Every run prints `metadata health top:` lines
+  for the highest-priority findings (errors, warnings, then known low-source
+  outliers) plus `metadata health: backlog ...` category totals, per-year
+  whole-season counts, and the newest 20 whole-season gaps; the workflow step
+  summary keeps `metadata health:` summary lines capped at 120 and prints up
+  to 20 `metadata health top:` findings.
 - **Root-only.** The health inventory relies on root files (`catalog.json.gz`
   per year, `airing.json`, provenance baseline/allowlist) and runs in root mode
   regardless of `--changed-only`. Annual repositories keep running the
