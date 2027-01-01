@@ -17,6 +17,7 @@ from pathlib import Path
 CJK = re.compile(r"[\u3400-\u9fff]")
 KANA = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff]")
 EP = re.compile(r"S(\d{2})E(\d{2,3})")
+EP_FILE = re.compile(r"S(\d{2})E(\d{2,3})\.")
 IMG = (".jpg", ".jpeg", ".png", ".webp")
 
 
@@ -78,35 +79,65 @@ def audit(root: Path):
                 add(rows, year, title, f"meta/{year}/{rel}", "缺海报", [f"meta/{year}/{rel}/poster.(jpg|jpeg|png|webp)"], 1,
                     "stat sidecar alone is not an image" if list(work.glob("poster.*.anifin-stat")) else "")
             expected = set()
+            catalog_episodes = {}
             for season in work_data.get("seasons") or []:
                 sn = int(season.get("season") or 1)
                 for ep in season.get("episodes") or []:
                     en = int(ep.get("ep") or 0)
                     if en:
                         expected.add((sn, en))
+                        catalog_episodes[(sn, en)] = ep
             if not expected:
                 try:
                     expected = {(1, ep) for ep in range(1, int(work_data.get("episodes") or 0) + 1)}
                 except (TypeError, ValueError):
                     expected = set()
+            discovered = set()
+            nfo_paths = {}
+            source_paths = {}
+            episode_stems = {}
+            for path in files:
+                if not path.is_file():
+                    continue
+                match = EP_FILE.search(path.name)
+                if match and path.suffix.lower() in (".strm", ".nfo", ".json"):
+                    # Only the canonical sources sidecars qualify as episode markers.
+                    if path.suffix.lower() != ".json" or path.name.endswith(".sources.json"):
+                        key = (int(match.group(1)), int(match.group(2)))
+                        discovered.add(key)
+                        if path.name.endswith(".sources.json"):
+                            episode_stems[key] = path.name[:-len(".sources.json")]
+                        else:
+                            episode_stems.setdefault(key, path.stem)
+                        if path.suffix.lower() == ".nfo":
+                            nfo_paths[key] = path
+                        elif path.name.endswith(".sources.json"):
+                            source_paths[key] = path
+            episode_keys = expected | discovered
             missing_thumbs, missing_nfos, missing_sources, thin_sources = [], [], [], []
             translations = []
-            seen = set()
-            for path in files:
-                match = EP.search(path.name)
-                if not match or path.suffix.lower() != ".nfo" or path.name in ("tvshow.nfo", "movie.nfo"):
-                    continue
-                sn, en = int(match.group(1)), int(match.group(2))
-                seen.add((sn, en))
-                stem = path.stem
-                if not image_present(path.parent, stem + "-thumb"):
-                    missing_thumbs.append(path.relative_to(root).as_posix().replace(".nfo", "-thumb.(jpg|jpeg|png|webp)"))
-                source = path.with_name(stem + ".sources.json")
+            field_diffs = []
+            for sn, en in sorted(episode_keys):
+                path = nfo_paths.get((sn, en))
+                stem = path.stem if path else episode_stems.get((sn, en), f"S{sn:02d}E{en:02d}")
+                thumb_dir = path.parent if path else (source_paths[(sn, en)].parent if (sn, en) in source_paths else work / f"Season {sn:02d}")
+                if not path and (sn, en) not in episode_stems:
+                    template = next((p.stem for p in files if p.is_file() and p.parent == thumb_dir and EP.search(p.name)), "")
+                    if template:
+                        stem = EP.sub(f"S{sn:02d}E{en:02d}", template, count=1)
+                source = source_paths.get((sn, en)) or (path.with_name(path.stem + ".sources.json") if path else thumb_dir / (stem + ".sources.json"))
+                thumb_rel = (thumb_dir / (stem + "-thumb.(jpg|jpeg|png|webp)")).relative_to(root).as_posix()
+                if not image_present(thumb_dir, stem + "-thumb"):
+                    missing_thumbs.append(thumb_rel)
+                if not path:
+                    missing_nfos.append(f"{rel}/Season {sn:02d}/*S{sn:02d}E{en:02d}.nfo")
                 count = source_count(source)
                 if count == 0:
                     missing_sources.append(source.relative_to(root).as_posix())
                 elif count == 1:
                     thin_sources.append(source.relative_to(root).as_posix())
+                if not path:
+                    continue
                 try:
                     node = ET.parse(path).getroot()
                     ep_title = (node.findtext("title") or "").strip()
@@ -115,9 +146,20 @@ def audit(root: Path):
                         translations.append(path.relative_to(root).as_posix() + " [title]")
                     if not translated_text(plot):
                         translations.append(path.relative_to(root).as_posix() + " [plot]")
+                    catalog_ep = catalog_episodes.get((sn, en), {})
+                    for field, actual in (("title", ep_title), ("plot", plot)):
+                        expected_value = str(catalog_ep.get(field) or "").strip()
+                        if expected_value and not actual:
+                            field_diffs.append(path.relative_to(root).as_posix() + f" [{field}: missing]")
+                        elif expected_value and actual != expected_value:
+                            field_diffs.append(path.relative_to(root).as_posix() + f" [{field}: differs]")
                 except ET.ParseError:
-                    pass
-            missing_nfos = [f"{rel}/Season {sn:02d}/*S{sn:02d}E{en:02d}.nfo" for sn, en in sorted(expected - seen)]
+                    add(rows, year, title, f"meta/{year}/{rel}", "无效NFO XML", [path.relative_to(root).as_posix()], 1)
+            extra_nfos = sorted(set(nfo_paths) - expected)
+            for sn, en in extra_nfos:
+                missing_thumbs[:] = [p for p in missing_thumbs if f"S{sn:02d}E{en:02d}-thumb" not in p]
+            if extra_nfos:
+                add(rows, year, title, f"meta/{year}/{rel}", "多余分集NFO", [nfo_paths[k].relative_to(root).as_posix() for k in extra_nfos], len(extra_nfos))
             if missing_thumbs:
                 add(rows, year, title, f"meta/{year}/{rel}", "缺分集图", missing_thumbs, len(missing_thumbs))
             if missing_nfos:
@@ -133,10 +175,40 @@ def audit(root: Path):
                         show_missing.append(show_nfo.relative_to(root).as_posix() + " [plot]")
                     translations.extend(show_missing)
                 except ET.ParseError:
-                    pass
+                    add(rows, year, title, f"meta/{year}/{rel}", "无效NFO XML", [show_nfo.relative_to(root).as_posix()], 1)
+            movie_nfo = work / "movie.nfo"
+            if movie_nfo.is_file():
+                try:
+                    node = ET.parse(movie_nfo).getroot()
+                    for field in ("title", "plot"):
+                        if not translated_text(node.findtext(field) or ""):
+                            translations.append(movie_nfo.relative_to(root).as_posix() + f" [{field}]")
+                except ET.ParseError:
+                    add(rows, year, title, f"meta/{year}/{rel}", "无效NFO XML", [movie_nfo.relative_to(root).as_posix()], 1)
+            for field in ("title", "plot"):
+                expected_value = str(work_data.get(field) or "").strip()
+                nfo_path = movie_nfo if is_movie else show_nfo
+                if expected_value and nfo_path.is_file():
+                    try:
+                        actual = (ET.parse(nfo_path).getroot().findtext(field) or "").strip()
+                        if not actual:
+                            field_diffs.append(nfo_path.relative_to(root).as_posix() + f" [{field}: missing]")
+                        elif actual != expected_value:
+                            field_diffs.append(nfo_path.relative_to(root).as_posix() + f" [{field}: differs]")
+                    except ET.ParseError:
+                        pass
+            if field_diffs:
+                add(rows, year, title, f"meta/{year}/{rel}", "NFO字段与catalog不一致/缺失", field_diffs, len(field_diffs))
             if translations:
                 add(rows, year, title, f"meta/{year}/{rel}", "缺翻译（标题/简介）", translations, len(translations))
-            if not is_movie and missing_sources:
+            if is_movie:
+                movie_source = work / "movie.sources.json"
+                count = source_count(movie_source)
+                if count == 0:
+                    missing_sources.append(movie_source.relative_to(root).as_posix())
+                elif count == 1:
+                    thin_sources.append(movie_source.relative_to(root).as_posix())
+            if missing_sources:
                 add(rows, year, title, f"meta/{year}/{rel}", "缺视频来源", missing_sources, len(missing_sources), "missing .sources.json or sources=[]")
             if thin_sources:
                 add(rows, year, title, f"meta/{year}/{rel}", "来源集数不全（仅1个来源）", thin_sources, len(thin_sources), "review whether this episode should have more sources; audit does not infer a required count")
