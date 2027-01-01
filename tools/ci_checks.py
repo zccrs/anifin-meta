@@ -14,6 +14,7 @@ import gzip
 import hashlib
 import json
 import re
+import statistics
 import subprocess
 import sys
 import xml.etree.ElementTree as ET
@@ -1869,6 +1870,12 @@ HEALTH_MOVIE_SOURCES = "movie_sources"
 HEALTH_MOVIE_THUMB = "movie_thumb"
 HEALTH_TV_SEASON = "tv_season_sources"
 HEALTH_TV_EPISODE = "tv_episode_sources"
+HEALTH_TV_OUTLIER = "tv_episode_low_sources"
+HEALTH_OUTLIER_MIN_EPISODES = 4
+HEALTH_OUTLIER_MIN_MEDIAN = 5
+HEALTH_OUTLIER_MEDIAN_RATIO = 0.2
+HEALTH_TOP_FINDINGS = 20
+EPISODE_LABEL = re.compile(r"^S(\d{2,3})E(\d{2,3})$")
 
 
 def _health_load_json(path: Path) -> dict:
@@ -1924,12 +1931,18 @@ def _health_recently_aired(work: dict, today: dt.date) -> bool:
     return False
 
 
-def _health_sources_nonempty(path: Path) -> bool:
+def _health_source_count(path: Path) -> int:
     try:
         obj = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return False
-    return isinstance(obj, dict) and isinstance(obj.get("sources"), list) and bool(obj["sources"])
+        return 0
+    if not isinstance(obj, dict) or not isinstance(obj.get("sources"), list):
+        return 0
+    return len(obj["sources"])
+
+
+def _health_sources_nonempty(path: Path) -> bool:
+    return _health_source_count(path) > 0
 
 
 def _health_episode_label(name: str) -> str:
@@ -2030,9 +2043,9 @@ def dump_metadata_quality_baseline(doc: dict) -> str:
 
 
 def _health_tv_seasons(work: dict, work_dir: Path) -> dict[str, dict]:
-    """Expected episodes per season (catalog + files) and those without sources."""
+    """Expected episodes per season (catalog + files), missing labels, and source counts."""
     expected: dict[str, set[str]] = {}
-    sourced: set[tuple[str, str]] = set()
+    sourced: dict[tuple[str, str], int] = {}
     catalog_episode_total = 0
     first_season_number = 1
     for season in work.get("seasons") or []:
@@ -2095,15 +2108,66 @@ def _health_tv_seasons(work: dict, work_dir: Path) -> dict[str, dict]:
         else:
             season_name = "Season 01"
         expected.setdefault(season_name, set()).add(label)
-        if _health_sources_nonempty(sidecar):
-            sourced.add((season_name, label))
+        count = _health_source_count(sidecar)
+        if count > 0:
+            sourced[(season_name, label)] = count
     result: dict[str, dict] = {}
     for season_name, labels in expected.items():
-        sourced_labels = {label for season, label in sourced if season == season_name}
-        missing = sorted(labels - sourced_labels)
-        if missing:
-            result[season_name] = {"total": len(labels), "missing": missing}
+        sourced_counts = {
+            label: count for (season, label), count in sourced.items()
+            if season == season_name
+        }
+        missing = sorted(labels - set(sourced_counts))
+        result[season_name] = {
+            "total": len(labels),
+            "missing": missing,
+            "sources": {
+                label: sourced_counts[label]
+                for label in labels if label in sourced_counts
+            },
+        }
     return result
+
+
+def _health_format_number(value: float) -> str:
+    number = float(value)
+    return str(int(number)) if number.is_integer() else str(number)
+
+
+def _health_outlier_finding(season: str, counts: dict[str, int]) -> dict | None:
+    """Return a low-source outlier summary for one season, if any."""
+    standard = {
+        label: count for label, count in counts.items()
+        if EPISODE_LABEL.fullmatch(label) and count > 0
+    }
+    if len(standard) < HEALTH_OUTLIER_MIN_EPISODES:
+        return None
+    median = statistics.median(standard.values())
+    if median < HEALTH_OUTLIER_MIN_MEDIAN:
+        return None
+    threshold = max(1, int(median * HEALTH_OUTLIER_MEDIAN_RATIO))
+    low = sorted(
+        ((label, count) for label, count in standard.items() if count <= threshold),
+        key=lambda item: tuple(int(part) for part in EPISODE_LABEL.fullmatch(item[0]).groups()),
+    )
+    if not low:
+        return None
+    median_text = _health_format_number(median)
+    ratio_text = f"{int(HEALTH_OUTLIER_MEDIAN_RATIO * 100)}%"
+    basis = (f"同季 {len(standard)} 集有来源，中位数 {median_text}，"
+             f"阈值 <= {threshold}（中位数 × {ratio_text}，至少 1）")
+    low_text = ", ".join(f"{label}({count})" for label, count in low)
+    detail = (f"来源明显偏少 {season}: {low_text}"
+              f"（{len(low)}/{len(standard)} 集）；{basis}")
+    return {
+        "season": season,
+        "detail": detail,
+        "outlier_episodes": [label for label, _ in low],
+        "episode_sources": {label: count for label, count in low},
+        "median_sources": int(median) if float(median).is_integer() else median,
+        "source_threshold": threshold,
+        "threshold_basis": basis,
+    }
 
 
 def _health_work_findings(year: str, rel: str, title: str, work: dict,
@@ -2133,21 +2197,30 @@ def _health_work_findings(year: str, rel: str, title: str, work: dict,
     for season, record in sorted(_health_tv_seasons(work, work_dir).items()):
         missing = record["missing"]
         total = record["total"]
-        whole = total > 0 and len(missing) == total
-        if whole:
-            kind = HEALTH_TV_SEASON
-            detail = (f"整季无来源 {season}（{len(missing)}/{total} 集无 .sources.json "
-                      f"或 sources 为空）")
-        else:
-            kind = HEALTH_TV_EPISODE
-            detail = (f"缺来源 {season}: {', '.join(missing)}"
-                      f"（{len(missing)}/{total} 集）")
-        findings.append({
-            "key": key, "year": year, "path": rel, "title": title,
-            "kind": kind, "season": season, "airing": airing,
-            "missing_episodes": missing,
-            "detail": detail,
-        })
+        if missing:
+            whole = total > 0 and len(missing) == total
+            if whole:
+                kind = HEALTH_TV_SEASON
+                detail = (f"整季无来源 {season}（{len(missing)}/{total} 集无 .sources.json "
+                          f"或 sources 为空）")
+            else:
+                kind = HEALTH_TV_EPISODE
+                detail = (f"缺来源 {season}: {', '.join(missing)}"
+                          f"（{len(missing)}/{total} 集）")
+            findings.append({
+                "key": key, "year": year, "path": rel, "title": title,
+                "kind": kind, "season": season, "airing": airing,
+                "missing_episodes": missing,
+                "detail": detail,
+            })
+        outlier = _health_outlier_finding(season, record["sources"])
+        if outlier:
+            findings.append({
+                "key": key, "year": year, "path": rel, "title": title,
+                "kind": HEALTH_TV_OUTLIER, "season": season, "airing": airing,
+                "missing_episodes": [],
+                **outlier,
+            })
     return findings
 
 
@@ -2239,6 +2312,13 @@ def metadata_health_checks(root: Path, today: dt.date | None = None,
                 is_known = bool(finding["airing"])
             else:
                 is_known = base_value is True
+        elif finding["kind"] == HEALTH_TV_OUTLIER:
+            seasons = entry.get("low_source_seasons")
+            season_baseline = seasons.get(finding["season"]) if isinstance(seasons, dict) else None
+            is_known = _health_season_known(season_baseline, finding["outlier_episodes"])
+            airing_seasons = entry.get("low_source_airing_seasons")
+            if is_known and isinstance(airing_seasons, list) and finding["season"] in airing_seasons:
+                is_known = bool(finding["airing"])
         else:
             seasons = entry.get("seasons")
             season_baseline = seasons.get(finding["season"]) if isinstance(seasons, dict) else None
@@ -2247,16 +2327,20 @@ def metadata_health_checks(root: Path, today: dt.date | None = None,
             if is_known and isinstance(airing_seasons, list) and finding["season"] in airing_seasons:
                 is_known = bool(finding["airing"])
         if is_known:
+            finding["status"] = "known"
             known[finding["kind"]] += 1
             known_by_year[(finding["year"], finding["kind"])] += 1
             continue
         message = _health_message(finding)
         reason = allowlist.get(key) or allowlist.get("path:" + key)
         if reason:
+            finding["status"] = "warning"
             warnings.append(f"{message}; allowlisted: {reason}")
         elif finding["airing"]:
+            finding["status"] = "warning"
             warnings.append(f"{message}; 在播/未完结，暂不计为 error")
         else:
+            finding["status"] = "error"
             errors.append(message)
     return {
         "errors": errors,
@@ -2280,6 +2364,14 @@ def build_metadata_health_baseline(root: Path, today: dt.date | None = None,
         entry = works.setdefault(key, {})
         if finding["kind"] in (HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB):
             entry[finding["kind"]] = "airing" if finding["airing"] else True
+        elif finding["kind"] == HEALTH_TV_OUTLIER:
+            entry.setdefault("low_source_seasons", {})[finding["season"]] = list(
+                finding["outlier_episodes"])
+            if finding["airing"]:
+                airing_seasons = entry.setdefault("low_source_airing_seasons", [])
+                if finding["season"] not in airing_seasons:
+                    airing_seasons.append(finding["season"])
+                    airing_seasons.sort()
         else:
             entry.setdefault("seasons", {})[finding["season"]] = list(finding["missing_episodes"])
             if finding["airing"]:
@@ -2288,6 +2380,43 @@ def build_metadata_health_baseline(root: Path, today: dt.date | None = None,
                     airing_seasons.append(finding["season"])
                     airing_seasons.sort()
     return {"schema": 1, "generated": today.isoformat(), "works": dict(sorted(works.items()))}
+
+
+def _health_issue_record(finding: dict) -> dict:
+    record = {
+        "status": finding.get("status") or "",
+        "kind": finding["kind"],
+        "year": finding["year"],
+        "path": finding["path"],
+        "title": finding["title"],
+        "season": finding["season"],
+        "airing": finding["airing"],
+        "detail": finding["detail"],
+    }
+    if finding["kind"] == HEALTH_TV_OUTLIER:
+        record["episodes"] = [
+            {"episode": label, "sources": finding["episode_sources"][label]}
+            for label in finding["outlier_episodes"]
+        ]
+        record["median_sources"] = finding["median_sources"]
+        record["threshold"] = finding["source_threshold"]
+        record["threshold_basis"] = finding["threshold_basis"]
+    else:
+        record["missing_episodes"] = finding["missing_episodes"]
+    return record
+
+
+def _health_top_sort_key(finding: dict):
+    status = finding.get("status")
+    if status == "error":
+        rank = 0
+    elif status == "warning":
+        rank = 1
+    elif finding["kind"] == HEALTH_TV_OUTLIER:
+        rank = 2
+    else:
+        rank = 3
+    return (rank, finding["year"], finding["path"], finding["season"])
 
 
 def dump_metadata_health_baseline(doc: dict) -> str:
@@ -2415,7 +2544,7 @@ def main() -> int:
     parser.add_argument("mode", choices=("root", "meta", "media"), nargs="?", default="root")
     parser.add_argument("--changed-only", action="store_true")
     parser.add_argument("--health-report", action="store_true",
-                        help="打印完整元数据健康度清单（含基线已知项）")
+                        help="打印完整元数据健康度清单（含基线已知项与机器可读 issue 行）")
     parser.add_argument("--write-health-baseline", action="store_true",
                         help="按当前状态重写 provenance/metadata-health-baseline.json")
     parser.add_argument("--write-metadata-quality-baseline", action="store_true",
@@ -2480,9 +2609,15 @@ def main() -> int:
               f"{len(health['findings'])} 项当前缺口")
         for (year, kind), count in sorted(health["known_by_year"].items()):
             print(f"metadata health: meta/{year} 已知基线 {kind}: {count}")
+        top_findings = sorted(health["findings"], key=_health_top_sort_key)[:HEALTH_TOP_FINDINGS]
+        for finding in top_findings:
+            print(f"metadata health top: [{finding.get('status', '')}] "
+                  f"{_health_message(finding)}")
         if args.health_report:
             for finding in health["findings"]:
                 print(f"metadata health finding: {_health_message(finding)}")
+                print("metadata health issue: " + json.dumps(
+                    _health_issue_record(finding), ensure_ascii=False, sort_keys=True))
         xiaoya = root / "xiaoya_matches.json"
         if xiaoya.exists():
             try:

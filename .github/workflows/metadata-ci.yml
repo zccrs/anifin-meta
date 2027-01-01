@@ -73,6 +73,8 @@ jobs:
             {
               echo "### Metadata health"
               grep '^metadata health:' "$CI_LOG_FILE" | head -n 120 || true
+              echo "### Top metadata health findings"
+              grep '^metadata health top:' "$CI_LOG_FILE" | head -n 20 || true
             } >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Check submodule gitlinks

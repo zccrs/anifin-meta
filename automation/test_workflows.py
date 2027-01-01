@@ -35,6 +35,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("metadata health:", ci)
         self.assertIn("GITHUB_STEP_SUMMARY", ci)
         self.assertIn("grep '^metadata health:' \"$CI_LOG_FILE\" | head -n 120", ci)
+        self.assertIn("grep '^metadata health top:' \"$CI_LOG_FILE\" | head -n 20", ci)
         for path in (
             ".github/workflows/**",
             "tools/**",

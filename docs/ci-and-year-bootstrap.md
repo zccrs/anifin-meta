@@ -148,6 +148,12 @@ checked):
   `整季无来源 Season NN（N/N 集…）`; a season with only some episodes missing is
   reported as `缺来源 Season NN: SxxEyy…`. Episode labels come from the
   `EPISODE_SEASON` `SxxEyy` capture groups, not from a bare `E<digits>` search.
+- **Low-source outliers**: per TV season, episodes whose non-empty `sources`
+  count is far below the season's own median. Seasons need at least 4 sourced
+  standard `SxxEyy` episodes and a median of at least 5 sources (so single-source
+  design works and tiny seasons are skipped). An episode is flagged when its
+  source count is `<= max(1, floor(median × 20%))`; the finding lists the year,
+  work, season/episodes with counts, season median, and threshold basis.
 - **Severity.** Findings not in the baseline are `::error::` (fail CI) with
   `meta/<year>/<work>: <missing>`; findings for works listed in `airing.json` or
   whose catalog episodes aired within the last 45 days (including future
@@ -157,20 +163,28 @@ checked):
   `provenance/metadata-health-allowlist.json` with a non-empty reason and also
   downgrade to a warning; blank reasons are ignored.
 - **Baseline.** `provenance/metadata-health-baseline.json` records the
-  pre-existing gaps (per movie missing source/cover flags and the full sorted
-  missing-episode list per TV season) so the current backlog keeps CI green
+  pre-existing gaps (per movie missing source/cover flags, the full sorted
+  missing-episode list per TV season, and `low_source_seasons` low-source
+  episode lists per TV season) so the current backlog keeps CI green
   without flooding annotations. A season is suppressed only when its current
-  missing set is a subset of the baseline missing set; swapped or grown sets
-  fail CI. Airing/upcoming entries are marked `"airing"` (movies) or listed in
-  `airing_seasons` (TV), so they stop being suppressed once the work leaves the
-  airing window; allowlisted works are not written into the baseline. The run
-  prints per-year/per-kind baseline counts. `--write-health-baseline` writes
+  missing or low-source episode set is a subset of the baseline set; swapped or
+  grown sets fail CI, so the baseline only converges and new/worsened gaps are
+  errors. Airing/upcoming entries are marked `"airing"` (movies) or listed in
+  `airing_seasons` / `low_source_airing_seasons` (TV), so they stop being
+  suppressed once the work leaves the airing window; allowlisted works are not
+  written into the baseline. The run prints per-year/per-kind baseline counts.
+  `--write-health-baseline` writes
   the baseline and grades the result against it (so a successful refresh exits
   0; pair it with `--changed-only` on the full repository); use
   `python tools/ci_checks.py root --health-report` (or the manual
   workflow `health` input) to print the full `meta/<year>/<work>: <missing>`
-  list as `metadata health finding:` lines. The workflow step summary keeps
-  only `metadata health:` summary lines and caps them at 120 lines.
+  list as `metadata health finding:` lines plus machine-readable
+  `metadata health issue: {json}` records (`status`, `kind`, `year`, `path`,
+  `title`, `season`, episode/source counts, median, threshold, basis). Every run
+  prints `metadata health top:` lines for the highest-priority findings
+  (errors, warnings, then known low-source outliers); the workflow step summary
+  keeps `metadata health:` summary lines capped at 120 and prints up to 20
+  `metadata health top:` findings.
 - **Root-only.** The health inventory relies on root files (`catalog.json.gz`
   per year, `airing.json`, provenance baseline/allowlist) and runs in root mode
   regardless of `--changed-only`. Annual repositories keep running the
