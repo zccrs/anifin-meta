@@ -306,6 +306,26 @@ class MetadataQualityChecksTest(unittest.TestCase):
             self.assertTrue(any("翻译疑似未完成 (title)" in error for error in checks.errors))
             self.assertTrue(any("missing required <episode>" in error for error in checks.errors))
 
+    def test_changed_only_honors_exact_title_baseline_and_rejects_changed_text(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            episode = self._episode_fixture(root)
+            original = episode.read_text(encoding="utf-8").replace(
+                "<displayseason>1</displayseason>", "<episode>1</episode><displayseason>1</displayseason>"
+            )
+            episode.write_text(original, encoding="utf-8")
+            baseline = ci_checks.build_metadata_quality_baseline(root)["findings"]
+            checks = ci_checks.Checks(root / "meta" / "2027", baseline, "meta/2027/")
+            checks._changed_files = {episode.relative_to(root / "meta" / "2027").as_posix()}
+            checks.run("media", changed_only=True)
+            self.assertFalse(checks.errors)
+
+            episode.write_text(original.replace("English Only Title", "Another English Title"), encoding="utf-8")
+            checks = ci_checks.Checks(root / "meta" / "2027", baseline, "meta/2027/")
+            checks._changed_files = {episode.relative_to(root / "meta" / "2027").as_posix()}
+            checks.run("media", changed_only=True)
+            self.assertTrue(any("翻译疑似未完成 (title)" in error for error in checks.errors))
+
     def test_full_scan_rejects_unregistered_fixture_findings(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

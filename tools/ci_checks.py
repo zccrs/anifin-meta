@@ -1022,8 +1022,11 @@ def season_ordinal(value: str) -> int | None:
 
 
 class Checks:
-    def __init__(self, root: Path):
+    def __init__(self, root: Path, quality_baseline: dict[str, dict] | None = None,
+                 quality_prefix: str = ""):
         self.root = root
+        self.quality_baseline = quality_baseline or {}
+        self.quality_prefix = quality_prefix
         self.errors: list[str] = []
         self.warnings: list[str] = []
         self._media_warning_emitted = False
@@ -1044,6 +1047,12 @@ class Checks:
 
     def warn(self, message: str) -> None:
         self.warnings.append(message)
+
+    def _quality_title_baselined(self, rel: str, value: str) -> bool:
+        key = f"{self.quality_prefix}{rel}::title"
+        entry = self.quality_baseline.get(key)
+        digest = hashlib.sha256(value.encode("utf-8")).hexdigest()
+        return isinstance(entry, dict) and entry.get("sha256") == digest
 
     def catalog(self):
         p = self.root / "catalog.json.gz"
@@ -1191,6 +1200,8 @@ class Checks:
                     for key in ("title", "plot"):
                         value = fields.get(key, "")
                         if is_untranslated_title(value):
+                            if key == "title" and self._quality_title_baselined(rel, value):
+                                continue
                             message = f"翻译疑似未完成 ({key}): {rel}"
                             if key == "title":
                                 self.error(message)
@@ -2200,8 +2211,10 @@ def main() -> int:
     if args.mode == "root":
         candidates = [p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]") if p.is_dir()]
         failed = False
+        quality_baseline = load_metadata_quality_baseline(root)
         for year in candidates:
-            failed |= bool(Checks(year).run("meta", args.changed_only))
+            failed |= bool(Checks(year, quality_baseline, f"meta/{year.name}/")
+                           .run("meta", args.changed_only))
         for warning in western_year_gap_warnings(root):
             print(f"::warning::{warning}")
         for warning in season_coverage_warnings(root):
