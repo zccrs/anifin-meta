@@ -1049,7 +1049,9 @@ class Checks:
     def __init__(self, root: Path, quality_baseline: dict[str, dict] | None = None,
                  quality_prefix: str = ""):
         self.root = root
-        self.quality_baseline = quality_baseline or {}
+        # None means no quality baseline is available (annual repository mode):
+        # root-baseline-backed quality checks are root-only and skipped there.
+        self.quality_baseline = quality_baseline
         self.quality_prefix = quality_prefix
         self.errors: list[str] = []
         self.warnings: list[str] = []
@@ -1073,10 +1075,20 @@ class Checks:
         self.warnings.append(message)
 
     def _quality_title_baselined(self, rel: str, value: str) -> bool:
-        key = f"{self.quality_prefix}{rel}::title"
-        entry = self.quality_baseline.get(key)
+        if self.quality_baseline is None:
+            return False
+        keys = [f"{self.quality_prefix}{rel}::title"]
+        match = re.search(r"(?:^|/)(\d{4})年-", rel)
+        if match:
+            # Annual repositories use year-relative paths (动漫/...) while
+            # the root quality baseline keys carry the meta/YYYY/ prefix.
+            keys.append(f"meta/{match.group(1)}/{rel}::title")
         digest = hashlib.sha256(value.encode("utf-8")).hexdigest()
-        return isinstance(entry, dict) and entry.get("sha256") == digest
+        for key in dict.fromkeys(keys):
+            entry = self.quality_baseline.get(key)
+            if isinstance(entry, dict) and entry.get("sha256") == digest:
+                return True
+        return False
 
     def catalog(self):
         p = self.root / "catalog.json.gz"
@@ -1231,7 +1243,8 @@ class Checks:
                             self.warn(f"媒体引用文件未找到: {rel} -> {ref}")
                         else:
                             self.media_unavailable(rel)
-                if changed_only and self._changed(rel):
+                if (changed_only and self._changed(rel)
+                        and self.quality_baseline is not None):
                     for key in ("title", "plot"):
                         value = fields.get(key, "")
                         if is_untranslated_title(value):
@@ -1563,6 +1576,22 @@ class Checks:
         try:
             base = subprocess.run(["git", "rev-parse", "--verify", "HEAD^"], cwd=self.root,
                                   capture_output=True, text=True, check=False)
+            if base.returncode != 0:
+                # GitHub Actions checks out annual repositories with depth 1.
+                # A shallow root commit has no parent locally, so `git show`
+                # would report every file as changed; deepen one commit to get
+                # the real diff instead of flagging the whole repository.
+                shallow = subprocess.run(
+                    ["git", "rev-parse", "--is-shallow-repository"], cwd=self.root,
+                    capture_output=True, text=True, check=False)
+                if shallow.returncode == 0 and shallow.stdout.strip() == "true":
+                    subprocess.run(
+                        ["git", "fetch", "--deepen=1", "--quiet", "origin"],
+                        cwd=self.root, capture_output=True, text=True,
+                        check=False, timeout=60)
+                    base = subprocess.run(
+                        ["git", "rev-parse", "--verify", "HEAD^"], cwd=self.root,
+                        capture_output=True, text=True, check=False)
             if base.returncode == 0:
                 result = subprocess.run(["git", "-c", "core.quotepath=false", "diff",
                                          "--name-only", "HEAD^", "HEAD"], cwd=self.root,
@@ -1572,7 +1601,7 @@ class Checks:
                                          "--format=", "--name-only", "HEAD"], cwd=self.root,
                                         capture_output=True, text=True, check=False)
             self._changed_files = set(result.stdout.splitlines())
-        except OSError:
+        except (OSError, subprocess.TimeoutExpired):
             self._changed_files = set()
         return rel in self._changed_files
 
@@ -2766,7 +2795,11 @@ def main() -> int:
                     print(f"::error::{error}")
                     failed = True
         return int(failed)
-    return Checks(root).run(args.mode, args.changed_only)
+    quality_baseline = None
+    baseline_path = root / QUALITY_BASELINE_REL
+    if baseline_path.is_file():
+        quality_baseline = load_metadata_quality_baseline(root)
+    return Checks(root, quality_baseline).run(args.mode, args.changed_only)
 
 
 if __name__ == "__main__":

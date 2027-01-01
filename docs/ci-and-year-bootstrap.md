@@ -90,6 +90,15 @@ gate and is not a metadata health-check regression. Likewise, `root` without
 `--changed-only` includes pre-existing historical structural errors; use
 `root --changed-only` for the root gate and
 `root --changed-only --health-report` to inspect health findings.
+`--changed-only` in an annual repository checkout (GitHub Actions checks out
+annual repositories with `fetch-depth: 1`) deepens the shallow clone by one
+commit so the changed set is the real `HEAD^..HEAD` diff, not the whole tree.
+Root-baseline-backed metadata quality checks
+(`provenance/metadata-quality-baseline.json`) are root-only: root mode grades
+all NFOs against that baseline, while annual `meta`/`media` mode runs
+structural checks only. If an annual checkout contains a local quality baseline
+file, it is loaded and `meta/YYYY/`-prefixed keys resolve against year-relative
+paths.
 Checks deliberately separate deterministic structural failures from review
 signals:
 
@@ -123,9 +132,11 @@ signals:
 - NFO files without a `<title>` element, and `movie.nfo`/`tvshow.nfo` without a
   `<plot>` element at all (no metadata source available yet), produce a warning
   instead of an error.
-- For added or modified NFO files, `title` and `plot` values that contain
-  Japanese kana, or contain Latin letters without Chinese characters, produce
-  one warning per field with the NFO path. Episode NFO files are included.
+- For added or modified NFO files, `title` values that contain Japanese kana,
+  or contain Latin letters without Chinese characters, are errors unless the
+  exact title is baselined in the root quality baseline; matching `plot` values
+  produce one warning per field with the NFO path. Episode NFO files are
+  included.
 - Missing poster, thumbnail, fanart, or stat-referenced assets produce warnings
   when the media submodule is checked out. If it is unavailable, CI emits one
   warning per annual repository and skips per-file existence conclusions.
