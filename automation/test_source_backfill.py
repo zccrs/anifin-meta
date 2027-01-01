@@ -166,11 +166,11 @@ class CoverageAndStateTests(unittest.TestCase):
 
         now = 2_000_000_000.0
         state = None
-        for i in range(3):
+        for i in range(6):
             _r, state = SB.run(root, limit=1, only_years=("2024",), now=now + i * 100000,
                                apply=True, collect_fn=fake_fail,
                                sources=("nyaa",), workers=1)
-        # w1 got 3 attempts -> blocked; next run picks w4 etc.
+        # w1/w4 each got 3 attempts -> blocked.
         cov = SB.compute_coverage(SB.load_catalog(root), state, root=root)
         self.assertGreaterEqual(cov["totals"]["blocked"], 1)
 
@@ -187,6 +187,38 @@ class CoverageAndStateTests(unittest.TestCase):
         self.assertEqual(st["works"]["w1"]["status"], "partial")
         self.assertEqual(st["works"]["w1"]["attempts"], 0)
         self.assertGreater(st["works"]["w1"]["next_retry_at"], now)
+
+    def test_unvisited_works_not_starved_by_skip_only_retry(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        works = [_work("a", 2024, "动漫/2024年-冬季番/A", 1),
+                 _work("b", 2024, "动漫/2024年-冬季番/B", 1)]
+        files = {_strm("动漫/2024年-冬季番/A", 1, 1): "p",
+                 _strm("动漫/2024年-冬季番/B", 1, 1): "p"}
+        root = _make_root(temp.name, works, files)
+        calls = []
+
+        def fake(root_, work, targets, active, gate):
+            calls.append(work["id"])
+            if work["id"] == "a":
+                return {}, ["nyaa: skipped_dead_host"], {}
+            return {}, [], {"nyaa": 0}
+
+        now = 1_800_000_000.0
+        _r, state = SB.run(root, limit=1, now=now, apply=True,
+                           collect_fn=fake, sources=("nyaa",), workers=1)
+        self.assertEqual(calls, ["a"])
+        self.assertEqual(state["works"]["a"]["attempts"], 0)
+        _r2, state2 = SB.run(root, limit=1, now=now + SB.SKIP_COOLDOWN_RETRY + 1,
+                             apply=True, collect_fn=fake,
+                             sources=("nyaa",), workers=1)
+        self.assertEqual(calls, ["a", "b"])
+        self.assertEqual(state2["works"]["b"]["status"], "ok")
+        _r3, state3 = SB.run(root, limit=1, now=now + SB.SKIP_COOLDOWN_RETRY + 2,
+                             apply=True, collect_fn=fake,
+                             sources=("nyaa",), workers=1)
+        self.assertEqual(calls, ["a", "b", "a"])
+        self.assertEqual(state3["works"]["a"]["status"], "partial")
 
     def test_max_minutes_stops_before_next_work(self):
         root, _works = self._setup()
@@ -435,6 +467,14 @@ class ErrorContractTests(unittest.TestCase):
             items = VS._anibt_items("123", errors=errs2)
         self.assertEqual(items, [])
         self.assertTrue(any("anibt" in e and "TimeoutError" in e for e in errs2))
+        errs3 = []
+        not_found = urllib.error.HTTPError(
+            "https://anibt.net/api/anime/groups?bgmId=123", 404, "Not Found",
+            {}, None)
+        with mock.patch("urllib.request.urlopen", side_effect=not_found):
+            items = VS._anibt_items("123", errors=errs3)
+        self.assertEqual(items, [])
+        self.assertEqual(errs3, [])
 
     def test_mikan_records_errors_instead_of_silent_empty(self):
         errs = []

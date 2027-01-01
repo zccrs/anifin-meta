@@ -57,6 +57,68 @@ class SourcesTests(unittest.TestCase):
         aliases = vs.aliases_for(Path("/nonexistent"), work)
         self.assertIn("独步万古", aliases)
 
+    def test_title_season_parses_digit_qi(self):
+        self.assertEqual(vs.title_season({"title": "某作品 2期"}), 2)
+        self.assertEqual(vs.season_mapping({"title": "某作品 2期"}, {1}), {2: 1})
+
+    def test_spinoff_subtitle_does_not_use_parent_title_alias(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/2025年-春季番/葬送的芙莉莲 ～●●的魔法～2期 (2025)"
+            folder = root / path / "Season 02"
+            folder.mkdir(parents=True)
+            (folder / "葬送的芙莉莲 ～●●的魔法～2期 - S02E01.strm").write_text("p")
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            work = {"id": "mini", "title": "葬送的芙莉莲 ～●●的魔法～2期",
+                    "path": path, "year": "2025",
+                    "seasons": [{"season": 2, "episodes": [{"ep": 1}]}]}
+            aliases = vs.aliases_for(root, work)
+            self.assertNotIn("葬送的芙莉莲", aliases)
+            self.assertFalse(vs.matches_title(
+                "葬送的芙莉莲 第二季 - 01 [1080p]", aliases))
+            (root / vs.CATALOG).write_bytes(
+                gzip.compress(json.dumps({"works": [work]}).encode()))
+            item = {"title": "葬送的芙莉莲 第二季 - 01 [1080p]",
+                    "torrent": "magnet:?xt=urn:btih:bad"}
+            writes = vs.plan(root, [], 100, 10, lambda *_: [item], all_works=True)
+            self.assertEqual([p for p in writes if p.endswith(".sources.json")], [])
+
+    def test_plan_maps_files_when_catalog_season_differs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            subprocess.run(["git", "init", "-q", temp], check=True)
+            path = "动漫/2022年-冬季番/示例短片 (2022)"
+            folder = root / path / "Season 00"
+            folder.mkdir(parents=True)
+            (folder / "示例短片 - S00E01.strm").write_text("p")
+            subprocess.run(["git", "-C", temp, "add", "."], check=True)
+            work = {"id": "short", "title": "示例短片", "path": path, "year": "2022",
+                    "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]}
+            (root / vs.CATALOG).write_bytes(
+                gzip.compress(json.dumps({"works": [work]}).encode()))
+            item = {"title": "示例短片 - 01 [1080p]",
+                    "torrent": "magnet:?xt=urn:btih:abc"}
+            writes = vs.plan(root, [], 100, 10, lambda *_: [item])
+            sources = [p for p in writes if p.endswith(".sources.json")]
+            self.assertEqual(len(sources), 1)
+            self.assertTrue(sources[0].endswith(
+                "Season 00/示例短片 - S00E01.sources.json"))
+            doc = json.loads(writes[sources[0]])
+            self.assertEqual((doc["season"], doc["episode"]), (0, 1))
+
+    def test_plain_directory_episode_files_includes_existing_sidecars(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root / "动漫/Show/Season 01"
+            folder.mkdir(parents=True)
+            (folder / "Show - S01E01.strm").write_text("p")
+            sidecar = folder / "Show - S01E01.sources.json"
+            sidecar.write_text("{}")
+            _files, existing = vs.episode_files(root)
+            self.assertIn(
+                "动漫/Show/Season 01/Show - S01E01.sources.json", existing)
+
     def test_sequel_title_maps_release_season_to_internal_season(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

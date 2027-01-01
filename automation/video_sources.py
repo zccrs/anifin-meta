@@ -413,6 +413,9 @@ def title_season(work):
     m = re.search(r"\b(?:Season|Part)\s*(\d+)", title, re.I)
     if m:
         return int(m.group(1))
+    m = re.search(r"(?<!\d)(\d{1,2})\s*期", title)
+    if m:
+        return int(m.group(1))
     m = re.search(r"\bS(\d{1,2})\b", title, re.I)
     return int(m.group(1)) if m else None
 
@@ -656,7 +659,10 @@ def episode_files(root, extra_paths=()):
     if not paths and root.is_dir():
         # Local update layer is a plain directory, not a Git checkout.
         try:
-            paths = {p.relative_to(root).as_posix() for p in root.rglob("*.strm")}
+            paths = set()
+            for pattern in ("*.strm", "*.sources.json"):
+                paths |= {p.relative_to(root).as_posix()
+                          for p in root.rglob(pattern)}
         except OSError:
             paths = set()
     result = {}
@@ -721,11 +727,16 @@ def aliases_for(root, work):
     for sep in ("～", "〜", "~"):
         if sep in title:
             head = title.split(sep, 1)[0].strip()
-            if head:
+            # Only add the prefix before a subtitle when it carries its own
+            # season marker (e.g. "无职转生 第二季 ～...～").  Otherwise the
+            # head is the parent franchise title: adding it would match
+            # releases of the main series/spin-offs to this work (e.g.
+            # "葬送的芙莉莲 ～●●的魔法～2期" vs "葬送的芙莉莲 第二季").
+            if head and title_season({"title": head}) is not None:
                 aliases.append(head)
-            head_root = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", head, flags=re.I).strip()
-            if head_root:
-                aliases.append(head_root)
+                head_root = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十百]+\s*[季部期]|Season\s*\d+|S\d+).*$", "", head, flags=re.I).strip()
+                if head_root:
+                    aliases.append(head_root)
             break
     return list(dict.fromkeys(x.strip() for x in aliases if x.strip()))
 
@@ -1052,6 +1063,13 @@ def _anibt_items(bgm_id, host="https://anibt.net", errors=None, gate=None):
                              headers={"Accept": "application/json"}, timeout=20)
         d = json.loads(raw or b"{}")
     except Exception as exc:                          # noqa: BLE001
+        status = getattr(exc, "status", None)
+        if isinstance(exc, urllib.error.HTTPError):
+            status = exc.code
+        if int(status or 0) == 404:
+            # AniBT has no entry for this Bangumi id: deterministic empty,
+            # not a transient source failure.
+            return []
         if errors is not None:
             errors.append(_format_source_error("anibt", exc))
         return []
@@ -1289,6 +1307,9 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     entries = state.setdefault("works", {})
     files, existing = episode_files(root, extra_paths)
+    files_by_path = {}
+    for (fpath, fsn, fep), paths in files.items():
+        files_by_path.setdefault(fpath, []).append((fsn, fep, paths))
     tasks = []
     airing_ids = None if all_works else MC.airing_ids(root)
     try:
@@ -1306,9 +1327,12 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
         prev = entries.get(wid, {})
         missing = {}
         all_targets = {}
+        catalog_eps = 0
         for season in work.get("seasons") or []:
             sn = int(season["season"])
-            for ep in season.get("episodes") or []:
+            episodes = season.get("episodes") or []
+            catalog_eps += len(episodes)
+            for ep in episodes:
                 key = (work["path"], sn, int(ep["ep"]))
                 paths = files.get(key, [])
                 if len(paths) == 1:
@@ -1316,6 +1340,18 @@ def plan(root, extra_paths, now, limit, search_fn=search, catalog=None, all_work
                     all_targets[(sn, int(ep["ep"]))] = path
                     if path not in existing and not (root / path).exists():
                         missing[(sn, int(ep["ep"]))] = path
+        if not all_targets and catalog_eps:
+            # Catalog season numbers can differ from directory/filename
+            # seasons (e.g. Season 00 specials or a re-numbered mini series).
+            # Fall back to the unique episode files under the work directory
+            # instead of silently skipping the whole work.
+            for fsn, fep, paths in files_by_path.get(str(work.get("path") or ""), ()):
+                if len(paths) != 1:
+                    continue
+                path = paths[0]
+                all_targets[(fsn, fep)] = path
+                if path not in existing and not (root / path).exists():
+                    missing[(fsn, fep)] = path
         if not all_targets:
             continue
         last_refresh = int(prev.get("last_refresh", 0) or 0)

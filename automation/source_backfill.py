@@ -560,6 +560,7 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                     "source_errors": [],
                 }
             continue
+        retry = False
         if _entry_in_cycle(entry, state["cycle"]):
             status = entry.get("status")
             if status == "ok":
@@ -570,10 +571,15 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                     continue
                 if float(entry.get("next_retry_at") or 0) > now:
                     continue
-        candidates.append((work, info["targets"]))
-    candidates.sort(key=lambda item: (_year_int(item[0]),
-                                      str(item[0].get("path") or ""),
-                                      str(item[0].get("id") or "")))
+                retry = True
+        # Never-attempted works go before retries so a source that is cooling
+        # down (skip-only partials keep attempts=0) cannot occupy the batch
+        # head and starve the rest of the catalog.
+        candidates.append((1 if retry else 0, work, info["targets"]))
+    candidates.sort(key=lambda item: (item[0],
+                                      _year_int(item[1]),
+                                      str(item[1].get("path") or ""),
+                                      str(item[1].get("id") or "")))
 
     stats = _empty_run_stats()
     selected = candidates[:limit] if limit and limit > 0 else candidates
@@ -585,8 +591,8 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                 if max_minutes and max_minutes > 0 else None)
 
     def task(item):
-        work, targets = item
-        return work, targets, _collect_one(
+        _retry, work, targets = item
+        return _retry, work, targets, _collect_one(
             root, work, targets, enabled_set, gate, collect_fn,
             bili_cookies=bili_cookies)
 
@@ -623,7 +629,7 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
     # selected but not submitted before --max-minutes deadline (next run picks them).
     stats["not_started"] = len(selected) - submitted
 
-    for work, targets, (found, errors, source_stats) in results:
+    for _retry, work, targets, (found, errors, source_stats) in results:
         wid = str(work.get("id") or "")
         year = str(work.get("year") or "")
         prev = entries.get(wid) if _entry_in_cycle(entries.get(wid), state["cycle"]) else {}
