@@ -1,5 +1,5 @@
 {
-  "count": 3439,
+  "count": 3441,
   "entries": [
     {
       "created": false,
@@ -34390,11 +34390,31 @@
       "subject_id": "739584",
       "title": "コードギアス 星追いのアスパルIV",
       "work_id": "4931ab29b21d"
+    },
+    {
+      "created": true,
+      "episodes_added": 0,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2027年-冬季番/羊羊与灰太狼之风卷围城 (2027)",
+      "source": "bangumi",
+      "subject_id": "624692",
+      "title": "羊羊与灰太狼之风卷围城",
+      "work_id": "f2d0bef260c3"
+    },
+    {
+      "created": true,
+      "episodes_added": 0,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2027年-春季番/摇曳露营△ 第四季 (2027)",
+      "source": "bangumi",
+      "subject_id": "523664",
+      "title": "摇曳露营△ 第四季",
+      "work_id": "316570882b9a"
     }
   ],
   "kind": "bangumi_sync",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
