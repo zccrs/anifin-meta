@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "window_days": 45,
   "source": "catalog.json.gz",
   "license": "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved",
@@ -354,6 +354,16 @@
         "1"
       ],
       "latest_aired": "2027-01-01"
+    },
+    {
+      "id": "9ff99b077400",
+      "title": "魂环",
+      "path": "动漫/2027年-冬季番/魂环 (2027)",
+      "year": "2027",
+      "seasons": [
+        "1"
+      ],
+      "latest_aired": "2026-12-27"
     },
     {
       "id": "e5bbf4e96c27",
@@ -710,16 +720,6 @@
       "title": "魔法探索者",
       "path": "动漫/2026年-秋季番/魔法探索者 (2026)",
       "year": "2026",
-      "seasons": [
-        "1"
-      ],
-      "latest_aired": "2026-12-27"
-    },
-    {
-      "id": "9ff99b077400",
-      "title": "魂环",
-      "path": "动漫/2027年-冬季番/魂环 (2027)",
-      "year": "2027",
       "seasons": [
         "1"
       ],
