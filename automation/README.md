@@ -35,10 +35,14 @@ changed RSS formats and unavailable releases can leave episodes without sources.
 
 `source-backfill.yml` is a separate scheduled workflow for historical/catalog
 coverage. It does not replace the Airing refresh. Each bounded run selects a
-small batch of works (scheduled default 25, manual dispatch default dry-run
-with 10) and rescans all of their `.strm` episode targets, appending only new
-candidates to existing `.sources.json` files (existing order, `default_index`,
-`batch`/`bili_ep` and unknown fields are preserved; nothing is deleted).
+bounded batch of works (scheduled default 100 with a 90-minute soft deadline,
+manual dispatch default dry-run with 10) and rescans all of their `.strm`
+episode targets, appending only new candidates to existing `.sources.json`
+files (existing order, `default_index`, `batch`/`bili_ep` and unknown fields
+are preserved; nothing is deleted). The queue prioritises whole-season
+zero-source gaps, then episode gaps, then complete works, and interleaves
+years inside each tier so legacy and recent gaps both advance;
+`--only-work-id` can target specific works.
 See [docs/full-source-backfill.md](../docs/full-source-backfill.md) for the
 full design.
 

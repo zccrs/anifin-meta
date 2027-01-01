@@ -133,6 +133,7 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--max-minutes", type=float, default=90)
     ap.add_argument("--only-year", action="append", default=[])
+    ap.add_argument("--only-work-id", action="append", default=[])
     ap.add_argument("--sources", default="")
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--state", default=SB.STATE)
@@ -176,7 +177,8 @@ def main(argv=None):
             only_years=args.only_year, sources=sources or None,
             workers=args.workers, apply=args.apply, now=args.now,
             defer_years=pending_years, bili_cookies=args.bilibili_cookies,
-            state_rel=args.state, report_rel=args.report)
+            state_rel=args.state, report_rel=args.report,
+            only_work_ids=args.only_work_id)
         report_text = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
         _write_artifact(args.artifact_report, report_text)
         totals = report["cycle_coverage"]

@@ -41,9 +41,14 @@ ALL_SOURCES = DEFAULT_SOURCES + OPTIONAL_SOURCES
 MAX_ATTEMPTS = 3
 RETRY_DELAYS = (2 * 3600, 12 * 3600, 24 * 3600)
 # Slower Bilibili pacing (20s + jitter) needs a longer cycle to converge:
-# 12 runs/day * 60 days capacity covers worst-case ~130k Bilibili requests.
-CYCLE_MAX_AGE = 60 * 86400
+# 12 runs/day * 90 days capacity covers worst-case ~244k Bilibili requests
+# (7,400 current target works * ~30 requests = ~222k).
+CYCLE_MAX_AGE = 90 * 86400
 SKIP_COOLDOWN_RETRY = 600
+GAP_WHOLE_SEASON = 0
+GAP_EPISODE = 1
+GAP_COMPLETE = 2
+BACKLOG_TOP = 20
 
 
 def _iso(ts):
@@ -136,6 +141,75 @@ def _targets_by_work(root, works):
 
 def _entry_in_cycle(entry, cycle):
     return isinstance(entry, dict) and str(entry.get("cycle") or "") == str(cycle)
+
+
+def _sidecar_has_sources(path):
+    try:
+        obj = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return (isinstance(obj, dict) and isinstance(obj.get("sources"), list)
+            and bool(obj["sources"]))
+
+
+def _fair_year_order(candidates):
+    """Interleave years inside each (retry, gap) tier.
+
+    Whole-season/episode gaps still outrank complete works, but no year is
+    pushed behind all other years: each batch advances every year with pending
+    work in the tier.
+    """
+    tiers = {}
+    for item in candidates:
+        key = (1 if item["retry"] else 0, item["gap_rank"])
+        tiers.setdefault(key, []).append(item)
+    ordered = []
+    for key in sorted(tiers):
+        rows = sorted(tiers[key], key=lambda item: (
+            item["year"], -item["gap_missing"],
+            str(item["work"].get("path") or ""),
+            str(item["work"].get("id") or "")))
+        by_year = {}
+        for item in rows:
+            by_year.setdefault(item["year"], []).append(item)
+        years = sorted(by_year)
+        while True:
+            moved = False
+            for year in years:
+                bucket = by_year[year]
+                if bucket:
+                    ordered.append(bucket.pop(0))
+                    moved = True
+            if not moved:
+                break
+    return ordered
+
+
+def _gap_priority(root, targets):
+    """Classify a work's current source gaps for queue prioritisation.
+
+    Returns ``(rank, missing_episodes, whole_seasons)`` where rank 0 is a
+    whole season with no usable sidecars, 1 is partial episode gaps and 2 is
+    complete.  Empty/invalid sidecars count as missing, matching CI health.
+    """
+    if not targets:
+        return GAP_COMPLETE, 0, 0
+    season_total = {}
+    season_missing = {}
+    missing_total = 0
+    for (season, _ep), rel in targets.items():
+        sn = int(season)
+        season_total[sn] = season_total.get(sn, 0) + 1
+        if not _sidecar_has_sources(Path(root) / rel):
+            missing_total += 1
+            season_missing[sn] = season_missing.get(sn, 0) + 1
+    whole = sum(1 for sn, count in season_missing.items()
+                if count == season_total.get(sn))
+    if whole:
+        return GAP_WHOLE_SEASON, missing_total, whole
+    if missing_total:
+        return GAP_EPISODE, missing_total, 0
+    return GAP_COMPLETE, 0, 0
 
 
 def compute_coverage(works, state, targets_map=None, root=None):
@@ -456,7 +530,7 @@ def _source_report(gate, enabled_sites, state):
 
 
 def build_report(state, works, root, run_stats, gate, enabled_sites,
-                 deferred_years, now, cycle_rolled=False):
+                 deferred_years, now, cycle_rolled=False, backlog=None):
     cov = compute_coverage(works, state, root=root)
     totals = cov["totals"]
     missing = cov["missing"]
@@ -487,6 +561,7 @@ def build_report(state, works, root, run_stats, gate, enabled_sites,
         "retry_queue": _derive_retry_queue(state, state.get("cycle") or "", now),
         "deferred_years": sorted(str(y) for y in (deferred_years or ())),
         "missing_for_coverage": missing[:50],
+        "backlog": backlog or {},
     }
 
 
@@ -499,7 +574,7 @@ def _empty_run_stats():
 def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
         apply=False, now=None, collect_fn=None, gate=None, defer_years=(),
         bili_cookies=None, state_rel=STATE, report_rel=REPORT,
-        clock=time.monotonic):
+        clock=time.monotonic, only_work_ids=()):
     root = Path(root)
     now = float(now if now is not None else time.time())
     works = load_catalog(root)
@@ -534,6 +609,15 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
     entries = state["works"]
     deferred = {str(y) for y in (defer_years or ())}
     only = {str(y) for y in (only_years or ()) if str(y)}
+    only_ids = {str(x) for x in (only_work_ids or ()) if str(x)}
+
+    gap_info = {}
+    for work in works:
+        wid = str(work.get("id") or "")
+        info = targets_map.get(wid) or {}
+        if info.get("exempt"):
+            continue
+        gap_info[wid] = _gap_priority(root, info["targets"])
 
     candidates = []
     for work in works:
@@ -541,6 +625,8 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
         info = targets_map.get(wid) or {}
         year = str(work.get("year") or "")
         if only and year not in only:
+            continue
+        if only_ids and wid not in only_ids:
             continue
         if year in deferred:
             continue
@@ -572,14 +658,51 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                 if float(entry.get("next_retry_at") or 0) > now:
                     continue
                 retry = True
+        gap_rank, gap_missing, whole_seasons = gap_info.get(
+            wid, (GAP_COMPLETE, 0, 0))
         # Never-attempted works go before retries so a source that is cooling
         # down (skip-only partials keep attempts=0) cannot occupy the batch
-        # head and starve the rest of the catalog.
-        candidates.append((1 if retry else 0, work, info["targets"]))
-    candidates.sort(key=lambda item: (item[0],
-                                      _year_int(item[1]),
-                                      str(item[1].get("path") or ""),
-                                      str(item[1].get("id") or "")))
+        # head and starve the rest of the catalog.  Inside each group, works
+        # with whole-season zero-source gaps come first, then episode gaps,
+        # then complete works; years are interleaved so neither legacy nor
+        # recent gaps sit behind all other years.
+        candidates.append({
+            "retry": retry, "work": work, "targets": info["targets"],
+            "gap_rank": gap_rank, "gap_missing": gap_missing,
+            "whole_seasons": whole_seasons, "year": _year_int(work),
+        })
+    candidates = _fair_year_order(candidates)
+
+    # Backlog is a full-catalog inventory (not limited to --only-year or
+    # --only-work-id), matching the CI metadata health counts.
+    pending_by_gap = {"whole_season_zero": 0, "episode_gaps": 0, "complete": 0}
+    gap_works = []
+    for work in works:
+        wid = str(work.get("id") or "")
+        info = gap_info.get(wid)
+        if info is None:
+            continue
+        gap_rank, gap_missing, whole_seasons = info
+        if gap_rank == GAP_WHOLE_SEASON:
+            pending_by_gap["whole_season_zero"] += 1
+        elif gap_rank == GAP_EPISODE:
+            pending_by_gap["episode_gaps"] += 1
+        else:
+            pending_by_gap["complete"] += 1
+            continue
+        gap_works.append((work, gap_rank, gap_missing, whole_seasons))
+    gap_works.sort(key=lambda row: (
+        row[1], -_year_int(row[0]), -row[2],
+        str(row[0].get("path") or ""), str(row[0].get("id") or "")))
+    top_gaps = [{
+        "work_id": str(work.get("id") or ""),
+        "title": str(work.get("title") or ""),
+        "year": str(work.get("year") or ""),
+        "path": str(work.get("path") or ""),
+        "whole_seasons": whole_seasons,
+        "missing_episodes": gap_missing,
+    } for work, _rank, gap_missing, whole_seasons in gap_works[:BACKLOG_TOP]]
+    backlog = {"pending_by_gap": pending_by_gap, "top_gaps": top_gaps}
 
     stats = _empty_run_stats()
     selected = candidates[:limit] if limit and limit > 0 else candidates
@@ -591,9 +714,8 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
                 if max_minutes and max_minutes > 0 else None)
 
     def task(item):
-        _retry, work, targets = item
-        return _retry, work, targets, _collect_one(
-            root, work, targets, enabled_set, gate, collect_fn,
+        return item, _collect_one(
+            root, item["work"], item["targets"], enabled_set, gate, collect_fn,
             bili_cookies=bili_cookies)
 
     results = []
@@ -629,7 +751,9 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
     # selected but not submitted before --max-minutes deadline (next run picks them).
     stats["not_started"] = len(selected) - submitted
 
-    for _retry, work, targets, (found, errors, source_stats) in results:
+    for item, (found, errors, source_stats) in results:
+        work = item["work"]
+        targets = item["targets"]
         wid = str(work.get("id") or "")
         year = str(work.get("year") or "")
         prev = entries.get(wid) if _entry_in_cycle(entries.get(wid), state["cycle"]) else {}
@@ -693,7 +817,7 @@ def run(root, limit=0, max_minutes=90, only_years=(), sources=None, workers=2,
     state["updated_at"] = _iso(now)
 
     report = build_report(state, works, root, stats, gate, enabled, deferred,
-                          now, cycle_rolled=cycle_rolled)
+                          now, cycle_rolled=cycle_rolled, backlog=backlog)
     if apply:
         if prov_entries:
             MC.merge_provenance(
@@ -726,6 +850,7 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--max-minutes", type=float, default=90)
     ap.add_argument("--only-year", action="append", default=[])
+    ap.add_argument("--only-work-id", action="append", default=[])
     ap.add_argument("--sources", default=",".join(DEFAULT_SOURCES))
     ap.add_argument("--workers", type=int, default=2)
     ap.add_argument("--bilibili-cookies", default=None)
@@ -746,7 +871,7 @@ def main(argv=None):
         only_years=args.only_year, sources=sources, workers=args.workers,
         apply=args.apply, now=args.now, defer_years=args.defer_year,
         bili_cookies=args.bilibili_cookies, state_rel=args.state,
-        report_rel=args.report)
+        report_rel=args.report, only_work_ids=args.only_work_id)
     text = json.dumps(report, ensure_ascii=False, indent=2)
     if args.artifact_report:
         Path(args.artifact_report).write_text(text + "\n", encoding="utf-8")

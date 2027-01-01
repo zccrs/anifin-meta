@@ -77,7 +77,7 @@ jobs:
           set -euo pipefail
           args=(--artifact-report /tmp/source-backfill-report.json)
           if [[ "$EVENT_NAME" == "schedule" ]]; then
-            args+=(--apply --limit 25 --max-minutes 90)
+            args+=(--apply --limit 100 --max-minutes 90)
           else
             if [[ "${INPUT_VERIFY_COVERAGE:-false}" == "true" ]]; then
               args+=(--verify-coverage)
@@ -112,6 +112,8 @@ jobs:
           r = json.load(open(path, encoding="utf-8"))
           cov = r.get("cycle_coverage") or {}
           run = r.get("run") or {}
+          backlog = r.get("backlog") or {}
+          pending_by_gap = backlog.get("pending_by_gap") or {}
           lines = [
               "### Full source backfill",
               f"- cycle: `{r.get('cycle', '')}`",
@@ -125,6 +127,9 @@ jobs:
               f"ratio={cov.get('ratio', 0)}",
               f"- retry queue: {len(r.get('retry_queue') or [])}; deferred years: "
               f"{','.join(r.get('deferred_years') or []) or '-'}",
+              f"- backlog pending: whole_season_zero={pending_by_gap.get('whole_season_zero', 0)} "
+              f"episode_gaps={pending_by_gap.get('episode_gaps', 0)} "
+              f"complete={pending_by_gap.get('complete', 0)}",
               "",
               "| source | requests | ok | empty | errors | 429 | cooldown |",
               "| --- | --- | --- | --- | --- | --- | --- |",
@@ -133,6 +138,13 @@ jobs:
               lines.append(f"| {site} | {row.get('requests', 0)} | {row.get('ok', 0)} | "
                            f"{row.get('empty', 0)} | {row.get('errors', 0)} | "
                            f"{row.get('rate_limited', 0)} | {row.get('cooldown_until', '') or '-'} |")
+          top_gaps = backlog.get("top_gaps") or []
+          if top_gaps:
+              lines.extend(["", "#### Backlog gaps (full inventory)", ""])
+              for row in top_gaps[:10]:
+                  lines.append(f"- meta/{row.get('year', '')}/{row.get('path', '')}: "
+                               f"whole_seasons={row.get('whole_seasons', 0)} "
+                               f"missing_episodes={row.get('missing_episodes', 0)}")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
               fh.write("\n".join(lines) + "\n")
           PY

@@ -291,14 +291,14 @@ def _season_key(title):
             else:
                 sn = digits.get(v)
     if sn is None:
+        m = re.search(r"(?<!\d)(\d{1,2})\s*期", t)
+        if m:
+            sn = int(m.group(1))
+    if sn is None:
         m = re.search(r"\b(?:Season|Part)\s*(\d+)", t, re.I)
         if m:
             sn = int(m.group(1))
         else:
-            m = re.search(r"(?<!\d)(\d{1,2})\s*期", t)
-            if m:
-                sn = int(m.group(1))
-        if sn is None:
             m = re.search(r"\bS(\d{1,2})\b", t, re.I)
             if m:
                 sn = int(m.group(1))
@@ -444,10 +444,15 @@ def _query_aliases(work):
     for value in (work.get("aliases") or work.get("alias") or []):
         if value:
             raw.append(str(value))
+    title = str(work.get("title") or work.get("name") or "")
     desc = " ".join(str(work.get(k) or "") for k in ("plot", "genres", "genre"))
-    if re.search(r"(?:ミニアニメ|迷你动画|泡面番)", desc, re.I):
-        for title in list(raw):
-            mini = title + " 迷你动画"
+    is_mini = bool(
+        re.search(r"(?:ミニアニメ|迷你动画|泡面番)", desc, re.I)
+        and ("迷你" in title or "小剧场" in title or "小劇場" in title
+             or re.search(r"[～〜~][^～〜~]*[～〜~]", title)))
+    if is_mini:
+        for value in list(raw):
+            mini = value + " 迷你动画"
             if mini not in raw:
                 raw.append(mini)
     season_no = _work_season_hint(work)
@@ -465,13 +470,6 @@ def _query_aliases(work):
         stripped = re.sub(r"\s+", " ", stripped).strip()
         if stripped and stripped not in low:
             low.append(stripped)
-        # Some catalog titles put the season suffix after the subtitle, such
-        # as "葬送的芙莉莲 ～●●的魔法～2期". Keep the season in the
-        # query while removing only the decorative subtitle.
-        compact = re.sub(r"[～〜~][^～〜~]*[～〜~]", " ", t)
-        compact = re.sub(r"\s+", " ", compact).strip()
-        if compact and compact not in low:
-            low.append(compact)
         base = re.sub(r"\s*(?:第\s*[0-9一二三四五六七八九十]+\s*[季期部]|Season\s*\d+|Part\s*\d+|S\s*\d+).*$",
                       "", stripped, flags=re.I).strip()
         if base and base not in low:
@@ -510,14 +508,15 @@ def _query_aliases(work):
     return out[:10]
 
 
-def _season_ok_for_work(title, work_title, work_seasons):
+def _season_ok_for_work(title, work_title, work_seasons,
+                        allow_seasonless_multipage=False):
     vsn = _season_key(title)[1]
     declared = _work_season_hint({"title": work_title})
     if declared is not None:
         if vsn == declared:
             return True
         if vsn is None:
-            return declared == 1
+            return declared == 1 or allow_seasonless_multipage
         return False
     if vsn is not None:
         return vsn in work_seasons or (vsn == 1 and 1 in work_seasons)
@@ -696,18 +695,83 @@ def _parse_video_episode(title):
     return int(m.group(1)) if m else None
 
 
-def _page_episode_number(page, season, expected_count, page_count):
+def _season_page_window(work, season, fallback_count):
+    """Return ``(start_page, episode_count)`` for a season in a compilation."""
+    rows = {}
+    for row in (work or {}).get("seasons") or []:
+        if not isinstance(row, dict):
+            continue
+        try:
+            raw = row.get("season")
+            sn = int(raw) if raw is not None else 1
+        except (TypeError, ValueError):
+            continue
+        rows[sn] = len(row.get("episodes") or [])
+    try:
+        season = int(season)
+    except (TypeError, ValueError):
+        return 0, 0
+    count = rows.get(season) or int(fallback_count or 0)
+    if count < 1:
+        return 0, 0
+    if season <= 1:
+        start = 1
+    else:
+        prior = [rows[sn] for sn in rows if sn < season]
+        start = (sum(prior) + 1) if prior else (season - 1) * count + 1
+    return start, count
+
+
+def _page_episode_number(page, season, expected_count, page_count, work=None):
     """Map an absolute UGC page number to a season-local episode number."""
     try:
-        page, season = int(page), int(season)
-        count, total = int(expected_count), int(page_count)
+        page, total = int(page), int(page_count)
     except (TypeError, ValueError):
         return None
-    if page < 1 or count < 1 or total < count:
+    start, count = _season_page_window(work, season, expected_count)
+    if page < 1 or count < 1 or total < start + count - 1:
         return None
-    start = (season - 1) * count + 1
-    end = season * count
-    return page - start + 1 if start <= page <= end and total >= end else None
+    return page - start + 1 if start <= page < start + count else None
+
+
+_MULTIPAGE_HINT = re.compile(r"(?:迷你|小剧场|小劇場|短篇|泡面番)", re.I)
+_PAGE_REJECT = re.compile(
+    r"(?:切片|解说|解說|混剪|reaction|预告|預告|"
+    r"(?<![a-z])pv(?![a-z])|(?<![a-z])mad(?![a-z])|(?<![a-z])amv(?![a-z])|"
+    r"(?<![a-z])cut(?![a-z])|片段|速看|ost|主题曲|主題曲|片头|片頭|片尾|"
+    r"ncop|nced|(?<![a-z])menu(?![a-z])|剧场版|劇場版|电影版|电影|電影|"
+    r"特典|配音后谈|配音後談|后谈|後談|广播|廣播|访谈|訪談|採訪|采访|"
+    r"座谈|座談|主创|主創|声优|聲優)", re.I)
+MAX_PAGE_VIDEOS = 3
+
+
+def _page_title_episode(title):
+    match = re.search(
+        r"第\s*(\d{1,3})\s*[回集话話]|(?<![a-z])(?:ep?|#)\s*(\d{1,3})",
+        str(title or ""), re.I)
+    if not match:
+        return None
+    for value in match.groups():
+        if value and value.isdigit():
+            return int(value)
+    return None
+
+
+def _video_pages(bvid, cookies=None):
+    """Return public page metadata for a multi-part UGC video."""
+    if not re.fullmatch(r"BV[0-9A-Za-z]{10}", str(bvid or "")):
+        return []
+    url = "https://api.bilibili.com/x/web-interface/view?bvid=" + urllib.parse.quote(bvid)
+    data = _get_json(url, cookies)
+    code = data.get("code")
+    if code not in (0, None):
+        if code in (-412, -352, -509):
+            gate = get_gate()
+            if gate is not None:
+                gate.note_blocked("bilibili", BILI_BLOCKED_COOLDOWN)
+            raise RuntimeError(f"B站视频信息风控({code})")
+        raise RuntimeError(data.get("message") or "B站视频信息失败")
+    return (data.get("data") or {}).get("pages") or []
 
 
 _UGC_REJECT = re.compile(
@@ -720,15 +784,6 @@ _UGC_REJECT = re.compile(
     r"配音后谈|配音後談|后谈|後談|广播剧|廣播劇|广播第|廣播第|广播回|廣播回|"
     r"访谈|訪談|採訪|采访|座谈|座談|主创|主創|声优|聲優|"
     r"第?\d{1,3}\s*[-~–]\s*\d{1,3}\s*[话話集回])", re.I)
-
-
-def _video_pages(bvid, cookies=None):
-    """Return public page metadata for a multi-part UGC video."""
-    if not re.fullmatch(r"BV[0-9A-Za-z]{10}", str(bvid or "")):
-        return []
-    url = "https://api.bilibili.com/x/web-interface/view?bvid=" + urllib.parse.quote(bvid)
-    data = _get_json(url, cookies)
-    return (data.get("data") or {}).get("pages") or []
 
 
 def _default_quality(title):
@@ -795,7 +850,8 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
         if not isinstance(s, dict):
             continue
         try:
-            sn = int(s.get("season") or 1)
+            raw_sn = s.get("season")
+            sn = int(raw_sn) if raw_sn is not None else 1
         except (TypeError, ValueError):
             continue
         if sn not in work_seasons:
@@ -941,40 +997,67 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
                 break
     remasters, ups = {}, {}
     expanded = []
+    page_videos = 0
     for bvid, v in vids.items():
         vt = _clean_title(v.get("title"))
-        if _UGC_REJECT.search(vt):
-            # A multi-page compilation can still be indexed safely when each
-            # page is independently named and the page range maps to a known
-            # season. Expand public page metadata; never fetch the video.
-            if not (_title_base_matches(vt, titles)
-                    and _season_ok_for_work(vt, work_title, work_seasons)):
+        if not vt:
+            continue
+        needs_pages = (bool(_MULTIPAGE_HINT.search(vt))
+                       and not bool(_PAGE_REJECT.search(vt))
+                       and (_UGC_REJECT.search(vt) is not None
+                            or _parse_video_episode(vt) is None))
+        if needs_pages:
+            # A multi-page upload can be indexed safely when the title matches
+            # the work and each page title carries an episode number.  Expand
+            # public page metadata; never fetch the video itself.
+            if (page_videos >= MAX_PAGE_VIDEOS
+                    or _spinoff_conflict(vt, titles)
+                    or not _title_base_matches(vt, titles)
+                    or not _season_ok_for_work(
+                        vt, work_title, work_seasons,
+                        allow_seasonless_multipage=True)):
                 continue
+            page_videos += 1
             try:
                 pages = _video_pages(bvid, cookies)
-            except Exception:
+            except Exception as exc:                  # noqa: BLE001
+                errors.append(f"bilibili: {str(exc)[:100]}")
+                gate = get_gate()
+                if gate is not None and gate.is_dead("bilibili"):
+                    stop_videos = True
                 pages = []
-            if not pages:
+            if len(pages) < 2:
                 continue
             for page in pages:
                 p = int(page.get("page") or 0)
+                part = _clean_title(page.get("part"))
+                if _page_title_episode(part) is None:
+                    continue
                 item = dict(v)
                 item["_page"] = p
                 item["_page_count"] = len(pages)
-                item["_page_title"] = _clean_title(page.get("part"))
+                item["_page_title"] = part
                 item["duration"] = int(page.get("duration") or 0)
-                item["title"] = f"{vt} P{p} {item['_page_title']}"
+                item["title"] = f"{vt} P{p} {part}"
                 expanded.append(item)
         else:
             expanded.append(v)
+    mini_desc = bool(re.search(
+        r"(?:ミニアニメ|迷你动画|泡面番)",
+        " ".join(str(work.get(k) or "") for k in ("plot", "genres", "genre")),
+        re.I))
     for v in expanded:
+        if stop_videos:
+            break
         bvid = str(v.get("bvid") or "")
         vt = _clean_title(v.get("title"))
         if not vt or (_UGC_REJECT.search(vt) and not v.get("_page")):
             continue
         if _spinoff_conflict(vt, titles):
             continue
-        if not _season_ok_for_work(vt, work_title, work_seasons):
+        if not _season_ok_for_work(
+                vt, work_title, work_seasons,
+                allow_seasonless_multipage=bool(v.get("_page"))):
             continue
         if not _title_base_matches(vt, titles):
             continue
@@ -985,7 +1068,7 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
         if v.get("_page"):
             count = sum(1 for sn, _ep in allowed if sn == target)
             ep = _page_episode_number(v.get("_page"), target, count,
-                                      v.get("_page_count"))
+                                      v.get("_page_count"), work=work)
         if not ep:
             continue
         key = (target, ep)
@@ -1000,10 +1083,13 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
             if not duration or abs(duration * 1000 - off_ms) > max(90000, off_ms * 0.02):
                 continue
         else:
-            short = any(x in work_title for x in ("迷你", "迷你动画", "短", "ショート"))
+            short = mini_desc or any(
+                x in work_title for x in ("迷你", "迷你动画", "短", "ショート"))
             if duration < (30 if short else 60) or duration > 10800:
                 continue
         title = vt
+        if v.get("_page"):
+            title = f"{work_title} 第{ep}集（合集 P{v.get('_page')}）"
         low = title.lower()
         is4k = ("4k" in low or "2160p" in low or "uhd" in low)
         remaster = bool(is4k and off_ms)
@@ -1032,7 +1118,8 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
             "torrent_url": "",
             "size": 0,
             "pub": "",
-            "page_url": f"https://www.bilibili.com/video/{bvid}",
+            "page_url": (f"https://www.bilibili.com/video/{bvid}"
+                         + (f"/?p={int(v['_page'])}" if v.get("_page") else "")),
             "score": int(sc or 0),
             "quality": q,
             "episode": int(ep),

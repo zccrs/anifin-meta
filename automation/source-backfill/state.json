@@ -1,5 +1,5 @@
 {
-  "catalog_digest": "sha256:5b276a1008c742a1a85703f3c9539522d1cc701231d8dce94cce6d4e3d0632e6",
+  "catalog_digest": "sha256:b66c4e12e724c83844953308121fd53f76ead01d6416dba85094832b14e0ad30",
   "cycle": "2026-12",
   "cycle_started_at": "2026-12-31T07:31:47Z",
   "schema": 1,
@@ -14,7 +14,6 @@
       "enabled": true
     },
     "bilibili": {
-      "cooldown_until": 1798773886.8733063,
       "enabled": true
     },
     "dmhy": {
@@ -27,7 +26,7 @@
       "enabled": true
     }
   },
-  "updated_at": "2027-01-01T02:54:46Z",
+  "updated_at": "2027-01-01T06:53:26Z",
   "works": {
     "0000f80b7887": {
       "added": 0,
@@ -13594,6 +13593,19 @@
       "status": "ok_empty",
       "title": "猫和老鼠特别短片",
       "year": "2021"
+    },
+    "4c1ad4c4b15e": {
+      "added": 11,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 11,
+      "last_checked_at": "2027-01-01T06:29:50Z",
+      "next_retry_at": 0,
+      "path": "动漫/2023年-秋季番/葬送的芙莉莲 ～●●的魔法～ (2023)",
+      "source_errors": [],
+      "status": "ok",
+      "title": "葬送的芙莉莲 ～●●的魔法～",
+      "year": "2023"
     },
     "4c334bfc429b": {
       "added": 0,

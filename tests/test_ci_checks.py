@@ -1010,8 +1010,45 @@ class MetadataHealthChecksTest(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertNotIn("::error::", result.stdout)
         self.assertIn("metadata health: 0 error(s), 0 warning(s)", result.stdout)
+        self.assertIn("metadata health: backlog total=2 works=1 "
+                      "whole_season_no_source=0 episode_gaps=0 "
+                      "low_source_outliers=0 movie_no_source=1 movie_no_thumb=1",
+                      result.stdout)
+        self.assertIn("metadata health: backlog whole-season by year: -", result.stdout)
         self.assertIn(f"metadata health finding: meta/2026/{rel}: 缺视频来源", result.stdout)
         self.assertIn(f"metadata health finding: meta/2026/{rel}: 缺分集封面", result.stdout)
+
+    def test_health_backlog_summary_prioritises_whole_season_gaps(self):
+        root = self._root()
+        tv_rel = "动漫/2026年-冬季番/整季无来源 (2026)"
+        movie_rel = "电影/缺来源电影 (2026)"
+        self._write_catalog(root, "2026", [
+            self._add_movie(root, "2026", movie_rel),
+            self._add_tv(root, "2026", tv_rel, [1, 2, 3]),
+        ])
+        doc = ci_checks.build_metadata_health_baseline(root, self.TODAY)
+        baseline_path = root / ci_checks.HEALTH_BASELINE_REL
+        baseline_path.parent.mkdir(parents=True, exist_ok=True)
+        baseline_path.write_text(ci_checks.dump_metadata_health_baseline(doc), encoding="utf-8")
+        result = subprocess.run(
+            [sys.executable, str(MODULE_PATH), "root", "--health-report"],
+            cwd=root, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn("metadata health: backlog total=3 works=2 "
+                      "whole_season_no_source=1 episode_gaps=0 "
+                      "low_source_outliers=0 movie_no_source=1 movie_no_thumb=1",
+                      result.stdout)
+        self.assertIn("metadata health: backlog whole-season by year: 2026=1",
+                      result.stdout)
+        top = [line for line in result.stdout.splitlines()
+               if line.startswith("metadata health: backlog top whole-season: ")]
+        self.assertEqual(len(top), 1)
+        self.assertIn(f"meta/2026/{tv_rel}: 整季无来源 Season 01", top[0])
+        findings = [line for line in result.stdout.splitlines()
+                    if line.startswith("metadata health finding: ")]
+        self.assertTrue(findings[0].endswith("整季无来源 Season 01（3/3 集无 .sources.json 或 sources 为空）"))
+        self.assertIn("缺视频来源", findings[1])
+        self.assertIn("缺分集封面", findings[2])
 
     def test_baseline_shrink_with_different_episode_errors(self):
         root = self._root()

@@ -153,8 +153,8 @@
   `works[wid]`；报告里的 `retry_queue` 由 `works` 派生，不再双写。
 - `catalog_digest` 是排序后的 `work_id` 列表哈希，**仅用于报告/审计记录目录
   变化，不触发周期切换**（否则每 2 小时 collaboration 同步新番就会重置周期）。
-- 周期切换：仅当上一周期 `pending == 0 && blocked == 0`，或周期超过 60 天强制
-  滚动时，以当前年月作为新 `cycle`（60 天是为 B 站 20s 慢速节奏下的最坏情况收敛
+- 周期切换：仅当上一周期 `pending == 0 && blocked == 0`，或周期超过 90 天强制
+  滚动时，以当前年月作为新 `cycle`（90 天是为 B 站 20s 慢速节奏下的最坏情况收敛
   留出的窗口，见 §3.3）；新周期开始时保留 `works` 但 `cycle` 不匹配即视为待检查，
   无需一次性重建 7000 条队列。
 - 新作品：每次 run 重新读取目录，凡 `cycle != 当前周期` 的作品自动进入待检查；
@@ -188,12 +188,19 @@
 
 ### 3.3 分片与调度
 
-- **按年度分片 + 批次上限**：待检查作品按 `(year, path, work_id)` 稳定排序，
-  每次 run 取前 `--limit N` 部；`--only-year 2021` 可做单年演练。年度分片让
-  报告能按年核对覆盖，批次上限让单次 run 请求量可控。
-- **默认小批量**：手动 `workflow_dispatch` 默认 `dry_run=true`、`limit=10`；
-  定时 run 默认 `limit=25`、`--max-minutes 90`。演练阶段只跑 10 部，确认请求
-  速率、无风控、diff 形态后再把定时批量调到 40–60。
+- **按缺口优先级 + 批次上限**：待检查作品先按 `(retry, gap_rank)` 分层，
+  其中 `gap_rank` 为整季无来源（0）、逐集缺
+  来源（1）、来源齐全（2）；同一层内按年份轮转交错（每年先取缺口集数最多
+  的作品，再按 path/work_id 稳定排序），既不会让历史年份的存量缺口排在
+  新番后面，也不会让近期缺口被历史队列饿死。每次 run 取前 `--limit N` 部；
+  `--only-year 2021` 可做单年演练，`--only-work-id <id>` 可定向回填指定作品。
+  批次上限让单次 run 请求量可控，`--max-minutes` 到点后未开始的作品记入
+  `run.not_started` 留给下一轮。
+- **默认批量**：手动 `workflow_dispatch` 默认 `dry_run=true`、`limit=10`；
+  定时 run 默认 `limit=100`、`--max-minutes 90`（实际请求量由 per-source
+  限速与软截止控制）。报告新增 `backlog`：按缺口类别统计**全目录**非豁免
+  作品（不受 `--only-year`/`--only-work-id`/deferred 过滤影响），并列出前
+  20 个整季无来源/逐集缺口作品，供 CI summary 与人工巡检使用。
 - **周期时长估算（按串行实现修正）**：`collect_work()` 对所有来源串行执行，
   B 站单部作品最多约 10 次番剧搜索 + 6 次 season_episodes + 12 次视频搜索
   （≈28–30 次请求，不含缓存命中的 wbi/buvid）。2026-12-31 16:20 口径：B 站
@@ -203,10 +210,11 @@
   单部作品会完整跑完（不会被中途截断）；其它来源（Mikan 3–5 次、
   DMHY/Nyaa 各最多 4–6 个别名、AnimeGarden/AniBT 各 1 次）按最小间隔 1.5–2s，
   单部作品约 30–90s，与 B 站并发受限在 90 分钟软截止内。
-  **收敛校验**：20s×1.2 抖动下最坏约 225 次/轮，12 run/天 × 60 天周期
-  × 225 = 162,000 次（按 270 次/轮算 194,400）> 最坏 4,330 部 × 30 次
-  ≈ 129,900 次；且 720 run × `limit=25` = 18,000 作品槽 > 4,330 部，因此
-  `CYCLE_MAX_AGE=60d` 下单周期可把 `pending` 清零、`verify-coverage` 可通过。
+  **收敛校验**：20s×1.2 抖动下最坏约 225 次/轮，12 run/天 × 90 天周期
+  × 225 = 243,000 次（按 270 次/轮算 291,600）> 当前 7,400 部目标作品
+  × 30 次 ≈ 222,000 次；且 1,080 run × `limit=100` = 108,000 作品槽 >
+  7,400 部，因此 `CYCLE_MAX_AGE=90d` 下单周期可把 `pending` 清零、
+  `verify-coverage` 可通过。
   其它来源请求与 B 站并行推进；同一作品仍要等其 B 站请求完成才记 `ok`。
 - **不一次跑全量**：单 job 永远有 `--max-minutes` 软截止和 `--limit` 硬上限；
   到截止时间不再领新作品，等当前作品完成后落盘退出。
@@ -419,12 +427,12 @@ sidecar 变更加白名单或改用专门的增量校验。
      `limit=10`；
    - 独立 concurrency group `source-backfill-${{ github.ref }}`，不与
      Airing/Collaboration 争抢排队位；
-   - `timeout-minutes: 120`，定时 run `--limit 25 --max-minutes 90 --apply`；
+   - `timeout-minutes: 120`，定时 run `--limit 100 --max-minutes 90 --apply`；
    - 上传 report artifact 与 step summary；不引入 PAT。
 6. 测试 `automation/test_source_backfill.py`（不联网，mock 搜索/时钟）：
    - 状态/周期/豁免/覆盖率：全库计数、100% 校验、未覆盖清单、断点续跑、
      B 站默认 20s 节奏且无 per-run 请求预算（>20 请求作品/多作品都能完成，
-     仅 max-minutes 截止）、`CYCLE_MAX_AGE=60d` 容量收敛、B 站风控冷却
+     仅 max-minutes 截止）、`CYCLE_MAX_AGE=90d` 容量收敛、B 站风控冷却
      默认 1800s、
      `catalog_digest` 变化不重置周期、`ambiguous_strm` 豁免、`pending/blocked`
      互斥计数；
@@ -458,6 +466,6 @@ sidecar 变更加白名单或改用专门的增量校验。
   爆发；熔断/风控冷却事件在报告、`sources.*.cooldown_until` 与重试队列可见；
   不设 B 站 per-run 请求预算，单轮耗时由 `--max-minutes 90` 软截止（名义
   ≈270 次、含 20% 抖动最坏约 226 次；未开始作品记 `run.not_started`）。
-- 周期收敛：默认配置（12 run/天、limit=25、B 站 20s、`CYCLE_MAX_AGE=60d`）
+- 周期收敛：默认配置（12 run/天、limit=100、B 站 20s、`CYCLE_MAX_AGE=90d`）
   一个周期内 `pending` 与 `blocked` 可清零，`--verify-coverage` 通过。
 - 幂等：同一批作品连续跑两次，第二次 `files_created=0, files_updated=0`。

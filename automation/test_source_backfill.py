@@ -220,6 +220,101 @@ class CoverageAndStateTests(unittest.TestCase):
         self.assertEqual(calls, ["a", "b", "a"])
         self.assertEqual(state3["works"]["a"]["status"], "partial")
 
+    def test_gap_priority_whole_season_then_episode_then_complete(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        works = [
+            _work("complete", 2020, "动漫/2020年-冬季番/A", 1),
+            _work("partial", 2021, "动漫/2021年-冬季番/B", 2),
+            _work("empty", 2022, "动漫/2022年-冬季番/C", 2),
+            _work("whole", 2024, "动漫/2024年-冬季番/D", 2),
+        ]
+        files = {
+            _strm("动漫/2020年-冬季番/A", 1, 1): "p",
+            _strm("动漫/2021年-冬季番/B", 1, 1): "p",
+            _strm("动漫/2021年-冬季番/B", 1, 2): "p",
+            _strm("动漫/2022年-冬季番/C", 1, 1): "p",
+            _strm("动漫/2022年-冬季番/C", 1, 2): "p",
+            _strm("动漫/2024年-冬季番/D", 1, 1): "p",
+            _strm("动漫/2024年-冬季番/D", 1, 2): "p",
+            _sidecar("动漫/2020年-冬季番/A", 1, 1): json.dumps(
+                {"schema": 1, "sources": [_cand()]}),
+            _sidecar("动漫/2021年-冬季番/B", 1, 1): json.dumps(
+                {"schema": 1, "sources": [_cand()]}),
+            _sidecar("动漫/2022年-冬季番/C", 1, 1): json.dumps(
+                {"schema": 1, "sources": []}),
+            _sidecar("动漫/2022年-冬季番/C", 1, 2): json.dumps(
+                {"schema": 1, "sources": []}),
+        }
+        root = _make_root(temp.name, works, files)
+        calls = []
+
+        def fake(root_, work, targets, active, gate):
+            calls.append(work["id"])
+            return {}, [], {"nyaa": 0}
+
+        now = 1_800_000_000.0
+        report, _state = SB.run(
+            root, limit=1, now=now, apply=True, collect_fn=fake,
+            sources=("nyaa",), workers=1)
+        # Years are interleaved inside the whole-season tier: 2022 comes before
+        # 2024, and both outrank the 2021 episode gap and 2020 complete work.
+        self.assertEqual(calls, ["empty"])
+        self.assertEqual(report["backlog"]["pending_by_gap"],
+                         {"whole_season_zero": 2, "episode_gaps": 1,
+                          "complete": 1})
+        self.assertEqual([row["work_id"] for row in report["backlog"]["top_gaps"]],
+                         ["whole", "empty", "partial"])
+
+        SB.run(root, limit=1, now=now + 1, apply=True, collect_fn=fake,
+               sources=("nyaa",), workers=1)
+        SB.run(root, limit=1, now=now + 2, apply=True, collect_fn=fake,
+               sources=("nyaa",), workers=1)
+        SB.run(root, limit=1, now=now + 3, apply=True, collect_fn=fake,
+               sources=("nyaa",), workers=1)
+        self.assertEqual(calls, ["empty", "whole", "partial", "complete"])
+
+    def test_only_work_ids_targets_specific_work(self):
+        root, _works = self._setup()
+        called = []
+
+        def fake(root_, work, targets, active, gate):
+            called.append(work["id"])
+            return {}, [], {"nyaa": 0}
+
+        report, _state = SB.run(
+            root, limit=10, now=1_800_000_000.0, apply=False,
+            collect_fn=fake, sources=("nyaa",), workers=1,
+            only_work_ids=("w4",))
+        self.assertEqual(called, ["w4"])
+        # Backlog inventory is full-catalog, not limited to the targeted work.
+        self.assertEqual(report["backlog"]["pending_by_gap"]["whole_season_zero"], 2)
+        self.assertEqual(report["backlog"]["pending_by_gap"]["complete"], 0)
+
+    def test_fair_year_order_advances_legacy_and_recent_tiers(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        works = [
+            _work("old_a", 2011, "动漫/2011年-冬季番/A", 1),
+            _work("old_b", 2011, "动漫/2011年-冬季番/B", 1),
+            _work("new_c", 2024, "动漫/2024年-冬季番/C", 1),
+            _work("new_d", 2024, "动漫/2024年-冬季番/D", 1),
+        ]
+        files = {_strm(f"动漫/{y}年-{'冬季番'}/{name}", 1, 1): "p"
+                 for y, name in ((2011, "A"), (2011, "B"), (2024, "C"), (2024, "D"))}
+        root = _make_root(temp.name, works, files)
+        called = []
+
+        def fake(root_, work, targets, active, gate):
+            called.append(work["id"])
+            return {}, [], {"nyaa": 0}
+
+        SB.run(root, limit=2, now=1_800_000_000.0, apply=False,
+               collect_fn=fake, sources=("nyaa",), workers=1)
+        self.assertEqual(len(called), 2)
+        self.assertIn("old_a", called)
+        self.assertIn("new_c", called)
+
     def test_max_minutes_stops_before_next_work(self):
         root, _works = self._setup()
         called = []
@@ -423,9 +518,10 @@ class GateTests(unittest.TestCase):
         # 20s interval + 20% jitter = at most 226 requests per 90-min run.
         per_run = int(90 * 60 / (20.0 * 1.2)) + 1
         self.assertGreaterEqual(per_run, 225)
-        # 12 runs/day * 60-day cycle capacity covers worst-case ~4330*30.
+        # 12 runs/day * 90-day cycle capacity covers the current 7,400 target
+        # works at worst-case ~30 Bilibili requests each.
         self.assertGreaterEqual(
-            per_run * 12 * (SB.CYCLE_MAX_AGE / 86400), 4330 * 30)
+            per_run * 12 * (SB.CYCLE_MAX_AGE / 86400), 7400 * 30)
 
     def test_blocked_and_circuit_breaker(self):
         gate, _clock, _sleeps = self._gate()
@@ -482,6 +578,100 @@ class ErrorContractTests(unittest.TestCase):
         self.assertTrue(all(c["bili_ep"]["page"] == ep + 11
                             for (sn, ep), rows in found.items()
                             for c in rows if sn == 2))
+
+    def test_bilibili_multipage_maps_frieren_special_season_zero(self):
+        work = {
+            "id": "4c1ad4c4b15e", "title": "葬送的芙莉莲 ～●●的魔法～",
+            "plot": "オリジナルシナリオによるミニアニメ", "season_number": 0,
+            "seasons": [{"season": 0,
+                         "episodes": [{"ep": n} for n in range(1, 12)]}],
+        }
+        video = {"bvid": "BV1XrCjzhEfY",
+                 "title": "《葬送的芙莉莲》迷你动画「●●の魔法」",
+                 "duration": 70, "author": "u", "play": 100}
+        pages = [{"page": n, "duration": 55 if n == 11 else 70,
+                  "part": f"第{n}回：x"} for n in range(1, 25)]
+        with mock.patch.object(BS, "search_bangumi", return_value=[]), \
+                mock.patch.object(BS, "search_videos", return_value=[video]), \
+                mock.patch.object(BS, "_video_pages", return_value=pages):
+            found, errors = BS.collect_for_work(
+                work, wanted={(0, n) for n in range(1, 12)})
+        self.assertEqual(errors, [])
+        self.assertEqual(set(found), {(0, n) for n in range(1, 12)})
+        cand = found[(0, 1)][0]
+        self.assertEqual(cand["page_url"],
+                         "https://www.bilibili.com/video/BV1XrCjzhEfY/?p=1")
+        self.assertEqual(cand["bili_ep"]["page"], 1)
+        self.assertEqual(found[(0, 11)][0]["bili_ep"]["page"], 11)
+        self.assertTrue(any("迷你动画" in value for value in BS._query_aliases(work)))
+
+    def test_bilibili_multipage_maps_second_season_pages(self):
+        work = {
+            "id": "4c030d8d3eab", "title": "葬送的芙莉莲 ～●●的魔法～2期",
+            "plot": "ミニアニメ", "season_number": 2,
+            "seasons": [{"season": 2,
+                         "episodes": [{"ep": n} for n in range(1, 12)]}],
+        }
+        video = {"bvid": "BV1XrCjzhEfY",
+                 "title": "《葬送的芙莉莲》迷你动画「●●の魔法」",
+                 "duration": 90, "author": "u", "play": 100}
+        pages = [{"page": n, "duration": 90, "part": f"第{n}回"} for n in range(1, 25)]
+        with mock.patch.object(BS, "search_bangumi", return_value=[]), \
+                mock.patch.object(BS, "search_videos", return_value=[video]), \
+                mock.patch.object(BS, "_video_pages", return_value=pages):
+            found, errors = BS.collect_for_work(
+                work, wanted={(2, n) for n in range(1, 12)})
+        self.assertEqual(errors, [])
+        self.assertEqual(set(found), {(2, n) for n in range(1, 12)})
+        self.assertEqual(found[(2, 1)][0]["bili_ep"]["page"], 12)
+        self.assertEqual(found[(2, 11)][0]["bili_ep"]["page"], 22)
+
+    def test_bilibili_rejects_filtered_ugc_titles_and_bad_page_code(self):
+        work = {
+            "id": "w", "title": "测试动画", "plot": "ミニアニメ",
+            "seasons": [{"season": 1,
+                         "episodes": [{"ep": n} for n in range(1, 13)]}],
+        }
+        pages = [{"page": n, "duration": 70, "part": f"第{n}话"}
+                 for n in range(1, 13)]
+        for bad in ("测试动画 切片合集", "测试动画 解说", "测试动画 全集",
+                    "测试动画 PV合集", "测试动画 MAD"):
+            video = {"bvid": "BV1XrCjzhEfY", "title": bad,
+                     "duration": 70, "author": "u", "play": 1}
+            with mock.patch.object(BS, "search_bangumi", return_value=[]), \
+                    mock.patch.object(BS, "search_videos", return_value=[video]), \
+                    mock.patch.object(BS, "_video_pages", return_value=pages):
+                found, _errors = BS.collect_for_work(
+                    work, wanted={(1, n) for n in range(1, 13)})
+            self.assertEqual(found, {}, bad)
+
+        gate = SL.RequestGate(min_intervals={"bilibili": 0}, jitter=0)
+        BS.set_gate(gate)
+        try:
+            with mock.patch.object(BS, "_get_json",
+                                   return_value={"code": -412, "data": {}}):
+                with self.assertRaises(RuntimeError):
+                    BS._video_pages("BV1XrCjzhEfY")
+            self.assertTrue(gate.is_dead("bilibili"))
+        finally:
+            BS.set_gate(None)
+
+    def test_bilibili_page_mapping_uses_catalog_season_counts(self):
+        work = {
+            "id": "w", "title": "测试动画", "plot": "ミニアニメ",
+            "seasons": [
+                {"season": 1, "episodes": [{"ep": n} for n in range(1, 13)]},
+                {"season": 2, "episodes": [{"ep": n} for n in range(1, 11)]},
+            ],
+        }
+        self.assertEqual(BS._page_episode_number(13, 2, 1, 22, work=work), 1)
+        self.assertEqual(BS._page_episode_number(14, 2, 1, 22, work=work), 2)
+        self.assertEqual(BS._page_episode_number(22, 2, 1, 22, work=work), 10)
+        self.assertIsNone(BS._page_episode_number(12, 2, 1, 22, work=work))
+        # A non-mini short-anime work must not get a mini alias that defeats
+        # the spin-off conflict guard.
+        self.assertFalse(any("迷你动画" in value for value in BS._query_aliases({
+            "title": "罗小黑战记", "plot": "日常", "genres": ["泡面番"]})))
 
     def _mini_work(self, root):
         path = "动漫/2024年-冬季番/Example Show 第二季 (2024)"

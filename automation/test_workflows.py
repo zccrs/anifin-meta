@@ -84,7 +84,7 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("timeout-minutes: 120", text)
         self.assertIn("default: true", text)          # dry_run
         self.assertIn("default: '10'", text)          # small manual batch
-        self.assertIn("--apply --limit 25 --max-minutes 90", text)
+        self.assertIn("--apply --limit 100 --max-minutes 90", text)
 
 
 if __name__ == "__main__":
