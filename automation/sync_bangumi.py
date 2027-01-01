@@ -32,8 +32,39 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def quarter(date):
-    return f"{date.year}年-{SEASONS[(date.month - 1) // 3]}"
+SEASON_TAG = re.compile(r"^(\d{4})年(\d{1,2})月$")
+
+
+def _tag_names(tags):
+    for tag in tags or ():
+        if isinstance(tag, dict):
+            yield str(tag.get("name") or "")
+        else:
+            yield str(tag or "")
+
+
+def season_quarter(date, tags=None):
+    """Return (year, index) for the broadcast season, preferring a Bangumi season tag.
+
+    A December preview broadcast is tagged with the following year's winter
+    season (for example date 2026-12-27 with tag 2027年1月).  The tag wins so
+    the work is filed under 2027年-冬季番 instead of 2026年-秋季番.
+    """
+    year, index = date.year, (date.month - 1) // 3
+    if date.month == 12:
+        for name in _tag_names(tags):
+            match = SEASON_TAG.match(name)
+            if not match:
+                continue
+            tag_year, tag_month = int(match.group(1)), int(match.group(2))
+            if tag_year == date.year + 1 and 1 <= tag_month <= 3:
+                return tag_year, 0
+    return year, index
+
+
+def quarter(date, tags=None):
+    year, index = season_quarter(date, tags)
+    return quarter_name(year, index)
 
 
 def quarters(today):
@@ -551,6 +582,15 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                 if not set(required_tags).issubset(subject_tags):
                     continue
             is_movie = subject.get("platform") == "剧场版"
+            try:
+                subject_date = dt.date.fromisoformat(str(subject.get("date") or "")[:10])
+            except ValueError:
+                subject_date = None
+            if subject_date and not is_movie:
+                work_year, work_index = season_quarter(subject_date, subject.get("tags") or [])
+            else:
+                work_year, work_index = year, index
+            work_q = quarter_name(work_year, work_index)
             prov_entry = None
             aliases = {norm(subject.get(k)) for k in ("name_cn", "name")} - {""}
             entry = state["subjects"].get(sid)
@@ -586,7 +626,7 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                         if not _tongue or _tongue not in _sns:
                             notes.append(f"skip multi-season ambiguous: {sid}")
                             continue
-                    elif not work.get("path", "").startswith("动漫/" + q + "/"):
+                    elif not work.get("path", "").startswith("动漫/" + work_q + "/"):
                         notes.append(f"skip cross-quarter: {sid}")
                         continue
                 else:
@@ -626,7 +666,7 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                     if norm(title) in names:
                         notes.append(f"skip translated title collision: {sid}")
                         continue
-                    path = f"电影/{title} ({year})" if is_movie else f"动漫/{q}/{title} ({year})"
+                    path = f"电影/{title} ({year})" if is_movie else f"动漫/{work_q}/{title} ({work_year})"
                     if any(w.get("path") == path for w in works) or (root / path).exists():
                         notes.append(f"path collision: {sid}")
                         continue
@@ -694,12 +734,12 @@ def sync(root, api, today, tracked=None, periods=None, required_tags=None, platf
                         seasonal = {"season_number": _target_sn,
                                     "season_label": season_label(_target_sn),
                                     "series_title": series_title} if series_work else {}
-                        work = {"id": wid, "title": title, "year": str(year), "rating": str(rating),
+                        work = {"id": wid, "title": title, "year": str(work_year), "rating": str(rating),
                             "plot": plot, "tmdb": tmdb_id, "imdb": "",
                             "episodes": 0, "library": "动漫", "groups": [], "quality": [],
                             "genres": [t["name"] for t in (subject.get("tags") or [])[:6] if t.get("name")],
                             "seasons": [{"season": _target_sn if series_work else 1, "episodes": []}],
-                            "path": path, "quarters": [q],
+                            "path": path, "quarters": [work_q],
                             "source": "bangumi", "license": MC.attribution("bangumi")["license"]}
                         work.update(seasonal)
                         if series_id:

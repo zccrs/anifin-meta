@@ -32,6 +32,74 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(S.quarter_dates(2026, 3), ("2026-10-01", "2027-01-01"))
         self.assertEqual(S.quarters(dt.date(2027, 1, 1)), [(2026, 3), (2027, 0), (2027, 1)])
 
+    def test_december_preview_uses_next_winter_season_tag(self):
+        date = dt.date(2026, 12, 27)
+        self.assertEqual(S.quarter(date), "2026年-秋季番")
+        self.assertEqual(S.quarter(date, [{"name": "2027年1月"}]), "2027年-冬季番")
+        self.assertEqual(S.quarter(date, ["2027年1月"]), "2027年-冬季番")
+        self.assertEqual(S.quarter(date, [{"name": "2026年12月"}]), "2026年-秋季番")
+        self.assertEqual(S.quarter(dt.date(2027, 1, 5), [{"name": "2027年1月"}]),
+                         "2027年-冬季番")
+
+    def test_new_december_preview_work_is_filed_under_next_winter_quarter(self):
+        class PreviewAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 718694, "name": "スピリットサークル", "name_cn": "魂环",
+                         "platform": "TV", "date": "2026-12-27", "summary": "简介",
+                         "tags": [{"name": "2027年1月"}], "rating": {},
+                         "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": 1, "ep": 1, "airdate": "2026-12-27",
+                         "name": "第一集", "desc": ""}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / S.CAT).write_bytes(gzip.compress(b'{"count":0,"works":[]}'))
+            writes, notes = S.sync(root, PreviewAPI(), dt.date(2026, 12, 28),
+                                   tracked=set(), periods=[(2026, 3)])
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            work = cat["works"][0]
+            path = "动漫/2027年-冬季番/魂环 (2027)"
+            self.assertEqual(work["path"], path)
+            self.assertEqual(work["year"], "2027")
+            self.assertEqual(work["quarters"], ["2027年-冬季番"])
+            self.assertIn(path + "/tvshow.nfo", writes)
+            self.assertIn("<year>2027</year>", writes[path + "/tvshow.nfo"].decode())
+            self.assertIn(path + "/Season 01/魂环 - S01E01.strm", writes)
+            self.assertFalse(any("cross-quarter" in note for note in notes))
+
+    def test_existing_next_winter_work_updates_during_december_quarter(self):
+        class PreviewAPI(FakeAPI):
+            def subjects(self, year, index):
+                return [{"id": 718694, "name": "スピリットサークル", "name_cn": "魂环",
+                         "platform": "TV", "date": "2026-12-27", "summary": "简介",
+                         "tags": [{"name": "2027年1月"}], "rating": {},
+                         "images": {}, "nsfw": False}]
+
+            def episodes(self, subject):
+                return [{"id": 1, "ep": 1, "airdate": "2026-12-27",
+                         "name": "第一集", "desc": ""}]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = "动漫/2027年-冬季番/魂环 (2027)"
+            work = {"id": "abc123", "title": "魂环", "year": "2027", "episodes": 0,
+                    "path": path, "seasons": [{"season": 1, "episodes": []}]}
+            (root / S.CAT).write_bytes(gzip.compress(
+                json.dumps({"count": 1, "works": [work]}, ensure_ascii=False).encode()))
+            folder = root / path
+            folder.mkdir(parents=True)
+            (folder / "tvshow.nfo").write_text(
+                "<tv><bangumiid>718694</bangumiid></tv>", encoding="utf-8")
+            writes, notes = S.sync(root, PreviewAPI(), dt.date(2026, 12, 28),
+                                   tracked=set(), periods=[(2026, 3)])
+            cat = json.loads(gzip.decompress(writes[S.CAT]))
+            eps = cat["works"][0]["seasons"][0]["episodes"]
+            self.assertEqual([e["ep"] for e in eps], [1])
+            self.assertIn(path + "/Season 01/魂环 - S01E01.strm", writes)
+            self.assertFalse(any("cross-quarter" in note for note in notes))
+
     def test_chinese_compound_season_number(self):
         self.assertEqual(S.season_num("辛普森一家 第三十三季"), 33)
         self.assertEqual(S.season_num("恶搞之家 第二十三季"), 23)
