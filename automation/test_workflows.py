@@ -30,9 +30,22 @@ class WorkflowTests(unittest.TestCase):
 
     def test_metadata_ci_runs_health_check_tests_and_reports(self):
         ci = (WORKFLOWS / "metadata-ci.yml").read_text(encoding="utf-8")
-        self.assertIn("tests/test_ci_checks.py", ci)
+        self.assertIn("python -m unittest tests/test_ci_checks.py automation/test_workflows.py", ci)
         self.assertIn("--health-report", ci)
         self.assertIn("metadata health:", ci)
+        self.assertIn("GITHUB_STEP_SUMMARY", ci)
+        self.assertIn("grep '^metadata health:' \"$CI_LOG_FILE\" | head -n 120", ci)
+        for path in (
+            ".github/workflows/**",
+            "tools/**",
+            "meta/**",
+            "provenance/metadata-health-baseline.json",
+            "provenance/metadata-health-allowlist.json",
+            "airing.json",
+            "tests/**",
+            "automation/test_workflows.py",
+        ):
+            self.assertIn(f"'{path}'", ci)
 
     def test_outbox_workflows_exist(self):
         root_align = (WORKFLOWS / "align-gitlinks.yml").read_text(encoding="utf-8")

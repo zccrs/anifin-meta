@@ -2,9 +2,25 @@ name: Metadata CI
 
 on:
   push:
-    paths: ['.github/workflows/**', 'tools/**', 'meta/**']
+    paths:
+      - '.github/workflows/**'
+      - 'tools/**'
+      - 'meta/**'
+      - 'provenance/metadata-health-baseline.json'
+      - 'provenance/metadata-health-allowlist.json'
+      - 'airing.json'
+      - 'tests/**'
+      - 'automation/test_workflows.py'
   pull_request:
-    paths: ['.github/workflows/**', 'tools/**', 'meta/**']
+    paths:
+      - '.github/workflows/**'
+      - 'tools/**'
+      - 'meta/**'
+      - 'provenance/metadata-health-baseline.json'
+      - 'provenance/metadata-health-allowlist.json'
+      - 'airing.json'
+      - 'tests/**'
+      - 'automation/test_workflows.py'
   schedule:
     - cron: '37 5 * * *'
   workflow_dispatch:
@@ -54,7 +70,7 @@ jobs:
           if [[ -f "$CI_LOG_FILE" ]]; then
             {
               echo "### Metadata health"
-              grep '^metadata health:' "$CI_LOG_FILE" || true
+              grep '^metadata health:' "$CI_LOG_FILE" | head -n 120 || true
             } >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Check submodule gitlinks

@@ -140,30 +140,43 @@ checked):
   missing non-empty video sources (`*.sources.json` absent, invalid, or
   `sources: []`) and missing episode cover (`-thumb.*`, for example
   `*-thumb.webp.anifin-stat`).
-- **TV works**: every `Season NN/*.strm` target must have a sibling
-  `<episode>.sources.json` with a non-empty `sources` array. A season with no
-  usable sources is reported as `整季无来源 Season NN（N/N 集…）`; a season with
-  only some episodes missing is reported as `缺来源 Season NN: SxxEyy…`.
+- **TV works**: expected episodes are the union of catalog season episodes and
+  episode files found in `Season NN/` (`.strm`, `.nfo`, `.sources.json`), so a
+  season with only `.nfo` files or only catalog episodes still counts. Every
+  expected episode must have a sibling `.sources.json` with a non-empty
+  `sources` array. A season with no usable sources is reported as
+  `整季无来源 Season NN（N/N 集…）`; a season with only some episodes missing is
+  reported as `缺来源 Season NN: SxxEyy…`. Episode labels come from the
+  `EPISODE_SEASON` `SxxEyy` capture groups, not from a bare `E<digits>` search.
 - **Severity.** Findings not in the baseline are `::error::` (fail CI) with
   `meta/<year>/<work>: <missing>`; findings for works listed in `airing.json` or
   whose catalog episodes aired within the last 45 days (including future
-  releases) are downgraded to `::warning::` (`在播/未完结，暂不计为 error`).
-  Works confirmed to have no sources are registered in
-  `provenance/metadata-health-allowlist.json` with a reason and also downgrade
-  to a warning.
+  releases; ISO and Chinese `YYYY 年 MM 月 DD 日` dates are parsed) are
+  downgraded to `::warning::` (`在播/未完结，暂不计为 error`). Works confirmed to
+  have no sources are registered in
+  `provenance/metadata-health-allowlist.json` with a non-empty reason and also
+  downgrade to a warning; blank reasons are ignored.
 - **Baseline.** `provenance/metadata-health-baseline.json` records the
-  pre-existing gaps (per movie missing source/cover flags and per TV season
-  missing-episode count + fingerprint) so the current backlog keeps CI green
-  without flooding annotations. The run prints per-year/per-kind baseline
-  counts; new gaps, growth of a baselined season, or a swapped missing-episode
-  set fail CI. Refresh the baseline only after reviewing/accepting the change
-  with `python tools/ci_checks.py root --write-health-baseline`; use
-  `python tools/ci_checks.py root --health-report` (or the manual workflow
-  `health` input) to print the full `meta/<year>/<work>: <missing>` list.
+  pre-existing gaps (per movie missing source/cover flags and the full sorted
+  missing-episode list per TV season) so the current backlog keeps CI green
+  without flooding annotations. A season is suppressed only when its current
+  missing set is a subset of the baseline missing set; swapped or grown sets
+  fail CI. Airing/upcoming entries are marked `"airing"` (movies) or listed in
+  `airing_seasons` (TV), so they stop being suppressed once the work leaves the
+  airing window; allowlisted works are not written into the baseline. The run
+  prints per-year/per-kind baseline counts. `--write-health-baseline` writes
+  the baseline and grades the result against it (so a successful refresh exits
+  0; pair it with `--changed-only` on the full repository); use
+  `python tools/ci_checks.py root --health-report` (or the manual
+  workflow `health` input) to print the full `meta/<year>/<work>: <missing>`
+  list as `metadata health finding:` lines. The workflow step summary keeps
+  only `metadata health:` summary lines and caps them at 120 lines.
 - **Root-only.** The health inventory relies on root files (`catalog.json.gz`
   per year, `airing.json`, provenance baseline/allowlist) and runs in root mode
   regardless of `--changed-only`. Annual repositories keep running the
-  structural checks only.
+  structural checks only. `Metadata CI` path filters include the baseline,
+  allowlist, `airing.json`, `tests/**`, and `automation/test_workflows.py` so
+  changes to the check inputs or tests trigger the workflow.
 
 Why the earlier GitHub Action missed these: `ci_checks.py` validated the schema
 of existing `*.sources.json` files and explicitly allowed an empty `sources`

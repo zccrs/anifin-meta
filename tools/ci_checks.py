@@ -11,7 +11,6 @@ import argparse
 import collections
 import datetime as dt
 import gzip
-import hashlib
 import json
 import re
 import subprocess
@@ -32,7 +31,7 @@ def is_chinese_text(value: str) -> bool:
     kana = len(KANA.findall(text))
     return kana == 0 or (cjk >= 8 and cjk >= kana * 2)
 EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
-EPISODE_SEASON = re.compile(r" - S(\d{2})E\d{2,3}\.")
+EPISODE_SEASON = re.compile(r" - S(\d{2})E(\d{2,3})\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
 WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
 PART_OR_SPECIAL = re.compile(r"(?:第\s*[一二三四五六七八九十\d]+\s*部(?:分)?|part\s*\d+|上篇|下篇|上部|下部|NHK|序章|EXTRA|额外|えくすとら|(?:秘境|妖剑)篇|特别篇|特別編|ミニアニメ)", re.IGNORECASE)
@@ -1737,6 +1736,19 @@ def _health_airing_keys(root: Path) -> set[str]:
     return keys
 
 
+def _health_parse_aired(value) -> dt.date | None:
+    text = str(value or "")
+    for pattern in (TMDB_DATE, ISO_DATE):
+        match = pattern.search(text)
+        if not match:
+            continue
+        try:
+            return dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
+        except ValueError:
+            continue
+    return None
+
+
 def _health_recently_aired(work: dict, today: dt.date) -> bool:
     """True when any episode/movie release date is within the airing window or future."""
     cutoff = today - dt.timedelta(days=HEALTH_AIRING_WINDOW_DAYS)
@@ -1746,14 +1758,8 @@ def _health_recently_aired(work: dict, today: dt.date) -> bool:
         for episode in season.get("episodes") or []:
             if not isinstance(episode, dict):
                 continue
-            match = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})", str(episode.get("aired") or ""))
-            if not match:
-                continue
-            try:
-                aired = dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
-            except ValueError:
-                continue
-            if aired >= cutoff:
+            aired = _health_parse_aired(episode.get("aired"))
+            if aired is not None and aired >= cutoff:
                 return True
     return False
 
@@ -1766,10 +1772,88 @@ def _health_sources_nonempty(path: Path) -> bool:
     return isinstance(obj, dict) and isinstance(obj.get("sources"), list) and bool(obj["sources"])
 
 
-def _health_missing_signature(missing: list[str]) -> str:
-    payload = ",".join(sorted(missing))
-    digest = hashlib.sha1(payload.encode("utf-8")).hexdigest()[:8]
-    return f"{len(missing)}:{digest}"
+def _health_episode_label(name: str) -> str:
+    match = EPISODE_SEASON.search(name)
+    if not match:
+        return ""
+    return f"S{int(match.group(1)):02d}E{int(match.group(2)):02d}"
+
+
+def _health_tv_seasons(work: dict, work_dir: Path) -> dict[str, dict]:
+    """Expected episodes per season (catalog + files) and those without sources."""
+    expected: dict[str, set[str]] = {}
+    sourced: set[tuple[str, str]] = set()
+    catalog_episode_total = 0
+    first_season_number = 1
+    for season in work.get("seasons") or []:
+        if not isinstance(season, dict):
+            continue
+        try:
+            season_number = int(season.get("season")
+                                if season.get("season") is not None else 1)
+        except (TypeError, ValueError):
+            season_number = 1
+        if season_number < 0:
+            season_number = 1
+        first_season_number = season_number
+        season_name = f"Season {season_number:02d}"
+        bucket = expected.setdefault(season_name, set())
+        for episode in season.get("episodes") or []:
+            if not isinstance(episode, dict):
+                continue
+            try:
+                episode_number = int(episode.get("ep"))
+            except (TypeError, ValueError):
+                continue
+            bucket.add(f"S{season_number:02d}E{episode_number:02d}")
+            catalog_episode_total += 1
+    if catalog_episode_total == 0:
+        try:
+            episode_count = int(work.get("episodes") or 0)
+        except (TypeError, ValueError):
+            episode_count = 0
+        if episode_count > 0:
+            season_name = f"Season {first_season_number:02d}"
+            bucket = expected.setdefault(season_name, set())
+            for episode_number in range(1, episode_count + 1):
+                bucket.add(f"S{first_season_number:02d}E{episode_number:02d}")
+    for path in sorted(work_dir.rglob("*")):
+        if not path.is_file() or ".git" in path.parts:
+            continue
+        name = path.name
+        if name in ("tvshow.nfo", "movie.nfo"):
+            continue
+        if name.endswith(".sources.json"):
+            base = name[:-len(".sources.json")]
+            sidecar = path
+        elif name.endswith(".strm") or name.endswith(".nfo"):
+            base = path.stem
+            sidecar = path.with_name(base + ".sources.json")
+        else:
+            continue
+        in_season_dir = bool(SEASON_DIR.fullmatch(path.parent.name))
+        match = EPISODE_SEASON.search(name)
+        label = _health_episode_label(name)
+        if not label:
+            if not in_season_dir:
+                continue
+            label = base
+        if in_season_dir:
+            season_name = path.parent.name
+        elif match:
+            season_name = f"Season {int(match.group(1)):02d}"
+        else:
+            season_name = "Season 01"
+        expected.setdefault(season_name, set()).add(label)
+        if _health_sources_nonempty(sidecar):
+            sourced.add((season_name, label))
+    result: dict[str, dict] = {}
+    for season_name, labels in expected.items():
+        sourced_labels = {label for season, label in sourced if season == season_name}
+        missing = sorted(labels - sourced_labels)
+        if missing:
+            result[season_name] = {"total": len(labels), "missing": missing}
+    return result
 
 
 def _health_work_findings(year: str, rel: str, title: str, work: dict,
@@ -1784,40 +1868,20 @@ def _health_work_findings(year: str, rel: str, title: str, work: dict,
             findings.append({
                 "key": key, "year": year, "path": rel, "title": title,
                 "kind": HEALTH_MOVIE_SOURCES, "season": "", "airing": airing,
-                "signature": "missing",
+                "missing_episodes": [],
                 "detail": "缺视频来源（无 .sources.json 或 sources 为空）",
             })
         if not any("-thumb." in p.name for p in entries):
             findings.append({
                 "key": key, "year": year, "path": rel, "title": title,
                 "kind": HEALTH_MOVIE_THUMB, "season": "", "airing": airing,
-                "signature": "missing",
+                "missing_episodes": [],
                 "detail": "缺分集封面（无 -thumb.*）",
             })
         return findings
 
-    seasons: dict[str, dict] = {}
-    for strm in sorted(work_dir.rglob("*.strm")):
-        if ".git" in strm.parts:
-            continue
-        season = strm.parent.name if SEASON_DIR.fullmatch(strm.parent.name) else "Season 01"
-        record = seasons.setdefault(season, {"total": 0, "missing": []})
-        record["total"] += 1
-        sidecar = strm.with_name(strm.stem + ".sources.json")
-        if _health_sources_nonempty(sidecar):
-            continue
-        match = EPISODE_SEASON.search(strm.name)
-        if match:
-            episode_match = re.search(r"E(\d{1,3})", strm.name)
-            episode = int(episode_match.group(1)) if episode_match else 0
-            label = f"S{int(match.group(1)):02d}E{episode:02d}"
-        else:
-            label = strm.stem
-        record["missing"].append(label)
-    for season, record in sorted(seasons.items()):
+    for season, record in sorted(_health_tv_seasons(work, work_dir).items()):
         missing = record["missing"]
-        if not missing:
-            continue
         total = record["total"]
         whole = total > 0 and len(missing) == total
         if whole:
@@ -1831,7 +1895,7 @@ def _health_work_findings(year: str, rel: str, title: str, work: dict,
         findings.append({
             "key": key, "year": year, "path": rel, "title": title,
             "kind": kind, "season": season, "airing": airing,
-            "signature": _health_missing_signature(missing),
+            "missing_episodes": missing,
             "detail": detail,
         })
     return findings
@@ -1883,17 +1947,12 @@ def _health_load_allowlist(root: Path) -> dict[str, str]:
     return {str(k): str(v) for k, v in works.items() if isinstance(v, str) and v.strip()}
 
 
-def _health_season_known(baseline_signature, current_signature: str) -> bool:
-    if not isinstance(baseline_signature, str) or ":" not in baseline_signature:
+def _health_season_known(baseline_missing, current_missing: list[str]) -> bool:
+    if not isinstance(baseline_missing, list):
         return False
-    try:
-        baseline_count = int(baseline_signature.split(":", 1)[0])
-        current_count = int(current_signature.split(":", 1)[0])
-    except ValueError:
-        return False
-    if current_count < baseline_count:
-        return True
-    return baseline_signature == current_signature
+    baseline_set = {str(item) for item in baseline_missing}
+    current_set = {str(item) for item in current_missing}
+    return current_set <= baseline_set
 
 
 def _health_message(finding: dict) -> str:
@@ -1925,11 +1984,18 @@ def metadata_health_checks(root: Path, today: dt.date | None = None,
         if not isinstance(entry, dict):
             entry = {}
         if finding["kind"] in (HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB):
-            is_known = bool(entry.get(finding["kind"]))
+            base_value = entry.get(finding["kind"])
+            if base_value == "airing":
+                is_known = bool(finding["airing"])
+            else:
+                is_known = base_value is True
         else:
             seasons = entry.get("seasons")
             season_baseline = seasons.get(finding["season"]) if isinstance(seasons, dict) else None
-            is_known = _health_season_known(season_baseline, finding["signature"])
+            is_known = _health_season_known(season_baseline, finding["missing_episodes"])
+            airing_seasons = entry.get("airing_seasons")
+            if is_known and isinstance(airing_seasons, list) and finding["season"] in airing_seasons:
+                is_known = bool(finding["airing"])
         if is_known:
             known[finding["kind"]] += 1
             known_by_year[(finding["year"], finding["kind"])] += 1
@@ -1951,15 +2017,26 @@ def metadata_health_checks(root: Path, today: dt.date | None = None,
     }
 
 
-def build_metadata_health_baseline(root: Path, today: dt.date | None = None) -> dict:
+def build_metadata_health_baseline(root: Path, today: dt.date | None = None,
+                                   allowlist: dict[str, str] | None = None) -> dict:
     today = today or dt.date.today()
+    if allowlist is None:
+        allowlist = _health_load_allowlist(root)
     works: dict[str, dict] = {}
     for finding in metadata_health_findings(root, today):
-        entry = works.setdefault(finding["key"], {})
+        key = finding["key"]
+        if allowlist.get(key) or allowlist.get("path:" + key):
+            continue
+        entry = works.setdefault(key, {})
         if finding["kind"] in (HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB):
-            entry[finding["kind"]] = True
+            entry[finding["kind"]] = "airing" if finding["airing"] else True
         else:
-            entry.setdefault("seasons", {})[finding["season"]] = finding["signature"]
+            entry.setdefault("seasons", {})[finding["season"]] = list(finding["missing_episodes"])
+            if finding["airing"]:
+                airing_seasons = entry.setdefault("airing_seasons", [])
+                if finding["season"] not in airing_seasons:
+                    airing_seasons.append(finding["season"])
+                    airing_seasons.sort()
     return {"schema": 1, "generated": today.isoformat(), "works": dict(sorted(works.items()))}
 
 
@@ -1996,7 +2073,15 @@ def main() -> int:
             print(f"::warning::{warning}")
         for warning in season_coverage_warnings(root):
             print(f"::warning::{warning}")
-        health = metadata_health_checks(root)
+        health_baseline = None
+        if args.write_health_baseline:
+            doc = build_metadata_health_baseline(root)
+            target = root / HEALTH_BASELINE_REL
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(dump_metadata_health_baseline(doc), encoding="utf-8")
+            health_baseline = doc["works"]
+            print(f"metadata health: wrote {HEALTH_BASELINE_REL} ({len(doc['works'])} works)")
+        health = metadata_health_checks(root, baseline=health_baseline)
         for warning in health["warnings"]:
             print(f"::warning::{warning}")
         for error in health["errors"]:
@@ -2010,13 +2095,7 @@ def main() -> int:
             print(f"metadata health: meta/{year} 已知基线 {kind}: {count}")
         if args.health_report:
             for finding in health["findings"]:
-                print(f"metadata health: {_health_message(finding)}")
-        if args.write_health_baseline:
-            doc = build_metadata_health_baseline(root)
-            target = root / HEALTH_BASELINE_REL
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(dump_metadata_health_baseline(doc), encoding="utf-8")
-            print(f"metadata health: wrote {HEALTH_BASELINE_REL} ({len(doc['works'])} works)")
+                print(f"metadata health finding: {_health_message(finding)}")
         xiaoya = root / "xiaoya_matches.json"
         if xiaoya.exists():
             try:

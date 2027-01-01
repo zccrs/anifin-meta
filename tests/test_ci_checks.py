@@ -2,6 +2,8 @@ import datetime as dt
 import importlib.util
 import gzip
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -444,6 +446,7 @@ class MetadataHealthChecksTest(unittest.TestCase):
 
     def _write_catalog(self, root, year, works):
         catalog = root / "meta" / year / "catalog.json.gz"
+        catalog.parent.mkdir(parents=True, exist_ok=True)
         catalog.write_bytes(gzip.compress(
             json.dumps({"works": works}, ensure_ascii=False).encode("utf-8")))
 
@@ -465,18 +468,29 @@ class MetadataHealthChecksTest(unittest.TestCase):
         }
 
     def _add_tv(self, root, year, rel, episodes, *, aired="2020-01-01",
-                sourced=(), season="Season 01", work_id="", title="TV作品"):
-        season_dir = root / "meta" / year / rel / season
-        season_dir.mkdir(parents=True, exist_ok=True)
+                sourced=(), season="Season 01", work_id="", title="TV作品",
+                write_strm=True, write_nfo=False, create_season_dir=True):
+        work_dir = root / "meta" / year / rel
+        season_dir = work_dir / season
+        if create_season_dir:
+            season_dir.mkdir(parents=True, exist_ok=True)
+        else:
+            work_dir.mkdir(parents=True, exist_ok=True)
         season_number = int(season.split()[1])
         sourced_set = set(sourced)
-        for ep in episodes:
-            stem = f"{title} - S{season_number:02d}E{ep:02d}"
-            (season_dir / f"{stem}.strm").write_text("http://placeholder.invalid\n", encoding="utf-8")
-            if ep in sourced_set:
-                (season_dir / f"{stem}.sources.json").write_text(
-                    json.dumps({"schema": 1, "sources": [
-                        {"magnet": "magnet:?xt=urn:btih:abc"}]}), encoding="utf-8")
+        if create_season_dir:
+            for ep in episodes:
+                stem = f"{title} - S{season_number:02d}E{ep:02d}"
+                if write_strm:
+                    (season_dir / f"{stem}.strm").write_text(
+                        "http://placeholder.invalid\n", encoding="utf-8")
+                if write_nfo:
+                    (season_dir / f"{stem}.nfo").write_text(
+                        "<episodedetails><title>x</title></episodedetails>", encoding="utf-8")
+                if ep in sourced_set:
+                    (season_dir / f"{stem}.sources.json").write_text(
+                        json.dumps({"schema": 1, "sources": [
+                            {"magnet": "magnet:?xt=urn:btih:abc"}]}), encoding="utf-8")
         return {
             "id": self._work_id(work_id), "title": title, "year": year,
             "library": "动漫", "path": rel, "episodes": len(episodes),
@@ -555,6 +569,7 @@ class MetadataHealthChecksTest(unittest.TestCase):
         result = ci_checks.metadata_health_checks(root, self.TODAY)
         self.assertFalse(result["errors"])
         self.assertFalse(result["warnings"])
+        self.assertEqual(result["findings"], [])
 
     def test_airing_movie_missing_sources_is_warning_not_error(self):
         root = self._root()
@@ -632,17 +647,164 @@ class MetadataHealthChecksTest(unittest.TestCase):
         root = self._root()
         rel = "电影/已知缺口 (2026)"
         self._write_catalog(root, "2026", [self._add_movie(root, "2026", rel)])
+        doc = ci_checks.build_metadata_health_baseline(root, self.TODAY)
+        baseline_path = root / ci_checks.HEALTH_BASELINE_REL
+        baseline_path.parent.mkdir(parents=True, exist_ok=True)
+        baseline_path.write_text(ci_checks.dump_metadata_health_baseline(doc), encoding="utf-8")
+        result = subprocess.run(
+            [sys.executable, str(MODULE_PATH), "root", "--health-report"],
+            cwd=root, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertNotIn("::error::", result.stdout)
+        self.assertIn("metadata health: 0 error(s), 0 warning(s)", result.stdout)
+        self.assertIn(f"metadata health finding: meta/2026/{rel}: 缺视频来源", result.stdout)
+        self.assertIn(f"metadata health finding: meta/2026/{rel}: 缺分集封面", result.stdout)
+
+    def test_baseline_shrink_with_different_episode_errors(self):
+        root = self._root()
+        rel = "动漫/2026年-冬季番/缩集换集 (2026)"
+        work = self._add_tv(root, "2026", rel, [1, 2, 3], sourced=[1])
+        self._write_catalog(root, "2026", [work])
+        baseline = ci_checks.build_metadata_health_baseline(root, self.TODAY)
+        season_dir = root / "meta" / "2026" / rel / "Season 01"
+        (season_dir / "TV作品 - S01E01.sources.json").unlink()
+        for ep in (2, 3):
+            (season_dir / f"TV作品 - S01E{ep:02d}.sources.json").write_text(
+                json.dumps({"schema": 1, "sources": [
+                    {"magnet": "magnet:?xt=urn:btih:def"}]}), encoding="utf-8")
+        result = ci_checks.metadata_health_checks(
+            root, self.TODAY, baseline=baseline["works"], allowlist={})
+        self.assertEqual(len(result["errors"]), 1)
+        self.assertIn("S01E01", result["errors"][0])
+        self.assertEqual(sum(result["known"].values()), 0)
+
+    def test_baseline_subset_is_suppressed(self):
+        root = self._root()
+        rel = "动漫/2026年-冬季番/基线缩集 (2026)"
+        work = self._add_tv(root, "2026", rel, [1, 2, 3], sourced=[1])
+        self._write_catalog(root, "2026", [work])
+        baseline = ci_checks.build_metadata_health_baseline(root, self.TODAY)
+        season_dir = root / "meta" / "2026" / rel / "Season 01"
+        (season_dir / "TV作品 - S01E03.sources.json").write_text(
+            json.dumps({"schema": 1, "sources": [
+                {"magnet": "magnet:?xt=urn:btih:def"}]}), encoding="utf-8")
+        result = ci_checks.metadata_health_checks(
+            root, self.TODAY, baseline=baseline["works"], allowlist={})
+        self.assertFalse(result["errors"])
+        self.assertEqual(sum(result["known"].values()), 1)
+
+    def test_title_with_episode_digits_uses_sxxeyy_capture(self):
+        root = self._root()
+        title = "BRAVE10～真田十勇士～"
+        rel = f"动漫/2026年-冬季番/{title} (2026)"
+        self._write_catalog(root, "2026", [
+            self._add_tv(root, "2026", rel, list(range(1, 12)),
+                         sourced=[1], title=title)])
         findings = ci_checks.metadata_health_findings(root, self.TODAY)
-        self.assertEqual(len(findings), 2)
-        details = "\n".join(ci_checks._health_message(item) for item in findings)
-        self.assertIn(f"meta/2026/{rel}", details)
-        self.assertIn("缺视频来源", details)
-        self.assertIn("缺分集封面", details)
+        self.assertEqual(len(findings), 1)
+        self.assertEqual(findings[0]["missing_episodes"],
+                         [f"S01E{ep:02d}" for ep in range(2, 12)])
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertEqual(len(result["errors"]), 1)
+        self.assertIn("S01E11", result["errors"][0])
+        self.assertIn("10/11 集", result["errors"][0])
+
+    def test_tv_without_strm_uses_catalog_and_nfo_episodes(self):
+        root = self._root()
+        nfo_rel = "动漫/2021年-春季番/时光代理人 第一季 (2021)"
+        catalog_rel = "动漫/2026年-冬季番/超辉夜姬！ (2026)"
+        self._write_catalog(root, "2021", [
+            self._add_tv(root, "2021", nfo_rel, list(range(1, 12)),
+                         write_strm=False, write_nfo=True),
+        ])
+        catalog_work = self._add_tv(root, "2026", catalog_rel, [1],
+                                    create_season_dir=False)
+        catalog_work["seasons"][0]["episodes"] = []
+        self._write_catalog(root, "2026", [catalog_work])
+        findings = {item["key"]: item for item in ci_checks.metadata_health_findings(root, self.TODAY)}
+        nfo_finding = findings[f"2021/{nfo_rel}"]
+        self.assertEqual(len(nfo_finding["missing_episodes"]), 11)
+        self.assertIn("整季无来源 Season 01（11/11 集", nfo_finding["detail"])
+        catalog_finding = findings[f"2026/{catalog_rel}"]
+        self.assertEqual(catalog_finding["missing_episodes"], ["S01E01"])
+        self.assertIn("整季无来源 Season 01（1/1 集", catalog_finding["detail"])
+
+    def test_airing_45_day_boundary(self):
+        root = self._root()
+        inside = "电影/45天内 (2026)"
+        outside = "电影/46天外 (2026)"
+        self._write_catalog(root, "2026", [
+            self._add_movie(root, "2026", inside,
+                            aired=(self.TODAY - dt.timedelta(days=45)).isoformat()),
+            self._add_movie(root, "2026", outside,
+                            aired=(self.TODAY - dt.timedelta(days=46)).isoformat()),
+        ])
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertTrue(any(inside in item for item in result["warnings"]))
+        self.assertFalse(any(outside in item for item in result["warnings"]))
+        self.assertTrue(any(outside in item for item in result["errors"]))
+        self.assertFalse(any(inside in item for item in result["errors"]))
+
+    def test_chinese_aired_date_is_airing(self):
+        root = self._root()
+        rel = "电影/中文日期 (2026)"
+        self._write_catalog(root, "2026", [
+            self._add_movie(root, "2026", rel, aired="2026 年 12 月 30 日")])
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertFalse(result["errors"])
+        self.assertEqual(len(result["warnings"]), 2)
+        self.assertTrue(all("在播/未完结" in item for item in result["warnings"]))
+
+    def test_allowlist_blank_reason_is_ignored(self):
+        root = self._root()
+        rel = "电影/空原因白名单 (2026)"
+        self._write_catalog(root, "2026", [self._add_movie(root, "2026", rel)])
+        self._write_allowlist(root, {f"2026/{rel}": "   "})
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertEqual(len(result["errors"]), 2)
+        self.assertFalse(result["warnings"])
+
+    def test_write_health_baseline_cli_and_airing_markers(self):
+        root = self._root()
+        today = dt.date.today()
+        old_rel = "电影/旧片 (2026)"
+        airing_rel = "电影/在播 (2026)"
+        allow_rel = "电影/白名单 (2026)"
+        self._write_catalog(root, "2026", [
+            self._add_movie(root, "2026", old_rel),
+            self._add_movie(root, "2026", airing_rel, aired=today.isoformat()),
+            self._add_movie(root, "2026", allow_rel),
+        ])
+        self._write_allowlist(root, {f"2026/{allow_rel}": "确认全网无源"})
+        result = subprocess.run(
+            [sys.executable, str(MODULE_PATH), "root", "--write-health-baseline"],
+            cwd=root, capture_output=True, text=True, check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertNotIn("::error::", result.stdout)
+        doc = json.loads((root / ci_checks.HEALTH_BASELINE_REL).read_text(encoding="utf-8"))
+        old_entry = doc["works"][f"2026/{old_rel}"]
+        self.assertIs(old_entry["movie_sources"], True)
+        self.assertIs(old_entry["movie_thumb"], True)
+        airing_entry = doc["works"][f"2026/{airing_rel}"]
+        self.assertEqual(airing_entry["movie_sources"], "airing")
+        self.assertEqual(airing_entry["movie_thumb"], "airing")
+        self.assertNotIn(f"2026/{allow_rel}", doc["works"])
+        # Airing markers stop suppressing once the work leaves the airing window.
+        later = today + dt.timedelta(days=100)
+        expired = ci_checks.metadata_health_checks(
+            root, later, baseline=doc["works"], allowlist={"2026/" + allow_rel: "确认全网无源"})
+        self.assertTrue(any(airing_rel in item for item in expired["errors"]))
+        self.assertFalse(any(old_rel in item for item in expired["errors"]))
+        self.assertTrue(any(allow_rel in item and "allowlisted" in item
+                            for item in expired["warnings"]))
 
     def test_dump_baseline_roundtrips(self):
         doc = {"schema": 1, "generated": "2027-01-01", "works": {
-            "2026/动漫/作品 (2026)": {"seasons": {"Season 01": "3:deadbeef"}},
-            "2026/电影/影片 (2026)": {"movie_sources": True, "movie_thumb": True},
+            "2026/动漫/作品 (2026)": {
+                "seasons": {"Season 01": ["S01E02", "S01E03"]},
+                "airing_seasons": ["Season 01"],
+            },
+            "2026/电影/影片 (2026)": {"movie_sources": "airing", "movie_thumb": True},
         }}
         text = ci_checks.dump_metadata_health_baseline(doc)
         self.assertEqual(json.loads(text), doc)
