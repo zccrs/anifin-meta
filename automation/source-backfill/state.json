@@ -1,5 +1,5 @@
 {
-  "catalog_digest": "sha256:7ae65f5c3ae8329a9b2c25d6078215532601300bfe6626bd9f364d476f0b1e42",
+  "catalog_digest": "sha256:5b276a1008c742a1a85703f3c9539522d1cc701231d8dce94cce6d4e3d0632e6",
   "cycle": "2026-12",
   "cycle_started_at": "2026-12-31T07:31:47Z",
   "schema": 1,
@@ -14,7 +14,7 @@
       "enabled": true
     },
     "bilibili": {
-      "cooldown_until": 1798756185.9520369,
+      "cooldown_until": 1798773886.8733063,
       "enabled": true
     },
     "dmhy": {
@@ -27,7 +27,7 @@
       "enabled": true
     }
   },
-  "updated_at": "2026-12-31T21:59:45Z",
+  "updated_at": "2027-01-01T02:54:46Z",
   "works": {
     "0000f80b7887": {
       "added": 0,
@@ -174,8 +174,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 13,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/灵异E接触 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -427,8 +427,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 44,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/纸箱战机 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -1734,8 +1734,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/魔法少女小圆 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -1791,8 +1791,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 2,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/食梦者玛利 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -3961,6 +3961,21 @@
       "title": "奥古传说",
       "year": "2011"
     },
+    "16a5b7240ebf": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
+      "path": "动漫/2011年-夏季番/侦探歌剧 少女福尔摩斯 夏季特别篇 (2011)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "侦探歌剧 少女福尔摩斯 夏季特别篇",
+      "year": "2011"
+    },
     "16aa31975bb2": {
       "added": 0,
       "attempts": 0,
@@ -5478,8 +5493,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 3,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -6361,8 +6376,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 26,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -12504,8 +12519,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-夏季番/BLOOD-C (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -12631,8 +12646,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-夏季番/Copihan (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -13094,8 +13109,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 1,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/理欧 彩虹之门 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -14033,8 +14048,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 21,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -15490,8 +15505,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -16607,6 +16622,21 @@
       "title": "妖怪手表 飞翔鲸鱼与两个世界的冒险喵",
       "year": "2016"
     },
+    "60c115c032d7": {
+      "added": 80,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 12,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
+      "path": "动漫/2011年-夏季番/刀锋战士 (2011)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "刀锋战士",
+      "year": "2011"
+    },
     "60fa0edf0f46": {
       "added": 0,
       "attempts": 0,
@@ -16640,8 +16670,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 3,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/分形世界 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -18849,6 +18879,21 @@
       "title": "赛尔号大电影4：圣魔之战",
       "year": "2014"
     },
+    "6f3ea24bb478": {
+      "added": 359,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 12,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
+      "path": "动漫/2011年-夏季番/偶像大师 (2011)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "偶像大师",
+      "year": "2011"
+    },
     "6f55bc974990": {
       "added": 0,
       "attempts": 0,
@@ -18932,6 +18977,21 @@
       "status": "ok_empty",
       "title": "A Proud Family Wizmas",
       "year": "2026"
+    },
+    "6fdde163d558": {
+      "added": 143,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 12,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
+      "path": "动漫/2011年-夏季番/丹特丽安的书架 (2011)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "丹特丽安的书架",
+      "year": "2011"
     },
     "6fe4ec3a4c5f": {
       "added": 0,
@@ -22388,8 +22448,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 59,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/恶魔奶爸 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -28652,13 +28712,14 @@
     },
     "a6b6ecb2af02": {
       "added": 0,
-      "attempts": 1,
+      "attempts": 2,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798815286,
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "source_errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown"
       ],
       "status": "partial",
@@ -32571,6 +32632,22 @@
       "title": "面包理发店第三季",
       "year": "2021"
     },
+    "bbd817c3c283": {
+      "added": 0,
+      "attempts": 1,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798779286,
+      "path": "动漫/2011年-夏季番/功夫熊猫：非凡传奇 第一季 (2011)",
+      "source_errors": [
+        "anibt: HTTP 404",
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "功夫熊猫：非凡传奇 第一季",
+      "year": "2011"
+    },
     "bbe9bdd0a0ef": {
       "added": 0,
       "attempts": 0,
@@ -32821,6 +32898,21 @@
       "source_errors": [],
       "status": "ok_empty",
       "title": "来自虞美人之坡",
+      "year": "2011"
+    },
+    "bca165e0ab1f": {
+      "added": 129,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 12,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
+      "path": "动漫/2011年-夏季番/侵略!_乌贼娘 (2011)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "侵略!_乌贼娘",
       "year": "2011"
     },
     "bcae40b36751": {
@@ -35321,8 +35413,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/麻衣的魔法和家庭日 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -36810,8 +36902,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/金刚狼 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -39206,8 +39298,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-夏季番/R15 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -42361,8 +42453,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 12,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"
@@ -42768,8 +42860,8 @@
       "attempts": 0,
       "cycle": "2026-12",
       "files_written": 11,
-      "last_checked_at": "2026-12-31T21:59:45Z",
-      "next_retry_at": 1798754985,
+      "last_checked_at": "2027-01-01T02:54:46Z",
+      "next_retry_at": 1798772686,
       "path": "动漫/2011年-冬季番/放浪男孩 (2011)",
       "source_errors": [
         "bilibili: skipped_cooldown"

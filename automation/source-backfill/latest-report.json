@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T21:59:45Z",
+  "generated_at": "2027-01-01T02:54:46Z",
   "cycle": "2026-12",
-  "catalog_digest": "sha256:7ae65f5c3ae8329a9b2c25d6078215532601300bfe6626bd9f364d476f0b1e42",
+  "catalog_digest": "sha256:5b276a1008c742a1a85703f3c9539522d1cc701231d8dce94cce6d4e3d0632e6",
   "catalog": {
-    "total_works": 10497,
-    "target_works": 7376,
-    "exempt": 3121
+    "total_works": 10496,
+    "target_works": 7400,
+    "exempt": 3096
   },
   "cycle_coverage": {
-    "total": 10497,
+    "total": 10496,
     "covered": 0,
-    "exempt": 3121,
-    "inspected": 3121,
-    "pending": 7376,
+    "exempt": 3096,
+    "inspected": 3096,
+    "pending": 7400,
     "blocked": 0,
-    "ratio": 0.297323,
-    "missing_count": 7376,
+    "ratio": 0.29497,
+    "missing_count": 7400,
     "by_year": {
       "2010": {
         "total": 1,
@@ -131,10 +131,10 @@
         "blocked": 0
       },
       "2026": {
-        "total": 687,
+        "total": 686,
         "covered": 0,
-        "exempt": 135,
-        "pending": 552,
+        "exempt": 110,
+        "pending": 576,
         "blocked": 0
       },
       "2027": {
@@ -154,16 +154,16 @@
     "partial": 25,
     "error": 0,
     "not_started": 0,
-    "added_candidates": 1355,
-    "files_created": 158,
-    "files_updated": 86,
-    "works_with_new": 16,
-    "deferred_cooldown": 19
+    "added_candidates": 2065,
+    "files_created": 193,
+    "files_updated": 98,
+    "works_with_new": 19,
+    "deferred_cooldown": 23
   },
   "sources": {
     "mikan_cn": {
-      "requests": 95,
-      "ok": 95,
+      "requests": 97,
+      "ok": 97,
       "empty": 24,
       "errors": 0,
       "rate_limited": 0,
@@ -173,10 +173,10 @@
       "cooldown_until": ""
     },
     "dmhy": {
-      "requests": 48,
-      "ok": 47,
-      "empty": 11,
-      "errors": 1,
+      "requests": 50,
+      "ok": 50,
+      "empty": 8,
+      "errors": 0,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -184,9 +184,9 @@
       "cooldown_until": ""
     },
     "nyaa": {
-      "requests": 48,
-      "ok": 48,
-      "empty": 13,
+      "requests": 50,
+      "ok": 50,
+      "empty": 9,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -207,9 +207,9 @@
     },
     "anibt": {
       "requests": 24,
-      "ok": 19,
-      "empty": 19,
-      "errors": 5,
+      "ok": 23,
+      "empty": 23,
+      "errors": 1,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -225,7 +225,7 @@
       "disabled": true,
       "skipped_cooldown": 26,
       "skipped_dead": 0,
-      "cooldown_until": "2026-12-31T22:29:45Z"
+      "cooldown_until": "2027-01-01T03:24:46Z"
     }
   },
   "retry_queue": [
@@ -481,7 +481,7 @@
       "title": "灵异E接触",
       "path": "动漫/2011年-冬季番/灵异E接触 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -491,7 +491,7 @@
       "title": "纸箱战机",
       "path": "动漫/2011年-冬季番/纸箱战机 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -501,7 +501,7 @@
       "title": "魔法少女小圆",
       "path": "动漫/2011年-冬季番/魔法少女小圆 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -511,7 +511,17 @@
       "title": "食梦者玛利",
       "path": "动漫/2011年-冬季番/食梦者玛利 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "16a5b7240ebf",
+      "title": "侦探歌剧 少女福尔摩斯 夏季特别篇",
+      "path": "动漫/2011年-夏季番/侦探歌剧 少女福尔摩斯 夏季特别篇 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -521,7 +531,7 @@
       "title": "神圣之门 Sacred Seven",
       "path": "动漫/2011年-夏季番/Sacred Seven (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -531,7 +541,7 @@
       "title": "罗小黑战记",
       "path": "动漫/2011年-冬季番/罗小黑战记 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -541,7 +551,7 @@
       "title": "血战-C",
       "path": "动漫/2011年-夏季番/BLOOD-C (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -551,7 +561,7 @@
       "title": "占卜姐妹 Copihan",
       "path": "动漫/2011年-夏季番/Copihan (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -561,7 +571,7 @@
       "title": "理欧 彩虹之门",
       "path": "动漫/2011年-冬季番/理欧 彩虹之门 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -571,7 +581,7 @@
       "title": "Suite 光之美少女♪",
       "path": "动漫/2011年-冬季番/Suite 光之美少女♪ (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -581,7 +591,17 @@
       "title": "这个是僵尸吗？",
       "path": "动漫/2011年-冬季番/这个是僵尸吗？ (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "60c115c032d7",
+      "title": "刀锋战士",
+      "path": "动漫/2011年-夏季番/刀锋战士 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -591,7 +611,27 @@
       "title": "分形世界",
       "path": "动漫/2011年-冬季番/分形世界 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6f3ea24bb478",
+      "title": "偶像大师",
+      "path": "动漫/2011年-夏季番/偶像大师 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T03:04:46Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "6fdde163d558",
+      "title": "丹特丽安的书架",
+      "path": "动漫/2011年-夏季番/丹特丽安的书架 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -601,17 +641,17 @@
       "title": "恶魔奶爸",
       "path": "动漫/2011年-冬季番/恶魔奶爸 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
     },
     {
-      "work_id": "a6b6ecb2af02",
-      "title": "快要坏掉的八音盒",
-      "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
-      "attempts": 1,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "work_id": "bca165e0ab1f",
+      "title": "侵略!_乌贼娘",
+      "path": "动漫/2011年-夏季番/侵略!_乌贼娘 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -621,7 +661,7 @@
       "title": "麻衣的魔法和家庭日",
       "path": "动漫/2011年-冬季番/麻衣的魔法和家庭日 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -631,7 +671,7 @@
       "title": "金刚狼",
       "path": "动漫/2011年-冬季番/金刚狼 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -641,7 +681,7 @@
       "title": "R-15 十五岁天才学园",
       "path": "动漫/2011年-夏季番/R15 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -651,7 +691,7 @@
       "title": "IS〈无限斯特拉托斯〉",
       "path": "动漫/2011年-冬季番/IS〈无限斯特拉托斯〉 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
         "bilibili: skipped_cooldown"
       ]
@@ -661,8 +701,19 @@
       "title": "放浪男孩",
       "path": "动漫/2011年-冬季番/放浪男孩 (2011)",
       "attempts": 0,
-      "next_retry_at": "2026-12-31T22:09:45Z",
+      "next_retry_at": "2027-01-01T03:04:46Z",
       "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "bbd817c3c283",
+      "title": "功夫熊猫：非凡传奇 第一季",
+      "path": "动漫/2011年-夏季番/功夫熊猫：非凡传奇 第一季 (2011)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-01T04:54:46Z",
+      "errors": [
+        "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
       ]
     },
@@ -732,6 +783,17 @@
         "anibt: HTTP 404",
         "bilibili: skipped_cooldown"
       ]
+    },
+    {
+      "work_id": "a6b6ecb2af02",
+      "title": "快要坏掉的八音盒",
+      "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
+      "attempts": 2,
+      "next_retry_at": "2027-01-01T14:54:46Z",
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
+        "bilibili: skipped_cooldown"
+      ]
     }
   ],
   "deferred_years": [
@@ -745,8 +807,9 @@
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "year": "2010",
       "status": "partial",
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown"
       ]
     },
