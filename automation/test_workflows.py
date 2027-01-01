@@ -34,7 +34,7 @@ class WorkflowTests(unittest.TestCase):
 
     def test_metadata_ci_runs_health_check_tests_and_reports(self):
         ci = (WORKFLOWS / "metadata-ci.yml").read_text(encoding="utf-8")
-        self.assertIn("python -m unittest tests/test_ci_checks.py automation/test_workflows.py", ci)
+        self.assertIn("python -m unittest tests/test_ci_checks.py tests/test_audit_metadata.py automation/test_workflows.py", ci)
         self.assertIn("--health-report", ci)
         self.assertIn("metadata health:", ci)
         self.assertIn("GITHUB_STEP_SUMMARY", ci)

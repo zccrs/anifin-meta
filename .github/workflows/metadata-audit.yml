@@ -1,0 +1,34 @@
+name: Full metadata audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 9 1 * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: full-metadata-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit every checked out year
+        run: python tools/audit_metadata.py --out metadata-audit.csv.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metadata-audit-${{ github.run_id }}
+          path: metadata-audit.csv.gz
+          if-no-files-found: error
+          retention-days: 30
