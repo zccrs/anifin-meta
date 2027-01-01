@@ -77,6 +77,84 @@ class WesternChecksTest(unittest.TestCase):
 
 
 class SeriesChecksTest(unittest.TestCase):
+    def test_root_series_collection_checks_across_years_and_tmdb_dates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rows = []
+            for year, season, airdates in (("2022", 4, ["2022 年 10 月 03 日", "2022 年 10 月 10 日"]),
+                                           ("2026", 4, ["2026 年 01 月 05 日", "2026 年 01 月 12 日"])):
+                rel = f"动漫/{year}年-冬季番/黄金神威 ({year})"
+                work_dir = root / "meta" / year / rel
+                work_dir.mkdir(parents=True)
+                (work_dir / "tvshow.nfo").write_text(
+                    f"<tv><title>黄金神威</title><series_id>tmdb:76757</series_id>"
+                    f"<series_title>黄金神威</series_title><season_number>{season}</season_number>"
+                    f"<season_label>第四季</season_label></tv>", encoding="utf-8")
+                catalog = {"works": [{"id": year * 3, "title": "黄金神威", "year": year,
+                                      "path": rel, "tmdb": "76757", "season_number": season,
+                                      "seasons": [{"season": season,
+                                                   "episodes": [{"ep": i, "aired": aired}
+                                                                for i, aired in enumerate(airdates, 1)]}]}]}
+                (root / "meta" / year / "catalog.json.gz").write_bytes(
+                    gzip.compress(json.dumps(catalog, ensure_ascii=False).encode()))
+                if year == "2022":
+                    rows.append({"key": "76757|4", "tid": "76757", "sn": 4,
+                                 "eps": [{"ep": i, "date": aired}
+                                         for i, aired in enumerate(airdates, 1)]})
+            # TMDB Season 5's 2026 air date is deliberately attached to a local
+            # Season 4 label to prove the root-level cross-year guard catches it.
+            rows.append({"key": "76757|5", "tid": "76757", "sn": 5,
+                         "eps": [{"ep": 1, "date": "2026 年 01 月 05 日"},
+                                 {"ep": 2, "date": "2026 年 01 月 12 日"}]})
+            (root / "tmdb_pages.jsonl").write_text(
+                "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows), encoding="utf-8")
+            records, _ = ci_checks._root_series_records(root)
+            self.assertEqual(len(records), 2)
+            checks = ci_checks.Checks(root)
+            checks._changed_only = True
+            checks._changed_files = {"meta/2026/动漫/2026年-冬季番/黄金神威 (2026)/tvshow.nfo"}
+            checks._check_series(records)
+            checks._check_tmdb_seasons(records)
+            self.assertTrue(any("duplicate season_number 4" in error for error in checks.errors))
+            self.assertTrue(any("TMDB season 5 inferred from episode air dates" in error
+                                for error in checks.errors))
+
+    def test_same_series_id_requires_consistent_series_title(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._changed_only = True
+        checks._changed_files = {"a/tvshow.nfo", "b/tvshow.nfo"}
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "tmdb:123", "series_title": "作品",
+             "season_number": "1", "season_label": "第一季", "title": "作品"},
+            {"path": "b/tvshow.nfo", "series_id": "tmdb:123", "series_title": "作品 最终章",
+             "season_number": "2", "season_label": "第二季", "title": "作品 最终章"},
+        ])
+        self.assertTrue(any("inconsistent series_title" in error for error in checks.errors))
+
+    def test_same_series_id_cannot_repeat_numbered_season(self):
+        checks = ci_checks.Checks(Path("."))
+        checks._changed_only = True
+        checks._changed_files = {"a/tvshow.nfo", "b/tvshow.nfo"}
+        checks._check_series([
+            {"path": "a/tvshow.nfo", "series_id": "tmdb:123", "series_title": "作品",
+             "season_number": "2", "season_label": "第二季", "title": "作品 第二季"},
+            {"path": "b/tvshow.nfo", "series_id": "tmdb:123", "series_title": "作品",
+             "season_number": "2", "season_label": "第二季", "title": "作品 第二季 OVA"},
+        ])
+        self.assertTrue(any("duplicate season_number 2" in error for error in checks.errors))
+
+    def test_tmdb_page_season_mismatch_is_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "tmdb_pages.jsonl").write_text(
+                '{"key":"123|4","tid":"123","sn":4,"eps":[]}\n', encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks._changed_only = True
+            checks._changed_files = {"a/tvshow.nfo"}
+            checks._check_tmdb_seasons([{"path": "a/tvshow.nfo", "tmdb_id": "123",
+                                         "catalog_season": 5, "season_number": "5"}])
+            self.assertTrue(any("absent from TMDB seasons [4]" in error for error in checks.errors))
+
     def test_title_season_marker_with_no_series_fields_errors(self):
         checks = ci_checks.Checks(Path("."))
         checks._check_series([{"path": "a/tvshow.nfo", "series_id": "", "series_title": "",

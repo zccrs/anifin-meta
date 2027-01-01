@@ -45,7 +45,7 @@ EPISODE_SEASON = re.compile(r" - S(\d{2})E(\d{2,3})\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
 WORK_ID = re.compile(r"^[0-9a-f]{12}$", re.IGNORECASE)
 IMDB_ID = re.compile(r"^tt\d{6,10}$")
-PART_OR_SPECIAL = re.compile(r"(?:第\s*[一二三四五六七八九十\d]+\s*部(?:分)?|part\s*\d+|上篇|下篇|上部|下部|NHK|序章|EXTRA|额外|えくすとら|(?:秘境|妖剑)篇|特别篇|特別編|ミニアニメ)", re.IGNORECASE)
+PART_OR_SPECIAL = re.compile(r"(?:第\s*[一二三四五六七八九十\d]+\s*部(?:分)?|part\s*\d+|上篇|下篇|上部|下部|NHK|序章|EXTRA|额外|えくすとら|(?:秘境|妖剑)篇|特别篇|特別編|ミニアニメ|暴走列車編)", re.IGNORECASE)
 SEASON_LABEL_NUMBER = re.compile(r"第\s*([0-9一二三四五六七八九十]+)\s*季")
 TITLE_SEASON_HINT = re.compile(r"(?:第\s*[0-9一二三四五六七八九十]+\s*(?:季|期|部分)|\bSeason\s*\d+\b|\bS\d{1,2}\b)", re.IGNORECASE)
 SERIES_ID_MISSING_ALLOWLIST = {
@@ -1163,10 +1163,21 @@ class Checks:
                 if p.name == "tvshow.nfo":
                     get = lambda tag: next(((n.text or "").strip() for n in tree.getroot().iter()
                                              if n.tag.lower() == tag), "")
+                    catalog_work = next((w for w in getattr(self, "catalog_works", [])
+                                         if str(w.get("path") or "").strip("/") == p.parent.relative_to(self.root).as_posix()), None)
                     series_records.append({"path": rel, "dir": p.parent, "series_id": get("series_id"),
                                            "series_title": get("series_title"),
                                            "season_number": get("season_number"),
-                                           "season_label": get("season_label"), "title": get("title")})
+                                           "season_label": get("season_label"), "title": get("title"),
+                                           "catalog_season": (catalog_work or {}).get("season_number", ""),
+                                           "tmdb_id": str((catalog_work or {}).get("tmdb") or ""),
+                                           "catalog_episode_dates": [
+                                               ep.get("aired")
+                                               for season in ((catalog_work or {}).get("seasons") or [])
+                                               if isinstance(season, dict)
+                                               for ep in (season.get("episodes") or [])
+                                               if isinstance(ep, dict) and ep.get("aired")
+                                           ]})
                     season_dir = p.parent.name
                     season_match = SEASON_DIR.fullmatch(season_dir)
                     if season_match:
@@ -1270,6 +1281,8 @@ class Checks:
             if nfo_season is not None and nfo_season != filename_season:
                 self.error(f"{rel}: NFO season {nfo_season:02d} does not match filename season S{filename_season:02d}")
         self._check_series(series_records)
+        if mode != "media":
+            self._check_tmdb_seasons(series_records)
         if cat:
             self._check_western_anime(cat)
 
@@ -1383,6 +1396,101 @@ class Checks:
                 continue  # reported with the missing-field annotation above
             if any(rec["series_title"] == title and not rec["series_id"] for rec in records):
                 self.warn(f"series {title}: series_id allowlisted as unresolved: {reason}")
+
+        self._check_series_id_groups(records)
+
+    def _check_series_id_groups(self, records: list[dict]) -> None:
+        """Validate invariants that must hold across all annual catalogs."""
+        # A shared TMDB series ID is the stable grouping key. All records under
+        # it must use one display title and each numbered season can occur once.
+        by_id: dict[str, list[dict]] = {}
+        for rec in records:
+            if rec.get("series_id"):
+                by_id.setdefault(rec["series_id"], []).append(rec)
+        for sid, group in by_id.items():
+            titles = {rec.get("series_title", "").strip() for rec in group
+                      if rec.get("series_title", "").strip()}
+            if len(titles) > 1:
+                detail = ", ".join(f"{rec['path']}={rec['series_title']}" for rec in group
+                                    if rec.get("series_title", "").strip())
+                message = f"series_id {sid}: inconsistent series_title ({detail})"
+                if not self._changed_only or not any(self._changed(rec["path"]) for rec in group):
+                    self.warn(message)
+                else:
+                    self.error(message)
+            seasons: dict[int, list[dict]] = {}
+            for rec in group:
+                value = rec.get("season_number", "")
+                if str(value).isdigit() and int(value) > 0:
+                    seasons.setdefault(int(value), []).append(rec)
+            for number, duplicates in seasons.items():
+                if len(duplicates) < 2:
+                    continue
+                if any(PART_OR_SPECIAL.search(rec.get("title", "")) for rec in duplicates):
+                    continue
+                paths = ", ".join(rec["path"] for rec in duplicates)
+                message = f"series_id {sid}: duplicate season_number {number}: {paths}"
+                if not self._changed_only or not any(self._changed(rec["path"]) for rec in duplicates):
+                    self.warn(message)
+                else:
+                    self.error(message)
+
+    def _check_tmdb_seasons(self, records: list[dict]) -> None:
+        pages: dict[str, dict[int, set[dt.date]]] = {}
+        path = self.root / "tmdb_pages.jsonl"
+        if path.is_file():
+            try:
+                for line in path.read_text(encoding="utf-8").splitlines():
+                    if not line.strip():
+                        continue
+                    try:
+                        row = json.loads(line)
+                    except ValueError:
+                        continue
+                    if not isinstance(row, dict):
+                        continue
+                    tid = str(row.get("tid") or "")
+                    sn = row.get("sn")
+                    if tid.isdigit() and isinstance(sn, int) and not isinstance(sn, bool):
+                        episode_dates = {
+                            aired for ep in (row.get("eps") or []) if isinstance(ep, dict)
+                            if (aired := _parse_tmdb_date(ep.get("date") or "")) is not None
+                        }
+                        pages.setdefault(tid, {})[sn] = episode_dates
+            except OSError:
+                return
+        for rec in records:
+            tid = str(rec.get("tmdb_id") or "")
+            season = str(rec.get("catalog_season") or rec.get("season_number") or "")
+            if not tid.isdigit() or not season.isdigit() or int(season) <= 0:
+                continue
+            season_pages = pages.get(tid)
+            if not season_pages:
+                continue  # The local TMDB snapshot does not cover this series.
+            catalog_dates = {
+                aired for value in (rec.get("catalog_episode_dates") or [])
+                if (aired := _parse_tmdb_date(value)) is not None
+            }
+            if len(catalog_dates) >= 2:
+                scores = {sn: len(catalog_dates & dates) for sn, dates in season_pages.items()}
+                best = max(scores.values(), default=0)
+                matches = [sn for sn, score in scores.items() if score == best and score >= 2]
+                if len(matches) == 1 and matches[0] != int(season):
+                    message = (f"{rec['path']}: season_number {season} conflicts with TMDB season "
+                               f"{matches[0]} inferred from episode air dates for series {tid}")
+                    if not self._changed_only or not self._changed(rec["path"]):
+                        self.warn(message)
+                    else:
+                        self.error(message)
+                    continue
+            known = set(season_pages)
+            if int(season) not in known:
+                message = (f"{rec['path']}: season_number {season} is absent from TMDB seasons "
+                           f"{sorted(known)} for series {tid}")
+                if not self._changed_only or not self._changed(rec["path"]):
+                    self.warn(message)
+                else:
+                    self.error(message)
 
     def _check_western_anime(self, cat: dict) -> None:
         """Detect missing/misnumbered western (欧美) works and episodes."""
@@ -2196,6 +2304,112 @@ def dump_metadata_health_baseline(doc: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _root_series_records(root: Path) -> tuple[list[dict], set[str]]:
+    """Collect series records across annual submodules and their changed paths."""
+    records: list[dict] = []
+    changed_paths: set[str] = set()
+    unresolved_changed_years: set[str] = set()
+    changed_years = set()
+    root_diff_outputs = []
+    parent = subprocess.run(["git", "-C", str(root), "rev-parse", "--verify", "HEAD^"],
+                            capture_output=True, text=True, check=False)
+    commit_args = (("diff", "--name-only", "HEAD^", "HEAD", "--", "meta")
+                   if parent.returncode == 0
+                   else ("show", "--format=", "--name-only", "HEAD", "--", "meta"))
+    for args in (commit_args, ("diff", "--name-only", "HEAD", "--", "meta")):
+        result = subprocess.run(["git", "-C", str(root), *args],
+                                capture_output=True, text=True, check=False)
+        if result.returncode == 0:
+            root_diff_outputs.extend(result.stdout.splitlines())
+    for value in root_diff_outputs:
+        parts = value.split("/")
+        if len(parts) >= 2 and parts[0] == "meta" and re.fullmatch(r"\d{4}", parts[1]):
+            changed_years.add(parts[1])
+    for year_dir in sorted((root / "meta").glob("[0-9][0-9][0-9][0-9]")):
+        catalog: dict[str, dict] = {}
+        try:
+            obj = json.loads(gzip.decompress((year_dir / "catalog.json.gz").read_bytes()))
+            catalog = {str(w.get("path") or "").strip("/"): w
+                       for w in obj.get("works", []) if isinstance(w, dict)}
+        except (OSError, ValueError, AttributeError):
+            pass
+        year_name = year_dir.name
+        for nfo in year_dir.rglob("tvshow.nfo"):
+            try:
+                tree = ET.parse(nfo)
+            except (OSError, ET.ParseError):
+                continue
+            get = lambda tag: next(((n.text or "").strip() for n in tree.getroot().iter()
+                                     if n.tag.lower() == tag), "")
+            work_rel = nfo.parent.relative_to(year_dir).as_posix()
+            work = catalog.get(work_rel, {})
+            rel = nfo.relative_to(root).as_posix()
+            records.append({
+                "path": rel,
+                "dir": nfo.parent,
+                "series_id": get("series_id"),
+                "series_title": get("series_title"),
+                "season_number": get("season_number"),
+                "season_label": get("season_label"),
+                "title": get("title"),
+                "catalog_season": work.get("season_number", ""),
+                "tmdb_id": str(work.get("tmdb") or ""),
+                "catalog_episode_dates": [
+                    ep.get("aired")
+                    for season in (work.get("seasons") or []) if isinstance(season, dict)
+                    for ep in (season.get("episodes") or [])
+                    if isinstance(ep, dict) and ep.get("aired")
+                ],
+            })
+
+        # A parent checkout records a changed annual submodule as a gitlink.
+        # Within a working tree, prefer individual modified/untracked files.
+        if year_name not in changed_years:
+            continue
+        status = subprocess.run(
+            ["git", "-C", str(year_dir), "-c", "core.quotepath=false", "status",
+             "--porcelain", "-z", "--untracked-files=all"],
+            capture_output=True, text=True, check=False)
+        if status.returncode == 0:
+            for line in status.stdout.split("\0"):
+                if len(line) > 3:
+                    changed_paths.add(f"meta/{year_name}/{line[3:]}")
+        base = subprocess.run(
+            ["git", "-C", str(root), "rev-parse", f"HEAD^:meta/{year_name}"],
+            capture_output=True, text=True, check=False)
+        current = subprocess.run(
+            ["git", "-C", str(year_dir), "rev-parse", "HEAD"],
+            capture_output=True, text=True, check=False)
+        if base.returncode == 0 and current.returncode == 0:
+            delta = subprocess.run(
+                ["git", "-C", str(year_dir), "-c", "core.quotepath=false", "diff",
+                 "--name-only", "-z",
+                 base.stdout.strip(), current.stdout.strip()],
+                capture_output=True, text=True, check=False)
+            if delta.returncode == 0:
+                changed_paths.update(f"meta/{year_name}/{path}"
+                                     for path in delta.stdout.split("\0") if path)
+            else:
+                unresolved_changed_years.add(year_name)
+        elif not changed_paths or not any(path.startswith(f"meta/{year_name}/") for path in changed_paths):
+            # In shallow CI checkouts the old gitlink may be unavailable. Try
+            # the submodule's own HEAD commit, then fail closed for that year.
+            head_delta = subprocess.run(
+                ["git", "-C", str(year_dir), "-c", "core.quotepath=false", "show",
+                 "--format=", "--name-only", "-z", "HEAD"],
+                capture_output=True, text=True, check=False)
+            if head_delta.returncode == 0 and any(head_delta.stdout.split("\0")):
+                changed_paths.update(f"meta/{year_name}/{path}"
+                                     for path in head_delta.stdout.split("\0") if path)
+            else:
+                unresolved_changed_years.add(year_name)
+    if unresolved_changed_years:
+        changed_paths.update(rec["path"] for rec in records
+                             if any(rec["path"].startswith(f"meta/{year}/")
+                                    for year in unresolved_changed_years))
+    return records, changed_paths
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("root", "meta", "media"), nargs="?", default="root")
@@ -2215,6 +2429,17 @@ def main() -> int:
         for year in candidates:
             failed |= bool(Checks(year, quality_baseline, f"meta/{year.name}/")
                            .run("meta", args.changed_only))
+        root_series = Checks(root, quality_baseline)
+        root_series._changed_only = args.changed_only
+        all_series_records, changed_series_paths = _root_series_records(root)
+        root_series._changed_files = changed_series_paths
+        root_series._check_series_id_groups(all_series_records)
+        root_series._check_tmdb_seasons(all_series_records)
+        for warning in root_series.warnings:
+            print(f"::warning::{warning}")
+        for error in root_series.errors:
+            print(f"::error::{error}")
+        failed |= bool(root_series.errors)
         for warning in western_year_gap_warnings(root):
             print(f"::warning::{warning}")
         for warning in season_coverage_warnings(root):
