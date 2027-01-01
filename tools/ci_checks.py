@@ -2,7 +2,7 @@
 """Structural CI checks for anifin metadata repositories.
 
 Usage: python tools/ci_checks.py [root|meta|media] [--changed-only]
-       [--health-report] [--write-health-baseline]
+       [--health-report] [--write-health-baseline] [--write-metadata-quality-baseline]
 Warnings are emitted as GitHub annotations; certain structural errors fail CI.
 """
 from __future__ import annotations
@@ -11,6 +11,7 @@ import argparse
 import collections
 import datetime as dt
 import gzip
+import hashlib
 import json
 import re
 import subprocess
@@ -30,6 +31,15 @@ def is_chinese_text(value: str) -> bool:
         return False
     kana = len(KANA.findall(text))
     return kana == 0 or (cjk >= 8 and cjk >= kana * 2)
+
+
+def is_untranslated_title(value: str) -> bool:
+    """Match episode titles that are entirely kana or Latin without Chinese text."""
+    return bool(value and not is_chinese_text(value) and (KANA.search(value) or LATIN.fullmatch(value)))
+
+
+def title_script(value: str) -> str:
+    return "Japanese" if KANA.search(value) else "English"
 EPISODE = re.compile(r" - S\d{2}E\d{2,3}\.")
 EPISODE_SEASON = re.compile(r" - S(\d{2})E(\d{2,3})\.")
 SEASON_DIR = re.compile(r"^Season (\d{2})$")
@@ -1180,8 +1190,14 @@ class Checks:
                 if changed_only and self._changed(rel):
                     for key in ("title", "plot"):
                         value = fields.get(key, "")
-                        if value and not is_chinese_text(value) and (KANA.search(value) or LATIN.fullmatch(value)):
-                            self.warn(f"翻译疑似未完成 ({key}): {rel}")
+                        if is_untranslated_title(value):
+                            message = f"翻译疑似未完成 ({key}): {rel}"
+                            if key == "title":
+                                self.error(message)
+                            else:
+                                self.warn(message)
+                    if EPISODE_SEASON.search(p.name) and not fields.get("episode"):
+                        self.error(f"{rel}: missing required <episode>")
             elif p.name.endswith(".sources.json"):
                 try:
                     obj = json.loads(p.read_text(encoding="utf-8"))
@@ -1347,7 +1363,9 @@ class Checks:
                     self.error(f"{rec['path']}: season_number {number} does not match season_label {label!r}")
                 previous = seen.get(number)
                 if previous and not (PART_OR_SPECIAL.search(rec.get("title", "")) or PART_OR_SPECIAL.search(previous[1])):
-                    self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {previous[0]}, {rec['path']}")
+                    duplicate_paths = (previous[0], rec["path"])
+                    if not self._changed_only or any(self._changed(path) for path in duplicate_paths):
+                        self.error(f"series {group[0]['series_title'] or key}: duplicate season_number {number}: {previous[0]}, {rec['path']}")
                 seen[number] = (rec["path"], rec.get("title", ""))
         for title, reason in SERIES_ID_MISSING_ALLOWLIST.items():
             if title.startswith("path:"):
@@ -1727,6 +1745,7 @@ def western_year_gap_warnings(root: Path) -> list[str]:
 HEALTH_AIRING_WINDOW_DAYS = 45
 HEALTH_BASELINE_REL = "provenance/metadata-health-baseline.json"
 HEALTH_ALLOWLIST_REL = "provenance/metadata-health-allowlist.json"
+QUALITY_BASELINE_REL = "provenance/metadata-quality-baseline.json"
 HEALTH_MOVIE_SOURCES = "movie_sources"
 HEALTH_MOVIE_THUMB = "movie_thumb"
 HEALTH_TV_SEASON = "tv_season_sources"
@@ -1799,6 +1818,96 @@ def _health_episode_label(name: str) -> str:
     if not match:
         return ""
     return f"S{int(match.group(1)):02d}E{int(match.group(2)):02d}"
+
+
+def metadata_quality_findings(root: Path) -> list[dict]:
+    """Find likely untranslated NFO text and episode NFOs missing <episode>."""
+    findings: list[dict] = []
+    for path in sorted(root.glob("meta/[0-9][0-9][0-9][0-9]/**/*.nfo")):
+        rel = path.relative_to(root).as_posix()
+        try:
+            fields = {node.tag.lower(): (node.text or "").strip()
+                      for node in ET.parse(path).getroot().iter()}
+        except (OSError, ET.ParseError):
+            continue  # XML errors are reported by the structural checker.
+        value = fields.get("title", "")
+        if is_untranslated_title(value):
+            findings.append({
+                "key": f"{rel}::title",
+                "path": rel,
+                "kind": "untranslated_title",
+                "value": value,
+                "classification": title_script(value),
+            })
+        if EPISODE_SEASON.search(path.name) and not fields.get("episode"):
+            findings.append({
+                "key": f"{rel}::episode",
+                "path": rel,
+                "kind": "missing_episode",
+                "value": "missing",
+            })
+    return findings
+
+
+def load_metadata_quality_baseline(root: Path) -> dict[str, dict]:
+    doc = _health_load_json(root / QUALITY_BASELINE_REL)
+    findings = doc.get("findings")
+    if not isinstance(findings, dict):
+        return {}
+    return {str(key): value for key, value in findings.items() if isinstance(value, dict)}
+
+
+def metadata_quality_checks(root: Path, baseline: dict[str, dict] | None = None) -> dict:
+    """Report new or changed quality findings while suppressing exact legacy entries."""
+    if baseline is None:
+        baseline = load_metadata_quality_baseline(root)
+    findings = metadata_quality_findings(root)
+    errors: list[str] = []
+    known: collections.Counter = collections.Counter()
+    known_by_year: collections.Counter = collections.Counter()
+    for finding in findings:
+        prior = baseline.get(finding["key"])
+        digest = hashlib.sha256(finding["value"].encode("utf-8")).hexdigest()
+        if isinstance(prior, dict) and prior.get("sha256") == digest:
+            known[finding["kind"]] += 1
+            year = finding["path"].split("/", 2)[1]
+            known_by_year[(year, finding["kind"])] += 1
+            continue
+        reason = "baseline entry changed" if prior else "not registered in metadata-quality-baseline"
+        errors.append(f"{finding['path']}: {finding['kind']} ({reason})")
+    return {"errors": errors, "findings": findings, "known": known,
+            "known_by_year": known_by_year}
+
+
+def build_metadata_quality_baseline(root: Path, today: dt.date | None = None) -> dict:
+    findings = metadata_quality_findings(root)
+    entries = {}
+    for finding in findings:
+        entry = {"sha256": hashlib.sha256(finding["value"].encode("utf-8")).hexdigest()}
+        if finding["kind"].startswith("untranslated_"):
+            entry["classification"] = finding["classification"]
+        entries[finding["key"]] = entry
+    return {"schema": 1, "generated": (today or dt.date.today()).isoformat(),
+            "default_disposition": "legacy_unreviewed",
+            "classification_note": ("English/Japanese use script heuristics; intended original titles "
+                                    "remain legacy_unreviewed until reviewed."),
+            "findings": dict(sorted(entries.items()))}
+
+
+def dump_metadata_quality_baseline(doc: dict) -> str:
+    findings = doc.get("findings") if isinstance(doc.get("findings"), dict) else {}
+    lines = ["{", '  "schema": 1,',
+             f"  \"generated\": {json.dumps(doc.get('generated') or '')},",
+             f"  \"default_disposition\": {json.dumps(doc.get('default_disposition') or 'legacy_unreviewed')},",
+             f"  \"classification_note\": {json.dumps(doc.get('classification_note') or '')},",
+             '  "findings": {']
+    items = sorted(findings.items())
+    for index, (key, value) in enumerate(items):
+        comma = "," if index < len(items) - 1 else ""
+        encoded = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        lines.append(f"    {json.dumps(key, ensure_ascii=False)}: {encoded}{comma}")
+    lines.extend(["  }", "}"])
+    return "\n".join(lines) + "\n"
 
 
 def _health_tv_seasons(work: dict, work_dir: Path) -> dict[str, dict]:
@@ -2084,6 +2193,8 @@ def main() -> int:
                         help="打印完整元数据健康度清单（含基线已知项）")
     parser.add_argument("--write-health-baseline", action="store_true",
                         help="按当前状态重写 provenance/metadata-health-baseline.json")
+    parser.add_argument("--write-metadata-quality-baseline", action="store_true",
+                        help="按当前状态登记标题和分集字段存量")
     args = parser.parse_args()
     root = Path.cwd()
     if args.mode == "root":
@@ -2103,6 +2214,22 @@ def main() -> int:
             target.write_text(dump_metadata_health_baseline(doc), encoding="utf-8")
             health_baseline = doc["works"]
             print(f"metadata health: wrote {HEALTH_BASELINE_REL} ({len(doc['works'])} works)")
+        if args.write_metadata_quality_baseline:
+            doc = build_metadata_quality_baseline(root)
+            target = root / QUALITY_BASELINE_REL
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(dump_metadata_quality_baseline(doc), encoding="utf-8")
+            print(f"metadata quality: wrote {QUALITY_BASELINE_REL} ({len(doc['findings'])} findings)")
+        if not args.write_metadata_quality_baseline:
+            quality = metadata_quality_checks(root)
+            for error in quality["errors"]:
+                print(f"::error::{error}")
+            failed |= bool(quality["errors"])
+            known_total = sum(quality["known"].values())
+            print(f"metadata quality: {len(quality['errors'])} error(s), "
+                  f"{known_total} 项已知基线缺口，{len(quality['findings'])} 项当前缺口")
+            for (year, kind), count in sorted(quality["known_by_year"].items()):
+                print(f"metadata quality: meta/{year} 已知基线 {kind}: {count}")
         health = metadata_health_checks(root, baseline=health_baseline)
         for warning in health["warnings"]:
             print(f"::warning::{warning}")

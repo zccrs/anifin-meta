@@ -86,6 +86,26 @@ class SeriesChecksTest(unittest.TestCase):
                             for error in checks.errors))
         self.assertFalse(checks.warnings)
 
+    def test_changed_only_ignores_unchanged_duplicate_series_season(self):
+        records = [
+            {"path": "a/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series",
+             "season_number": "2", "season_label": "第二季", "title": "Series 第二季"},
+            {"path": "b/tvshow.nfo", "series_id": "tmdb:123", "series_title": "Series",
+             "season_number": "2", "season_label": "第二季", "title": "Series 第二季"},
+        ]
+        checks = ci_checks.Checks(Path("."))
+        checks._changed_only = True
+        checks._changed_files = set()
+        checks._check_series(records)
+        self.assertFalse(any("duplicate season_number" in error for error in checks.errors))
+
+        checks = ci_checks.Checks(Path("."))
+        checks._changed_only = True
+        checks._changed_files = {"b/tvshow.nfo"}
+        checks._check_series(records)
+        self.assertTrue(any("duplicate season_number" in error for error in checks.errors))
+
+
     def test_changed_only_skips_unchanged_missing_title_fields(self):
         checks = ci_checks.Checks(Path("."))
         checks._changed_only = True
@@ -263,6 +283,61 @@ class SeriesChecksTest(unittest.TestCase):
                 self.assertEqual(int(match.group(1)), number)
                 episode_fields = {e.tag.lower(): (e.text or "").strip() for e in ET.parse(episode).getroot().iter()}
                 self.assertEqual(episode_fields["season"], str(number))
+
+
+class MetadataQualityChecksTest(unittest.TestCase):
+    def _episode_fixture(self, root: Path) -> Path:
+        episode = root / "meta" / "2027" / "作品 (2027)" / "Season 01" / "作品 - S01E01.nfo"
+        episode.parent.mkdir(parents=True)
+        episode.write_text(
+            "<episodedetails><title>English Only Title</title><season>1</season>"
+            "<displayseason>1</displayseason></episodedetails>",
+            encoding="utf-8",
+        )
+        return episode
+
+    def test_changed_only_rejects_untranslated_title_and_missing_episode(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            episode = self._episode_fixture(root)
+            checks = ci_checks.Checks(root / "meta" / "2027")
+            checks._changed_files = {episode.relative_to(root / "meta" / "2027").as_posix()}
+            checks.run("media", changed_only=True)
+            self.assertTrue(any("翻译疑似未完成 (title)" in error for error in checks.errors))
+            self.assertTrue(any("missing required <episode>" in error for error in checks.errors))
+
+    def test_full_scan_rejects_unregistered_fixture_findings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._episode_fixture(root)
+            result = ci_checks.metadata_quality_checks(root, baseline={})
+            self.assertEqual(len(result["errors"]), 2)
+            self.assertTrue(any("untranslated_title" in error for error in result["errors"]))
+            self.assertTrue(any("missing_episode" in error for error in result["errors"]))
+
+    def test_full_scan_suppresses_exact_baselined_findings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._episode_fixture(root)
+            baseline = ci_checks.build_metadata_quality_baseline(root)
+            result = ci_checks.metadata_quality_checks(root, baseline=baseline["findings"])
+            self.assertFalse(result["errors"])
+            self.assertEqual(sum(result["known"].values()), 2)
+
+    def test_root_changed_only_runs_full_quality_pass_against_baseline(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            self._episode_fixture(root)
+            baseline = ci_checks.build_metadata_quality_baseline(root)
+            target = root / ci_checks.QUALITY_BASELINE_REL
+            target.parent.mkdir(parents=True)
+            target.write_text(ci_checks.dump_metadata_quality_baseline(baseline), encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, str(MODULE_PATH), "root", "--changed-only"],
+                cwd=root, capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn("metadata quality: 0 error(s), 2 项已知基线缺口", result.stdout)
 
 
 class ImdbConsistencyChecksTest(unittest.TestCase):
