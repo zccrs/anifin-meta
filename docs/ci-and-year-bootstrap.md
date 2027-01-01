@@ -179,11 +179,13 @@ checked):
 - **Baseline.** `provenance/metadata-health-baseline.json` records the
   pre-existing gaps (per movie missing source/cover flags, the full sorted
   missing-episode list per TV season, and `low_source_seasons` low-source
-  episode lists per TV season) so the current backlog keeps CI green
+  episode maps per TV season) so the current backlog keeps CI green
   without flooding annotations. A season is suppressed only when its current
   missing or low-source episode set is a subset of the baseline set; swapped or
-  grown sets fail CI, so the baseline only converges and new/worsened gaps are
-  errors. Airing/upcoming entries are marked `"airing"` (movies) or listed in
+  grown sets fail CI, and a known low-source episode whose source count drops
+  below the baseline count is an error, so the baseline only converges and
+  new/worsened gaps are errors. Airing/upcoming entries are marked `"airing"`
+  (movies) or listed in
   `airing_seasons` / `low_source_airing_seasons` (TV), so they stop being
   suppressed once the work leaves the airing window; allowlisted works are not
   written into the baseline. The run prints per-year/per-kind baseline counts.

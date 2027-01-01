@@ -1218,7 +1218,7 @@ class MetadataHealthChecksTest(unittest.TestCase):
         baseline = ci_checks.build_metadata_health_baseline(root, self.TODAY)
         self.assertEqual(
             baseline["works"][f"2026/{rel}"]["low_source_seasons"],
-            {"Season 01": ["S01E01", "S01E02"]})
+            {"Season 01": {"S01E01": 2, "S01E02": 2}})
         known = ci_checks.metadata_health_checks(
             root, self.TODAY, baseline=baseline["works"], allowlist={})
         self.assertFalse(known["errors"])
@@ -1241,6 +1241,76 @@ class MetadataHealthChecksTest(unittest.TestCase):
             root, self.TODAY, baseline=baseline["works"], allowlist={})
         self.assertEqual(len(worsened["errors"]), 1)
         self.assertIn("S01E02(2), S01E03(1)", worsened["errors"][0])
+
+    def test_baseline_known_episode_source_count_drop_errors(self):
+        root = self._root()
+        rel = "动漫/2026年-夏季番/已知分集变差 (2026)"
+        counts = {1: 2, 2: 2, 3: 20, 4: 20, 5: 20, 6: 20}
+        self._write_catalog(root, "2026", [
+            self._add_tv(root, "2026", rel, list(range(1, 7)),
+                         source_counts=counts)])
+        baseline = ci_checks.build_metadata_health_baseline(root, self.TODAY)
+        season_dir = root / "meta" / "2026" / rel / "Season 01"
+        # Still low but improved over baseline: converges, no error.
+        (season_dir / "TV作品 - S01E01.sources.json").write_text(
+            json.dumps({"schema": 1, "season": 1, "episode": 1, "default_index": 0,
+                        "sources": [
+                            {"magnet": f"magnet:?xt=urn:btih:{i:040x}"}
+                            for i in range(3)]}), encoding="utf-8")
+        improved = ci_checks.metadata_health_checks(
+            root, self.TODAY, baseline=baseline["works"], allowlist={})
+        self.assertFalse(improved["errors"])
+        self.assertEqual(improved["known"][ci_checks.HEALTH_TV_OUTLIER], 1)
+        # Same known episode drops below its baseline count: error.
+        (season_dir / "TV作品 - S01E01.sources.json").write_text(
+            json.dumps({"schema": 1, "season": 1, "episode": 1, "default_index": 0,
+                        "sources": [{"magnet": "magnet:?xt=urn:btih:abc"}]}),
+            encoding="utf-8")
+        worsened = ci_checks.metadata_health_checks(
+            root, self.TODAY, baseline=baseline["works"], allowlist={})
+        self.assertEqual(len(worsened["errors"]), 1)
+        self.assertIn("已知分集来源数下降: S01E01(2->1)", worsened["errors"][0])
+        self.assertIn("S01E01(1), S01E02(2)", worsened["errors"][0])
+        self.assertEqual(worsened["known"][ci_checks.HEALTH_TV_OUTLIER], 0)
+        outlier = [item for item in worsened["findings"]
+                   if item["kind"] == ci_checks.HEALTH_TV_OUTLIER][0]
+        self.assertEqual(outlier["status"], "error")
+        self.assertEqual(outlier["worsened_episodes"],
+                         {"S01E01": {"baseline": 2, "current": 1}})
+
+    def test_three_episode_season_skips_outlier_detection(self):
+        root = self._root()
+        rel = "动漫/2026年-春季番/三集边界 (2026)"
+        counts = {1: 1, 2: 20, 3: 20}
+        self._write_catalog(root, "2026", [
+            self._add_tv(root, "2026", rel, [1, 2, 3], source_counts=counts)])
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertFalse(result["errors"])
+        self.assertFalse(result["warnings"])
+        self.assertEqual(result["findings"], [])
+
+    def test_median_four_season_skips_outlier_detection(self):
+        root = self._root()
+        rel = "动漫/2026年-春季番/中位数四边界 (2026)"
+        counts = {1: 1, 2: 4, 3: 4, 4: 4}
+        self._write_catalog(root, "2026", [
+            self._add_tv(root, "2026", rel, [1, 2, 3, 4], source_counts=counts)])
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertFalse(result["errors"])
+        self.assertFalse(result["warnings"])
+        self.assertEqual(result["findings"], [])
+
+    def test_median_five_four_episode_season_flags_outlier(self):
+        root = self._root()
+        rel = "动漫/2026年-春季番/中位数五边界 (2026)"
+        counts = {1: 1, 2: 5, 3: 5, 4: 5}
+        self._write_catalog(root, "2026", [
+            self._add_tv(root, "2026", rel, [1, 2, 3, 4], source_counts=counts)])
+        result = ci_checks.metadata_health_checks(root, self.TODAY)
+        self.assertEqual(len(result["errors"]), 1)
+        self.assertIn("来源明显偏少 Season 01: S01E01(1)", result["errors"][0])
+        self.assertIn("同季 4 集有来源，中位数 5", result["errors"][0])
+        self.assertIn("阈值 <= 1（中位数 × 20%，至少 1）", result["errors"][0])
 
     def test_health_report_machine_readable_outlier_surfaces_known_gap(self):
         root = self._root()

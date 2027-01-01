@@ -2302,6 +2302,42 @@ def _health_season_known(baseline_missing, current_missing: list[str]) -> bool:
     return current_set <= baseline_set
 
 
+def _health_outlier_baseline_known(
+    season_baseline, current_counts: dict[str, int],
+) -> tuple[bool, dict[str, dict[str, int]]]:
+    """Compare current low-source counts with baseline counts.
+
+    Returns ``(known, worsened)``. A known season may only converge: every
+    current low-source episode must be registered and its source count must not
+    drop below the baseline count. Legacy label-list entries still suppress
+    subsets but cannot detect count regressions.
+    """
+    if isinstance(season_baseline, dict):
+        baseline_counts: dict[str, int] = {}
+        for label, value in season_baseline.items():
+            if isinstance(value, bool):
+                continue
+            try:
+                baseline_counts[str(label)] = int(value)
+            except (TypeError, ValueError):
+                continue
+        current = {str(label): int(count) for label, count in current_counts.items()}
+        if not current or not set(current) <= set(baseline_counts):
+            return False, {}
+        worsened = {
+            label: {"baseline": baseline_counts[label], "current": count}
+            for label, count in current.items()
+            if count < baseline_counts[label]
+        }
+        if worsened:
+            return False, worsened
+        return True, {}
+    if isinstance(season_baseline, list):
+        baseline_set = {str(item) for item in season_baseline}
+        return set(current_counts) <= baseline_set, {}
+    return False, {}
+
+
 def _health_message(finding: dict) -> str:
     return f"meta/{finding['year']}/{finding['path']}: {finding['detail']}"
 
@@ -2339,7 +2375,17 @@ def metadata_health_checks(root: Path, today: dt.date | None = None,
         elif finding["kind"] == HEALTH_TV_OUTLIER:
             seasons = entry.get("low_source_seasons")
             season_baseline = seasons.get(finding["season"]) if isinstance(seasons, dict) else None
-            is_known = _health_season_known(season_baseline, finding["outlier_episodes"])
+            is_known, worsened = _health_outlier_baseline_known(
+                season_baseline, finding["episode_sources"])
+            if worsened:
+                finding["status"] = "error"
+                finding["worsened_episodes"] = worsened
+                detail = ", ".join(
+                    f"{label}({worsened[label]['baseline']}->{worsened[label]['current']})"
+                    for label in finding["outlier_episodes"] if label in worsened
+                )
+                errors.append(f"{_health_message(finding)}; 已知分集来源数下降: {detail}")
+                continue
             airing_seasons = entry.get("low_source_airing_seasons")
             if is_known and isinstance(airing_seasons, list) and finding["season"] in airing_seasons:
                 is_known = bool(finding["airing"])
@@ -2389,8 +2435,10 @@ def build_metadata_health_baseline(root: Path, today: dt.date | None = None,
         if finding["kind"] in (HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB):
             entry[finding["kind"]] = "airing" if finding["airing"] else True
         elif finding["kind"] == HEALTH_TV_OUTLIER:
-            entry.setdefault("low_source_seasons", {})[finding["season"]] = list(
-                finding["outlier_episodes"])
+            entry.setdefault("low_source_seasons", {})[finding["season"]] = {
+                label: finding["episode_sources"][label]
+                for label in finding["outlier_episodes"]
+            }
             if finding["airing"]:
                 airing_seasons = entry.setdefault("low_source_airing_seasons", [])
                 if finding["season"] not in airing_seasons:
@@ -2425,6 +2473,8 @@ def _health_issue_record(finding: dict) -> dict:
         record["median_sources"] = finding["median_sources"]
         record["threshold"] = finding["source_threshold"]
         record["threshold_basis"] = finding["threshold_basis"]
+        if finding.get("worsened_episodes"):
+            record["worsened_episodes"] = finding["worsened_episodes"]
     else:
         record["missing_episodes"] = finding["missing_episodes"]
     return record
