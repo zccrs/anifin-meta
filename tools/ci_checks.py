@@ -25,6 +25,27 @@ KANA = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff]")
 CHINESE = re.compile(r"[\u3400-\u9fff]")
 
 
+ROOT_LEGACY_LIBRARY_DIRS = ("动漫", "电影", "电视剧")
+
+
+def legacy_root_layout_errors(root: Path) -> list[str]:
+    """The split root repository must not keep legacy top-level library dirs.
+
+    Annual metadata/media repositories own ``动漫/``, ``电影/`` and
+    ``电视剧/``.  A leftover directory in the root makes the split root look
+    like a nearly empty library (for example the app repo's ``builtin_meta``
+    submodule) and hides the real ``meta/<year>`` submodules.
+    """
+    errors = []
+    for name in ROOT_LEGACY_LIBRARY_DIRS:
+        path = root / name
+        if path.exists():
+            errors.append(
+                f"根仓不应包含旧布局目录 {name}/；拆分后的元数据在 meta/<year> 子模块中，"
+                "顶层目录会让人误以为媒体/元数据为空")
+    return errors
+
+
 def is_chinese_text(value: str) -> bool:
     text = str(value or "")
     cjk = len(CHINESE.findall(text))
@@ -2554,6 +2575,9 @@ def main() -> int:
     if args.mode == "root":
         candidates = [p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]") if p.is_dir()]
         failed = False
+        for error in legacy_root_layout_errors(root):
+            print(f"::error::{error}")
+        failed |= bool(legacy_root_layout_errors(root))
         quality_baseline = load_metadata_quality_baseline(root)
         for year in candidates:
             failed |= bool(Checks(year, quality_baseline, f"meta/{year.name}/")

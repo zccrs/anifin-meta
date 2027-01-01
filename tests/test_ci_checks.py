@@ -16,6 +16,24 @@ ci_checks = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ci_checks)
 
 
+class RootLayoutChecksTest(unittest.TestCase):
+    def test_legacy_root_library_dirs_are_errors(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "动漫" / "2023年-夏季番" / "民勇 (2023)").mkdir(parents=True)
+            (root / "电影").mkdir()
+            errors = ci_checks.legacy_root_layout_errors(root)
+            self.assertEqual(len(errors), 2)
+            self.assertTrue(any("动漫/" in e for e in errors))
+            self.assertTrue(any("电影/" in e for e in errors))
+
+    def test_split_root_with_meta_submodules_is_clean(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "meta" / "2020").mkdir(parents=True)
+            self.assertEqual([], ci_checks.legacy_root_layout_errors(root))
+
+
 class WesternChecksTest(unittest.TestCase):
     def test_western_year_mismatch_is_error(self):
         checks = ci_checks.Checks(Path("."))

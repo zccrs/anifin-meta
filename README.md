@@ -12,7 +12,7 @@ git clone --recurse-submodules https://github.com/zccrs/anifin.git
 git -C anifin submodule update --init --depth 1 builtin_meta
 ```
 
-旧 `legacy-full` 分支保留完整旧布局：`catalog.json.gz`、`动漫/` 等 NFO、海报 WebP、分集剧照。拆分后的默认分支由年份 meta 子模块及其 media 子模块组成，不再维护 `manifest.json`。
+旧 `legacy-full` 分支保留完整旧布局：`catalog.json.gz`、`动漫/` 等 NFO、海报 WebP、分集剧照。拆分后的默认分支由年份 meta 子模块及其 media 子模块组成，不再维护 `manifest.json`；根目录只保留公共索引、`automation/`、`tools/` 与 `meta/<year>` 子模块，不再保留顶层 `动漫/`、`电影/`、`电视剧/` 目录（否则会让人误以为元数据为空，实际数据在各年度仓库）。
 
 ## 元数据镜像打包
 

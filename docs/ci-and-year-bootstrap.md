@@ -110,6 +110,10 @@ signals:
   The array may be empty when collection found no candidates; otherwise index 0
   must exist. Any supplied source URL must use HTTP(S) or the magnet scheme.
 - Every `*.anifin-stat` must be valid JSON with a string `path` field.
+- The split root repository must not contain legacy top-level `动漫/`, `电影/`,
+  or `电视剧/` directories. Those belong to annual repositories; a leftover
+  directory makes the split root (and the app repo's `builtin_meta` submodule)
+  look like an empty library and fails root CI.
 - Root metadata health gaps not covered by the checked-in baseline fail CI unless
   the work is still airing/upcoming or explicitly allowlisted with a reason
   (see "Metadata health checks" below).
