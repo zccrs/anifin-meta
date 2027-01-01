@@ -384,6 +384,55 @@ class CoverageAndStateTests(unittest.TestCase):
         self.assertEqual(seen["reason"], "skipped_cooldown")
 
 
+    def test_legacy_state_json_loads_and_resumes(self):
+        root, _works = self._setup()
+        state_path = root / SB.STATE
+        state_path.parent.mkdir(parents=True, exist_ok=True)
+        legacy = {
+            "schema": 1,
+            "cycle": "2026-12",
+            "cycle_started_at": "2026-12-01T00:00:00Z",
+            "catalog_digest": "sha256:legacy",
+            "updated_at": "2026-12-31T00:00:00Z",
+            "sources": {
+                "nyaa": {"enabled": True},
+                "bilibili": {"enabled": True, "cooldown_until": 1_900_000_000.0},
+            },
+            "works": {
+                "w1": {"cycle": "2026-12", "status": "ok", "year": "2024",
+                       "title": "作品w1", "path": "动漫/2024年-冬季番/A",
+                       "attempts": 1, "next_retry_at": 0, "added": 2,
+                       "files_written": 2, "source_errors": [],
+                       "last_checked_at": "2026-12-30T00:00:00Z",
+                       "legacy_note": "keep"},
+                "w4": {"cycle": "2026-12", "status": "partial", "year": "2024",
+                       "title": "作品w4", "path": "动漫/2024年-冬季番/D",
+                       "attempts": 1, "next_retry_at": 0, "added": 0,
+                       "files_written": 0, "source_errors": ["nyaa: HTTP 429"],
+                       "last_checked_at": "2026-12-30T00:00:00Z"},
+            },
+        }
+        state_path.write_text(json.dumps(legacy), encoding="utf-8")
+        now = 1_800_000_000.0
+        called = []
+
+        def fake(root_, work, targets, active, gate):
+            called.append(work["id"])
+            return {}, [], {"nyaa": 0}
+
+        report, state = SB.run(root, limit=1, only_years=("2024",), now=now,
+                               apply=True, collect_fn=fake,
+                               sources=("nyaa",), workers=1)
+        self.assertEqual(called, ["w4"])
+        self.assertEqual(state["works"]["w1"]["status"], "ok")
+        self.assertEqual(state["works"]["w1"]["legacy_note"], "keep")
+        self.assertEqual(state["works"]["w4"]["status"], "ok")
+        self.assertEqual(state["cycle"], "2026-12")
+        self.assertEqual(report["cycle"], "2026-12")
+        self.assertEqual(state["sources"]["bilibili"]["cooldown_until"],
+                         1_900_000_000.0)
+
+
 class MergeTests(unittest.TestCase):
     def test_append_only_preserves_order_default_and_unknown_fields(self):
         work = _work("w1", 2024, "动漫/2024年-冬季番/A")
@@ -523,6 +572,20 @@ class GateTests(unittest.TestCase):
         self.assertGreaterEqual(
             per_run * 12 * (SB.CYCLE_MAX_AGE / 86400), 7400 * 30)
 
+    def test_http_412_triggers_blocked_cooldown(self):
+        gate, _clock, _sleeps = self._gate()
+
+        def precondition_failed(req, timeout=0):
+            raise urllib.error.HTTPError(req.full_url, 412, "Precondition Failed", {}, None)
+
+        with mock.patch("urllib.request.urlopen", precondition_failed):
+            with self.assertRaises(SL.SourceError) as ctx:
+                gate.fetch("bilibili", "https://api.bilibili.com/x")
+        self.assertEqual(ctx.exception.status, 412)
+        self.assertTrue(ctx.exception.blocked)
+        self.assertTrue(gate.is_dead("bilibili"))
+        self.assertEqual(gate.skip_reason("bilibili"), "skipped_cooldown")
+
     def test_blocked_and_circuit_breaker(self):
         gate, _clock, _sleeps = self._gate()
 
@@ -625,6 +688,40 @@ class ErrorContractTests(unittest.TestCase):
         self.assertEqual(set(found), {(2, n) for n in range(1, 12)})
         self.assertEqual(found[(2, 1)][0]["bili_ep"]["page"], 12)
         self.assertEqual(found[(2, 11)][0]["bili_ep"]["page"], 22)
+
+    def test_bilibili_multipage_skips_non_episode_pages_without_shifting(self):
+        work = {
+            "id": "w", "title": "测试动画 ～迷你～", "plot": "ミニアニメ",
+            "seasons": [{"season": 1,
+                         "episodes": [{"ep": n} for n in range(1, 12)]}],
+        }
+        video = {"bvid": "BV1XrCjzhEfY",
+                 "title": "测试动画 迷你动画合集",
+                 "duration": 70, "author": "u", "play": 100}
+        pages = [{"page": 1, "duration": 30, "part": "PV"}] + [
+            {"page": n + 1, "duration": 70, "part": f"第{n}回"}
+            for n in range(1, 12)]
+        with mock.patch.object(BS, "search_bangumi", return_value=[]), \
+                mock.patch.object(BS, "search_videos", return_value=[video]), \
+                mock.patch.object(BS, "_video_pages", return_value=pages):
+            found, errors = BS.collect_for_work(
+                work, wanted={(1, n) for n in range(1, 12)})
+        self.assertEqual(errors, [])
+        self.assertEqual(set(found), {(1, n) for n in range(1, 12)})
+        for ep in range(1, 12):
+            cand = found[(1, ep)][0]
+            self.assertEqual(cand["episode"], ep)
+            self.assertEqual(cand["bili_ep"]["page"], ep + 1)
+            self.assertEqual(cand["release_title"],
+                             f"测试动画 ～迷你～ 第{ep}集（合集 P{ep + 1}）")
+        # A page whose part carries a non-episode marker must be rejected even
+        # when it also contains an episode number.
+        pages[1]["part"] = "第1回 预告"
+        with mock.patch.object(BS, "search_bangumi", return_value=[]), \
+                mock.patch.object(BS, "search_videos", return_value=[video]), \
+                mock.patch.object(BS, "_video_pages", return_value=pages):
+            found2, _errors = BS.collect_for_work(work, wanted={(1, 1)})
+        self.assertEqual(found2, {})
 
     def test_bilibili_rejects_filtered_ugc_titles_and_bad_page_code(self):
         work = {

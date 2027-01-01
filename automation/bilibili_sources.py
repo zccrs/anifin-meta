@@ -1031,10 +1031,12 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
             for page in pages:
                 p = int(page.get("page") or 0)
                 part = _clean_title(page.get("part"))
-                if _page_title_episode(part) is None:
+                part_ep = _page_title_episode(part)
+                if part_ep is None or _PAGE_REJECT.search(part):
                     continue
                 item = dict(v)
                 item["_page"] = p
+                item["_page_episode"] = part_ep
                 item["_page_count"] = len(pages)
                 item["_page_title"] = part
                 item["duration"] = int(page.get("duration") or 0)
@@ -1067,7 +1069,10 @@ def _collect_for_work(work, aliases=None, wanted=None, cookies=None, quality_fn=
         ep = _parse_video_episode(vt)
         if v.get("_page"):
             count = sum(1 for sn, _ep in allowed if sn == target)
-            ep = _page_episode_number(v.get("_page"), target, count,
+            # Use the page part's episode marker, not the raw page index: a
+            # compilation may start with PV/teaser pages or have page numbers
+            # that differ from episode numbers.
+            ep = _page_episode_number(v.get("_page_episode"), target, count,
                                       v.get("_page_count"), work=work)
         if not ep:
             continue

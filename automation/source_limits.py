@@ -32,7 +32,7 @@ DEFAULT_MIN_INTERVALS = {
     "bilibili": 20.0,
 }
 RATE_LIMIT_CODES = (429, 500, 502, 503, 504)
-BLOCKED_CODES = (401, 403)
+BLOCKED_CODES = (401, 403, 412)
 
 
 class SourceError(RuntimeError):

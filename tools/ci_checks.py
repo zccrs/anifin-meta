@@ -1243,20 +1243,20 @@ class Checks:
                             self.warn(f"媒体引用文件未找到: {rel} -> {ref}")
                         else:
                             self.media_unavailable(rel)
-                if (changed_only and self._changed(rel)
-                        and self.quality_baseline is not None):
-                    for key in ("title", "plot"):
-                        value = fields.get(key, "")
-                        if is_untranslated_title(value):
-                            if key == "title" and self._quality_title_baselined(rel, value):
-                                continue
-                            message = f"翻译疑似未完成 ({key}): {rel}"
-                            if key == "title":
-                                self.error(message)
-                            else:
-                                self.warn(message)
+                if changed_only and self._changed(rel):
                     if EPISODE_SEASON.search(p.name) and not fields.get("episode"):
                         self.error(f"{rel}: missing required <episode>")
+                    if self.quality_baseline is not None:
+                        for key in ("title", "plot"):
+                            value = fields.get(key, "")
+                            if is_untranslated_title(value):
+                                if key == "title" and self._quality_title_baselined(rel, value):
+                                    continue
+                                message = f"翻译疑似未完成 ({key}): {rel}"
+                                if key == "title":
+                                    self.error(message)
+                                else:
+                                    self.warn(message)
             elif p.name.endswith(".sources.json"):
                 try:
                     obj = json.loads(p.read_text(encoding="utf-8"))
@@ -1585,10 +1585,18 @@ class Checks:
                     ["git", "rev-parse", "--is-shallow-repository"], cwd=self.root,
                     capture_output=True, text=True, check=False)
                 if shallow.returncode == 0 and shallow.stdout.strip() == "true":
-                    subprocess.run(
-                        ["git", "fetch", "--deepen=1", "--quiet", "origin"],
-                        cwd=self.root, capture_output=True, text=True,
-                        check=False, timeout=60)
+                    try:
+                        deepened = subprocess.run(
+                            ["git", "fetch", "--deepen=1", "--quiet", "origin"],
+                            cwd=self.root, capture_output=True, text=True,
+                            check=False, timeout=60)
+                    except (OSError, subprocess.TimeoutExpired) as exc:
+                        self.warn(f"shallow clone deepen failed ({type(exc).__name__}); "
+                                  "changed-only diff may be incomplete")
+                        deepened = None
+                    if deepened is not None and deepened.returncode != 0:
+                        self.warn(f"shallow clone deepen failed (git fetch exit "
+                                  f"{deepened.returncode}); changed-only diff may be incomplete")
                     base = subprocess.run(
                         ["git", "rev-parse", "--verify", "HEAD^"], cwd=self.root,
                         capture_output=True, text=True, check=False)
@@ -1601,7 +1609,9 @@ class Checks:
                                          "--format=", "--name-only", "HEAD"], cwd=self.root,
                                         capture_output=True, text=True, check=False)
             self._changed_files = set(result.stdout.splitlines())
-        except (OSError, subprocess.TimeoutExpired):
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            self.warn(f"changed-only git inspection failed ({type(exc).__name__}); "
+                      "skipping changed-only checks")
             self._changed_files = set()
         return rel in self._changed_files
 
