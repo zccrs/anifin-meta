@@ -51,7 +51,7 @@
 | `automation/backfill_bilibili_sources.py` | 只补 B 站候选 | 保留旧顺序、保留 `default_index`、新候选按分数追加；这是本次合并语义的参考实现；同样无限速/状态 |
 | `automation/bilibili_sources.py` | B 站搜索/番剧/UGC | 匿名 `buvid` + wbi 签名；`_search_result` 对 `-412/-352/-509` 和 `v_voucher` 有 3 次、0.35–0.45s 的重试，但没有全局节奏控制；可配 `BILIBILI_COOKIES` |
 | `automation/meta_core.py` | 读写/原子写/provenance | `apply_writes()` 原子写；`merge_provenance()` 按 key 合并 `provenance/*.json` |
-| `tools/ci_checks.py` | 元数据 CI | 校验 `.sources.json`：`schema=1`、整数 season/episode、`default_index=0`、sources 为对象数组、URL 必须 http(s)/magnet；空 sources 允许 |
+| `tools/ci_checks.py` | 元数据 CI | 校验 `.sources.json`：`schema=1`、整数 season/episode、`default_index=0`、sources 为对象数组、URL 必须 http(s)/magnet；结构校验允许空 sources，但 `metadata_health_checks` 会把电影/分集缺来源或来源为空计为健康度缺口（基线外为 error） |
 | `automation/verify_sync.py` | 旧的全量同步校验 | 禁止自动修改已有 `.sources.json`；当前 workflow 未调用，但合并实现仍应只追加、不删除 |
 
 ### 2.3 应用侧“刷新能刷到更多”的原因（供设计对齐）

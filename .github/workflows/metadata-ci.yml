@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: '37 5 * * *'
   workflow_dispatch:
+    inputs:
+      health:
+        description: '输出完整元数据健康度清单（含基线已知项）'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -28,11 +33,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test CI checks
+        shell: bash
+        run: python -m unittest tests/test_ci_checks.py automation/test_workflows.py -q
       - name: Check metadata repositories
         shell: bash
+        env:
+          HEALTH_REPORT: ${{ inputs.health }}
         run: |
           set -o pipefail
-          python tools/ci_checks.py root --changed-only 2>&1 | tee -a "$CI_LOG_FILE"
+          args=(root --changed-only)
+          if [[ "${HEALTH_REPORT:-false}" == "true" ]]; then
+            args+=(--health-report)
+          fi
+          python tools/ci_checks.py "${args[@]}" 2>&1 | tee -a "$CI_LOG_FILE"
+      - name: Write metadata health summary
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "$CI_LOG_FILE" ]]; then
+            {
+              echo "### Metadata health"
+              grep '^metadata health:' "$CI_LOG_FILE" || true
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Check submodule gitlinks
         shell: bash
         run: |

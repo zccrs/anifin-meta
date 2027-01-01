@@ -2,13 +2,16 @@
 """Structural CI checks for anifin metadata repositories.
 
 Usage: python tools/ci_checks.py [root|meta|media] [--changed-only]
+       [--health-report] [--write-health-baseline]
 Warnings are emitted as GitHub annotations; certain structural errors fail CI.
 """
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime as dt
 import gzip
+import hashlib
 import json
 import re
 import subprocess
@@ -1700,10 +1703,288 @@ def western_year_gap_warnings(root: Path) -> list[str]:
     return warnings
 
 
+HEALTH_AIRING_WINDOW_DAYS = 45
+HEALTH_BASELINE_REL = "provenance/metadata-health-baseline.json"
+HEALTH_ALLOWLIST_REL = "provenance/metadata-health-allowlist.json"
+HEALTH_MOVIE_SOURCES = "movie_sources"
+HEALTH_MOVIE_THUMB = "movie_thumb"
+HEALTH_TV_SEASON = "tv_season_sources"
+HEALTH_TV_EPISODE = "tv_episode_sources"
+
+
+def _health_load_json(path: Path) -> dict:
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return obj if isinstance(obj, dict) else {}
+
+
+def _health_airing_keys(root: Path) -> set[str]:
+    """Work keys (``<year>/<path>`` and ``id:<work id>``) currently airing/upcoming."""
+    doc = _health_load_json(root / "airing.json")
+    keys: set[str] = set()
+    for work in doc.get("works") or []:
+        if not isinstance(work, dict):
+            continue
+        year = str(work.get("year") or "").strip()
+        path = str(work.get("path") or "").strip("/")
+        if path:
+            keys.add(f"{year}/{path}")
+        work_id = str(work.get("id") or "").strip()
+        if work_id:
+            keys.add(f"id:{work_id}")
+    return keys
+
+
+def _health_recently_aired(work: dict, today: dt.date) -> bool:
+    """True when any episode/movie release date is within the airing window or future."""
+    cutoff = today - dt.timedelta(days=HEALTH_AIRING_WINDOW_DAYS)
+    for season in work.get("seasons") or []:
+        if not isinstance(season, dict):
+            continue
+        for episode in season.get("episodes") or []:
+            if not isinstance(episode, dict):
+                continue
+            match = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})", str(episode.get("aired") or ""))
+            if not match:
+                continue
+            try:
+                aired = dt.date(int(match.group(1)), int(match.group(2)), int(match.group(3)))
+            except ValueError:
+                continue
+            if aired >= cutoff:
+                return True
+    return False
+
+
+def _health_sources_nonempty(path: Path) -> bool:
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return isinstance(obj, dict) and isinstance(obj.get("sources"), list) and bool(obj["sources"])
+
+
+def _health_missing_signature(missing: list[str]) -> str:
+    payload = ",".join(sorted(missing))
+    digest = hashlib.sha1(payload.encode("utf-8")).hexdigest()[:8]
+    return f"{len(missing)}:{digest}"
+
+
+def _health_work_findings(year: str, rel: str, title: str, work: dict,
+                          work_dir: Path, airing: bool) -> list[dict]:
+    key = f"{year}/{rel}"
+    findings: list[dict] = []
+    is_movie = work.get("library") == "电影" or rel.startswith("电影/")
+    if is_movie:
+        entries = list(work_dir.iterdir())
+        sources = [p for p in entries if p.name.endswith(".sources.json")]
+        if not any(_health_sources_nonempty(p) for p in sources):
+            findings.append({
+                "key": key, "year": year, "path": rel, "title": title,
+                "kind": HEALTH_MOVIE_SOURCES, "season": "", "airing": airing,
+                "signature": "missing",
+                "detail": "缺视频来源（无 .sources.json 或 sources 为空）",
+            })
+        if not any("-thumb." in p.name for p in entries):
+            findings.append({
+                "key": key, "year": year, "path": rel, "title": title,
+                "kind": HEALTH_MOVIE_THUMB, "season": "", "airing": airing,
+                "signature": "missing",
+                "detail": "缺分集封面（无 -thumb.*）",
+            })
+        return findings
+
+    seasons: dict[str, dict] = {}
+    for strm in sorted(work_dir.rglob("*.strm")):
+        if ".git" in strm.parts:
+            continue
+        season = strm.parent.name if SEASON_DIR.fullmatch(strm.parent.name) else "Season 01"
+        record = seasons.setdefault(season, {"total": 0, "missing": []})
+        record["total"] += 1
+        sidecar = strm.with_name(strm.stem + ".sources.json")
+        if _health_sources_nonempty(sidecar):
+            continue
+        match = EPISODE_SEASON.search(strm.name)
+        if match:
+            episode_match = re.search(r"E(\d{1,3})", strm.name)
+            episode = int(episode_match.group(1)) if episode_match else 0
+            label = f"S{int(match.group(1)):02d}E{episode:02d}"
+        else:
+            label = strm.stem
+        record["missing"].append(label)
+    for season, record in sorted(seasons.items()):
+        missing = record["missing"]
+        if not missing:
+            continue
+        total = record["total"]
+        whole = total > 0 and len(missing) == total
+        if whole:
+            kind = HEALTH_TV_SEASON
+            detail = (f"整季无来源 {season}（{len(missing)}/{total} 集无 .sources.json "
+                      f"或 sources 为空）")
+        else:
+            kind = HEALTH_TV_EPISODE
+            detail = (f"缺来源 {season}: {', '.join(missing)}"
+                      f"（{len(missing)}/{total} 集）")
+        findings.append({
+            "key": key, "year": year, "path": rel, "title": title,
+            "kind": kind, "season": season, "airing": airing,
+            "signature": _health_missing_signature(missing),
+            "detail": detail,
+        })
+    return findings
+
+
+def metadata_health_findings(root: Path, today: dt.date | None = None) -> list[dict]:
+    """Return every current movie/TV metadata health gap (year/work/missing)."""
+    today = today or dt.date.today()
+    airing_keys = _health_airing_keys(root)
+    findings: list[dict] = []
+    for year_dir in sorted(p for p in (root / "meta").glob("[0-9][0-9][0-9][0-9]")
+                           if p.is_dir()):
+        catalog = year_dir / "catalog.json.gz"
+        if not catalog.is_file():
+            continue
+        try:
+            data = json.loads(gzip.decompress(catalog.read_bytes()))
+        except (OSError, ValueError):
+            continue
+        for work in data.get("works") or []:
+            if not isinstance(work, dict):
+                continue
+            rel = str(work.get("path") or "").strip("/")
+            if not rel:
+                continue
+            work_dir = year_dir / rel
+            if not work_dir.is_dir():
+                continue
+            year = year_dir.name
+            key = f"{year}/{rel}"
+            work_id = str(work.get("id") or "").strip()
+            airing = (key in airing_keys
+                      or (work_id and f"id:{work_id}" in airing_keys)
+                      or _health_recently_aired(work, today))
+            findings.extend(_health_work_findings(
+                year, rel, str(work.get("title") or ""), work, work_dir, bool(airing)))
+    return findings
+
+
+def _health_load_baseline(root: Path) -> dict:
+    works = _health_load_json(root / HEALTH_BASELINE_REL).get("works")
+    return works if isinstance(works, dict) else {}
+
+
+def _health_load_allowlist(root: Path) -> dict[str, str]:
+    works = _health_load_json(root / HEALTH_ALLOWLIST_REL).get("works")
+    if not isinstance(works, dict):
+        return {}
+    return {str(k): str(v) for k, v in works.items() if isinstance(v, str) and v.strip()}
+
+
+def _health_season_known(baseline_signature, current_signature: str) -> bool:
+    if not isinstance(baseline_signature, str) or ":" not in baseline_signature:
+        return False
+    try:
+        baseline_count = int(baseline_signature.split(":", 1)[0])
+        current_count = int(current_signature.split(":", 1)[0])
+    except ValueError:
+        return False
+    if current_count < baseline_count:
+        return True
+    return baseline_signature == current_signature
+
+
+def _health_message(finding: dict) -> str:
+    return f"meta/{finding['year']}/{finding['path']}: {finding['detail']}"
+
+
+def metadata_health_checks(root: Path, today: dt.date | None = None,
+                           baseline: dict | None = None,
+                           allowlist: dict[str, str] | None = None) -> dict:
+    """Grade metadata health gaps against the checked-in baseline/allowlist.
+
+    Unbaselined gaps are errors unless the work is still airing/upcoming or is
+    explicitly allowlisted with a reason (then warnings). Baselined legacy gaps
+    are suppressed from annotations and returned as known counts.
+    """
+    today = today or dt.date.today()
+    if baseline is None:
+        baseline = _health_load_baseline(root)
+    if allowlist is None:
+        allowlist = _health_load_allowlist(root)
+    findings = metadata_health_findings(root, today)
+    errors: list[str] = []
+    warnings: list[str] = []
+    known: collections.Counter = collections.Counter()
+    known_by_year: collections.Counter = collections.Counter()
+    for finding in findings:
+        key = finding["key"]
+        entry = baseline.get(key)
+        if not isinstance(entry, dict):
+            entry = {}
+        if finding["kind"] in (HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB):
+            is_known = bool(entry.get(finding["kind"]))
+        else:
+            seasons = entry.get("seasons")
+            season_baseline = seasons.get(finding["season"]) if isinstance(seasons, dict) else None
+            is_known = _health_season_known(season_baseline, finding["signature"])
+        if is_known:
+            known[finding["kind"]] += 1
+            known_by_year[(finding["year"], finding["kind"])] += 1
+            continue
+        message = _health_message(finding)
+        reason = allowlist.get(key) or allowlist.get("path:" + key)
+        if reason:
+            warnings.append(f"{message}; allowlisted: {reason}")
+        elif finding["airing"]:
+            warnings.append(f"{message}; 在播/未完结，暂不计为 error")
+        else:
+            errors.append(message)
+    return {
+        "errors": errors,
+        "warnings": warnings,
+        "findings": findings,
+        "known": known,
+        "known_by_year": known_by_year,
+    }
+
+
+def build_metadata_health_baseline(root: Path, today: dt.date | None = None) -> dict:
+    today = today or dt.date.today()
+    works: dict[str, dict] = {}
+    for finding in metadata_health_findings(root, today):
+        entry = works.setdefault(finding["key"], {})
+        if finding["kind"] in (HEALTH_MOVIE_SOURCES, HEALTH_MOVIE_THUMB):
+            entry[finding["kind"]] = True
+        else:
+            entry.setdefault("seasons", {})[finding["season"]] = finding["signature"]
+    return {"schema": 1, "generated": today.isoformat(), "works": dict(sorted(works.items()))}
+
+
+def dump_metadata_health_baseline(doc: dict) -> str:
+    works = doc.get("works") if isinstance(doc.get("works"), dict) else {}
+    items = sorted(works.items())
+    lines = ["{", "  \"schema\": 1,",
+             f"  \"generated\": {json.dumps(doc.get('generated') or '')},",
+             "  \"works\": {"]
+    for index, (key, value) in enumerate(items):
+        comma = "," if index < len(items) - 1 else ""
+        encoded = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        lines.append(f"    {json.dumps(key, ensure_ascii=False)}: {encoded}{comma}")
+    lines.extend(["  }", "}"])
+    return "\n".join(lines) + "\n"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("root", "meta", "media"), nargs="?", default="root")
     parser.add_argument("--changed-only", action="store_true")
+    parser.add_argument("--health-report", action="store_true",
+                        help="打印完整元数据健康度清单（含基线已知项）")
+    parser.add_argument("--write-health-baseline", action="store_true",
+                        help="按当前状态重写 provenance/metadata-health-baseline.json")
     args = parser.parse_args()
     root = Path.cwd()
     if args.mode == "root":
@@ -1715,6 +1996,27 @@ def main() -> int:
             print(f"::warning::{warning}")
         for warning in season_coverage_warnings(root):
             print(f"::warning::{warning}")
+        health = metadata_health_checks(root)
+        for warning in health["warnings"]:
+            print(f"::warning::{warning}")
+        for error in health["errors"]:
+            print(f"::error::{error}")
+        failed |= bool(health["errors"])
+        known_total = sum(health["known"].values())
+        print(f"metadata health: {len(health['errors'])} error(s), "
+              f"{len(health['warnings'])} warning(s), {known_total} 项已知基线缺口，"
+              f"{len(health['findings'])} 项当前缺口")
+        for (year, kind), count in sorted(health["known_by_year"].items()):
+            print(f"metadata health: meta/{year} 已知基线 {kind}: {count}")
+        if args.health_report:
+            for finding in health["findings"]:
+                print(f"metadata health: {_health_message(finding)}")
+        if args.write_health_baseline:
+            doc = build_metadata_health_baseline(root)
+            target = root / HEALTH_BASELINE_REL
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(dump_metadata_health_baseline(doc), encoding="utf-8")
+            print(f"metadata health: wrote {HEALTH_BASELINE_REL} ({len(doc['works'])} works)")
         xiaoya = root / "xiaoya_matches.json"
         if xiaoya.exists():
             try:

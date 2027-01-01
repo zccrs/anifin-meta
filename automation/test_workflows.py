@@ -28,6 +28,12 @@ class WorkflowTests(unittest.TestCase):
             self.assertNotIn("issues: write", text, str(path))
             self.assertNotIn("report:", text, str(path))
 
+    def test_metadata_ci_runs_health_check_tests_and_reports(self):
+        ci = (WORKFLOWS / "metadata-ci.yml").read_text(encoding="utf-8")
+        self.assertIn("tests/test_ci_checks.py", ci)
+        self.assertIn("--health-report", ci)
+        self.assertIn("metadata health:", ci)
+
     def test_outbox_workflows_exist(self):
         root_align = (WORKFLOWS / "align-gitlinks.yml").read_text(encoding="utf-8")
         self.assertIn("tools/align_year_gitlinks.py", root_align)

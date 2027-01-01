@@ -100,6 +100,9 @@ signals:
   The array may be empty when collection found no candidates; otherwise index 0
   must exist. Any supplied source URL must use HTTP(S) or the magnet scheme.
 - Every `*.anifin-stat` must be valid JSON with a string `path` field.
+- Root metadata health gaps not covered by the checked-in baseline fail CI unless
+  the work is still airing/upcoming or explicitly allowlisted with a reason
+  (see "Metadata health checks" below).
 
 ### Warnings (`::warning::`, non-blocking)
 
@@ -122,6 +125,52 @@ signals:
   the root repository, where `tmdb_pages.jsonl` and `tmdb_ids.json` are
   available; annual repositories without those files skip it. Rules and output
   are described below.
+- Metadata health gaps that are still airing/upcoming or explicitly allowlisted
+  produce one warning per work/season with the year, work path, missing item,
+  and reason instead of an error.
+
+### Metadata health checks (`metadata_health_checks`)
+
+The root checker walks every `meta/YYYY/catalog.json.gz` and its checked-out
+work directories to actively detect missing download sources and movie episode
+covers (previously only structural validity of files that already existed was
+checked):
+
+- **Movies / theatrical entries** (`library == "电影"` or paths under `电影/`):
+  missing non-empty video sources (`*.sources.json` absent, invalid, or
+  `sources: []`) and missing episode cover (`-thumb.*`, for example
+  `*-thumb.webp.anifin-stat`).
+- **TV works**: every `Season NN/*.strm` target must have a sibling
+  `<episode>.sources.json` with a non-empty `sources` array. A season with no
+  usable sources is reported as `整季无来源 Season NN（N/N 集…）`; a season with
+  only some episodes missing is reported as `缺来源 Season NN: SxxEyy…`.
+- **Severity.** Findings not in the baseline are `::error::` (fail CI) with
+  `meta/<year>/<work>: <missing>`; findings for works listed in `airing.json` or
+  whose catalog episodes aired within the last 45 days (including future
+  releases) are downgraded to `::warning::` (`在播/未完结，暂不计为 error`).
+  Works confirmed to have no sources are registered in
+  `provenance/metadata-health-allowlist.json` with a reason and also downgrade
+  to a warning.
+- **Baseline.** `provenance/metadata-health-baseline.json` records the
+  pre-existing gaps (per movie missing source/cover flags and per TV season
+  missing-episode count + fingerprint) so the current backlog keeps CI green
+  without flooding annotations. The run prints per-year/per-kind baseline
+  counts; new gaps, growth of a baselined season, or a swapped missing-episode
+  set fail CI. Refresh the baseline only after reviewing/accepting the change
+  with `python tools/ci_checks.py root --write-health-baseline`; use
+  `python tools/ci_checks.py root --health-report` (or the manual workflow
+  `health` input) to print the full `meta/<year>/<work>: <missing>` list.
+- **Root-only.** The health inventory relies on root files (`catalog.json.gz`
+  per year, `airing.json`, provenance baseline/allowlist) and runs in root mode
+  regardless of `--changed-only`. Annual repositories keep running the
+  structural checks only.
+
+Why the earlier GitHub Action missed these: `ci_checks.py` validated the schema
+of existing `*.sources.json` files and explicitly allowed an empty `sources`
+array; it never required a sidecar to exist per movie or episode, and movie
+NFOs do not reference `-thumb.*` files, so the media-reference warning never
+fired either. The coverage checks compared episode counts against TMDB and
+emitted warnings only, with no source/cover inventory per work.
 
 ### Season/episode coverage rules (`season_coverage_warnings`)
 
