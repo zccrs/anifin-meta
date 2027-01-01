@@ -79,7 +79,17 @@ workflows; media repositories have the Apply metadata outbox workflow.
 ## Check policy
 
 `python tools/ci_checks.py root --changed-only` walks each checked out `meta/YYYY`
-repository. `python tools/ci_checks.py meta` checks the current annual repository.
+repository and is the gate run by root `Metadata CI`. `python tools/ci_checks.py
+meta` checks a single annual repository and must be run from that repository's
+checkout (`anifin-meta-YYYY`, where `catalog.json.gz` sits at the repository
+root); the annual `Metadata CI` runs it with `--changed-only`. Running `meta`
+from the root `anifin-meta` checkout scans the whole root tree (including all
+annual submodules, without a root `catalog.json.gz`) and reports pre-existing
+cross-year structural errors such as series_id conflicts; it is not the root CI
+gate and is not a metadata health-check regression. Likewise, `root` without
+`--changed-only` includes pre-existing historical structural errors; use
+`root --changed-only` for the root gate and
+`root --changed-only --health-report` to inspect health findings.
 Checks deliberately separate deterministic structural failures from review
 signals:
 
