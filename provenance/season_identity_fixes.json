@@ -2937,7 +2937,8 @@
   "old_season_label": null,
   "new_season_label": "第二季",
   "structural_season": 2,
-  "reason": "align season_number/label with title/structural season"
+  "reason": "align season_number/label with title/structural season",
+  "resolution": "season 2 kept; 10 copied S1 episode titles replaced (see cross_work_episode_copy_fixes.json)"
  },
  {
   "work_id": "97c7fd445ede",
@@ -3009,7 +3010,8 @@
   "old_season_label": null,
   "new_season_label": "第一季",
   "structural_season": 3,
-  "reason": "season_number:独立外传，标题第一季；结构目录 Season 03 异常"
+  "reason": "season_number:独立外传，标题第一季；结构目录 Season 03 异常",
+  "resolution": "removed duplicate/placeholder work in frieren_episode_fixes.json: 6 第N集 placeholder episodes, Season 03 mismatch, plot duplicated from Bangumi 459283"
  },
  {
   "work_id": "413d0aec586a",
@@ -4978,5 +4980,25 @@
   "new_season_label": "第三季",
   "structural_season": 1,
   "reason": "align season_number/label with title/structural season"
+ },
+ {
+  "work_id": "4c1ad4c4b15e",
+  "path": "动漫/2023年-秋季番/葬送的芙莉莲 ～●●的魔法～ (2023)",
+  "old_season_number": 0,
+  "new_season_number": 0,
+  "old_series_id": "tmdb:209867",
+  "new_series_id": "",
+  "old_tmdb": "209867",
+  "new_tmdb": "",
+  "reason": "Bangumi 459283 WEB mini-anime has no verified TMDB TV-series ID; 209867 season 0 specials rules are not a series mapping."
+ },
+ {
+  "work_id": "4c030d8d3eab",
+  "path": "动漫/2025年-春季番/葬送的芙莉莲 ～●●的魔法～2期 (2025)",
+  "old_season_number": 2,
+  "new_season_number": 2,
+  "old_structural_season": 1,
+  "new_structural_season": 2,
+  "reason": "align Season 02 dir/NFO S02E01-11 with catalog season_number=2 for Bangumi 549563 (11 eps)"
  }
 ]
