@@ -22,6 +22,10 @@ class WorkflowTests(unittest.TestCase):
             self.assertNotIn("META_SYNC_TOKEN", text, str(path))
             self.assertNotIn("report_ci_failure", text, str(path))
 
+    def test_yearly_metadata_ci_checks_out_full_history(self):
+        template = (TEMPLATES / "yearly-metadata-ci.yml").read_text(encoding="utf-8")
+        self.assertIn("fetch-depth: 0", template)
+
     def test_ci_workflows_do_not_create_issues(self):
         for path in [WORKFLOWS / "metadata-ci.yml", TEMPLATES / "yearly-metadata-ci.yml"]:
             text = path.read_text(encoding="utf-8")

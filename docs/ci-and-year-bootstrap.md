@@ -90,14 +90,16 @@ gate and is not a metadata health-check regression. Likewise, `root` without
 `--changed-only` includes pre-existing historical structural errors; use
 `root --changed-only` for the root gate and
 `root --changed-only --health-report` to inspect health findings.
-`--changed-only` in an annual repository checkout (GitHub Actions checks out
-annual repositories with `fetch-depth: 1`) deepens the shallow clone by one
-commit so the changed set is the real `HEAD^..HEAD` diff, not the whole tree.
-Root-baseline-backed metadata quality checks
+`--changed-only` in an annual repository checkout deepens a shallow clone by
+one commit so the changed set is the real `HEAD^..HEAD` diff, not the whole
+tree; annual workflows check out with `fetch-depth: 0`, and if deepen fails or
+times out the checker emits a warning instead of silently skipping changed-only
+checks. Root-baseline-backed metadata quality checks
 (`provenance/metadata-quality-baseline.json`) are root-only: root mode grades
 all NFOs against that baseline, while annual `meta`/`media` mode runs
-structural checks only. If an annual checkout contains a local quality baseline
-file, it is loaded and `meta/YYYY/`-prefixed keys resolve against year-relative
+structural checks only (including `missing required <episode>` for changed
+episode NFOs). If an annual checkout contains a local quality baseline file,
+it is loaded and `meta/YYYY/`-prefixed keys resolve against year-relative
 paths.
 Checks deliberately separate deterministic structural failures from review
 signals:

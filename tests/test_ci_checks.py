@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 import xml.etree.ElementTree as ET
 
 
@@ -487,7 +488,7 @@ class MetadataQualityChecksTest(unittest.TestCase):
             self.assertTrue(any("翻译疑似未完成 (title)" in error for error in checks.errors))
             self.assertTrue(any("missing required <episode>" in error for error in checks.errors))
 
-    def test_annual_mode_without_root_baseline_skips_quality_checks(self):
+    def test_annual_mode_without_root_baseline_skips_quality_checks_but_keeps_episode_error(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             episode = self._episode_fixture(root)
@@ -496,7 +497,7 @@ class MetadataQualityChecksTest(unittest.TestCase):
             checks._changed_files = {episode.relative_to(year_root).as_posix()}
             checks.run("media", changed_only=True)
             self.assertFalse(any("翻译疑似未完成" in error for error in checks.errors))
-            self.assertFalse(any("missing required <episode>" in error for error in checks.errors))
+            self.assertTrue(any("missing required <episode>" in error for error in checks.errors))
 
     def test_annual_mode_resolves_meta_prefixed_quality_baseline_keys(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -566,6 +567,36 @@ class MetadataQualityChecksTest(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertNotIn("::error::", result.stdout)
             self.assertNotIn("title contains season marker", result.stdout)
+
+    def test_changed_only_warns_when_shallow_deepen_fails_or_times_out(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            checks = ci_checks.Checks(Path(tmp))
+
+            def fake_run(cmd, **kwargs):
+                if cmd[:2] == ["git", "rev-parse"] and "--verify" in cmd:
+                    return subprocess.CompletedProcess(cmd, 1, "", "")
+                if cmd[:2] == ["git", "rev-parse"]:
+                    return subprocess.CompletedProcess(cmd, 0, "true\n", "")
+                if cmd[:2] == ["git", "fetch"]:
+                    raise subprocess.TimeoutExpired(cmd, 60)
+                if "show" in cmd:
+                    return subprocess.CompletedProcess(cmd, 0, "a/tvshow.nfo\n", "")
+                raise AssertionError(cmd)
+
+            with mock.patch.object(ci_checks.subprocess, "run", side_effect=fake_run):
+                self.assertTrue(checks._changed("a/tvshow.nfo"))
+            self.assertTrue(any("deepen failed" in warning for warning in checks.warnings))
+
+    def test_changed_only_warns_when_git_inspection_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            checks = ci_checks.Checks(Path(tmp))
+
+            def fail(cmd, **kwargs):
+                raise subprocess.TimeoutExpired(cmd, 60)
+
+            with mock.patch.object(ci_checks.subprocess, "run", side_effect=fail):
+                self.assertFalse(checks._changed("a/tvshow.nfo"))
+            self.assertTrue(any("git inspection failed" in warning for warning in checks.warnings))
 
     def test_changed_only_honors_exact_title_baseline_and_rejects_changed_text(self):
         with tempfile.TemporaryDirectory() as tmp:
