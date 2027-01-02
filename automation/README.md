@@ -208,7 +208,13 @@ only entries still marked `untranslated` are processed. The model can be
 overridden with `--model` or `AGY_TRANSLATION_MODEL`. For a single annual
 submodule without the outbox flow, `python3 tools/backfill_untranslated_agy.py
 --year YEAR --limit-works 5 --no-episodes --apply` translates that checkout
-directly (it refuses dirty annual checkouts too).
+directly (it refuses dirty annual checkouts too). It defaults to batched JSON
+mode (`--batch-size 25 --batch-chars 6000 --timeout 240`, optional
+`--max-batches N`), flushing after each batch and normalizing CRLF to LF; invalid
+JSON or missing keys fall back to single-field `translate_field()` while CLI or
+timeout failures disable further calls and preserve `untranslated` markers.
+Pass `--batch-size 1` to use the legacy single-field path (cannot be combined
+with `--max-batches`).
 
 The workflow requires `contents: write` permission on the branch. A fork uses
 its own repository and token; enable Actions in the fork if needed. Protected

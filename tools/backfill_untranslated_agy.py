@@ -39,8 +39,11 @@ def extract_json_object(text: str) -> dict[str, str] | None:
 class AgyTranslator(BU.AgyTranslator):
     """BU.AgyTranslator with batched JSON translation for bounded annual runs."""
 
-    def translate_batch(self, items: list[tuple[str, str]]) -> dict[str, str]:
-        if not items or getattr(self, "disabled", False):
+    def __init__(self, model: str = "gemini-4-carbon-low", timeout: int = 240):
+        super().__init__(model=model, timeout=timeout)
+
+    def translate_batch(self, items: list[tuple[str, str]]) -> dict[str, str] | None:
+        if not items or self.disabled or not self.model:
             return {}
         payload = {key: text for key, text in items}
         prompt = (
@@ -57,13 +60,31 @@ class AgyTranslator(BU.AgyTranslator):
                 check=True, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                 timeout=self.timeout).stdout
         except (OSError, subprocess.SubprocessError) as exc:
-            print(f"agy batch unavailable ({type(exc).__name__}); preserving source text", flush=True)
+            self.disabled = True
+            note = (f"local agy translation unavailable ({type(exc).__name__}); "
+                    "preserving source text for this run")
+            if note not in self.notes:
+                self.notes.append(note)
+            print(note, flush=True)
             return {}
         parsed = extract_json_object(result)
         if parsed is None:
-            print(f"agy batch returned invalid JSON (len={len(result)})", flush=True)
-            return {}
-        return {k: normalize_text(v) for k, v in parsed.items()}
+            note = f"local agy batch returned invalid JSON (len={len(result)}); falling back per field"
+            if note not in self.notes:
+                self.notes.append(note)
+            print(note, flush=True)
+            return None
+        cleaned: dict[str, str] = {}
+        for key, source in items:
+            raw_val = parsed.get(key)
+            if raw_val is None:
+                continue
+            val = normalize_text(raw_val)
+            if val:
+                cleaned[key] = val
+                if BU.SB.chinese(val):
+                    self._cache[source.strip()] = val
+        return cleaned
 
 
 def _collect_tasks(catalog: dict, include_episodes: bool, limit_works: int) -> list[dict]:
@@ -123,7 +144,7 @@ def _make_batches(tasks: list[dict], batch_size: int, batch_chars: int) -> list[
     return batches
 
 
-def _count_remaining(catalog: dict) -> dict[str, int]:
+def _count_remaining(catalog: dict, include_episodes: bool = True) -> dict[str, int]:
     title_r = plot_r = ep_name_r = ep_plot_r = works_p = 0
     for w in catalog.get("works") or []:
         u = w.get("untranslated") or []
@@ -135,7 +156,7 @@ def _count_remaining(catalog: dict) -> dict[str, int]:
         for se in w.get("seasons") or []:
             for ep in se.get("episodes") or []:
                 eu = ep.get("untranslated") or []
-                if eu:
+                if include_episodes and eu:
                     has = True
                 if "name" in eu:
                     ep_name_r += 1
@@ -143,13 +164,15 @@ def _count_remaining(catalog: dict) -> dict[str, int]:
                     ep_plot_r += 1
         if has:
             works_p += 1
+    ep_r = (ep_name_r + ep_plot_r) if include_episodes else 0
     return {
         "works_pending": works_p,
         "title_remaining": title_r,
         "plot_remaining": plot_r,
-        "ep_name_remaining": ep_name_r,
-        "ep_plot_remaining": ep_plot_r,
-        "total_remaining": title_r + plot_r + ep_name_r + ep_plot_r,
+        "ep_name_remaining": ep_name_r if include_episodes else 0,
+        "ep_plot_remaining": ep_plot_r if include_episodes else 0,
+        "ep_remaining": ep_r,
+        "total_remaining": title_r + plot_r + ep_r,
     }
 
 
@@ -165,21 +188,24 @@ def backfill_year_batched(repo: Path, translator: AgyTranslator, apply: bool,
                           batch_size: int, batch_chars: int, max_batches: int) -> dict:
     cat_path = repo / "catalog.json.gz"
     catalog = json.loads(gzip.decompress(cat_path.read_bytes()))
+    works = catalog.get("works") or []
     tasks = _collect_tasks(catalog, include_episodes=include_episodes, limit_works=limit_works)
     batches = _make_batches(tasks, max(1, batch_size), max(1, batch_chars))
     if max_batches > 0:
         batches = batches[:max_batches]
     stats = {
+        "works_total": len(works),
         "title_translated": 0,
         "plot_translated": 0,
         "ep_name_translated": 0,
         "ep_plot_translated": 0,
+        "ep_translated": 0,
         "failed": 0,
         "nfo_updated": 0,
         "batches_done": 0,
         "batches_failed": 0,
+        "fallback_fields": 0,
     }
-    works = catalog.get("works") or []
     print(f"batched tasks={len(tasks)} batches={len(batches)} include_episodes={include_episodes} apply={apply}", flush=True)
     for b_idx, batch in enumerate(batches, 1):
         t0 = time.time()
@@ -190,11 +216,33 @@ def backfill_year_batched(repo: Path, translator: AgyTranslator, apply: bool,
                 translated[task["key"]] = normalize_text(task["text"])
             else:
                 to_call.append((task["key"], task["text"]))
-        if to_call:
+
+        if to_call and not getattr(translator, "disabled", False):
             res = translator.translate_batch(to_call)
-            if not res:
+            if res is None:
                 stats["batches_failed"] += 1
-            translated.update(res)
+                res = {}
+            elif not res:
+                stats["batches_failed"] += 1
+            else:
+                translated.update(res)
+
+            # Fall back to single-field translate_field() for missing or invalid
+            # entries when the CLI is still healthy (e.g. invalid JSON, missing key,
+            # or an entire batch with no usable Chinese output).
+            if not getattr(translator, "disabled", False):
+                for key, source in to_call:
+                    if getattr(translator, "disabled", False):
+                        break
+                    val = normalize_text(translated.get(key) or "")
+                    if val and BU.SB.chinese(val):
+                        continue
+                    stats["fallback_fields"] += 1
+                    single_val, pending = translator.translate_field(source)
+                    single_clean = normalize_text(single_val)
+                    if not pending and single_clean and BU.SB.chinese(single_clean):
+                        translated[key] = single_clean
+
         cat_changed = False
         ok = 0
         for task in batch:
@@ -229,6 +277,7 @@ def backfill_year_batched(repo: Path, translator: AgyTranslator, apply: bool,
                 else:
                     ep.pop("untranslated", None)
                 stats["ep_name_translated" if field == "name" else "ep_plot_translated"] += 1
+                stats["ep_translated"] += 1
                 cat_changed = True
                 if apply and str(ep.get("ep", "")).isdigit():
                     nfo = BU.find_episode_nfo(work_dir, int(se.get("season") or 1), int(ep["ep"]))
@@ -239,7 +288,12 @@ def backfill_year_batched(repo: Path, translator: AgyTranslator, apply: bool,
             _save_catalog(cat_path, catalog)
         stats["batches_done"] += 1
         print(f"  [{b_idx}/{len(batches)}] {ok}/{len(batch)} ok in {time.time() - t0:.1f}s (failed_total={stats['failed']})", flush=True)
-    return {**stats, **_count_remaining(catalog)}
+        if getattr(translator, "disabled", False):
+            print("  stopping remaining batches because agy translator is disabled", flush=True)
+            break
+    rem = _count_remaining(catalog, include_episodes=include_episodes)
+    notes = list(getattr(translator, "notes", []) or [])
+    return {**stats, **rem, "notes": notes}
 
 
 def main(argv=None):
@@ -259,6 +313,8 @@ def main(argv=None):
                         help="only backfill work title/plot, skip episode fields")
     parser.add_argument("--apply", action="store_true", help="write translated catalog and NFO files")
     args = parser.parse_args(argv)
+    if args.batch_size <= 1 and args.max_batches > 0:
+        parser.error("--max-batches cannot be used with --batch-size 1 (legacy single-field mode)")
     repo = args.root.resolve() / "meta" / args.year
     if not (repo / "catalog.json.gz").is_file():
         raise SystemExit(f"missing annual metadata repository: {repo}")
