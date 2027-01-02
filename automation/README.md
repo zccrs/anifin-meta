@@ -161,12 +161,14 @@ image commit is verified against its annual media file by the matching
 Image candidates are selected from the assembled work tree, where image bytes
 live in the separate media repositories and only `*.anifin-stat` sidecars are
 checked out. A work with either an image file or its stat sidecar is treated as
-present, so existing posters are not refetched. Works that have no resolvable
-Bangumi subject id (index mapping, NFO `bangumiid`/`uniqueid`, or the strict
-TMDB-id reverse index from NFO) are skipped before the `image-limit` slice and
-never get a failed/`retry_after` state entry; poster gaps with a Bangumi id are
-processed before stills-only gaps. A subject with no valid Bangumi cover is
-also skipped without counting against the batch limit or `failed`; its
+present, so existing posters are not refetched. Poster gaps that have no
+resolvable Bangumi subject id (index mapping, NFO `bangumiid`/`uniqueid`, or the
+strict TMDB-id reverse index from NFO) are skipped before the `image-limit`
+slice and never get a failed/`retry_after` state entry; stills-only gaps do not
+need a Bangumi id and only require a catalog TMDB id plus `TMDB_API_KEY`.
+Poster gaps with a Bangumi id are processed before stills-only gaps. A subject
+with no valid Bangumi cover is also skipped without counting against the batch
+limit or `failed`; its
 `skipped_no_cover` state is rechecked after seven days so the batch continues
 to real gap work instead of spending a whole round on coverless old subjects.
 `TMDB_API_KEY` is required for episode

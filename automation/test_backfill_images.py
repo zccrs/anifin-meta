@@ -289,6 +289,47 @@ class ImageBackfillTests(unittest.TestCase):
             self.assertEqual(report["works"][0]["id"], "w_poster")
             self.assertEqual(report["works"][0]["bangumi_id"], "9")
 
+    def test_stills_only_without_bangumi_id_are_backfilled(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rel = "动漫/2024年-冬季番/无番剧ID仅缺剧照 (2024)"
+            work = root / rel
+            season = work / "Season 01"
+            season.mkdir(parents=True)
+            (work / "tvshow.nfo").write_text(
+                "<tvshow><tmdbid>555</tmdbid></tvshow>", encoding="utf-8")
+            (work / "poster.webp.anifin-stat").write_text("{}", encoding="utf-8")
+            (season / "无番剧ID仅缺剧照 - S01E01.nfo").write_text(
+                "<episodedetails/>", encoding="utf-8")
+            catalog = {"works": [
+                {"id": "w_stills", "year": "2024", "path": rel, "tmdb": "77",
+                 "seasons": [{"season": 1, "episodes": [{"ep": 1}]}]},
+            ]}
+            (root / "catalog.json.gz").write_bytes(
+                gzip.compress(json.dumps(catalog).encode(), mtime=0))
+            jpeg = b"\xff\xd8\xff\xe0fixture"
+            requested = []
+
+            def fake_get(url, headers=None, timeout=20):
+                requested.append(url)
+                if "/v0/subjects/" in url:
+                    raise AssertionError("still-only work must not fetch a Bangumi subject")
+                if "/tv/77/season/1/episode/1" in url:
+                    return json.dumps({"still_path": "/still.jpg"}).encode()
+                if "image.tmdb.org" in url:
+                    return jpeg
+                raise AssertionError(url)
+
+            with patch.object(BI, "_get", side_effect=fake_get):
+                report = BI.run(root, limit=1, tmdb_key="test", request_delay=0, now=1000)
+            self.assertEqual(report["selected"], 1)
+            self.assertEqual(report["poster_written"], 0)
+            self.assertEqual(report["stills_written"], 1)
+            self.assertEqual(report["skipped_no_bangumi_id"], 0)
+            self.assertEqual(report["works"][0]["id"], "w_stills")
+            self.assertFalse(any("/v0/subjects/" in url for url in requested))
+            self.assertTrue((season / "无番剧ID仅缺剧照 - S01E01-thumb.jpg").is_file())
+
 
 if __name__ == "__main__":
     unittest.main()
