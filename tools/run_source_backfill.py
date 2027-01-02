@@ -13,11 +13,14 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
 import time
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -109,8 +112,17 @@ def _revert_years(work: Path, state_rel: str, report_rel: str,
                                               indent=2) + "\n", encoding="utf-8")
 
 
+def _existing_media_bytes(year: str, path: str) -> bytes:
+    owner = RMS.github_owner()
+    url = (f"https://raw.githubusercontent.com/{owner}/anifin-media-{year}/main/"
+           + urllib.parse.quote(path, safe="/"))
+    with urllib.request.urlopen(url, timeout=20) as response:
+        return response.read()
+
+
 def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
-                           allow_catalogs: bool = False):
+                           allow_catalogs: bool = False, media_mtimes=None,
+                           existing_media_loader=None):
     if new_catalogs and not allow_catalogs:
         raise RuntimeError(f"unexpected catalog changes: {sorted(new_catalogs)}")
     for year, changes in meta.items():
@@ -143,6 +155,48 @@ def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
             if not isinstance(doc, dict) or type(doc.get("mtime")) is not int or any(
                     doc.get(k) != v for k, v in expected.items()):
                 raise RuntimeError(f"missing or mismatched image stat sidecar in {year}: {path}")
+            actual_mtime = (media_mtimes or {}).get((str(year), str(path)))
+            if actual_mtime is not None and doc["mtime"] != int(actual_mtime):
+                raise RuntimeError(f"image stat mtime mismatch in {year}: {path}")
+    # An image sidecar cannot be committed on its own. Existing media may be
+    # unchanged, so it is valid when present in the assembled work tree; newly
+    # added media must appear in this invocation's media change set.
+    media_keys = {(str(year), str(path)) for year, paths in media.items() for path in paths}
+    for year, changes in meta.items():
+        for path, data in changes.items():
+            if data is None or not str(path).endswith(".anifin-stat"):
+                continue
+            try:
+                doc = json.loads(data.decode("utf-8"))
+                prefix = f"anifin-media-{year}/"
+                stat_path = doc["path"]
+                if not isinstance(stat_path, str) or not stat_path.startswith(prefix):
+                    raise ValueError("stat path does not match its annual media repository")
+                media_path = stat_path[len(prefix):]
+                if not media_path or str(path) != media_path + ".anifin-stat":
+                    raise ValueError("stat filename does not match its media path")
+                if (type(doc.get("size")) is not int or doc["size"] < 0
+                        or type(doc.get("mtime")) is not int or doc["mtime"] < 0
+                        or type(doc.get("mode")) is not int or doc["mode"] != 420
+                        or not isinstance(doc.get("sha256"), str)
+                        or not re.fullmatch(r"[0-9a-f]{64}", doc["sha256"])):
+                    raise ValueError("invalid size/mtime/mode/sha256 fields")
+            except (UnicodeDecodeError, ValueError, KeyError, AttributeError, TypeError) as exc:
+                raise RuntimeError(f"invalid image stat sidecar in {year}: {path}") from exc
+            if (str(year), media_path) in media_keys:
+                continue
+            local_media = Path(media_path)
+            if local_media.is_file():
+                existing_data = local_media.read_bytes()
+            else:
+                loader = existing_media_loader or _existing_media_bytes
+                try:
+                    existing_data = loader(str(year), media_path)
+                except Exception as exc:
+                    raise RuntimeError(f"orphan image stat sidecar in {year}: {path}") from exc
+            if (len(existing_data) != doc.get("size")
+                    or hashlib.sha256(existing_data).hexdigest() != doc.get("sha256")):
+                raise RuntimeError(f"image stat does not match existing media in {year}: {path}")
 
 
 def _write_artifact(path, text):
@@ -233,10 +287,13 @@ def main(argv=None):
                 only_work_ids=args.only_work_id)
         image_report = None
         if args.apply and args.image_limit > 0:
+            image_years = set(str(y) for y in years)
+            if args.only_year:
+                image_years &= {str(y) for y in args.only_year}
             image_report = BI.run(
                 work, limit=args.image_limit, tmdb_key=os.environ.get("TMDB_API_KEY", ""),
                 request_delay=max(0.5, args.image_delay), timeout=20,
-                only_years=set(str(y) for y in years) - pending_years)
+                only_years=image_years - pending_years)
             print("image backfill:", json.dumps(image_report, ensure_ascii=False), flush=True)
         translation_report = None
         ai_key = os.environ.get("AI_API_KEY", "").strip()
@@ -247,7 +304,7 @@ def main(argv=None):
                     work, api, apply=True, include_episodes=True,
                     limit_works=max(0, args.translation_limit),
                     only_year=args.translation_year, merged=True,
-                    exclude_years=pending_years)
+                    exclude_years=pending_years, only_years=args.only_year)
                 translation_report["status"] = "unavailable" if api.notes else "completed"
                 if api.notes:
                     translation_report["notes"] = list(api.notes)
@@ -279,7 +336,15 @@ def main(argv=None):
         meta, media, root_changes, new_catalogs = RMS.classify_changes(root, work)
         translated_count = sum(int((translation_report or {}).get(k) or 0) for k in
                                ("title_translated", "plot_translated", "ep_translated"))
-        _validate_meta_changes(meta, media, new_catalogs, allow_catalogs=translated_count > 0)
+        media_mtimes = {}
+        for year, paths in media.items():
+            for path in paths:
+                source = work / path
+                if source.is_file():
+                    media_mtimes[(str(year), str(path))] = source.stat().st_mtime
+        _validate_meta_changes(meta, media, new_catalogs,
+                               allow_catalogs=translated_count > 0,
+                               media_mtimes=media_mtimes)
         message = "data: backfill metadata gaps"
         changed_meta = {}
         changed_media = {}

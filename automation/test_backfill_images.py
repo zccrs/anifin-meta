@@ -18,9 +18,14 @@ class ImageBackfillTests(unittest.TestCase):
             season.mkdir(parents=True)
             (work / "tvshow.nfo").write_text("<tvshow><bangumiid>8</bangumiid></tvshow>", encoding="utf-8")
             (season / "示例作品 - S01E01.nfo").write_text("<episodedetails/>", encoding="utf-8")
+            other = root / "动漫/2023年-冬季番/其他作品 (2023)"
+            other.mkdir(parents=True)
+            (other / "tvshow.nfo").write_text("<tvshow><bangumiid>9</bangumiid></tvshow>", encoding="utf-8")
             catalog = {"works": [{"id": "w1", "year": "2024", "path": rel,
                                   "tmdb": "77", "seasons": [{"season": 1,
-                                  "episodes": [{"ep": 1}]}]}]}
+                                  "episodes": [{"ep": 1}]}]},
+                                 {"id": "w2", "year": "2023", "path": "动漫/2023年-冬季番/其他作品 (2023)",
+                                  "seasons": []}]}
             (root / "catalog.json.gz").write_bytes(gzip.compress(json.dumps(catalog).encode(), mtime=0))
             (root / "bangumi_tmdb.json").write_text(json.dumps({"9": {"targets": [
                 {"type": "tv", "id": "77", "season": 1}]}}), encoding="utf-8")

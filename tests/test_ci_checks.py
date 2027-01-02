@@ -18,6 +18,51 @@ spec.loader.exec_module(ci_checks)
 
 
 class RootLayoutChecksTest(unittest.TestCase):
+    def test_stat_sidecar_checks_fields_and_available_media_bytes(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            media = root / "media" / "anifin-media-2024" / "动漫" / "poster.jpg"
+            media.parent.mkdir(parents=True)
+            payload = b"image bytes"
+            media.write_bytes(payload)
+            media.chmod(0o644)
+            sidecar = root / "动漫" / "poster.jpg.anifin-stat"
+            sidecar.parent.mkdir(parents=True)
+            doc = {"path": "anifin-media-2024/动漫/poster.jpg", "size": len(payload),
+                   "mtime": 123, "mode": 420, "sha256": hashlib.sha256(payload).hexdigest()}
+            sidecar.write_text(json.dumps(doc), encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks.run("media", changed_only=False)
+            self.assertFalse(any("invalid stat JSON" in item for item in checks.errors))
+
+            doc["sha256"] = "0" * 64
+            sidecar.write_text(json.dumps(doc), encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks.run("media", changed_only=False)
+            self.assertTrue(any("sha256 does not match" in item for item in checks.errors))
+
+            doc["sha256"] = hashlib.sha256(payload).hexdigest()
+            doc["size"] += 1
+            sidecar.write_text(json.dumps(doc), encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks.run("media", changed_only=False)
+            self.assertTrue(any("size does not match" in item for item in checks.errors))
+
+            doc["size"] = len(payload)
+            doc["mode"] = 493
+            sidecar.write_text(json.dumps(doc), encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks.run("media", changed_only=False)
+            self.assertTrue(any("mode does not match" in item for item in checks.errors))
+
+            doc["mode"] = 420
+            doc["mtime"] = "123"
+            sidecar.write_text(json.dumps(doc), encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks.run("media", changed_only=False)
+            self.assertTrue(any("size/mtime/mode/sha256" in item for item in checks.errors))
+
     def test_legacy_root_library_dirs_are_errors(self):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)

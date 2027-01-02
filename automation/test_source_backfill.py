@@ -1161,6 +1161,15 @@ class RunnerConflictTests(unittest.TestCase):
         RSB._validate_meta_changes(
             {"2024": {"poster.webp.anifin-stat": json.dumps(stat_doc).encode()}},
             {"2024": {"poster.webp": image}}, {})
+        with self.assertRaisesRegex(RuntimeError, "mtime mismatch"):
+            RSB._validate_meta_changes(
+                {"2024": {"poster.webp.anifin-stat": json.dumps(stat_doc).encode()}},
+                {"2024": {"poster.webp": image}}, {},
+                media_mtimes={("2024", "poster.webp"): 124})
+        with self.assertRaisesRegex(RuntimeError, "orphan image stat"):
+            RSB._validate_meta_changes(
+                {"2024": {"poster.webp.anifin-stat": json.dumps(stat_doc).encode()}},
+                {}, {}, existing_media_loader=lambda _year, _path: (_ for _ in ()).throw(FileNotFoundError()))
         RSB._validate_meta_changes({"2024": {"a.sources.json": b"{}"}}, {}, {})
         with self.assertRaises(RuntimeError):
             RSB._validate_meta_changes({"2024": {"catalog.json.gz": b"x"}}, {}, {})
