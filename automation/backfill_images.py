@@ -165,11 +165,13 @@ def run(root: Path, limit=10, posters=True, stills=True, tmdb_key="", request_de
                         ep_missing.append((sn, en, nfo))
         if not poster_missing and not ep_missing:
             continue
-        nfo_bangumi, nfo_tmdb = _nfo_ids(d)
-        bid = _resolve_bangumi_id(root, mapped_ids, work, nfo_bangumi, nfo_tmdb)
-        if not bid:
-            skipped_no_bangumi += 1
-            continue
+        bid = ""
+        if poster_missing:
+            nfo_bangumi, nfo_tmdb = _nfo_ids(d)
+            bid = _resolve_bangumi_id(root, mapped_ids, work, nfo_bangumi, nfo_tmdb)
+            if not bid:
+                skipped_no_bangumi += 1
+                continue
         candidates.append((0 if poster_missing else 1, order, year, work, d,
                            poster_missing,
                            ep_missing[:max(0, int(max_stills_per_work))], bid))
