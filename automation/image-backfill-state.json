@@ -1,7 +1,14 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T11:16:16+00:00",
+  "updated_at": "2027-01-02T11:59:16+00:00",
   "works": {
+    "0637f9955974": {
+      "error": "Bangumi subject has no valid HTTPS cover",
+      "path": "动漫/2024年-秋季番/新大头儿子和小头爸爸·沿着邮路看中国 (2024)",
+      "retry_after": 1799495956,
+      "status": "skipped_no_cover",
+      "year": "2024"
+    },
     "0817ed5c4612": {
       "error": "Bangumi subject has no valid HTTPS cover",
       "path": "动漫/2018年-冬季番/Wishing Apple (2018)",
@@ -44,6 +51,19 @@
       "status": "skipped_no_cover",
       "year": "2019"
     },
+    "2b4fe296115a": {
+      "error": "Bangumi subject has no valid HTTPS cover",
+      "path": "动漫/2024年-秋季番/wondr by BNI Anime (2024)",
+      "retry_after": 1799495956,
+      "status": "skipped_no_cover",
+      "year": "2024"
+    },
+    "2eda120bf62a": {
+      "path": "动漫/2024年-冬季番/爆笑虫子之火星冒险 (2024)",
+      "status": "ok",
+      "updated_at": "2027-01-02T11:59:16+00:00",
+      "year": "2024"
+    },
     "38998c256929": {
       "error": "Bangumi subject has no valid HTTPS cover",
       "path": "动漫/2018年-春季番/剧版超能陆战队番外短片 (2018)",
@@ -57,6 +77,12 @@
       "retry_after": 1799467967,
       "status": "skipped_no_cover",
       "year": "2020"
+    },
+    "409e28acc6c8": {
+      "path": "动漫/2024年-冬季番/狂王 (2024)",
+      "status": "ok",
+      "updated_at": "2027-01-02T11:59:16+00:00",
+      "year": "2024"
     },
     "4b87476191de": {
       "error": "no Bangumi subject id in NFO",
@@ -84,6 +110,19 @@
       "status": "ok",
       "updated_at": "2027-01-02T11:16:16+00:00",
       "year": "2021"
+    },
+    "681bee731309": {
+      "path": "动漫/2024年-冬季番/捕星司·源起 (2024)",
+      "status": "ok",
+      "updated_at": "2027-01-02T11:59:16+00:00",
+      "year": "2024"
+    },
+    "6e3c249c2e10": {
+      "error": "Bangumi subject has no valid HTTPS cover",
+      "path": "动漫/2024年-秋季番/飞越五千年 第二季 (2024)",
+      "retry_after": 1799495956,
+      "status": "skipped_no_cover",
+      "year": "2024"
     },
     "70356698e0a5": {
       "error": "Bangumi subject has no valid HTTPS cover",
@@ -119,6 +158,12 @@
       "retry_after": 1799467967,
       "status": "skipped_no_cover",
       "year": "2018"
+    },
+    "7c21e99c61ba": {
+      "path": "动漫/2024年-冬季番/为了在异世界也能抚摸毛茸茸而努力 (2024)",
+      "status": "ok",
+      "updated_at": "2027-01-02T11:59:16+00:00",
+      "year": "2024"
     },
     "832142cca0d1": {
       "error": "Bangumi subject has no valid HTTPS cover",
@@ -161,6 +206,13 @@
       "updated_at": "2027-01-02T07:06:16+00:00",
       "year": "2018"
     },
+    "9c722fedc11c": {
+      "error": "Bangumi subject has no valid HTTPS cover",
+      "path": "动漫/2024年-秋季番/节气密码 (2024)",
+      "retry_after": 1799495956,
+      "status": "skipped_no_cover",
+      "year": "2024"
+    },
     "9fdd44af39ff": {
       "path": "动漫/2022年-冬季番/锈色铠甲-黎明- (2022)",
       "status": "ok",
@@ -172,6 +224,12 @@
       "status": "ok",
       "updated_at": "2027-01-02T07:06:16+00:00",
       "year": "2018"
+    },
+    "a436a5551dc0": {
+      "path": "动漫/2024年-冬季番/大宇宙时代 (2024)",
+      "status": "ok",
+      "updated_at": "2027-01-02T11:59:16+00:00",
+      "year": "2024"
     },
     "a5fb0a494fef": {
       "error": "Bangumi subject has no valid HTTPS cover",
