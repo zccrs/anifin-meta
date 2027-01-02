@@ -6,6 +6,11 @@ an authenticated ``gh`` CLI (requires ``repo`` and ``workflow`` scopes).  The
 script updates ``.github/workflows/apply-outbox.yml`` on each annual metadata
 and media repository's default branch and skips repositories whose workflow
 already matches ``tools/templates/yearly-apply-outbox.yml``.
+
+Repositories with a bundle still present on the root ``sync-outbox`` branch are
+skipped by default: committing the workflow change onto annual ``main`` would
+make an unapplied bundle non-fast-forward.  Apply/drain pending bundles first,
+or pass ``--force`` after confirming the outbox entries are obsolete.
 """
 from __future__ import annotations
 
@@ -83,6 +88,22 @@ def repo_exists(owner: str, repo: str) -> bool:
     return api_json([f"repos/{owner}/{repo}"]).returncode == 0
 
 
+def pending_outbox_bundles(owner: str, root_repo: str = "anifin-meta") -> set[str]:
+    proc = api_json([f"repos/{owner}/{root_repo}/contents/outbox?ref=sync-outbox"])
+    if proc.returncode != 0:
+        detail = (proc.stderr or "") + (proc.stdout or "")
+        if "404" in detail or "Not Found" in detail:
+            return set()
+        raise RuntimeError(f"gh api outbox list failed: {detail.strip()}")
+    try:
+        items = json.loads(proc.stdout)
+    except ValueError:
+        return set()
+    if not isinstance(items, list):
+        return set()
+    return {str(item.get("name") or "") for item in items if isinstance(item, dict)}
+
+
 def update_remote_file(owner: str, repo: str, branch: str, content: str,
                        sha: str | None, message: str) -> str:
     payload = {
@@ -112,6 +133,8 @@ def main(argv=None) -> int:
     parser.add_argument("--branch", default="main")
     parser.add_argument("--message", default=DEFAULT_MESSAGE)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--force", action="store_true",
+                        help="update even when a pending outbox bundle exists")
     args = parser.parse_args(argv)
 
     owner = args.owner or infer_owner()
@@ -121,12 +144,24 @@ def main(argv=None) -> int:
         raise SystemExit("no annual years found; pass --years")
     kinds = [kind.strip() for kind in args.kinds.split(",") if kind.strip()]
     template = TEMPLATE.read_text(encoding="utf-8")
+    pending = set()
+    if not args.force:
+        try:
+            pending = pending_outbox_bundles(owner)
+        except Exception as exc:  # noqa: BLE001
+            print(f"::error::cannot list sync-outbox bundles: {exc}", file=sys.stderr)
+            return 1
 
     updated = unchanged = skipped = failed = 0
     for kind in kinds:
         for year in years:
             repo = f"anifin-{kind}-{year}"
             try:
+                if f"{repo}.bundle" in pending:
+                    print(f"skip {repo}: pending outbox bundle exists "
+                          "(apply it first or pass --force)")
+                    skipped += 1
+                    continue
                 sha, current = remote_file(owner, repo, args.branch)
                 if sha is None and current is None:
                     if not repo_exists(owner, repo):

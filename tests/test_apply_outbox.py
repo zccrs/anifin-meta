@@ -84,6 +84,21 @@ class ApplyOutboxTests(unittest.TestCase):
         self.assertEqual(self.run_apply(work, bundle), 0)
         self.assertEqual(git(self.remote, "rev-parse", "refs/heads/main"), c4)
 
+    def test_contained_bundle_uses_remote_tip_when_checkout_is_stale(self):
+        c1 = commit_file(self.src, "file.txt", "one")
+        commit_file(self.src, "file.txt", "two")
+        c3 = commit_file(self.src, "file.txt", "three")
+        commit_file(self.src, "file.txt", "four")
+        bundle = self.bundle(c1, "main")
+        c5 = commit_file(self.src, "file.txt", "five")
+        git(self.src, "push", "-q", "origin", "main")
+        work = self.clone()
+        git(work, "checkout", "-q", "--detach", c3)
+        self.assertEqual(git(work, "rev-parse", "HEAD"), c3)
+        self.assertEqual(git(work, "rev-parse", "refs/remotes/origin/main"), c5)
+        self.assertEqual(self.run_apply(work, bundle), 0)
+        self.assertEqual(git(self.remote, "rev-parse", "refs/heads/main"), c5)
+
     def test_diverged_bundle_fails_without_pushing(self):
         c1, c2, c3 = self.make_history("one", "two", "three")
         git(self.src, "checkout", "-q", "-B", "main", c1)

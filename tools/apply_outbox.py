@@ -67,10 +67,16 @@ def apply_bundle(bundle: Path, branch: str = "main") -> int:
     if remote_sha == target:
         print(f"{branch} already at {target}; nothing to apply")
         return 0
-    ensure_full_history(branch)
+    if remote_sha:
+        ensure_full_history(branch)
+        remote_ref = f"refs/remotes/origin/{branch}"
+        run(["git", "fetch", "--no-tags", "origin",
+             f"refs/heads/{branch}:{remote_ref}"])
+        current = git("rev-parse", remote_ref).strip()
+    else:
+        current = git("rev-parse", "HEAD").strip()
     run(["git", "fetch", "--no-tags", str(bundle), f"refs/heads/{branch}"])
     target = git("rev-parse", "FETCH_HEAD").strip()
-    current = git("rev-parse", "HEAD").strip()
     if target == current:
         print(f"{branch} already at {target}; nothing to apply")
         return 0
