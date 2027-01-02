@@ -1,5 +1,5 @@
 {
-  "count": 170,
+  "count": 183,
   "entries": [
     {
       "actors": 18,
@@ -1530,11 +1530,128 @@
       "subject_id": 22756,
       "with_image": 12,
       "work_id": "16a5b7240ebf"
+    },
+    {
+      "actors": 1,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2022年-夏季番/微々っと！デビル (2022)/cast.json",
+      "source": "bangumi",
+      "subject_id": 389470,
+      "with_image": 1,
+      "work_id": "16aa31975bb2"
+    },
+    {
+      "actors": 22,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2025年-夏季番/魔法公主的小烦恼 (2025)/cast.json",
+      "source": "bangumi",
+      "subject_id": 434807,
+      "with_image": 22,
+      "work_id": "16ceabf7d945"
+    },
+    {
+      "actors": 2,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2024年-冬季番/皮皮鲁和鲁西西地球之钟奇遇记3 (2024)/cast.json",
+      "source": "bangumi",
+      "subject_id": 478193,
+      "with_image": 2,
+      "work_id": "16d4f4515d2c"
+    },
+    {
+      "actors": 2,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2012年-夏季番/开心宝贝之开心星星球 (2012)/cast.json",
+      "source": "bangumi",
+      "subject_id": 320416,
+      "with_image": 2,
+      "work_id": "16d81c7d8232"
+    },
+    {
+      "actors": 19,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2023年-秋季番/关于我转生变成史莱姆这档事 柯里乌斯之梦 (2023)/cast.json",
+      "source": "bangumi",
+      "subject_id": 421174,
+      "with_image": 19,
+      "work_id": "16fc8ea0744b"
+    },
+    {
+      "actors": 1,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2020年-夏季番/龙之信条 (2020)/cast.json",
+      "source": "bangumi",
+      "subject_id": 277322,
+      "with_image": 1,
+      "work_id": "17186dc0d512"
+    },
+    {
+      "actors": 30,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2013年-春季番/银河机攻队 庄严王子 (2013)/cast.json",
+      "source": "bangumi",
+      "subject_id": 50535,
+      "with_image": 30,
+      "work_id": "1761451f6217"
+    },
+    {
+      "actors": 26,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2017年-夏季番/狂赌之渊 (2017)/cast.json",
+      "source": "bangumi",
+      "subject_id": 209408,
+      "with_image": 26,
+      "work_id": "1765613f5e68"
+    },
+    {
+      "actors": 6,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2025年-春季番/华Doll-Reinterpretation of Flowering- (2025)/cast.json",
+      "source": "bangumi",
+      "subject_id": 441888,
+      "with_image": 6,
+      "work_id": "17748b0b64c4"
+    },
+    {
+      "actors": 13,
+      "license": "CC BY-SA 3.0",
+      "path": "电影/LoveLive! Sunshine!! 学园偶像 电影 彩虹彼端 (2019)/cast.json",
+      "source": "bangumi",
+      "subject_id": 234295,
+      "with_image": 13,
+      "work_id": "17ae32edf358"
+    },
+    {
+      "actors": 30,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2020年-冬季番/仙王的日常生活 第一季 (2020)/cast.json",
+      "source": "bangumi",
+      "subject_id": 247977,
+      "with_image": 29,
+      "work_id": "17bc3034b618"
+    },
+    {
+      "actors": 4,
+      "license": "CC BY-SA 3.0",
+      "path": "动漫/2015年-秋季番/米菲大冒险 (2015)/cast.json",
+      "source": "bangumi",
+      "subject_id": 208465,
+      "with_image": 4,
+      "work_id": "17d8744e9760"
+    },
+    {
+      "actors": 30,
+      "license": "CC BY-SA 3.0",
+      "path": "电影/GROTESQQQUE -怪异- (2026)/cast.json",
+      "source": "bangumi",
+      "subject_id": 502499,
+      "with_image": 30,
+      "work_id": "17d87a3a998c"
     }
   ],
   "kind": "bangumi_cast",
   "license": "CC BY-SA 3.0",
   "schema": 1,
   "source": "bangumi",
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
