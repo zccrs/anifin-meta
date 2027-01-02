@@ -1,12 +1,58 @@
 {
-  "started_at": "2027-01-02T08:49:25+00:00",
-  "selected": 0,
-  "poster_written": 0,
-  "stills_written": 0,
+  "started_at": "2027-01-02T11:16:16+00:00",
+  "selected": 5,
+  "poster_written": 5,
+  "stills_written": 51,
   "failed": 0,
   "skipped": 0,
   "skipped_no_bangumi_id": 0,
   "skipped_no_cover": 0,
   "tmdb_enabled": true,
-  "works": []
+  "works": [
+    {
+      "id": "61a9a80ef769",
+      "bangumi_id": "320224",
+      "year": "2021",
+      "path": "动漫/2021年-春季番/时光代理人 第一季 (2021)",
+      "poster": "written",
+      "stills": 11,
+      "errors": []
+    },
+    {
+      "id": "9fdd44af39ff",
+      "bangumi_id": "283803",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/锈色铠甲-黎明- (2022)",
+      "poster": "written",
+      "stills": 12,
+      "errors": []
+    },
+    {
+      "id": "c62def2014b7",
+      "bangumi_id": "286211",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/幻想三国志 -天元灵心记- (2022)",
+      "poster": "written",
+      "stills": 12,
+      "errors": []
+    },
+    {
+      "id": "e7aa2919eee9",
+      "bangumi_id": "345021",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/永远的831 (2022)",
+      "poster": "written",
+      "stills": 0,
+      "errors": []
+    },
+    {
+      "id": "dd0b1dbc9f92",
+      "bangumi_id": "345808",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/星辰变 第四季 (2022)",
+      "poster": "written",
+      "stills": 16,
+      "errors": []
+    }
+  ]
 }
