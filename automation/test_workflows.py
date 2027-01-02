@@ -95,8 +95,14 @@ class WorkflowTests(unittest.TestCase):
         runner = (WORKFLOWS.parent.parent / "tools" / "run_source_backfill.py").read_text(encoding="utf-8")
         self.assertIn("image_years &= {str(y) for y in args.only_year}", runner)
         self.assertIn("only_years=args.only_year", runner)
+        self.assertIn("def run_translation", runner)
+        self.assertIn("allow_nfo", runner)
         self.assertIn("secrets.TMDB_API_KEY", text)
+        self.assertIn("translated_by_fallback", text)
+        self.assertIn("tools/run_local_translation.py", text)
         self.assertIn("tools/run_source_backfill.py", text)
+        local_runner = WORKFLOWS.parent.parent / "tools" / "run_local_translation.py"
+        self.assertIn("--translation-backend", local_runner.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

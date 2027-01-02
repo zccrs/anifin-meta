@@ -90,6 +90,31 @@ def work_tmdb_id(work: dict, tmdb_map: dict) -> str:
     return tmdb if tmdb.isdigit() else ""
 
 
+def _match_subject(reverse: dict, tmdb_id: str, season):
+    candidates = (reverse.get(("tv", tmdb_id), set()) |
+                  reverse.get(("movie", tmdb_id), set()))
+    ids = {bid for bid, _ in candidates}
+    if len(ids) != 1:
+        return ""
+    if season is not None:
+        mismatch = any(s is not None and s != season for _, s in candidates)
+        if mismatch:
+            return ""
+    return next(iter(ids))
+
+
+def subject_id_for_tmdb(root, tmdb_id, season=None) -> str:
+    """Resolve one TMDB id to a unique Bangumi subject id, or "" when ambiguous."""
+    indexes = _load(root)
+    if not indexes:
+        return ""
+    reverse, _ = indexes
+    tid = str(tmdb_id or "").strip()
+    if not tid.isdigit():
+        return ""
+    return _match_subject(reverse, tid, _season_number(season))
+
+
 def mapped_subject_ids(root, catalog) -> dict:
     indexes = _load(root)
     if not indexes:
@@ -105,15 +130,8 @@ def mapped_subject_ids(root, catalog) -> dict:
         tid = work_tmdb_id(work, tmdb_map)
         if not tid:
             continue
-        candidates = (reverse.get(("tv", tid), set()) |
-                      reverse.get(("movie", tid), set()))
-        ids = {bid for bid, _ in candidates}
-        if len(ids) != 1:
-            continue
         season = _season_number(seasons[0].get("season")) if seasons else None
-        if season is not None:
-            mismatch = any(s is not None and s != season for _, s in candidates)
-            if mismatch:
-                continue
-        result[work["id"]] = next(iter(ids))
+        subject_id = _match_subject(reverse, tid, season)
+        if subject_id:
+            result[work["id"]] = subject_id
     return result

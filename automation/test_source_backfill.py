@@ -1143,12 +1143,104 @@ class OutboxMergeTests(unittest.TestCase):
             self.assertEqual(old, b"old-2021")
 
 
+class FakeAgyTranslator:
+    def __init__(self, model="", timeout=0):
+        self.model = model
+        self.timeout = timeout
+        self.notes = []
+        self.disabled = False
+        self.calls = []
+
+    def translate_field(self, value):
+        raw = str(value or "")
+        self.calls.append(raw)
+        return "中文：" + raw, False
+
+
+class TranslationFallbackRunnerTests(unittest.TestCase):
+    def _work_root(self, temp):
+        root = Path(temp)
+        catalog = {"works": [{
+            "id": "w1", "year": "2024", "path": "w1", "title": "English",
+            "untranslated": ["title"], "seasons": []}]}
+        (root / "catalog.json.gz").write_bytes(gzip.compress(
+            json.dumps(catalog, ensure_ascii=False).encode(), mtime=0))
+        work = root / "w1"
+        work.mkdir()
+        (work / "tvshow.nfo").write_text(
+            "<tvshow><title>English</title></tvshow>", encoding="utf-8")
+        return root
+
+    def test_upstream_429_uses_agy_fallback(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "model",
+                    "AI_API_BASE": "https://ai.example/v1"}):
+                api = RSB.BU.SB.API()
+                with mock.patch.object(api, "request",
+                                       side_effect=RuntimeError("upstream HTTP 429")) as request:
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", api_factory=lambda: api,
+                        agy_factory=lambda model, timeout: FakeAgyTranslator(model, timeout),
+                        which=lambda _name: "/usr/bin/agy")
+            self.assertEqual(report["status"], "completed_with_fallback")
+            self.assertEqual(report["title_translated"], 1)
+            self.assertEqual(report["translated_by_primary"], 0)
+            self.assertEqual(report["translated_by_fallback"], 1)
+            self.assertTrue(report["fallback"]["used"])
+            self.assertEqual(request.call_count, 1)
+            self.assertTrue(any("429" in note for note in report["notes"]))
+            self.assertTrue(any("local agy fallback" in note for note in report["notes"]))
+            updated = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+            self.assertEqual(updated["works"][0]["title"], "中文：English")
+            self.assertNotIn("untranslated", updated["works"][0])
+            nfo = (root / "w1" / "tvshow.nfo").read_text(encoding="utf-8")
+            self.assertIn("中文：English", nfo)
+
+    def test_upstream_429_without_local_agy_preserves_text(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "model",
+                    "AI_API_BASE": "https://ai.example/v1"}):
+                api = RSB.BU.SB.API()
+                with mock.patch.object(api, "request",
+                                       side_effect=RuntimeError("upstream HTTP 429")):
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", api_factory=lambda: api,
+                        which=lambda _name: None)
+            self.assertEqual(report["status"], "unavailable")
+            self.assertEqual(report["title_translated"], 0)
+            self.assertFalse(report["fallback"]["used"])
+            self.assertTrue(any("429" in note for note in report["notes"]))
+            self.assertTrue(any("local agy fallback" in note for note in report["notes"]))
+            updated = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+            self.assertEqual(updated["works"][0]["title"], "English")
+            self.assertEqual(updated["works"][0]["untranslated"], ["title"])
+            nfo = (root / "w1" / "tvshow.nfo").read_text(encoding="utf-8")
+            self.assertIn("<title>English</title>", nfo)
+
+    def test_agy_only_backend_translates_without_api_key(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            with mock.patch.dict("os.environ", {"AI_API_KEY": ""}):
+                report = RSB.run_translation(
+                    root, 1, backend="agy",
+                    agy_factory=lambda model, timeout: FakeAgyTranslator(model, timeout),
+                    which=lambda _name: None)
+            self.assertEqual(report["status"], "completed_with_fallback")
+            self.assertEqual(report["title_translated"], 1)
+            self.assertEqual(report["translated_by_fallback"], 1)
+
+
 class RunnerConflictTests(unittest.TestCase):
     def test_validate_meta_changes_rejects_deletion_and_non_sidecar(self):
         with self.assertRaises(RuntimeError):
             RSB._validate_meta_changes({"2024": {"a.sources.json": None}}, {}, {})
         with self.assertRaises(RuntimeError):
             RSB._validate_meta_changes({"2024": {"a.nfo": b"x"}}, {}, {})
+        RSB._validate_meta_changes({"2024": {"a.nfo": b"x"}}, {}, {}, allow_nfo=True)
         with self.assertRaises(RuntimeError):
             RSB._validate_meta_changes({}, {"2024": {"poster.webp": b"x"}}, {})
         import hashlib

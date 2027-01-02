@@ -202,6 +202,8 @@ jobs:
                         f"- posters written: {report.get('poster_written', 0)}",
                         f"- episode stills written: {report.get('stills_written', 0)}",
                         f"- failed works: {report.get('failed', 0)}",
+                        f"- skipped without Bangumi id: {report.get('skipped_no_bangumi_id', 0)}",
+                        f"- skipped without Bangumi cover: {report.get('skipped_no_cover', 0)}",
                         f"- TMDB API key configured: {report.get('tmdb_enabled', False)}"]
               for row in report.get("works", []):
                   lines.append(f"- `{row.get('year')}/{row.get('path')}` poster={row.get('poster')} stills={row.get('stills', 0)} errors={'; '.join(row.get('errors') or []) or '-'}")
@@ -210,11 +212,15 @@ jobs:
                         f"year={translation.get('year', '-')} "
                         f"title={translation.get('title_translated', 0)} "
                         f"plot={translation.get('plot_translated', 0)} "
-                        f"episodes={translation.get('ep_translated', 0)}"]
+                        f"episodes={translation.get('ep_translated', 0)} "
+                        f"fallback={translation.get('translated_by_fallback', 0)}"]
               for note in translation.get("notes", []):
                   lines.append(f"- translation note: {note}")
               if translation.get("error"):
                   lines.append(f"- translation error: {translation['error']}")
+              if translation.get("status") in ("unavailable", "skipped_no_api_key"):
+                  lines.append("- local fallback: run `python3 tools/run_local_translation.py --apply` "
+                               "on a machine with agy (pending markers stay in catalog)")
           except (OSError, ValueError):
               lines.append("- no image batch report (dry run, verification only, or no apply step)")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
