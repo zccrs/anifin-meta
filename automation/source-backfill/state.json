@@ -14,20 +14,21 @@
       "enabled": true
     },
     "bilibili": {
-      "cooldown_until": 1798840522.8089604,
+      "cooldown_until": 1798859807.5183134,
       "enabled": true
     },
     "dmhy": {
       "enabled": true
     },
     "mikan_cn": {
+      "cooldown_until": 1798858607.5183134,
       "enabled": true
     },
     "nyaa": {
       "enabled": true
     }
   },
-  "updated_at": "2027-01-01T21:25:22Z",
+  "updated_at": "2027-01-02T02:46:47Z",
   "works": {
     "0000f80b7887": {
       "added": 0,
@@ -1298,6 +1299,22 @@
       "title": "驯龙高手：飞越边界 第一季",
       "year": "2015"
     },
+    "063043fc29dd": {
+      "added": 88,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 27,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/夜樱家的大作战 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "夜樱家的大作战",
+      "year": "2024"
+    },
     "06363847c354": {
       "added": 0,
       "attempts": 0,
@@ -1507,6 +1524,22 @@
       "status": "ok_empty",
       "title": "战斗王之飓风战魂",
       "year": "2012"
+    },
+    "06ff030509d7": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/少年老子 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "少年老子",
+      "year": "2024"
     },
     "07009a4ceaec": {
       "added": 0,
@@ -1819,6 +1852,22 @@
       "status": "ok_empty",
       "title": "电影 光之美少女 Miracle Universe",
       "year": "2019"
+    },
+    "08ccad2f83f4": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/奶龙与小七之大战暴暴龙 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "奶龙与小七之大战暴暴龙",
+      "year": "2024"
     },
     "0903995076e9": {
       "added": 0,
@@ -2257,6 +2306,22 @@
       "title": "游戏王 七星",
       "year": "2020"
     },
+    "0ac2c2990007": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/师兄啊师兄 年番 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "师兄啊师兄 年番",
+      "year": "2024"
+    },
     "0ad1c09e83c7": {
       "added": 0,
       "attempts": 0,
@@ -2368,6 +2433,22 @@
       "status": "ok_empty",
       "title": "正确的位置：那一刻，我应在的地方",
       "year": "2013"
+    },
+    "0b9e1d599469": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/奶龙爆笑嘉年华2 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "奶龙爆笑嘉年华2",
+      "year": "2024"
     },
     "0bdb42651f13": {
       "added": 0,
@@ -2635,6 +2716,22 @@
       "status": "ok_empty",
       "title": "星期六",
       "year": "2021"
+    },
+    "0cf3f8c5239b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/ど根性ガエルやねん (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "ど根性ガエルやねん",
+      "year": "2024"
     },
     "0d0da666de14": {
       "added": 0,
@@ -4046,6 +4143,22 @@
       "title": "防御全开",
       "year": "2022"
     },
+    "15732ab0f357": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/汪汪队立大功 第十一季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "汪汪队立大功 第十一季",
+      "year": "2024"
+    },
     "159d952c9e61": {
       "added": 0,
       "attempts": 0,
@@ -4244,6 +4357,22 @@
       "title": "美妙天堂剧场版 大家一起闪耀！KIRARIN☆STARLIVE！",
       "year": "2017"
     },
+    "16d4f4515d2c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/皮皮鲁和鲁西西地球之钟奇遇记3 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "皮皮鲁和鲁西西地球之钟奇遇记3",
+      "year": "2024"
+    },
     "16d81c7d8232": {
       "added": 0,
       "attempts": 0,
@@ -4397,6 +4526,22 @@
       "status": "ok_empty",
       "title": "物理魔法使马修 三魔对争神觉者最终试验篇",
       "year": "2027"
+    },
+    "17a08de13b24": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/Krapopolis Season 2 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "克拉波波利斯 第 2 季",
+      "year": "2024"
     },
     "17a9f9625c04": {
       "added": 0,
@@ -4902,6 +5047,22 @@
       "title": "米奇妙妙屋 第四季",
       "year": "2012"
     },
+    "1a4c0d679f1b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/圣祖 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "圣祖",
+      "year": "2024"
+    },
     "1a4d6b133bc9": {
       "added": 0,
       "attempts": 0,
@@ -4999,6 +5160,22 @@
       "status": "ok_empty",
       "title": "酷酷史酷比！第二季",
       "year": "2017"
+    },
+    "1ac7959d6924": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/少年白马醉春风 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "少年白马醉春风 第二季",
+      "year": "2024"
     },
     "1acae190bc5b": {
       "added": 0,
@@ -5296,6 +5473,22 @@
       "title": "斗魂卫之玄月奇缘 V",
       "year": "2022"
     },
+    "1bb6503930be": {
+      "added": 22,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 22,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/战国妖狐 千魔混沌篇 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "战国妖狐 千魔混沌篇",
+      "year": "2024"
+    },
     "1bb759a68af2": {
       "added": 0,
       "attempts": 0,
@@ -5365,6 +5558,22 @@
       "status": "ok_empty",
       "title": "寻找隐世快乐",
       "year": "2013"
+    },
+    "1befc0407d58": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/炫卡斗士 S (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "炫卡斗士 S",
+      "year": "2024"
     },
     "1c00d54696ae": {
       "added": 0,
@@ -5547,6 +5756,22 @@
       "status": "ok_empty",
       "title": "BanG Dream! FILM LIVE",
       "year": "2019"
+    },
+    "1cbab2ff093b": {
+      "added": 55,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 24,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/多数欠 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "多数欠",
+      "year": "2024"
     },
     "1cc3c82f3294": {
       "added": 0,
@@ -5872,6 +6097,22 @@
       "title": "斑斓纸村",
       "year": "2012"
     },
+    "1e106fe5ac8c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/Samuel (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "塞缪尔",
+      "year": "2024"
+    },
     "1e122b76dcc5": {
       "added": 0,
       "attempts": 0,
@@ -5983,6 +6224,22 @@
       "status": "ok_empty",
       "title": "討鬼伝2",
       "year": "2016"
+    },
+    "1e81fb1fbb63": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/噗尼轮轮 噗尼2 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "噗尼轮轮 噗尼2",
+      "year": "2024"
     },
     "1e8b4bdcb015": {
       "added": 0,
@@ -6238,6 +6495,22 @@
       "title": "气球狗迪尼",
       "year": "2014"
     },
+    "1f958fbeff05": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/万界主宰 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "万界主宰",
+      "year": "2024"
+    },
     "1f9ad7e7a839": {
       "added": 0,
       "attempts": 0,
@@ -6335,6 +6608,22 @@
       "status": "ok_empty",
       "title": "魔发奇缘：剧集短篇集",
       "year": "2017"
+    },
+    "20ce28b4dda3": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/魔幻陀螺6 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "魔幻陀螺6",
+      "year": "2024"
     },
     "20faa94e2079": {
       "added": 0,
@@ -6718,6 +7007,22 @@
       "title": "百炼飞升录",
       "year": "2023"
     },
+    "229d3b4355d6": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/百工灵 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "百工灵",
+      "year": "2024"
+    },
     "229e3e0077cd": {
       "added": 0,
       "attempts": 0,
@@ -6805,6 +7110,22 @@
       "status": "partial",
       "title": "罗小黑战记",
       "year": "2011"
+    },
+    "23646febba45": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/海底小纵队·中国之旅第1季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "海底小纵队·中国之旅第1季",
+      "year": "2024"
     },
     "237b173925f6": {
       "added": 0,
@@ -7143,6 +7464,22 @@
       "title": "电影Tropical-Rouge！光之美少女 雪之公主与奇迹的戒指！",
       "year": "2021"
     },
+    "24cb40a66410": {
+      "added": 267,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 50,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/美妙宠物 光之美少女！ (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "美妙宠物 光之美少女！",
+      "year": "2024"
+    },
     "24d5192549e8": {
       "added": 0,
       "attempts": 0,
@@ -7268,6 +7605,22 @@
       "source_errors": [],
       "status": "ok_empty",
       "title": "孔子归来",
+      "year": "2024"
+    },
+    "255623693f14": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/不白吃古诗词漫游记 第一季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "不白吃古诗词漫游记 第一季",
       "year": "2024"
     },
     "2568c7034014": {
@@ -7522,6 +7875,22 @@
       "status": "ok_empty",
       "title": "猫老大",
       "year": "2011"
+    },
+    "268aaef2578a": {
+      "added": 1,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 1,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/蛮荒仙界 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "蛮荒仙界",
+      "year": "2024"
     },
     "26978605c1f1": {
       "added": 0,
@@ -8761,6 +9130,22 @@
       "title": "剧场版超时空要塞Δ 绝对LIVE!!!!!!",
       "year": "2021"
     },
+    "2e5d98ecdb12": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/爆裂飞车5晶码迷踪 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "爆裂飞车5晶码迷踪",
+      "year": "2024"
+    },
     "2e60b1a09027": {
       "added": 0,
       "attempts": 0,
@@ -8887,6 +9272,23 @@
       "status": "ok_empty",
       "title": "欢迎来到精灵高中",
       "year": "2016"
+    },
+    "2eda120bf62a": {
+      "added": 0,
+      "attempts": 1,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798865207,
+      "path": "动漫/2024年-冬季番/爆笑虫子之火星冒险 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "爆笑虫子之火星冒险",
+      "year": "2024"
     },
     "2f47db2deb6f": {
       "added": 0,
@@ -9357,6 +9759,22 @@
       "title": "派乐萌奇 第三季",
       "year": "2021"
     },
+    "3109e6189c3c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/根性青蛙 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "根性青蛙",
+      "year": "2024"
+    },
     "314108fd94d3": {
       "added": 0,
       "attempts": 0,
@@ -9370,6 +9788,20 @@
       "status": "ok_empty",
       "title": "一禅小和尚",
       "year": "2016"
+    },
+    "316570882b9a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 0,
+      "path": "动漫/2027年-春季番/摇曳露营△ 第四季 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "摇曳露营△ 第四季",
+      "year": "2027"
     },
     "316a5b90bf43": {
       "added": 0,
@@ -9555,6 +9987,22 @@
       "status": "ok_empty",
       "title": "银河英雄传说 Die Neue These 星乱 第3章",
       "year": "2019"
+    },
+    "31e7e656dd4b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/花样河童 第15季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "花样河童 第15季",
+      "year": "2024"
     },
     "31ea666e053a": {
       "added": 0,
@@ -11048,6 +11496,22 @@
       "title": "小查罗 东北篇",
       "year": "2012"
     },
+    "397545a2e031": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/Chibi Tiny Tales Season 5 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "《赤壁小小故事》第五季",
+      "year": "2024"
+    },
     "39bb523d150c": {
       "added": 0,
       "attempts": 0,
@@ -11061,6 +11525,22 @@
       "status": "ok_empty",
       "title": "Go酱。～莫可与尘兽之森的伙伴们～",
       "year": "2017"
+    },
+    "39e758d2bcc2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/万古邪帝 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "万古邪帝",
+      "year": "2024"
     },
     "39ede63128bb": {
       "added": 0,
@@ -11230,6 +11710,38 @@
       "status": "ok_empty",
       "title": "伏 铁炮娘的捕物帐",
       "year": "2012"
+    },
+    "3aaa7e0c9aec": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/万域封神 第2季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "万域封神 第2季",
+      "year": "2024"
+    },
+    "3aabba061c3f": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/海底小纵队第9季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "海底小纵队第9季",
+      "year": "2024"
     },
     "3ad84b1b1eb1": {
       "added": 0,
@@ -11567,6 +12079,22 @@
       "status": "ok_empty",
       "title": "剧场版 卡片战斗先导者 Neon Messiah",
       "year": "2014"
+    },
+    "3c52f47a0024": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/星卡梦少女2梦幻精灵 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "星卡梦少女2梦幻精灵",
+      "year": "2024"
     },
     "3c5af5992846": {
       "added": 0,
@@ -12230,6 +12758,22 @@
       "title": "安玲与史迪奇",
       "year": "2017"
     },
+    "3ea16417aa7b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/Ariel (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "爱丽儿",
+      "year": "2024"
+    },
     "3eb6fad94b5d": {
       "added": 0,
       "attempts": 0,
@@ -12257,6 +12801,22 @@
       "status": "ok_empty",
       "title": "忍者好小子",
       "year": "2014"
+    },
+    "3edeaa7b3f2d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/寻梦泡泡岛 第三季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "寻梦泡泡岛 第三季",
+      "year": "2024"
     },
     "3eef8a307052": {
       "added": 0,
@@ -12397,6 +12957,22 @@
       "status": "ok_empty",
       "title": "电影 中二病也要谈恋爱！ -Take On Me-",
       "year": "2018"
+    },
+    "3f4eec7a703b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/喷气小英雄 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "喷气小英雄",
+      "year": "2024"
     },
     "3f5701b58929": {
       "added": 0,
@@ -12865,6 +13441,22 @@
       "title": "白雪公主和三只小猪",
       "year": "2016"
     },
+    "4274e731bf67": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/猪猪侠之竞速小英雄 8 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "猪猪侠之竞速小英雄 8",
+      "year": "2024"
+    },
     "4290e5497236": {
       "added": 0,
       "attempts": 0,
@@ -13004,6 +13596,22 @@
       "status": "ok_empty",
       "title": "幽灵与莫莉",
       "year": "2021"
+    },
+    "4373f4cec692": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/神龙星主 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "神龙星主",
+      "year": "2024"
     },
     "4391d58873df": {
       "added": 0,
@@ -13187,6 +13795,22 @@
       "title": "小叮当_海盗仙子",
       "year": "2014"
     },
+    "44465cd1a448": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/蓝精灵 第三季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "蓝精灵 第三季",
+      "year": "2024"
+    },
     "44532426a25e": {
       "added": 0,
       "attempts": 0,
@@ -13298,6 +13922,22 @@
       "status": "ok_empty",
       "title": "小胖克莱伦斯",
       "year": "2014"
+    },
+    "44f2d5a75374": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/云中居三子 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "云中居三子",
+      "year": "2024"
     },
     "44fde90eedb9": {
       "added": 0,
@@ -13791,6 +14431,22 @@
       "title": "头文字D Legend1 -觉醒-",
       "year": "2014"
     },
+    "488096065a36": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/月亮女孩与恶魔恐龙 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "月亮女孩与恶魔恐龙 第二季",
+      "year": "2024"
+    },
     "489d319aa286": {
       "added": 0,
       "attempts": 0,
@@ -13804,6 +14460,22 @@
       "status": "ok_empty",
       "title": "英雄冯子材",
       "year": "2014"
+    },
+    "48ca4821a514": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/星球大战：少年绝地历险记 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "星球大战：少年绝地历险记 第二季",
+      "year": "2024"
     },
     "48e36a014f74": {
       "added": 1,
@@ -14837,6 +15509,22 @@
       "title": "东京暗递",
       "year": "2024"
     },
+    "4e49fba0d626": {
+      "added": 204,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 51,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/秘密的偶像公主 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "秘密的偶像公主",
+      "year": "2024"
+    },
     "4e4c0ebdb785": {
       "added": 0,
       "attempts": 0,
@@ -14976,6 +15664,22 @@
       "status": "ok_empty",
       "title": "面包超人 闪耀吧！库伦与生命之星",
       "year": "2018"
+    },
+    "4ee3514df06f": {
+      "added": 0,
+      "attempts": 1,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798865207,
+      "path": "动漫/2024年-冬季番/熊出没之小小世界 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: HTTP 500"
+      ],
+      "status": "partial",
+      "title": "熊出没之小小世界",
+      "year": "2024"
     },
     "4ee67018f3db": {
       "added": 0,
@@ -15231,6 +15935,22 @@
       "status": "ok_empty",
       "title": "火之鸟 绊篇",
       "year": "2012"
+    },
+    "50b3486a8caf": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/剑仙在此 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "剑仙在此 第二季",
+      "year": "2024"
     },
     "50c8615dd58c": {
       "added": 0,
@@ -16231,6 +16951,22 @@
       "title": "哈皮父子之反转泡蛋",
       "year": "2013"
     },
+    "575a2e59d585": {
+      "added": 31,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 31,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/Pochars (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "胖嘟嘟们",
+      "year": "2024"
+    },
     "576b286db306": {
       "added": 0,
       "attempts": 0,
@@ -16442,6 +17178,22 @@
       "status": "ok_empty",
       "title": "哎呦黑皮",
       "year": "2017"
+    },
+    "5875019d18d5": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/夜晚与猫同在 第三季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "夜晚与猫同在 第三季",
+      "year": "2024"
     },
     "5881238b821c": {
       "added": 0,
@@ -16993,6 +17745,22 @@
       "status": "ok_empty",
       "title": "EUREKA_交响诗篇 Hi-Evolution",
       "year": "2021"
+    },
+    "5bc4872ed995": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/五行战神 第2季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "五行战神 第2季",
+      "year": "2024"
     },
     "5bfb9e3bce7f": {
       "added": 0,
@@ -17883,6 +18651,22 @@
       "title": "会说话的汤姆猫迷你家族",
       "year": "2015"
     },
+    "6099d5eb71a3": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/开心汉堡店 第15季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "开心汉堡店 第15季",
+      "year": "2024"
+    },
     "60a2539ad30f": {
       "added": 0,
       "attempts": 0,
@@ -18055,6 +18839,22 @@
       "status": "ok_empty",
       "title": "别放精神线 第二期",
       "year": "2015"
+    },
+    "61a3fca1f5b2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/小兵传奇 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "小兵传奇",
+      "year": "2024"
     },
     "61a9a80ef769": {
       "added": 0,
@@ -18379,6 +19179,22 @@
       "title": "兔子帮",
       "year": "2012"
     },
+    "6385d9c37c38": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/无尽神域 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "无尽神域",
+      "year": "2024"
+    },
     "639ce23114cd": {
       "added": 0,
       "attempts": 0,
@@ -18535,6 +19351,22 @@
       "title": "怪诞一家 The Sleischers",
       "year": "2011"
     },
+    "64afcff92e8d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/猪猪侠校园风云1 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "猪猪侠校园风云1",
+      "year": "2024"
+    },
     "64bcebef5d32": {
       "added": 0,
       "attempts": 0,
@@ -18619,6 +19451,22 @@
       "title": "熊猫和开心球",
       "year": "2021"
     },
+    "6509fd74f788": {
+      "added": 20,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 20,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/科学×冒险与生存！ (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "科学×冒险与生存！",
+      "year": "2024"
+    },
     "650e3da20ce7": {
       "added": 0,
       "attempts": 0,
@@ -18702,6 +19550,22 @@
       "status": "ok_empty",
       "title": "少年骇客10,010",
       "year": "2021"
+    },
+    "659cd9ef4d27": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/小马宝莉：小马国大小事 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "小马宝莉：小马国大小事 第二季",
+      "year": "2024"
     },
     "659fc26707c8": {
       "added": 0,
@@ -19141,6 +20005,22 @@
       "title": "剧场版宝可梦 超级愿望_ 酋雷姆VS圣剑士 凯路迪欧",
       "year": "2012"
     },
+    "67f00351f360": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/仙迹寻踪 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "仙迹寻踪",
+      "year": "2024"
+    },
     "683212750a01": {
       "added": 0,
       "attempts": 0,
@@ -19309,6 +20189,22 @@
       "status": "ok_empty",
       "title": "面包超人：大家一起来玩吧 面包超人与淘气幽灵",
       "year": "2013"
+    },
+    "692fcca97420": {
+      "added": 30,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 18,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/虎鹤妖师录 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "虎鹤妖师录",
+      "year": "2024"
     },
     "6938d393b5eb": {
       "added": 0,
@@ -20566,6 +21462,22 @@
       "title": "黄金拼图 Pretty Days",
       "year": "2016"
     },
+    "7007c2bb51a0": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/风云变 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "风云变",
+      "year": "2024"
+    },
     "70249bbf9ffa": {
       "added": 0,
       "attempts": 0,
@@ -21128,6 +22040,22 @@
       "status": "ok_empty",
       "title": "精灵旅社",
       "year": "2012"
+    },
+    "727f3a7458b8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/光影天炎战甲 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "光影天炎战甲",
+      "year": "2024"
     },
     "728d002bc7f4": {
       "added": 0,
@@ -22340,6 +23268,22 @@
       "title": "扶桑花之舞",
       "year": "2021"
     },
+    "7923804f1600": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/Fate／Grand Order 藤丸立香想不明白 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "Fate／Grand Order 藤丸立香想不明白 第二季",
+      "year": "2024"
+    },
     "7924ad7af0b3": {
       "added": 0,
       "attempts": 0,
@@ -22663,6 +23607,22 @@
       "status": "ok_empty",
       "title": "强袭魔女 剧场版 501部队起飞！",
       "year": "2019"
+    },
+    "7a7b51e0033b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/山海精奇 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "山海精奇",
+      "year": "2024"
     },
     "7abefbf095a2": {
       "added": 0,
@@ -23212,6 +24172,22 @@
       "title": "哆啦A梦：大雄与奇跡之岛~动物历险记~",
       "year": "2012"
     },
+    "7ec4ba82c14c": {
+      "added": 37,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 37,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/不白吃古诗词漫游记第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "不白吃古诗词漫游记第二季",
+      "year": "2024"
+    },
     "7ededa623e73": {
       "added": 0,
       "attempts": 0,
@@ -23365,6 +24341,22 @@
       "status": "ok_empty",
       "title": "一拳超人 短篇动画剧场 『Go! Saitama』",
       "year": "2021"
+    },
+    "7ff36d5c1f63": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/万古最强宗 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "万古最强宗",
+      "year": "2024"
     },
     "7ff4cdccdde7": {
       "added": 0,
@@ -23733,6 +24725,22 @@
       "status": "ok_empty",
       "title": "黑子的篮球 Winter Cup总集篇 ～朝着泪水的前方～",
       "year": "2016"
+    },
+    "815f09d71a8b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/金蚕往事 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "金蚕往事",
+      "year": "2024"
     },
     "816fd9228984": {
       "added": 0,
@@ -24253,6 +25261,22 @@
       "status": "ok_empty",
       "title": "HEROES：战斗盘传说",
       "year": "2015"
+    },
+    "845f4865b318": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/元尊 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "元尊",
+      "year": "2024"
     },
     "8465d325f49b": {
       "added": 0,
@@ -26068,6 +27092,22 @@
       "title": "男孩和世界",
       "year": "2014"
     },
+    "8dca65476111": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/百炼飞升录二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "百炼飞升录二季",
+      "year": "2024"
+    },
     "8dd488bb1b22": {
       "added": 0,
       "attempts": 0,
@@ -26320,6 +27360,22 @@
       "title": "恋するシロクマ 15話（仮）",
       "year": "2020"
     },
+    "8ec8ceaeed8b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/猪猪侠之恐龙日记 7 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "猪猪侠之恐龙日记 7",
+      "year": "2024"
+    },
     "8ef02c7c5b8c": {
       "added": 0,
       "attempts": 0,
@@ -26376,6 +27432,22 @@
       "status": "ok_empty",
       "title": "哆啦A梦：新·大雄的大魔境~贝可与5人探险队~",
       "year": "2014"
+    },
+    "8f3dfc377e0f": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/影之诗F 方舟篇 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "影之诗F 方舟篇",
+      "year": "2024"
     },
     "8f6e954bdab0": {
       "added": 0,
@@ -26898,6 +27970,23 @@
       "title": "算法少女",
       "year": "2016"
     },
+    "92c323d37126": {
+      "added": 0,
+      "attempts": 1,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798865207,
+      "path": "动漫/2024年-夏季番/Me & Winnie the Pooh Season 2 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "dmhy: HTTP 400",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "我和小熊维尼第二季",
+      "year": "2024"
+    },
     "92d2ea17fb84": {
       "added": 0,
       "attempts": 0,
@@ -27262,6 +28351,22 @@
       "title": "机动警察 EZY 第三章",
       "year": "2027"
     },
+    "93f547d91924": {
+      "added": 42,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 21,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/神武天尊 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "神武天尊",
+      "year": "2024"
+    },
     "93fa7bb319cc": {
       "added": 0,
       "attempts": 0,
@@ -27275,6 +28380,22 @@
       "status": "ok_empty",
       "title": "三星银河11人",
       "year": "2014"
+    },
+    "942506e20ec8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/天影 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "天影",
+      "year": "2024"
     },
     "942cb533a3a5": {
       "added": 0,
@@ -27895,6 +29016,22 @@
       "status": "ok_empty",
       "title": "首席御灵师 第二季",
       "year": "2021"
+    },
+    "97a4438cada5": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/JOCHUM (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "乔库姆",
+      "year": "2024"
     },
     "97c4420fe633": {
       "added": 0,
@@ -29188,6 +30325,22 @@
       "title": "剧场版 高达Reconguista in G I 去吧！核心战机",
       "year": "2019"
     },
+    "9e97f36fdc90": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/篮球旋风 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "篮球旋风 第二季",
+      "year": "2024"
+    },
     "9ea2e26ecb95": {
       "added": 0,
       "attempts": 0,
@@ -29215,6 +30368,22 @@
       "status": "ok_empty",
       "title": "飞出个未来 第7季",
       "year": "2012"
+    },
+    "9ec923249093": {
+      "added": 29,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 16,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/长生界 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "长生界",
+      "year": "2024"
     },
     "9ed510bff11b": {
       "added": 0,
@@ -29439,6 +30608,22 @@
       "status": "ok_empty",
       "title": "【粪曲奇☆】灵梦和魔理沙的巧克力咀嚼☆喂食挑战",
       "year": "2016"
+    },
+    "9fb5dc83e5a0": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/散修之王 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "散修之王",
+      "year": "2024"
     },
     "9fb8d1c0f3b5": {
       "added": 0,
@@ -30258,6 +31443,22 @@
       "title": "功夫熊猫3",
       "year": "2016"
     },
+    "a38fea0a312c": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/斗破苍穹 年番3 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "斗破苍穹 年番3",
+      "year": "2024"
+    },
     "a3964b7f9400": {
       "added": 0,
       "attempts": 0,
@@ -30738,6 +31939,22 @@
       "title": "蓝猫龙骑团之炫迪传奇",
       "year": "2011"
     },
+    "a6bc74ea142b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/SuperKitties_ Su-Purr Charged (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "SuperKitties_ Su-Purr 充电",
+      "year": "2024"
+    },
     "a6cbb80a7959": {
       "added": 0,
       "attempts": 0,
@@ -30990,6 +32207,22 @@
       "status": "partial",
       "title": "星游记",
       "year": "2011"
+    },
+    "a81ea4f790e8": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/차징 탑스피너 BX (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "充电上旋机 BX",
+      "year": "2024"
     },
     "a828d0246b57": {
       "added": 0,
@@ -31890,6 +33123,22 @@
       "status": "ok_empty",
       "title": "龙与魔女",
       "year": "2020"
+    },
+    "ac14adfff82b": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/迷你！怪兽8号 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "迷你！怪兽8号",
+      "year": "2024"
     },
     "ac3d5eb34bd6": {
       "added": 0,
@@ -32901,6 +34150,22 @@
       "title": "乔西的虎与鱼",
       "year": "2020"
     },
+    "b1f25add34ea": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/UP！共创剧场 十万个冷笑话篇 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "UP！共创剧场 十万个冷笑话篇",
+      "year": "2024"
+    },
     "b1f7d75d2bee": {
       "added": 0,
       "attempts": 0,
@@ -33181,6 +34446,22 @@
       "status": "ok_empty",
       "title": "牧野传奇",
       "year": "2017"
+    },
+    "b4675a710826": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/蜘蛛侠与他的神奇朋友们 第三季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "蜘蛛侠与他的神奇朋友们 第三季",
+      "year": "2024"
     },
     "b48532fb723a": {
       "added": 0,
@@ -33477,6 +34758,22 @@
       "status": "ok_empty",
       "title": "鬼灭之刃 初高一体!!鬼灭学园物语",
       "year": "2021"
+    },
+    "b5dae73bcfcf": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/ぬいストーリー2 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "玩偶总动员2",
+      "year": "2024"
     },
     "b60e3cbee08f": {
       "added": 0,
@@ -34138,6 +35435,23 @@
       "title": "超级短篇漫画",
       "year": "2015"
     },
+    "b896432bfa64": {
+      "added": 0,
+      "attempts": 1,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798865207,
+      "path": "动漫/2024年-冬季番/隐世宗门掌教 (2024)",
+      "source_errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "隐世宗门掌教",
+      "year": "2024"
+    },
     "b89e75f36c51": {
       "added": 0,
       "attempts": 0,
@@ -34251,6 +35565,22 @@
       "title": "WAVE!!～サーフィンやっぺ!!～ 第二章",
       "year": "2020"
     },
+    "b91a3f7a2e41": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/小哥斯拉的逆袭 续篇 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "小哥斯拉的逆袭 续篇",
+      "year": "2024"
+    },
     "b93c770b0157": {
       "added": 0,
       "attempts": 0,
@@ -34362,6 +35692,22 @@
       "status": "ok_empty",
       "title": "最终幻想15 王者之剑",
       "year": "2016"
+    },
+    "b9d1321dc7f3": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/おじゃる丸 第27シリーズ (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "おじゃる丸 第27シリーズ",
+      "year": "2024"
     },
     "b9de9c10795d": {
       "added": 0,
@@ -36322,6 +37668,22 @@
       "title": "指头的故事",
       "year": "2013"
     },
+    "c3ecbd459d6d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/怪物高中：新世代 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "怪物高中：新世代 第二季",
+      "year": "2024"
+    },
     "c40495e85293": {
       "added": 0,
       "attempts": 0,
@@ -36363,6 +37725,20 @@
       "status": "ok_empty",
       "title": "天下第几",
       "year": "2016"
+    },
+    "c4279b8beacf": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 0,
+      "path": "动漫/2027年-夏季番/黄金神威 最终章 暴走列車編 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "黄金神威 最终章 暴走列車編",
+      "year": "2027"
     },
     "c43eb009c0c9": {
       "added": 0,
@@ -36477,6 +37853,22 @@
       "title": "倒不了的塔 第二季",
       "year": "2014"
     },
+    "c4f7fbd68687": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/传奇少年刘伯温 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "传奇少年刘伯温",
+      "year": "2024"
+    },
     "c539504c239f": {
       "added": 0,
       "attempts": 0,
@@ -36588,6 +37980,22 @@
       "status": "ok_empty",
       "title": "忍者乱太郎 20期",
       "year": "2012"
+    },
+    "c5f3f4c160bc": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/诛仙 第二季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "诛仙 第二季",
+      "year": "2024"
     },
     "c60b26bb2197": {
       "added": 0,
@@ -37953,6 +39361,22 @@
       "title": "昭和物语 剧场版",
       "year": "2011"
     },
+    "ce4219a26baa": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/战神联盟 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "战神联盟",
+      "year": "2024"
+    },
     "ce62065e2bd3": {
       "added": 0,
       "attempts": 0,
@@ -38430,6 +39854,22 @@
       "status": "ok_empty",
       "title": "那年那兔那些事儿——风雨百年",
       "year": "2021"
+    },
+    "d09e3f9f94f1": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/人与自然 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "人与自然",
+      "year": "2024"
     },
     "d0c1b4fa75c4": {
       "added": 0,
@@ -40579,6 +42019,22 @@
       "title": "三名工人",
       "year": "2011"
     },
+    "da916f3cfe01": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/少女革命計画 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "少女革命計画",
+      "year": "2024"
+    },
     "dac2aa16a18e": {
       "added": 0,
       "attempts": 0,
@@ -41071,6 +42527,22 @@
       "title": "变身！偶像公主 Norisuta版",
       "year": "2011"
     },
+    "dd52cf4f0b60": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-秋季番/どこでもマキバオー (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "随时随地热斗小马",
+      "year": "2024"
+    },
     "dd566bbf212a": {
       "added": 0,
       "attempts": 0,
@@ -41239,6 +42711,22 @@
       "status": "ok_empty",
       "title": "阿U 第一季",
       "year": "2012"
+    },
+    "ddf04bfda429": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/猪猪侠之恐龙日记 8 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "猪猪侠之恐龙日记 8",
+      "year": "2024"
     },
     "de07f4272e9b": {
       "added": 0,
@@ -41716,6 +43204,22 @@
       "title": "昆虫物语",
       "year": "2018"
     },
+    "e0d6b7af2525": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/我，修仙界的公敌 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "我，修仙界的公敌",
+      "year": "2024"
+    },
     "e0d744aa75f7": {
       "added": 0,
       "attempts": 0,
@@ -41884,6 +43388,22 @@
       "title": "奥兹国的桃乐西",
       "year": "2014"
     },
+    "e182e94b7051": {
+      "added": 28,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 28,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/进化先锋 改变世界 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "进化先锋 改变世界",
+      "year": "2024"
+    },
     "e18d6ad836b9": {
       "added": 94,
       "attempts": 0,
@@ -41968,6 +43488,22 @@
       "status": "ok_empty",
       "title": "外星人狙击战",
       "year": "2017"
+    },
+    "e20c0c79225a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-夏季番/叶罗丽时间雨 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "叶罗丽时间雨",
+      "year": "2024"
     },
     "e20c4ac0aa5e": {
       "added": 0,
@@ -42534,6 +44070,22 @@
       "title": "辛普森一家大改造_荷马版",
       "year": "2026"
     },
+    "e5819db52256": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/万古狂帝 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "万古狂帝",
+      "year": "2024"
+    },
     "e582b2144cbe": {
       "added": 0,
       "attempts": 0,
@@ -42955,6 +44507,22 @@
       "title": "兔子帮之机械师联盟",
       "year": "2017"
     },
+    "e7d670f978b2": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/夜樱家的迷你作战 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "夜樱家的迷你作战",
+      "year": "2024"
+    },
     "e7d7d536de1b": {
       "added": 0,
       "attempts": 0,
@@ -43221,6 +44789,22 @@
       "status": "ok_empty",
       "title": "最强战士之迷你特工队",
       "year": "2014"
+    },
+    "e944cf88af2a": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/太古星神诀 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "太古星神诀",
+      "year": "2024"
     },
     "e94bf390628f": {
       "added": 0,
@@ -45038,6 +46622,20 @@
       "title": "KING OF PRISM -Shiny Seven Stars- Ⅲ 玲央×优×亚历",
       "year": "2019"
     },
+    "f2d0bef260c3": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "exempt": "no_episodes",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 0,
+      "path": "动漫/2027年-冬季番/羊羊与灰太狼之风卷围城 (2027)",
+      "source_errors": [],
+      "status": "ok_empty",
+      "title": "羊羊与灰太狼之风卷围城",
+      "year": "2027"
+    },
     "f31105ca7916": {
       "added": 0,
       "attempts": 0,
@@ -45515,6 +47113,22 @@
       "status": "ok_empty",
       "title": "讣告：一个沉重的开始",
       "year": "2016"
+    },
+    "f4ec5053195d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/小公交车太友 第七季 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "小公交车太友 第七季",
+      "year": "2024"
     },
     "f4fe736fc036": {
       "added": 0,
@@ -46346,6 +47960,22 @@
       "title": "奇特的故事",
       "year": "2013"
     },
+    "f983a1625413": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-春季番/铠兽超人2超次元战队 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "铠兽超人2超次元战队",
+      "year": "2024"
+    },
     "f986fb43075a": {
       "added": 0,
       "attempts": 0,
@@ -46430,6 +48060,22 @@
       "status": "ok_empty",
       "title": "Princess Principal Crown Handler 第2章",
       "year": "2021"
+    },
+    "f9f616d6a1d6": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T02:46:47Z",
+      "next_retry_at": 1798858607,
+      "path": "动漫/2024年-冬季番/Mickey Mouse Funhouse Season 3 (2024)",
+      "source_errors": [
+        "bilibili: skipped_cooldown",
+        "mikan_cn: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "米奇老鼠乐园第 3 季",
+      "year": "2024"
     },
     "f9f84ea96db5": {
       "added": 0,
