@@ -81,6 +81,7 @@ class WorkflowTests(unittest.TestCase):
         text = (WORKFLOWS / "source-backfill.yml").read_text(encoding="utf-8")
         self.assertIn("submodules: recursive", text)
         self.assertIn("tools/run_source_backfill.py", text)
+        self.assertIn("test_backfill_images", text)
         self.assertIn("test_source_backfill", text)
         self.assertNotIn("META_SYNC_TOKEN", text)
         self.assertNotIn("issues: write", text)
