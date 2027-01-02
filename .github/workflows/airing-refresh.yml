@@ -1,0 +1,40 @@
+name: Airing metadata refresh
+
+on:
+  schedule:
+    - cron: '11,41 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metadata-collaboration-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      ANIFIN_SOURCE_RETRY_HOURS: '6'
+      ANIFIN_SOURCES_WORKERS: '6'
+      ANIFIN_AIRING_FILE: 'airing.json'
+    steps:
+      - name: Checkout (with year repositories)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          submodules: recursive
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh airing metadata across year repositories
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/run_metadata_sync.py --mode airing --apply

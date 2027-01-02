@@ -1,0 +1,101 @@
+[
+ {
+  "card": "c_tz6qks",
+  "related_card": "c_53aizn",
+  "date": "2027-01-01",
+  "ground_truth": [
+   {
+    "bangumi_id": 400602,
+    "title": "葬送的芙莉莲",
+    "title_cn": "葬送的芙莉莲",
+    "date": "2023-09-29",
+    "eps": 28,
+    "platform": "TV",
+    "work_id": "ddb303a13f9f",
+    "season_number": 1,
+    "series_id": "tmdb:209867",
+    "tmdb": "209867",
+    "tmdb_page": "209867|1 eps 1-28",
+    "catalog_episodes": 28,
+    "verdict": "correct"
+   },
+   {
+    "bangumi_id": 459283,
+    "title": "葬送のフリーレン ～●●の魔法～",
+    "title_cn": "葬送的芙莉莲 ～●●的魔法～",
+    "date": "2023-10-11",
+    "eps": 11,
+    "platform": "WEB",
+    "work_id": "4c1ad4c4b15e",
+    "season_number": 0,
+    "series_id": "",
+    "tmdb": "",
+    "tmdb_page": "none (bangumi_tmdb only has invalid 209867 season 0 specials rules)",
+    "catalog_episodes": 11,
+    "verdict": "fixed: removed wrong tmdb 209867 / tmdb:209867 from catalog and tvshow.nfo"
+   },
+   {
+    "bangumi_id": 515759,
+    "title": "葬送のフリーレン 第2期",
+    "title_cn": "葬送的芙莉莲 第二季",
+    "date": "2026-01-16",
+    "eps": 10,
+    "platform": "TV",
+    "work_id": "086007e43bc5",
+    "season_number": 2,
+    "series_id": "tmdb:209867",
+    "tmdb": "209867",
+    "tmdb_page": "209867|1 eps 29-38 (209867|2 eps=[])",
+    "catalog_episodes": 10,
+    "verdict": "fixed: 10 episode names/plots/ratings replaced with TMDB 209867|1 eps 29-38 (Bangumi 515759)"
+   },
+   {
+    "bangumi_id": 549563,
+    "title": "葬送のフリーレン ～●●の魔法～2期",
+    "title_cn": "葬送的芙莉莲 ～●●的魔法～2期",
+    "date": "2025-04-02",
+    "eps": 11,
+    "platform": "WEB",
+    "work_id": "4c030d8d3eab",
+    "season_number": 2,
+    "series_id": "",
+    "tmdb": "",
+    "tmdb_page": "none",
+    "catalog_episodes": 11,
+    "verdict": "fixed: aligned Season 01 dir/NFO to catalog season 2 (Season 02, S02E01-11); titles/airdates already matched Bangumi"
+   },
+   {
+    "bangumi_id": 638133,
+    "title": "葬送のフリーレン 第3期【黄金郷編】",
+    "title_cn": "葬送的芙莉莲 第三季 黄金乡篇",
+    "date": null,
+    "eps": 0,
+    "platform": "TV",
+    "work_id": "",
+    "season_number": 3,
+    "series_id": "",
+    "tmdb": "",
+    "tmdb_page": "none",
+    "catalog_episodes": 0,
+    "verdict": "not aired, correctly absent from catalog"
+   }
+  ],
+  "removed_bogus_work": {
+   "work_id": "0e14376cf142",
+   "title": "葬送的芙莉莲 ～●●的魔法～ 第一季",
+   "catalog_episodes_before": 6,
+   "episode_names_before": ["第1集", "第2集", "第3集", "第4集", "第5集", "第6集"],
+   "structural_season_before": 3,
+   "season_number_before": 1,
+   "series_id_before": "",
+   "tmdb_before": "",
+   "reason": "No corresponding Bangumi subject exists for a 2026 '～●●的魔法～ 第一季'. Its translated plot is Bangumi 459283 (2023, 11 eps, ep1 考えていることを言ってしまう魔法 / 说出内心想法的魔法), and its .sources.json entries point to main-series BDRip releases. The 6 placeholder episodes and Season 03 directory were spurious duplicates; 2026 winter mini-anime episodes belong to Bangumi 549563 (eps 7-11, already in 4c030d8d3eab). Removed catalog entry and 26 bogus metadata sidecar files in the isolated metadata worktree only; production DB/libraries/files untouched."
+  },
+  "sources": [
+   "https://api.bgm.tv/v0/subjects/400602,459283,515759,549563,638133",
+   "https://api.bgm.tv/v0/episodes?subject_id=...&limit=100",
+   "tmdb_pages.jsonl key=209867|1 (eps 1-38) and 209867|2 (eps=[])",
+   "tmdb_ids.json / bangumi_tmdb.json"
+  ]
+ }
+]

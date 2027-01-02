@@ -1,0 +1,113 @@
+name: Metadata CI
+
+on:
+  push:
+    paths:
+      - '.github/workflows/**'
+      - 'tools/**'
+      - 'meta/**'
+      - '动漫/**'
+      - '电影/**'
+      - '电视剧/**'
+      - 'provenance/metadata-health-baseline.json'
+      - 'provenance/metadata-health-allowlist.json'
+      - 'provenance/metadata-quality-baseline.json'
+      - 'airing.json'
+      - 'tests/**'
+      - 'automation/test_workflows.py'
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+      - 'tools/**'
+      - 'meta/**'
+      - '动漫/**'
+      - '电影/**'
+      - '电视剧/**'
+      - 'provenance/metadata-health-baseline.json'
+      - 'provenance/metadata-health-allowlist.json'
+      - 'provenance/metadata-quality-baseline.json'
+      - 'airing.json'
+      - 'tests/**'
+      - 'automation/test_workflows.py'
+  schedule:
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+    inputs:
+      health:
+        description: '输出完整元数据健康度清单（含基线已知项）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CI_LOG_FILE: metadata-ci.log
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test CI checks
+        shell: bash
+        run: python -m unittest tests/test_ci_checks.py tests/test_audit_metadata.py automation/test_workflows.py tests/test_apply_outbox.py tests/test_rollout_apply_outbox.py -q
+      - name: Check metadata repositories
+        shell: bash
+        env:
+          HEALTH_REPORT: ${{ inputs.health }}
+        run: |
+          set -o pipefail
+          args=(root --changed-only)
+          if [[ "${HEALTH_REPORT:-false}" == "true" ]]; then
+            args+=(--health-report)
+          fi
+          python tools/ci_checks.py "${args[@]}" 2>&1 | tee -a "$CI_LOG_FILE"
+      - name: Write metadata health summary
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "$CI_LOG_FILE" ]]; then
+            {
+              echo "### Metadata health"
+              grep '^metadata health:' "$CI_LOG_FILE" | head -n 120 || true
+              echo "### Top metadata health findings"
+              grep '^metadata health top:' "$CI_LOG_FILE" | head -n 20 || true
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Check submodule gitlinks
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            while IFS= read -r path; do
+              [[ "$path" == meta/* ]] || continue
+              year="${path#meta/}"
+              [[ "$year" =~ ^[0-9]{4}$ ]] || continue
+              head="$(git -C "$path" rev-parse HEAD 2>/dev/null || true)"
+              remote="$(git -C "$path" ls-remote origin refs/heads/main | awk 'NR==1 {print $1}')"
+              [[ -n "$head" && -n "$remote" ]] || { echo "::warning::无法验证 submodule $path 的 main commit"; continue; }
+              [[ "$head" == "$remote" ]] || echo "::error::meta/$year gitlink $head 与年度仓 main $remote 不一致"
+              media_sha="$(git -C "$path" ls-tree HEAD media | awk '$1=="160000" {print $3}')"
+              if [[ -z "$media_sha" ]]; then
+                echo "::warning::meta/$year/media 不是有效的 media submodule gitlink"
+              elif ! gh api "repos/${GITHUB_REPOSITORY_OWNER}/anifin-media-${year}/commits/${media_sha}" >/dev/null 2>&1; then
+                echo "::warning::meta/$year/media gitlink $media_sha 在远端 media 仓库中无法验证"
+              fi
+            done < <(git submodule foreach --quiet 'printf "%s\n" "$displaypath"')
+          } 2>&1 | tee -a "$CI_LOG_FILE"
+      - name: Make error annotations fail the job
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "$CI_LOG_FILE" ]] && grep -q '::error::' "$CI_LOG_FILE"; then
+            exit 1
+          fi

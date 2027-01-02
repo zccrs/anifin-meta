@@ -1,0 +1,48 @@
+{
+ "generated_at": "2026-12-21T23:10:23+0800",
+ "media_index": {
+  "source": "git.gay/itsmechinmoy/anilili-media-index (pommieyewear/media-index mirror)",
+  "commit": "277d6bc31d80aa5849e34cdf3e5ffc06a90def22",
+  "license": "MIT No Attribution (LICENSE)",
+  "sync_status": {
+   "source": "anilist+tmdb",
+   "generator": "scripts/konoha_build.py",
+   "last_updated": "2026-12-20T10:58:59.384467Z"
+  },
+  "files": {
+   "index.json": {
+    "sha256": "670a8d6a5a7401bd9b7ba91ad442f538a2bd956a18b35601e1660fe93827d6da",
+    "size": 7039444
+   },
+   "id-map.json": {
+    "sha256": "161ddc591b9da434a307ca93f585103f688f047d205090ac01c12d56547fcd0c",
+    "size": 4603976
+   },
+   "stats.json": {
+    "sha256": "36dbea9b5e739a27bde0b5e0fa726ad8b4c66ad59318abd36e4ab3acdf5dc2d2",
+    "size": 258
+   },
+   "sync-status.json": {
+    "sha256": "95cc338ac0bc70bf39ccbcc7d209c9dee083440070e8d3b65389f6ab1fa99e2e",
+    "size": 108
+   }
+  }
+ },
+ "bangumi_tmdb": {
+  "source": "github.com/open-ani/bangumi-tmdb",
+  "commit": "ad07d788029d45fab7fb6dc34e8cd79a25245587",
+  "license": "scripts MIT; mappings CC BY 4.0 (LICENSE-DATA)",
+  "subject_files": 20416,
+  "readme_counts": {
+   "mapped_subjects": 20416,
+   "episode_mappings": 212870,
+   "episodes_with_tmdb_image": 147421
+  }
+ },
+ "import_results": {
+  "media_index_works_matched": 1073,
+  "plots_filled_translated": 470,
+  "season_ratings_from_anilist": 27,
+  "rating_rule": "only provider score; no episode averages"
+ }
+}

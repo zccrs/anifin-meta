@@ -1,0 +1,30 @@
+name: Align metadata gitlinks
+
+on:
+  schedule:
+    - cron: '53 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: align-metadata-gitlinks
+  cancel-in-progress: false
+
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Align metadata gitlinks to annual main tips
+        shell: bash
+        run: python3 tools/align_year_gitlinks.py

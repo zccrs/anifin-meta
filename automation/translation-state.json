@@ -1,0 +1,13 @@
+{
+  "upstream": {
+    "base": "https://opencode.ai/inference/openai/v1",
+    "disabled_until": 1798907240,
+    "error": "upstream HTTP 429",
+    "error_message": "Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit",
+    "error_type": "FreeUsageLimitError",
+    "model": "hy4-flash-free",
+    "retry_after": 3643,
+    "status": 429,
+    "updated_at": "2027-01-02T15:26:37Z"
+  }
+}

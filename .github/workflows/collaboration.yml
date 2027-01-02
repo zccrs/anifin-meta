@@ -1,0 +1,187 @@
+name: Metadata collaboration
+
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅演练，不提交元数据'
+        type: boolean
+        default: true
+      bangumi_periods:
+        description: '指定历史季度（逗号分隔，如 2015:1,2015:2；留空则按默认当前窗口）'
+        type: string
+        default: ''
+      only_year:
+        description: '仅更新指定年份仓库（逗号分隔，如 2015；留空则不限制）'
+        type: string
+        default: ''
+      push_root:
+        description: '是否推送根仓库到 master（历史补齐建议设为 false）'
+        type: boolean
+        default: true
+      backfill_year:
+        description: '仅对指定年份执行未翻译条目补译并推送该年仓库（如 2015；留空则走常规同步）'
+        type: string
+        default: ''
+      backfill_bilibili_year:
+        description: '仅对指定年度仓库回填 B 站来源（2017/2018/2019/2020/2021/2027）'
+        type: string
+        default: ''
+      bangumi_tag:
+        description: '仅导入含指定 Bangumi 标签的作品（如 欧美；留空不限制）'
+        type: string
+        default: ''
+      bangumi_platforms:
+        description: '仅导入指定平台（逗号分隔，如 TV,WEB；留空沿用 TV/WEB/剧场版）'
+        type: string
+        default: ''
+      bangumi_only:
+        description: '仅运行 Bangumi 同步（用于按年限/地区补齐缺失作品）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metadata-collaboration-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bootstrap-next-year:
+    needs: sync
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.backfill_year == '' && inputs.backfill_bilibili_year == '' && inputs.bangumi_tag == '' && inputs.bangumi_platforms == '' && inputs.bangumi_only != true)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify next annual repositories exist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/bootstrap_year.py
+
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      AI_API_BASE: ${{ vars.AI_API_BASE }}
+      AI_API_KEY: ${{ secrets.AI_API_KEY }}
+      AI_MODEL: ${{ vars.AI_MODEL }}
+      DANMAKU_FEED_URL: ${{ secrets.DANMAKU_FEED_URL }}
+      DANMAKU_FEED_TOKEN: ${{ secrets.DANMAKU_FEED_TOKEN }}
+      BILIBILI_COOKIES: ${{ secrets.BILIBILI_COOKIES }}
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Checkout (with year repositories)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          submodules: recursive
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install image dependency
+        run: python -m pip install --disable-pip-version-check pillow==11.3.0
+
+      - name: Test synchronizer
+        run: python -m unittest discover -s automation -p 'test_*.py' -v
+
+      - name: Sync metadata across year repositories
+        shell: bash
+        env:
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_BANGUMI_PERIODS: ${{ inputs.bangumi_periods }}
+          INPUT_ONLY_YEAR: ${{ inputs.only_year }}
+          INPUT_PUSH_ROOT: ${{ inputs.push_root }}
+          INPUT_BACKFILL_YEAR: ${{ inputs.backfill_year }}
+          INPUT_BACKFILL_BILIBILI_YEAR: ${{ inputs.backfill_bilibili_year }}
+          INPUT_BANGUMI_TAG: ${{ inputs.bangumi_tag }}
+          INPUT_BANGUMI_PLATFORMS: ${{ inputs.bangumi_platforms }}
+          INPUT_BANGUMI_ONLY: ${{ inputs.bangumi_only }}
+        run: |
+          set -euo pipefail
+          git config --global user.name "anifin-sync"
+          git config --global user.email "anifin-sync@users.noreply.github.com"
+          if [[ -n "${INPUT_BACKFILL_BILIBILI_YEAR}" ]]; then
+            year="${INPUT_BACKFILL_BILIBILI_YEAR}"
+            [[ "${year}" =~ ^(2017|2018|2019|2020|2021|2027)$ ]] || {
+              echo "unsupported Bilibili backfill year: ${year}" >&2
+              exit 2
+            }
+            meta_dir="meta/${year}"
+            git -C "${meta_dir}" fetch -q origin main
+            base="$(git -C "${meta_dir}" rev-parse FETCH_HEAD)"
+            git -C "${meta_dir}" checkout -q -B main "${base}"
+            python3 automation/backfill_bilibili_sources.py --root "${meta_dir}" --workers 2 --apply
+            git -C "${meta_dir}" add -A
+            if git -C "${meta_dir}" diff --cached --quiet; then
+              echo "no Bilibili candidates added for ${year}"
+              exit 0
+            fi
+            git -C "${meta_dir}" commit -q -m "feat(sources): backfill Bilibili sources for ${year}"
+            rm -rf /tmp/outbox && mkdir -p /tmp/outbox
+            python3 tools/outbox.py stage --repo "anifin-meta-${year}" --dir "${meta_dir}" \
+              --base "${base}" --outbox /tmp/outbox
+            python3 tools/outbox.py publish --root . --outbox /tmp/outbox \
+              --message "chore: publish Bilibili backfill outbox for ${year}"
+            exit 0
+          fi
+          if [[ -n "${INPUT_BACKFILL_YEAR}" ]]; then
+            bf_args=(--year "${INPUT_BACKFILL_YEAR}")
+            if [[ "${INPUT_DRY_RUN}" == "false" ]]; then
+              rm -rf /tmp/outbox && mkdir -p /tmp/outbox
+              bf_args+=(--apply --outbox-dir /tmp/outbox)
+            fi
+            python3 tools/backfill_untranslated.py "${bf_args[@]}"
+            if [[ "${INPUT_DRY_RUN}" == "false" && -n "$(ls -A /tmp/outbox 2>/dev/null)" ]]; then
+              python3 tools/outbox.py publish --root . --outbox /tmp/outbox \
+                --message "chore: publish backfill outbox for ${INPUT_BACKFILL_YEAR}"
+            fi
+            exit 0
+          fi
+          args=(--mode collaboration)
+          if [[ "${{ github.event_name }}" == "schedule" || "${INPUT_DRY_RUN}" == "false" ]]; then
+            args+=(--apply)
+          fi
+          if [[ "${INPUT_PUSH_ROOT}" == "false" ]]; then
+            args+=(--no-push-root)
+          fi
+          if [[ -n "${INPUT_BANGUMI_PERIODS}" ]]; then
+            IFS=',' read -ra periods <<< "${INPUT_BANGUMI_PERIODS}"
+            for p in "${periods[@]}"; do
+              p="${p//[[:space:]]/}"
+              [[ -n "$p" ]] && args+=(--bangumi-period "$p")
+            done
+          fi
+          if [[ -n "${INPUT_ONLY_YEAR}" ]]; then
+            IFS=',' read -ra years <<< "${INPUT_ONLY_YEAR}"
+            for y in "${years[@]}"; do
+              y="${y//[[:space:]]/}"
+              [[ -n "$y" ]] && args+=(--only-year "$y")
+            done
+          fi
+          if [[ -n "${INPUT_BANGUMI_TAG}" ]]; then
+            args+=(--bangumi-tag "${INPUT_BANGUMI_TAG}")
+          fi
+          if [[ -n "${INPUT_BANGUMI_PLATFORMS}" ]]; then
+            IFS=',' read -ra platforms <<< "${INPUT_BANGUMI_PLATFORMS}"
+            for p in "${platforms[@]}"; do
+              p="${p//[[:space:]]/}"
+              [[ -n "$p" ]] && args+=(--bangumi-platform "$p")
+            done
+          fi
+          if [[ "${INPUT_BANGUMI_ONLY}" == "true" ]]; then
+            args+=(--bangumi-only)
+          fi
+          python3 tools/run_metadata_sync.py "${args[@]}"

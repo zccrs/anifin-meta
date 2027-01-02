@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "note": "确认全网无源或暂不要求来源/封面的作品登记在此：键为 <year>/<work path>（也可用 path:<year>/<work path>），值为原因。命中后元数据健康度检查降级为 warning 并输出原因，不再计为 error。",
+  "works": {}
+}

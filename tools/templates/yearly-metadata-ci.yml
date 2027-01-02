@@ -1,0 +1,42 @@
+name: Metadata CI
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '37 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      CI_LOG_FILE: metadata-ci.log
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check metadata structure
+        shell: bash
+        run: |
+          set -o pipefail
+          {
+            curl -fsSL https://raw.githubusercontent.com/zccrs/anifin-meta/master/tools/ci_checks.py -o /tmp/ci_checks.py
+            python /tmp/ci_checks.py meta --changed-only
+          } 2>&1 | tee -a "$CI_LOG_FILE"
+      - name: Make error annotations fail the job
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "$CI_LOG_FILE" ]] && grep -q '::error::' "$CI_LOG_FILE"; then
+            exit 1
+          fi

@@ -1,0 +1,76 @@
+name: Full metadata audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 9 1 * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: full-metadata-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit every checked out year
+        run: python tools/audit_metadata.py --out metadata-audit.csv.gz
+      - name: Write audit summary
+        continue-on-error: true
+        run: |
+          python - <<'PY_SUMMARY'
+          import csv
+          import gzip
+          import os
+          from collections import defaultdict
+          from pathlib import Path
+
+          totals = defaultdict(int)
+          by_year = defaultdict(lambda: defaultdict(int))
+          with gzip.open(Path("metadata-audit.csv.gz"), "rt", encoding="utf-8-sig", newline="") as audit_file:
+              for row in csv.DictReader(audit_file):
+                  count = int(row.get("count") or 0)
+                  issue = row["issue"]
+                  year = row["year"]
+                  totals[issue] += count
+                  by_year[year][issue] += count
+
+          issues = sorted(totals)
+          lines = [
+              "## Full metadata audit",
+              "",
+              "Counts below are affected files or fields, summed from the audit CSV.",
+              "",
+              "### Totals by category",
+              "",
+              "| Category | Findings |",
+              "| --- | ---: |",
+          ]
+          lines.extend(f"| {issue} | {totals[issue]} |" for issue in issues)
+          lines.extend(["", "### Distribution by year", ""])
+          lines.append("| Year | " + " | ".join(issues) + " | Total |")
+          lines.append("| --- | " + " | ".join("---:" for _ in issues) + " | ---: |")
+          for year in sorted(by_year):
+              values = [by_year[year][issue] for issue in issues]
+              lines.append("| " + year + " | " + " | ".join(map(str, values)) + " | " + str(sum(values)) + " |")
+          lines.extend(["", "Source: `metadata-audit.csv.gz` artifact."])
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("\n".join(lines) + "\n")
+          PY_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metadata-audit-${{ github.run_id }}
+          path: metadata-audit.csv.gz
+          if-no-files-found: error
+          retention-days: 30
