@@ -37,6 +37,14 @@ def update_nfo_fields(nfo_path: Path, updates: dict[str, str]) -> bool:
     return changed
 
 
+def find_work_nfo(work_dir: Path) -> Path | None:
+    for name in ("tvshow.nfo", "movie.nfo"):
+        p = work_dir / name
+        if p.is_file():
+            return p
+    return None
+
+
 def find_episode_nfo(work_dir: Path, season: int, ep_num: int) -> Path | None:
     season_dir = work_dir / f"Season {season:02d}"
     if not season_dir.is_dir():
@@ -210,7 +218,8 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
                 w.pop("untranslated", None)
             cat_changed = True
         if apply and nfo_updates:
-            if update_nfo_fields(work_dir / "tvshow.nfo", nfo_updates):
+            nfo = find_work_nfo(work_dir)
+            if nfo and update_nfo_fields(nfo, nfo_updates):
                 stats["nfo_updated"] += 1
 
         if include_episodes:

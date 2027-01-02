@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import backfill_untranslated as BU
+import backfill_untranslated_agy as BUA
 
 
 class Translator:
@@ -56,6 +57,44 @@ class TranslationBackfillTests(unittest.TestCase):
             self.assertEqual(stats["selected_works"][0]["year"], "2024")
             self.assertEqual(api.calls, ["partial name", "still pending"])
             self.assertNotIn("outside-year-must-not-translate", api.calls)
+
+    def test_movie_nfo_and_batched_mode(self):
+        class FakeBatchTranslator:
+            def __init__(self):
+                self.batches = []
+
+            def translate_batch(self, items):
+                self.batches.append(items)
+                return {k: f"中文：{v}\r\n第二行" for k, v in items}
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            catalog = {"works": [
+                {"id": "m1", "year": "2027", "path": "movie",
+                 "title": "Movie Title", "plot": "Movie Plot",
+                 "untranslated": ["title", "plot"]},
+            ]}
+            (root / "catalog.json.gz").write_bytes(gzip.compress(
+                json.dumps(catalog).encode(), mtime=0))
+            movie_dir = root / "movie"
+            movie_dir.mkdir()
+            (movie_dir / "movie.nfo").write_text(
+                "<movie><title>Movie Title</title><plot>Movie Plot</plot></movie>",
+                encoding="utf-8")
+            tr = FakeBatchTranslator()
+            stats = BUA.backfill_year_batched(
+                root, tr, apply=True, include_episodes=False,
+                limit_works=0, batch_size=10, batch_chars=2000, max_batches=0)
+            self.assertEqual(stats["title_translated"], 1)
+            self.assertEqual(stats["plot_translated"], 1)
+            self.assertEqual(stats["nfo_updated"], 2)
+            self.assertEqual(stats["total_remaining"], 0)
+            nfo_text = (movie_dir / "movie.nfo").read_text(encoding="utf-8")
+            self.assertIn("<title>中文：Movie Title\n第二行</title>", nfo_text)
+            self.assertNotIn("\r", nfo_text)
+            self.assertEqual(
+                BUA.extract_json_object('```json\n{"a": "你好"}\n```'),
+                {"a": "你好"})
 
 
 class FakeAgy:
