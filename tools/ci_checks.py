@@ -1294,6 +1294,8 @@ class Checks:
                         actual = target.read_bytes()
                         if len(actual) != obj["size"]:
                             raise ValueError("size does not match media bytes")
+                        if int(target.stat().st_mtime) != obj["mtime"]:
+                            raise ValueError("mtime does not match media file")
                         if hashlib.sha256(actual).hexdigest() != obj["sha256"]:
                             raise ValueError("sha256 does not match media bytes")
                         if (target.stat().st_mode & 0o777) != obj["mode"]:

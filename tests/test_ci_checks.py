@@ -30,12 +30,20 @@ class RootLayoutChecksTest(unittest.TestCase):
             sidecar = root / "动漫" / "poster.jpg.anifin-stat"
             sidecar.parent.mkdir(parents=True)
             doc = {"path": "anifin-media-2024/动漫/poster.jpg", "size": len(payload),
-                   "mtime": 123, "mode": 420, "sha256": hashlib.sha256(payload).hexdigest()}
+                   "mtime": int(media.stat().st_mtime), "mode": 420,
+                   "sha256": hashlib.sha256(payload).hexdigest()}
             sidecar.write_text(json.dumps(doc), encoding="utf-8")
             checks = ci_checks.Checks(root)
             checks.run("media", changed_only=False)
             self.assertFalse(any("invalid stat JSON" in item for item in checks.errors))
 
+            doc["mtime"] += 10
+            sidecar.write_text(json.dumps(doc), encoding="utf-8")
+            checks = ci_checks.Checks(root)
+            checks.run("media", changed_only=False)
+            self.assertTrue(any("mtime does not match" in item for item in checks.errors))
+
+            doc["mtime"] = int(media.stat().st_mtime)
             doc["sha256"] = "0" * 64
             sidecar.write_text(json.dumps(doc), encoding="utf-8")
             checks = ci_checks.Checks(root)
@@ -57,7 +65,7 @@ class RootLayoutChecksTest(unittest.TestCase):
             self.assertTrue(any("mode does not match" in item for item in checks.errors))
 
             doc["mode"] = 420
-            doc["mtime"] = "123"
+            doc["mtime"] = "invalid"
             sidecar.write_text(json.dumps(doc), encoding="utf-8")
             checks = ci_checks.Checks(root)
             checks.run("media", changed_only=False)

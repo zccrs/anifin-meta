@@ -20,7 +20,7 @@ class ImageBackfillTests(unittest.TestCase):
             (season / "示例作品 - S01E01.nfo").write_text("<episodedetails/>", encoding="utf-8")
             other = root / "动漫/2023年-冬季番/其他作品 (2023)"
             other.mkdir(parents=True)
-            (other / "tvshow.nfo").write_text("<tvshow><bangumiid>9</bangumiid></tvshow>", encoding="utf-8")
+            (other / "tvshow.nfo").write_text("<tvshow><bangumiid>10</bangumiid></tvshow>", encoding="utf-8")
             catalog = {"works": [{"id": "w1", "year": "2024", "path": rel,
                                   "tmdb": "77", "seasons": [{"season": 1,
                                   "episodes": [{"ep": 1}]}]},
@@ -30,8 +30,10 @@ class ImageBackfillTests(unittest.TestCase):
             (root / "bangumi_tmdb.json").write_text(json.dumps({"9": {"targets": [
                 {"type": "tv", "id": "77", "season": 1}]}}), encoding="utf-8")
             jpeg = b"\xff\xd8\xff\xe0fixture"
+            requested = []
 
             def fake_get(url, headers=None, timeout=20):
+                requested.append(url)
                 if "/v0/subjects/9" in url:
                     return json.dumps({"images": {"large": "https://img.example/poster.jpg"}}).encode()
                 if "img.example" in url or "image.tmdb.org" in url:
@@ -41,10 +43,12 @@ class ImageBackfillTests(unittest.TestCase):
                 raise AssertionError(url)
 
             with patch.object(BI, "_get", side_effect=fake_get):
-                report = BI.run(root, limit=1, tmdb_key="test", request_delay=0,
+                report = BI.run(root, limit=5, tmdb_key="test", request_delay=0,
                                 only_years={"2024"}, now=1000)
-                again = BI.run(root, limit=1, tmdb_key="test", request_delay=0,
+                again = BI.run(root, limit=5, tmdb_key="test", request_delay=0,
                                only_years={"2024"}, now=1001)
+            self.assertEqual(report["selected"], 1)
+            self.assertFalse(any("/v0/subjects/10" in url for url in requested))
             self.assertEqual(report["poster_written"], 1)
             self.assertEqual(report["stills_written"], 1)
             self.assertEqual(again["selected"], 0)

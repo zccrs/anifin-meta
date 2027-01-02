@@ -27,7 +27,8 @@ class TranslationBackfillTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             catalog = {"works": [
-                {"id": "w23", "year": "2023", "path": "w23", "untranslated": ["plot"]},
+                {"id": "w23", "year": "2023", "path": "w23",
+                 "plot": "outside-year-must-not-translate", "untranslated": ["plot"]},
                 {"id": "w24", "year": "2024", "path": "w24", "seasons": [{
                     "season": 1, "episodes": [{"ep": 1, "name": "partial name",
                                                   "plot": "still pending",
@@ -52,6 +53,7 @@ class TranslationBackfillTests(unittest.TestCase):
             self.assertEqual(stats["ep_remaining"], 1)
             self.assertEqual(stats["selected_works"][0]["year"], "2024")
             self.assertEqual(api.calls, ["partial name", "still pending"])
+            self.assertNotIn("outside-year-must-not-translate", api.calls)
 
 
 if __name__ == "__main__":
