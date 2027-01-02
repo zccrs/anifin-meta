@@ -521,6 +521,7 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:动漫/2022年-秋季番/Gabby's Dollhouse Season 6 (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 736309 (Gabby's Dollhouse Season 6); retain this unresolved mapping in the allowlist.",
     "path:meta/2022/动漫/2022年-秋季番/Gabby's Dollhouse Season 6 (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 736309 (Gabby's Dollhouse Season 6); retain this unresolved mapping in the allowlist.",
     "爱说话的玩具屋": "No unique TMDB TV series ID is verified across these Bangumi season records; retain the shared unresolved mapping in the allowlist.",
+    "盖比的娃娃屋": "No unique TMDB TV series ID is verified across these Bangumi season records; retain the shared unresolved mapping in the allowlist.",
     "雷德利·琼斯": "No unique TMDB TV series ID is verified across these Bangumi season records; retain the shared unresolved mapping in the allowlist.",
     "百万吨级武藏": "No unique TMDB TV series ID is verified across these Bangumi season records; retain the shared unresolved mapping in the allowlist.",
     "path:动漫/2022年-冬季番/拯救拉米莉丝 (2022)/tvshow.nfo": "No unique TMDB TV series ID is verified for Bangumi 374961 (拯救拉米莉丝); retained as an unresolved mapping.",
@@ -963,6 +964,7 @@ SERIES_ID_MISSING_ALLOWLIST = {
     "path:meta/2024/动漫/2024年-秋季番/欢乐好声音：战栗 (2024)/tvshow.nfo": "No unique TMDB TV series ID is verified for this 2024 Bangumi work (欢乐好声音：战栗); retained as an explicitly unresolved mapping.",
     "寻梦泡泡岛": "No unique TMDB TV series ID is verified across the 2024 Bangumi season records; retain these as unresolved mappings.",
     "椰瓜巷": "No unique TMDB TV series ID is verified across the 2023–2024 Bangumi season records; retain these as unresolved mappings.",
+    "可可瓜大街": "No unique TMDB TV series ID is verified across the 2024 Bangumi season records; retain these as unresolved mappings.",
     "探险时光：支线任务": "Existing 第二季 (2026) lacks a verified series_id; new 第一季 maps to tmdb:256694; existing work retained untouched as an unresolved mapping.",
     "海绵宝宝": "Existing 第十八季 (2026) lacks a verified series_id; new 第十七季 maps to tmdb:387; existing work retained untouched as an unresolved mapping.",
 }
