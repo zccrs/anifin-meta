@@ -255,12 +255,12 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
                     if new_ep_untrans != ep_untrans:
                         if new_ep_untrans:
                             ep["untranslated"] = new_ep_untrans
-                            stats["ep_remaining"] += 1
+                            stats["ep_remaining"] += len(new_ep_untrans)
                         else:
                             ep.pop("untranslated", None)
                         cat_changed = True
                     else:
-                        stats["ep_remaining"] += 1
+                        stats["ep_remaining"] += len(ep_untrans)
                     if apply and ep_nfo_updates and str(ep.get("ep", "")).isdigit():
                         nfo = find_episode_nfo(work_dir, sn, int(ep["ep"]))
                         if nfo and update_nfo_fields(nfo, ep_nfo_updates):

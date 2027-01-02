@@ -345,14 +345,105 @@ class AgyAndFallbackTests(unittest.TestCase):
                     limit_works=0, batch_size=1, batch_chars=2000, max_batches=0)
                 self.assertTrue(translator.disabled)
                 self.assertEqual(run.call_count, 1)
+                self.assertEqual(stats["works_total"], 2)
+                self.assertEqual(stats["batches_done"], 1)
                 self.assertEqual(stats["batches_failed"], 1)
+                self.assertEqual(stats["failed"], 1)
                 self.assertEqual(stats["total_remaining"], 2)
                 self.assertTrue(any("TimeoutExpired" in note for note in stats["notes"]))
 
-    def test_legacy_batch_size_rejects_max_batches(self):
-        with self.assertRaises(SystemExit) as ctx:
-            BUA.main(["--year", "2022", "--batch-size", "1", "--max-batches", "2"])
-        self.assertEqual(ctx.exception.code, 2)
+    def test_translate_batch_invalid_json_returns_none_writes_note_and_caches_valid(self):
+        bad = SimpleNamespace(stdout="not json at all")
+        with patch("backfill_untranslated_agy.subprocess.run", return_value=bad):
+            tr = BUA.AgyTranslator("cheap-model", 5)
+            self.assertIsNone(tr.translate_batch([("w:0:title", "Hello")]))
+            self.assertFalse(tr.disabled)
+            self.assertTrue(any("invalid JSON" in note for note in tr.notes))
+
+        good = SimpleNamespace(stdout='{"w:0:title": "你好"}')
+        with patch("backfill_untranslated_agy.subprocess.run", return_value=good) as run:
+            tr = BUA.AgyTranslator("cheap-model", 5)
+            self.assertEqual(tr.translate_batch([("w:0:title", "Hello")]), {"w:0:title": "你好"})
+            self.assertEqual(tr._cache.get("Hello"), "你好")
+            self.assertEqual(tr.translate_field("Hello"), ("你好", False))
+            self.assertEqual(run.call_count, 1)
+
+    def test_batched_non_chinese_output_falls_back_per_field(self):
+        class NonChineseBatchTranslator:
+            def __init__(self, batch_return):
+                self.batch_return = batch_return
+                self.notes = []
+                self.disabled = False
+                self.single_calls = []
+
+            def translate_batch(self, items):
+                return self.batch_return
+
+            def translate_field(self, text):
+                self.single_calls.append(text)
+                return f"单条：{text}", False
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            catalog = {"works": [
+                {"id": "w1", "year": "2022", "path": "w1",
+                 "title": "Title A", "plot": "Plot A",
+                 "untranslated": ["title", "plot"]},
+            ]}
+            (root / "catalog.json.gz").write_bytes(gzip.compress(
+                json.dumps(catalog).encode(), mtime=0))
+            tr = NonChineseBatchTranslator({"w:0:title": "中文标题", "w:0:plot": "still English"})
+            stats = BUA.backfill_year_batched(
+                root, tr, apply=False, include_episodes=False,
+                limit_works=0, batch_size=10, batch_chars=2000, max_batches=0)
+            self.assertEqual(stats["works_total"], 1)
+            self.assertEqual(tr.single_calls, ["Plot A"])
+            self.assertEqual(stats["fallback_fields"], 1)
+            self.assertEqual(stats["failed"], 0)
+            self.assertEqual(stats["total_remaining"], 0)
+
+    def test_ep_remaining_counts_fields_consistently_in_legacy_and_batched(self):
+        class AlwaysPending:
+            notes = []
+            disabled = False
+
+            def translate_field(self, text):
+                return text, True
+
+            def translate_batch(self, items):
+                return {}
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            catalog = {"works": [
+                {"id": "w1", "year": "2022", "path": "w1",
+                 "seasons": [{"season": 1, "episodes": [
+                     {"ep": 1, "name": "Ep 1", "plot": "Ep 1 Plot",
+                      "untranslated": ["name", "plot"]},
+                 ]}]},
+            ]}
+            (root / "catalog.json.gz").write_bytes(gzip.compress(
+                json.dumps(catalog).encode(), mtime=0))
+            legacy = BU.backfill_year(root, AlwaysPending(), apply=False, include_episodes=True)
+            batched = BUA.backfill_year_batched(
+                root, AlwaysPending(), apply=False, include_episodes=True,
+                limit_works=0, batch_size=10, batch_chars=2000, max_batches=0)
+            self.assertEqual(legacy["ep_remaining"], 2)
+            self.assertEqual(batched["ep_remaining"], 2)
+            self.assertEqual(batched["ep_name_remaining"], 1)
+            self.assertEqual(batched["ep_plot_remaining"], 1)
+            self.assertEqual(batched["total_remaining"], 2)
+
+    def test_legacy_batch_size_rejects_max_batches_and_non_positive_batch_size(self):
+        for bad_args in (
+            ["--year", "2022", "--batch-size", "1", "--max-batches", "2"],
+            ["--year", "2022", "--batch-size", "0"],
+            ["--year", "2022", "--batch-size", "-1"],
+            ["--year", "2022", "--batch-chars", "0"],
+        ):
+            with self.assertRaises(SystemExit) as ctx:
+                BUA.main(bad_args)
+            self.assertEqual(ctx.exception.code, 2)
 
 
 if __name__ == "__main__":

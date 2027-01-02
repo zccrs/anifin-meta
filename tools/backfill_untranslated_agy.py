@@ -313,7 +313,17 @@ def main(argv=None):
                         help="only backfill work title/plot, skip episode fields")
     parser.add_argument("--apply", action="store_true", help="write translated catalog and NFO files")
     args = parser.parse_args(argv)
-    if args.batch_size <= 1 and args.max_batches > 0:
+    if args.batch_size < 1:
+        parser.error("--batch-size must be >= 1")
+    if args.batch_chars < 1:
+        parser.error("--batch-chars must be >= 1")
+    if args.max_batches < 0:
+        parser.error("--max-batches must be >= 0")
+    if args.limit_works < 0:
+        parser.error("--limit-works must be >= 0")
+    if args.timeout < 1:
+        parser.error("--timeout must be >= 1")
+    if args.batch_size == 1 and args.max_batches > 0:
         parser.error("--max-batches cannot be used with --batch-size 1 (legacy single-field mode)")
     repo = args.root.resolve() / "meta" / args.year
     if not (repo / "catalog.json.gz").is_file():
