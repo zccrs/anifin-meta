@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02T06:46:30Z",
+  "generated_at": "2027-01-02T08:47:09Z",
   "cycle": "2026-12",
   "catalog_digest": "sha256:70ef0c17f63ccb2b61c79f48c3927326ecf1e2cc061e219c8bd7231b16c0cfdb",
   "catalog": {
@@ -13,8 +13,8 @@
     "covered": 1,
     "exempt": 3099,
     "inspected": 3100,
-    "pending": 7399,
-    "blocked": 0,
+    "pending": 7398,
+    "blocked": 1,
     "ratio": 0.295266,
     "missing_count": 7399,
     "by_year": {
@@ -22,8 +22,8 @@
         "total": 1,
         "covered": 0,
         "exempt": 0,
-        "pending": 1,
-        "blocked": 0
+        "pending": 0,
+        "blocked": 1
       },
       "2011": {
         "total": 405,
@@ -148,23 +148,23 @@
     "cycle_rolled": false
   },
   "run": {
-    "selected": 100,
-    "attempted": 100,
+    "selected": 1,
+    "attempted": 1,
     "ok": 0,
-    "partial": 100,
+    "partial": 1,
     "error": 0,
     "not_started": 0,
-    "added_candidates": 4550,
-    "files_created": 1059,
+    "added_candidates": 0,
+    "files_created": 0,
     "files_updated": 0,
-    "works_with_new": 45,
-    "deferred_cooldown": 96
+    "works_with_new": 0,
+    "deferred_cooldown": 0
   },
   "sources": {
     "mikan_cn": {
-      "requests": 394,
-      "ok": 394,
-      "empty": 100,
+      "requests": 4,
+      "ok": 4,
+      "empty": 1,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -173,10 +173,10 @@
       "cooldown_until": ""
     },
     "dmhy": {
-      "requests": 182,
-      "ok": 177,
-      "empty": 53,
-      "errors": 5,
+      "requests": 2,
+      "ok": 2,
+      "empty": 1,
+      "errors": 0,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -184,9 +184,9 @@
       "cooldown_until": ""
     },
     "nyaa": {
-      "requests": 182,
-      "ok": 182,
-      "empty": 78,
+      "requests": 2,
+      "ok": 2,
+      "empty": 1,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -195,37 +195,37 @@
       "cooldown_until": ""
     },
     "anime_garden": {
-      "requests": 100,
-      "ok": 100,
-      "empty": 100,
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
       "errors": 0,
       "rate_limited": 0,
-      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
+      "disabled": false,
       "cooldown_until": ""
     },
     "anibt": {
-      "requests": 100,
-      "ok": 67,
-      "empty": 100,
-      "errors": 33,
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
       "rate_limited": 0,
-      "disabled": false,
       "skipped_cooldown": 0,
       "skipped_dead": 0,
+      "disabled": false,
       "cooldown_until": ""
     },
     "bilibili": {
-      "requests": 13,
-      "ok": 13,
+      "requests": 6,
+      "ok": 6,
       "empty": 0,
       "errors": 0,
       "rate_limited": 0,
       "disabled": true,
-      "skipped_cooldown": 99,
+      "skipped_cooldown": 1,
       "skipped_dead": 0,
-      "cooldown_until": "2027-01-02T07:16:30Z"
+      "cooldown_until": "2027-01-02T09:17:09Z"
     }
   },
   "retry_queue": [
@@ -1721,17 +1721,6 @@
       "attempts": 0,
       "next_retry_at": "2027-01-01T13:09:06Z",
       "errors": [
-        "bilibili: skipped_cooldown"
-      ]
-    },
-    {
-      "work_id": "a6b6ecb2af02",
-      "title": "快要坏掉的八音盒",
-      "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
-      "attempts": 2,
-      "next_retry_at": "2027-01-01T14:54:46Z",
-      "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown"
       ]
     },
@@ -4962,10 +4951,14 @@
     }
   ],
   "deferred_years": [
+    "2011",
     "2012",
     "2013",
+    "2014",
     "2015",
+    "2016",
     "2017",
+    "2018",
     "2019",
     "2020",
     "2021",
@@ -4983,7 +4976,7 @@
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "year": "2010",
       "status": "partial",
-      "attempts": 2,
+      "attempts": 3,
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
         "bilibili: skipped_cooldown"

@@ -14,7 +14,7 @@
       "enabled": true
     },
     "bilibili": {
-      "cooldown_until": 1798874190.9612367,
+      "cooldown_until": 1798881429.207246,
       "enabled": true
     },
     "dmhy": {
@@ -27,7 +27,7 @@
       "enabled": true
     }
   },
-  "updated_at": "2027-01-02T06:46:30Z",
+  "updated_at": "2027-01-02T08:47:09Z",
   "works": {
     "0000f80b7887": {
       "added": 0,
@@ -32962,11 +32962,11 @@
     },
     "a6b6ecb2af02": {
       "added": 0,
-      "attempts": 2,
+      "attempts": 3,
       "cycle": "2026-12",
       "files_written": 0,
-      "last_checked_at": "2027-01-01T02:54:46Z",
-      "next_retry_at": 1798815286,
+      "last_checked_at": "2027-01-02T08:47:09Z",
+      "next_retry_at": 1798966029,
       "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
       "source_errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
