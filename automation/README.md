@@ -147,8 +147,9 @@ Inside `Full source backfill`, a translation HTTP 429 with a long `Retry-After`
 (for example OpenCode's one-hour free-tier `FreeUsageLimitError`) is not
 retried inside the batch. The run records the provider error and
 `retry_after`, persists `automation/translation-state.json` with a cooldown,
-and exits translation quickly; later scheduled runs skip the exhausted endpoint
-until the cooldown expires. The run also tries `AI_FALLBACK_MODELS` and a
+and exits translation quickly; runs inside the cooldown window (for example
+manual dispatches or local runs) skip the exhausted endpoint, while the next
+scheduled run after expiry retries it. The run also tries `AI_FALLBACK_MODELS` and a
 separately configured `AI_FALLBACK_API_BASE`/`AI_FALLBACK_API_KEY`/
 `AI_FALLBACK_MODEL` before falling back to local `agy`. When neither an
 alternate backend nor local `agy` is available, pending fields keep their

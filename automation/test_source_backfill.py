@@ -1158,6 +1158,16 @@ class FakeAgyTranslator:
 
 
 class TranslationFallbackRunnerTests(unittest.TestCase):
+    def setUp(self):
+        patcher = mock.patch.dict("os.environ", {
+            "AI_FALLBACK_MODELS": "",
+            "AI_FALLBACK_API_BASE": "",
+            "AI_FALLBACK_API_KEY": "",
+            "AI_FALLBACK_MODEL": "",
+        })
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def _work_root(self, temp):
         root = Path(temp)
         catalog = {"works": [{
@@ -1374,6 +1384,61 @@ class TranslationFallbackRunnerTests(unittest.TestCase):
             self.assertEqual(report["status"], "completed_with_fallback")
             self.assertEqual(report["translated_by_alternate"], 1)
             self.assertEqual(report["title_translated"], 1)
+
+    def test_cooldown_is_ignored_when_primary_model_changes(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            state_path = root / RSB.TRANSLATION_STATE
+            state_path.parent.mkdir(parents=True, exist_ok=True)
+            state_path.write_text(json.dumps({"upstream": {
+                "disabled_until": 9999999999, "retry_after": 3600,
+                "model": "old-model", "base": "https://ai.example/v1"}}),
+                encoding="utf-8")
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "new-model",
+                    "AI_API_BASE": "https://ai.example/v1"}):
+                with mock.patch.object(
+                        RSB.BU.SB.API, "request",
+                        return_value=b'{"choices":[{"message":{"content":"\\u4e2d\\u6587"}}]}') as request:
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1000)
+            self.assertEqual(request.call_count, 1)
+            self.assertEqual(report["status"], "completed")
+            self.assertEqual(report["title_translated"], 1)
+            self.assertEqual(report["cooldown_until"], 0)
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            self.assertEqual(state["upstream"]["disabled_until"], 0)
+
+    def test_alternate_failure_notes_include_endpoint_identity(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            err = RSB.BU.SB.UpstreamError(
+                "upstream HTTP 429", status=429, retry_after=3600,
+                error_type="FreeUsageLimitError", error_message="Free usage limit reached")
+
+            def fake_request(self, url, data=None, headers=None, **kwargs):
+                raise err
+
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "primary-model",
+                    "AI_API_BASE": "https://primary.example/v1",
+                    "AI_FALLBACK_API_BASE": "https://fallback.example/v1",
+                    "AI_FALLBACK_API_KEY": "fk-test-123",
+                    "AI_FALLBACK_MODEL": "fallback-model"}):
+                with mock.patch.object(RSB.BU.SB.API, "request", fake_request):
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1000)
+            self.assertEqual(report["status"], "unavailable")
+            joined = "\n".join(report["notes"])
+            self.assertIn("https://primary.example/v1", joined)
+            self.assertIn("model=primary-model", joined)
+            self.assertIn("https://fallback.example/v1", joined)
+            self.assertIn("model=fallback-model", joined)
+            self.assertIn("Free usage limit reached", joined)
+            state = json.loads((root / RSB.TRANSLATION_STATE).read_text(encoding="utf-8"))
+            self.assertEqual(state["upstream"]["base"], "https://primary.example/v1")
+            self.assertEqual(state["upstream"]["model"], "primary-model")
+            self.assertEqual(state["upstream"]["error_message"], "Free usage limit reached")
 
     def test_cooldown_still_uses_alternate_provider(self):
         with tempfile.TemporaryDirectory() as temp:

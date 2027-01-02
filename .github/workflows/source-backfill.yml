@@ -224,7 +224,7 @@ jobs:
                         f"plot={translation.get('plot_remaining', 0)} "
                         f"episodes={translation.get('ep_remaining', 0)} "
                         f"retry_after={translation.get('retry_after', 0)}s "
-                        f"cooldown_until={translation.get('cooldown_until', 0)}"]
+                        f"cooldown_until={translation.get('cooldown_until_iso') or translation.get('cooldown_until', 0)}"]
               for note in translation.get("notes", []):
                   lines.append(f"- translation note: {note}")
               if translation.get("error"):

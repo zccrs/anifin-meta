@@ -248,7 +248,14 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
     state = _load_translation_state(work)
     upstream_state = state.get("upstream") if isinstance(state.get("upstream"), dict) else {}
     stored_cooldown = int(upstream_state.get("disabled_until") or 0)
-    cooldown_active = backend in ("auto", "api") and stored_cooldown > now
+    current_base = (os.environ.get("AI_API_BASE") or "https://api.openai.com/v1").rstrip("/")
+    current_model = (os.environ.get("AI_MODEL") or "").strip()
+    stored_base = str(upstream_state.get("base") or "").rstrip("/")
+    stored_model = str(upstream_state.get("model") or "")
+    cooldown_matches = ((not stored_base or stored_base == current_base)
+                        and (not stored_model or stored_model == current_model))
+    cooldown_active = (backend in ("auto", "api") and stored_cooldown > now
+                       and cooldown_matches)
     notes = []
     if cooldown_active:
         notes.append(
@@ -294,6 +301,7 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
                 "translated_by_fallback": 0,
                 "retry_after": int(upstream_state.get("retry_after") or 0) if cooldown_active else 0,
                 "cooldown_until": stored_cooldown if cooldown_active else 0,
+                "cooldown_until_iso": SB._iso(stored_cooldown) if cooldown_active else "",
                 "fallback": {"backend": backend, "model": "", "used": False,
                              "alternates": 0}}
     translator = BU.FallbackTranslator(primary=primary, fallback=fallback,
@@ -325,6 +333,8 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
                 "status": primary_status,
                 "error": primary_error,
                 "error_type": primary_error_type,
+                "error_message": str(getattr(primary, "last_translation_error_message", "") or ""),
+                "base": str(getattr(primary, "ai_base", "") or ""),
                 "model": str(getattr(primary, "ai_model", "") or ""),
                 "updated_at": SB._iso(now),
             }
@@ -350,6 +360,7 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
     report["translated_by_fallback"] = translator.fallback_used
     report["retry_after"] = int(retry_after or (upstream_state.get("retry_after") if cooldown_active else 0) or 0)
     report["cooldown_until"] = int(cooldown_until or 0)
+    report["cooldown_until_iso"] = SB._iso(cooldown_until) if cooldown_until else ""
     report["fallback"] = {"backend": backend,
                           "model": agy_model if fallback is not None else "",
                           "used": bool(non_primary),

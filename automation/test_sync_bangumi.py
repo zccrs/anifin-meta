@@ -571,6 +571,22 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(urlopen.call_count, 1)
         self.assertEqual(sleeps, [])
 
+    def test_request_retries_moderate_retry_after(self):
+        api = S.API()
+        sleeps = []
+        body = io.BytesIO(b'{"error":{"type":"RateLimitError"}}')
+        err_429 = S.urllib.error.HTTPError(
+            "https://ai.example/v1/chat/completions", 429, "Too Many Requests",
+            {"Retry-After": "60"}, body)
+        with patch.object(S.urllib.request, "urlopen",
+                          side_effect=[err_429, io.BytesIO(b'{"ok": true}')]) as urlopen, \
+             patch.object(S.time, "sleep", side_effect=sleeps.append):
+            result = api.request("https://ai.example/v1/chat/completions",
+                                 attempts=2, min_retry_delay=10)
+        self.assertEqual(result, b'{"ok": true}')
+        self.assertEqual(urlopen.call_count, 2)
+        self.assertEqual(sleeps, [60])
+
     def test_translation_records_retry_after_and_provider_error(self):
         with patch.dict("os.environ", {
                 "AI_API_KEY": "key", "AI_MODEL": "hy4-flash-free",
