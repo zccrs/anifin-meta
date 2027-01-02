@@ -5569,13 +5569,11 @@
     },
     "1f922d2e6f58": {
       "attempts": 0,
-      "errors": [
-        "anibt: skipped_dead_host"
-      ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
+      "errors": [],
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
       "missing": [],
-      "retry_after": 1798782569
+      "retry_after": 1798881414
     },
     "1f958fbeff05": {
       "attempts": 4,
@@ -18884,21 +18882,16 @@
       "retry_after": 1798023612
     },
     "584c6653d503": {
-      "attempts": 0,
+      "attempts": 1,
       "errors": [],
-      "last_attempt": 1798822412,
-      "last_refresh": 1798822412,
+      "last_attempt": 1798859814,
       "missing": [
         [
           1,
-          5
-        ],
-        [
-          1,
-          6
+          7
         ]
       ],
-      "retry_after": 1799427212
+      "retry_after": 1798881414
     },
     "5875019d18d5": {
       "attempts": 3,
@@ -20464,12 +20457,12 @@
     "5ee192601f9d": {
       "attempts": 0,
       "errors": [
-        "anibt: skipped_dead_host"
+        "bilibili: B站接口 HTTP 412"
       ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
       "missing": [],
-      "retry_after": 1798782569
+      "retry_after": 1798881414
     },
     "5f2a2e57ee9f": {
       "errors": [
@@ -20892,18 +20885,11 @@
     },
     "615679b7ad53": {
       "attempts": 0,
-      "errors": [
-        "anibt: skipped_dead_host"
-      ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
-      "missing": [
-        [
-          1,
-          1
-        ]
-      ],
-      "retry_after": 1798782569
+      "errors": [],
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
+      "missing": [],
+      "retry_after": 1798881414
     },
     "61914f0e1489": {
       "attempts": 3,
@@ -23328,13 +23314,11 @@
     },
     "6a4bc2338a8e": {
       "attempts": 0,
-      "errors": [
-        "anibt: skipped_dead_host"
-      ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
+      "errors": [],
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
       "missing": [],
-      "retry_after": 1798782569
+      "retry_after": 1798881414
     },
     "6af1b17370b1": {
       "attempts": 3,
@@ -32227,13 +32211,11 @@
     },
     "998816ef76f8": {
       "attempts": 0,
-      "errors": [
-        "anibt: skipped_dead_host"
-      ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
+      "errors": [],
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
       "missing": [],
-      "retry_after": 1798782569
+      "retry_after": 1798881414
     },
     "999dcab71384": {
       "errors": [
@@ -43240,15 +43222,53 @@
       "retry_after": 1798565863
     },
     "c86d1be275ae": {
-      "attempts": 0,
-      "errors": [
-        "anibt: skipped_dead_host",
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      "attempts": 1,
+      "errors": [],
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
+      "missing": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ]
       ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
-      "missing": [],
-      "retry_after": 1798782569
+      "retry_after": 1798881414
     },
     "c8e2ef23fd2d": {
       "attempts": 3,
@@ -52363,30 +52383,11 @@
       "retry_after": 1799452048
     },
     "ec7338cbcb70": {
-      "attempts": 1,
-      "errors": [
-        "anibt: skipped_dead_host",
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
-      ],
-      "last_attempt": 1798760969,
-      "last_refresh": 1798760969,
+      "attempts": 0,
+      "errors": [],
+      "last_attempt": 1798859814,
+      "last_refresh": 1798859814,
       "missing": [
-        [
-          1,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          3
-        ],
-        [
-          1,
-          4
-        ],
         [
           1,
           5
@@ -52420,7 +52421,7 @@
           12
         ]
       ],
-      "retry_after": 1798782569
+      "retry_after": 1798881414
     },
     "ec7552f0fa2e": {
       "errors": [

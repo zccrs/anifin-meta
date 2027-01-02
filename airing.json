@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "window_days": 45,
   "source": "catalog.json.gz",
   "license": "CC-BY-NC-SA-4.0 AND LicenseRef-ThirdParty-Content-AllRightsReserved",
@@ -434,6 +434,16 @@
         "1"
       ],
       "latest_aired": "2027-01-11"
+    },
+    {
+      "id": "584c6653d503",
+      "title": "火旺",
+      "path": "动漫/2026年-秋季番/火旺 (2026)",
+      "year": "2026",
+      "seasons": [
+        "1"
+      ],
+      "latest_aired": "2027-01-02"
     },
     {
       "id": "3f1f83c81491",
@@ -949,16 +959,6 @@
       "id": "e4d566834f86",
       "title": "转生后的大圣女，极力隐瞒圣女的身份",
       "path": "动漫/2026年-秋季番/转生后的大圣女，极力隐瞒圣女的身份 (2026)",
-      "year": "2026",
-      "seasons": [
-        "1"
-      ],
-      "latest_aired": "2026-12-26"
-    },
-    {
-      "id": "584c6653d503",
-      "title": "火旺",
-      "path": "动漫/2026年-秋季番/火旺 (2026)",
       "year": "2026",
       "seasons": [
         "1"

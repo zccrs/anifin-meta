@@ -13564,10 +13564,11 @@
       "path": "动漫/2026年-秋季番/雪中悍刀行 (2026)/Season 01/雪中悍刀行 - S01E03.sources.json",
       "season": 1,
       "sites": [
+        "bilibili",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 3,
       "work_id": "6a4bc2338a8e"
     },
     {
@@ -13588,10 +13589,11 @@
       "path": "动漫/2026年-秋季番/雪中悍刀行 (2026)/Season 01/雪中悍刀行 - S01E01.sources.json",
       "season": 1,
       "sites": [
+        "bilibili",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 3,
       "work_id": "6a4bc2338a8e"
     },
     {
@@ -57224,10 +57226,11 @@
       "season": 1,
       "sites": [
         "bilibili",
+        "dmhy",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 4,
+      "sources": 6,
       "work_id": "6a4bc2338a8e"
     },
     {
@@ -61687,10 +61690,12 @@
       "path": "动漫/2026年-秋季番/第一序列 第二季 (2026)/Season 01/第一序列 第二季 - S01E04.sources.json",
       "season": 1,
       "sites": [
-        "bilibili"
+        "bilibili",
+        "dmhy",
+        "nyaa"
       ],
       "source": "public-rss",
-      "sources": 1,
+      "sources": 5,
       "work_id": "1f922d2e6f58"
     },
     {
