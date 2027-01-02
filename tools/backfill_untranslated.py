@@ -48,7 +48,9 @@ def find_episode_nfo(work_dir: Path, season: int, ep_num: int) -> Path | None:
     return None
 
 
-def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bool) -> dict:
+def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bool,
+                  limit_works: int = 0, only_year: str = "", merged: bool = False,
+                  exclude_years=None, only_years=None) -> dict:
     cat_path = meta_dir / "catalog.json.gz"
     catalog = json.loads(gzip.decompress(cat_path.read_bytes()))
     works = catalog.get("works") or []
@@ -57,13 +59,32 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
         "title_translated": 0, "title_remaining": 0,
         "plot_translated": 0, "plot_remaining": 0,
         "ep_translated": 0, "ep_remaining": 0,
-        "nfo_updated": 0,
+        "nfo_updated": 0, "selected_works": [],
     }
     cat_changed = False
 
+    selected = 0
     for w in works:
+        year = str(w.get("year") or "")
+        if only_year and year != str(only_year):
+            continue
+        selected_years = {str(y) for y in (only_years or [])}
+        if selected_years and year not in selected_years:
+            continue
+        if year in {str(y) for y in (exclude_years or [])}:
+            continue
         work_dir = meta_dir / w["path"]
         untrans = list(w.get("untranslated") or [])
+        ep_pending = any(ep.get("untranslated") for season in (w.get("seasons") or [])
+                         for ep in (season.get("episodes") or [])) if include_episodes else False
+        if not untrans and not ep_pending:
+            continue
+        if limit_works and selected >= limit_works:
+            break
+        selected += 1
+        stats["selected_works"].append({"id": str(w.get("id") or ""),
+                                        "year": str(w.get("year") or ""),
+                                        "path": str(w.get("path") or "")})
         nfo_updates = {}
         new_untrans = []
         for field in untrans:
@@ -115,6 +136,7 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
                             if not pending and val:
                                 ep["name"] = val
                                 ep_nfo_updates["title"] = val
+                                stats["ep_translated"] += 1
                                 cat_changed = True
                             else:
                                 new_ep_untrans.append(field)
@@ -123,6 +145,7 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
                             if not pending and val:
                                 ep["plot"] = val
                                 ep_nfo_updates["plot"] = val
+                                stats["ep_translated"] += 1
                                 cat_changed = True
                             else:
                                 new_ep_untrans.append(field)
@@ -134,7 +157,6 @@ def backfill_year(meta_dir: Path, api: SB.API, apply: bool, include_episodes: bo
                             stats["ep_remaining"] += 1
                         else:
                             ep.pop("untranslated", None)
-                            stats["ep_translated"] += 1
                         cat_changed = True
                     else:
                         stats["ep_remaining"] += 1
@@ -171,8 +193,16 @@ def main() -> int:
                     help="write a fast-forward bundle for the root sync-outbox branch")
     ap.add_argument("--no-episodes", action="store_true",
                     help="only backfill work title/plot, skip episode fields")
+    ap.add_argument("--limit-works", type=int, default=0,
+                    help="maximum works with pending fields to process (0 means all)")
+    ap.add_argument("--allow-pending", action="store_true",
+                    help="commit successful fields even if translation calls remain pending")
+    ap.add_argument("--merged", action="store_true",
+                    help="operate on a merged legacy work tree with root catalog.json.gz")
+    ap.add_argument("--only-year", action="append", default=[],
+                    help="restrict merged mode to one year; may be repeated")
     args = ap.parse_args()
-    meta_dir = args.root.resolve() / "meta" / args.year
+    meta_dir = args.root.resolve() if args.merged else args.root.resolve() / "meta" / args.year
     if not (meta_dir / "catalog.json.gz").is_file():
         raise SystemExit(f"missing {meta_dir}/catalog.json.gz")
     api = SB.API()
@@ -182,11 +212,14 @@ def main() -> int:
         base = subprocess.run(["git", "-C", str(meta_dir), "rev-parse", "FETCH_HEAD"], check=True,
                               text=True, stdout=subprocess.PIPE).stdout.strip()
         subprocess.run(["git", "-C", str(meta_dir), "checkout", "-q", "-B", "main", base], check=True)
-    stats = backfill_year(meta_dir, api, apply=args.apply, include_episodes=not args.no_episodes)
+    stats = backfill_year(meta_dir, api, apply=args.apply, include_episodes=not args.no_episodes,
+                          limit_works=max(0, args.limit_works),
+                          only_year=args.year if args.merged else "", merged=args.merged,
+                          only_years=args.only_year)
     print("Backfill stats:", json.dumps(stats, ensure_ascii=False))
     remaining = sum(int(stats.get(key) or 0) for key in
                     ("title_remaining", "plot_remaining", "ep_remaining"))
-    if args.apply and remaining:
+    if args.apply and remaining and not args.allow_pending:
         raise SystemExit(f"translation incomplete: {remaining} fields remain; refusing to push")
     if args.apply and (args.push or args.outbox_dir):
         message = f"data: backfill AI translations for {args.year}"

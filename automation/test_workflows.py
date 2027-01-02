@@ -81,14 +81,22 @@ class WorkflowTests(unittest.TestCase):
         text = (WORKFLOWS / "source-backfill.yml").read_text(encoding="utf-8")
         self.assertIn("submodules: recursive", text)
         self.assertIn("tools/run_source_backfill.py", text)
+        self.assertIn("test_backfill_images", text)
         self.assertIn("test_source_backfill", text)
         self.assertNotIn("META_SYNC_TOKEN", text)
         self.assertNotIn("issues: write", text)
-        self.assertIn("source-backfill-${{ github.ref }}", text)
+        self.assertIn("metadata-collaboration-${{ github.ref }}", text)
         self.assertIn("timeout-minutes: 120", text)
         self.assertIn("default: true", text)          # dry_run
         self.assertIn("default: '10'", text)          # small manual batch
         self.assertIn("--apply --limit 100 --max-minutes 90", text)
+        self.assertIn("METADATA_BACKFILL_ENABLED", text)
+        self.assertIn("args+=(--image-limit 5 --translation-limit 2)", text)
+        runner = (WORKFLOWS.parent.parent / "tools" / "run_source_backfill.py").read_text(encoding="utf-8")
+        self.assertIn("image_years &= {str(y) for y in args.only_year}", runner)
+        self.assertIn("only_years=args.only_year", runner)
+        self.assertIn("secrets.TMDB_API_KEY", text)
+        self.assertIn("tools/run_source_backfill.py", text)
 
 
 if __name__ == "__main__":

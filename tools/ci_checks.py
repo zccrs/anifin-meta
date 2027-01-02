@@ -1281,8 +1281,26 @@ class Checks:
                     obj = json.loads(p.read_text(encoding="utf-8"))
                     if not isinstance(obj, dict) or not isinstance(obj.get("path"), str):
                         raise ValueError("expected object with string path")
+                    if (type(obj.get("size")) is not int or obj["size"] < 0
+                            or type(obj.get("mtime")) is not int or obj["mtime"] < 0
+                            or type(obj.get("mode")) is not int or obj["mode"] not in (420, 493)
+                            or not isinstance(obj.get("sha256"), str)
+                            or not re.fullmatch(r"[0-9a-f]{64}", obj["sha256"])):
+                        raise ValueError("expected valid size/mtime/mode/sha256 fields")
                     target = self.root / obj["path"]
-                    if not target.exists() and not (self.root / "media" / obj["path"]).exists():
+                    media_target = self.root / "media" / obj["path"]
+                    target = target if target.is_file() else media_target
+                    if target.is_file():
+                        actual = target.read_bytes()
+                        if len(actual) != obj["size"]:
+                            raise ValueError("size does not match media bytes")
+                        if int(target.stat().st_mtime) != obj["mtime"]:
+                            raise ValueError("mtime does not match media file")
+                        if hashlib.sha256(actual).hexdigest() != obj["sha256"]:
+                            raise ValueError("sha256 does not match media bytes")
+                        if (target.stat().st_mode & 0o777) != obj["mode"]:
+                            raise ValueError("mode does not match media file")
+                    else:
                         if self.media_ready():
                             self.warn(f"媒体引用文件未找到: {rel} -> {obj['path']}")
                         else:
