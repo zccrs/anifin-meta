@@ -55,7 +55,10 @@ of pushing cross-repository directly.
 translation calls in `Metadata collaboration` (`automation/sync_bangumi.py`,
 `tools/backfill_untranslated.py`). It is an LLM API key, not a GitHub personal
 token; if it should also be removed from Actions, move translation to a local
-run and feed the results into the outbox.
+run and feed the results into the outbox. When Actions upstream returns HTTP
+429 or has no key, `Full source backfill` leaves pending `untranslated` markers
+for `tools/run_local_translation.py --apply` (local `agy` cheap model) to drain
+on a schedule; see `automation/README.md`.
 
 ## CI failure detection (Alma poller)
 

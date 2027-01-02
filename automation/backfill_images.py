@@ -26,19 +26,61 @@ def _get(url: str, headers=None, timeout=20) -> bytes:
         return response.read()
 
 
-def _bangumi_id(work_dir: Path) -> str:
+def _nfo_ids(work_dir: Path):
+    """Return the explicit (bangumi, tmdb) ids from tvshow.nfo/movie.nfo."""
+    bangumi = tmdb = ""
     for name in ("tvshow.nfo", "movie.nfo"):
         try:
             root = ET.parse(work_dir / name).getroot()
         except (OSError, ET.ParseError):
             continue
-        value = root.findtext("bangumiid") or ""
-        if value.isdigit():
-            return value
+        value = (root.findtext("bangumiid") or "").strip()
+        if value.isdigit() and not bangumi:
+            bangumi = value
+        value = (root.findtext("tmdbid") or "").strip()
+        if value.isdigit() and not tmdb:
+            tmdb = value
         for node in root.findall("uniqueid"):
-            if (node.get("type") or "").lower() == "bangumi" and (node.text or "").isdigit():
-                return node.text.strip()
-    return ""
+            kind = (node.get("type") or "").lower()
+            value = (node.text or "").strip()
+            if not value.isdigit():
+                continue
+            if kind == "bangumi" and not bangumi:
+                bangumi = value
+            elif kind == "tmdb" and not tmdb:
+                tmdb = value
+    return bangumi, tmdb
+
+
+def _image_present(directory: Path, stem: str, names=None) -> bool:
+    """Images live in the media repo; the meta checkout keeps .anifin-stat sidecars."""
+    if names is None:
+        try:
+            names = {p.name for p in directory.iterdir()}
+        except OSError:
+            return False
+    if any(f"{stem}{ext}" in names for ext in IMAGE_EXT):
+        return True
+    prefix = stem + "."
+    return any(name.startswith(prefix) and name.endswith(".anifin-stat")
+               for name in names)
+
+
+def _resolve_bangumi_id(root: Path, mapped_ids: dict, work: dict,
+                        nfo_bangumi: str, nfo_tmdb: str) -> str:
+    wid = str(work.get("id") or "")
+    mapped = str(mapped_ids.get(wid) or "")
+    if mapped:
+        return mapped
+    if nfo_bangumi:
+        return nfo_bangumi
+    if not nfo_tmdb:
+        return ""
+    seasons = [s for s in (work.get("seasons") or []) if isinstance(s, dict)]
+    if len(seasons) > 1:
+        return ""
+    season = seasons[0].get("season") if seasons else None
+    return SM.subject_id_for_tmdb(root, nfo_tmdb, season)
 
 
 def _image_name(data: bytes, preferred=""):
@@ -88,57 +130,92 @@ def run(root: Path, limit=10, posters=True, stills=True, tmdb_key="", request_de
     catalog = [(str(work.get("year") or ""), work) for work in data.get("works") or []]
     mapped_ids = SM.mapped_subject_ids(root, data)
     candidates = []
+    skipped_no_bangumi = 0
+    dir_names = {}
+
+    def _names(directory: Path):
+        if directory not in dir_names:
+            try:
+                dir_names[directory] = {p.name for p in directory.iterdir()}
+            except OSError:
+                dir_names[directory] = set()
+        return dir_names[directory]
+
     restrict_years = only_years is not None
     only_years = {str(y) for y in (only_years or [])}
-    for year, work in catalog:
+    for order, (year, work) in enumerate(catalog):
         if restrict_years and year not in only_years:
             continue
         rel = str(work.get("path") or "").strip("/")
         d = root / rel
         if not rel or not d.is_dir():
             continue
-        poster_missing = posters and not any((d / f"poster{ext}").is_file() for ext in IMAGE_EXT)
+        poster_missing = posters and not _image_present(d, "poster", _names(d))
         ep_missing = []
-        if stills and tmdb_key:
+        tmdb = str(work.get("tmdb") or "").strip()
+        if stills and tmdb_key and tmdb:
             for season in work.get("seasons") or []:
                 sn = int(season.get("season") or 1)
+                targets = _episode_targets(d, sn)
                 for ep in season.get("episodes") or []:
                     en = int(ep.get("ep") or 0)
-                    nfo = _episode_targets(d, sn).get(en)
-                    if en and nfo and not any(nfo.with_name(nfo.stem + "-thumb" + ext).is_file() for ext in IMAGE_EXT):
+                    nfo = targets.get(en)
+                    if (en and nfo and not _image_present(
+                            nfo.parent, nfo.stem + "-thumb", _names(nfo.parent))):
                         ep_missing.append((sn, en, nfo))
-        if poster_missing or ep_missing:
-            candidates.append((year, work, d, poster_missing,
-                               ep_missing[:max(0, int(max_stills_per_work))]))
-    # Stable order and persistent cooldown for negative results.
+        if not poster_missing and not ep_missing:
+            continue
+        nfo_bangumi, nfo_tmdb = _nfo_ids(d)
+        bid = _resolve_bangumi_id(root, mapped_ids, work, nfo_bangumi, nfo_tmdb)
+        if not bid:
+            skipped_no_bangumi += 1
+            continue
+        candidates.append((0 if poster_missing else 1, order, year, work, d,
+                           poster_missing,
+                           ep_missing[:max(0, int(max_stills_per_work))], bid))
+    # Poster candidates first, then stills-only; stable within each tier.
     eligible = []
     stamp = int(now or time.time())
-    for item in candidates:
-        wid = str(item[1].get("id") or item[1].get("path"))
+    for item in sorted(candidates, key=lambda row: (row[0], row[1])):
+        wid = str(item[3].get("id") or item[3].get("path"))
         row = entries.get(wid) or {}
-        if row.get("status") == "failed" and int(row.get("retry_after") or 0) > stamp:
+        if int(row.get("retry_after") or 0) > stamp:
             continue
         eligible.append(item)
     report = {"started_at": dt.datetime.fromtimestamp(stamp, dt.timezone.utc).isoformat(),
               "selected": 0, "poster_written": 0, "stills_written": 0,
-              "failed": 0, "skipped": 0, "tmdb_enabled": bool(tmdb_key), "works": []}
+              "failed": 0, "skipped": skipped_no_bangumi,
+              "skipped_no_bangumi_id": skipped_no_bangumi,
+              "skipped_no_cover": 0,
+              "tmdb_enabled": bool(tmdb_key), "works": []}
     last_request = 0.0
-    for year, work, d, poster_missing, ep_missing in eligible[:max(0, int(limit))]:
+    max_selected = max(0, int(limit))
+    for (_priority, _order, year, work, d, poster_missing, ep_missing, bid) in eligible:
+        if report["selected"] >= max_selected:
+            break
         wid = str(work.get("id") or work.get("path"))
-        result = {"id": wid, "year": year, "path": work.get("path"), "poster": "skip", "stills": 0}
+        result = {"id": wid, "bangumi_id": bid, "year": year,
+                  "path": work.get("path"), "poster": "skip", "stills": 0}
         errors = []
         try:
             if poster_missing:
-                bid = str(mapped_ids.get(str(work.get("id") or "")) or _bangumi_id(d))
-                if not bid:
-                    raise ValueError("no Bangumi subject id in NFO")
                 url = f"https://api.bgm.tv/v0/subjects/{bid}"
                 time.sleep(max(0, request_delay - (time.monotonic() - last_request)))
                 subject = json.loads(_get(url, timeout=timeout))
                 last_request = time.monotonic()
                 image = (subject.get("images") or {}).get("large") or (subject.get("images") or {}).get("common")
                 if not image or urllib.parse.urlsplit(image).scheme != "https":
-                    raise ValueError("Bangumi subject has no valid HTTPS cover")
+                    # No cover upstream: do not let it consume this run's image
+                    # limit or count as a failed work; recheck after a week.
+                    entries[wid] = {
+                        "year": year, "path": work.get("path"),
+                        "status": "skipped_no_cover",
+                        "retry_after": stamp + 7 * 86400,
+                        "error": "Bangumi subject has no valid HTTPS cover",
+                    }
+                    report["skipped_no_cover"] += 1
+                    report["skipped"] += 1
+                    continue
                 time.sleep(max(0, request_delay - (time.monotonic() - last_request)))
                 data = _get(image, timeout=timeout)
                 last_request = time.monotonic()

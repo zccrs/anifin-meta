@@ -122,7 +122,7 @@ def _existing_media_bytes(year: str, path: str) -> bytes:
 
 def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
                            allow_catalogs: bool = False, media_mtimes=None,
-                           existing_media_loader=None):
+                           existing_media_loader=None, allow_nfo: bool = False):
     if new_catalogs and not allow_catalogs:
         raise RuntimeError(f"unexpected catalog changes: {sorted(new_catalogs)}")
     for year, changes in meta.items():
@@ -132,6 +132,7 @@ def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
             if not (str(path).endswith(".sources.json") or
                     str(path).endswith(".anifin-stat") or
                     (allow_catalogs and str(path) == "catalog.json.gz") or
+                    (allow_nfo and str(path).endswith(".nfo")) or
                     Path(path).suffix.lower() in RMS.IMG_EXT):
                 raise RuntimeError(f"unexpected metadata change in {year}: {path}")
     for year, changes in media.items():
@@ -199,6 +200,67 @@ def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
                 raise RuntimeError(f"image stat does not match existing media in {year}: {path}")
 
 
+def run_translation(work: Path, limit_works: int, only_year: str = "",
+                    exclude_years=None, only_years=None, backend: str = "auto",
+                    agy_model: str = "gemini-4-carbon-low", agy_timeout: int = 180,
+                    apply: bool = True, api_factory=None, agy_factory=None,
+                    which=None) -> dict:
+    """Translate pending catalog fields through the API, falling back to local agy."""
+    api_factory = api_factory or BU.SB.API
+    which = which or shutil.which
+    agy_factory = agy_factory or (lambda model, timeout: BU.AgyTranslator(model, timeout))
+    notes = []
+    primary = None
+    fallback = None
+    if backend in ("auto", "api") and (os.environ.get("AI_API_KEY") or "").strip():
+        try:
+            primary = api_factory()
+        except Exception as exc:  # missing AI_MODEL or other configuration error
+            notes.append(f"upstream translator unavailable: {type(exc).__name__}: {str(exc)[:120]}")
+    if backend in ("auto", "agy"):
+        if backend == "agy" or which("agy"):
+            fallback = agy_factory(agy_model, agy_timeout)
+    if primary is None and fallback is None:
+        status = "skipped_no_api_key" if not notes else "unavailable"
+        return {"status": status,
+                "notes": notes or ["AI_API_KEY is not configured; local agy CLI unavailable"],
+                "title_translated": 0, "plot_translated": 0, "ep_translated": 0,
+                "title_remaining": 0, "plot_remaining": 0, "ep_remaining": 0,
+                "translated_by_primary": 0, "translated_by_fallback": 0,
+                "fallback": {"backend": backend, "model": "", "used": False}}
+    translator = BU.FallbackTranslator(primary=primary, fallback=fallback)
+    report = BU.backfill_year(
+        work, translator, apply=apply, include_episodes=True,
+        limit_works=max(0, int(limit_works)), only_year=only_year, merged=True,
+        exclude_years=exclude_years, only_years=only_years)
+    translated = sum(int(report.get(key) or 0) for key in
+                     ("title_translated", "plot_translated", "ep_translated"))
+    remaining = sum(int(report.get(key) or 0) for key in
+                    ("title_remaining", "plot_remaining", "ep_remaining"))
+    notes.extend(translator.notes)
+    if translator.fallback_used:
+        notes.append(f"local agy fallback ({agy_model}) translated "
+                     f"{translator.fallback_used} fields")
+    elif fallback is None and (translator.notes or report.get("selected_works")):
+        notes.append("local agy fallback is unavailable on this runner; "
+                     "run tools/run_local_translation.py on a machine with agy")
+    report["translated_by_primary"] = translator.primary_used
+    report["translated_by_fallback"] = translator.fallback_used
+    report["fallback"] = {"backend": backend,
+                          "model": agy_model if fallback is not None else "",
+                          "used": bool(translator.fallback_used)}
+    report["notes"] = list(dict.fromkeys(n for n in notes if n))
+    if translated and remaining:
+        report["status"] = "partial_with_fallback" if translator.fallback_used else "partial"
+    elif translated:
+        report["status"] = "completed_with_fallback" if translator.fallback_used else "completed"
+    elif report["notes"]:
+        report["status"] = "unavailable"
+    else:
+        report["status"] = "completed"
+    return report
+
+
 def _write_artifact(path, text):
     if not path:
         return
@@ -224,6 +286,17 @@ def main(argv=None):
                     help="maximum works to translate from the merged catalog")
     ap.add_argument("--translation-year", default="",
                     help="optional year filter for translation")
+    ap.add_argument("--translation-backend", choices=("auto", "api", "agy"),
+                    default="auto",
+                    help="translation backend: API with local agy fallback, API only, or agy only")
+    ap.add_argument("--agy-model",
+                    default=os.environ.get("AGY_TRANSLATION_MODEL")
+                    or os.environ.get("AGY_MODEL") or "gemini-4-carbon-low",
+                    help="local agy model used for fallback translations")
+    ap.add_argument("--agy-timeout", type=int, default=180,
+                    help="seconds allowed for one local agy translation call")
+    ap.add_argument("--translation-artifact-report", default="",
+                    help="optional path for the translation batch JSON report")
     ap.add_argument("--image-artifact-report", default="")
     ap.add_argument("--skip-sources", action="store_true",
                     help="skip source requests while trialing image/translation batches")
@@ -296,25 +369,21 @@ def main(argv=None):
                 only_years=image_years - pending_years)
             print("image backfill:", json.dumps(image_report, ensure_ascii=False), flush=True)
         translation_report = None
-        ai_key = os.environ.get("AI_API_KEY", "").strip()
-        if args.apply and args.translation_limit > 0 and ai_key:
+        if args.apply and args.translation_limit > 0:
             try:
-                api = BU.SB.API()
-                translation_report = BU.backfill_year(
-                    work, api, apply=True, include_episodes=True,
-                    limit_works=max(0, args.translation_limit),
-                    only_year=args.translation_year, merged=True,
-                    exclude_years=pending_years, only_years=args.only_year)
-                translation_report["status"] = "unavailable" if api.notes else "completed"
-                if api.notes:
-                    translation_report["notes"] = list(api.notes)
+                translation_report = run_translation(
+                    work, args.translation_limit,
+                    only_year=args.translation_year,
+                    exclude_years=pending_years, only_years=args.only_year,
+                    backend=args.translation_backend, agy_model=args.agy_model,
+                    agy_timeout=args.agy_timeout, apply=args.apply)
             except Exception as exc:  # Translation must not block source/media backfill.
                 translation_report = {"status": "unavailable",
                                       "error": f"{type(exc).__name__}: {str(exc)[:180]}"}
             print("translation backfill:", json.dumps(translation_report, ensure_ascii=False), flush=True)
-        elif args.apply and args.translation_limit > 0:
-            print("translation backfill skipped: AI_API_KEY is not configured")
-            translation_report = {"status": "skipped_no_api_key"}
+            if args.translation_artifact_report:
+                _write_artifact(args.translation_artifact_report,
+                                json.dumps(translation_report, ensure_ascii=False, indent=2))
         if image_report is not None:
             image_report["translation"] = translation_report or {"status": "not_requested"}
             _write_artifact(args.image_artifact_report,
@@ -344,7 +413,8 @@ def main(argv=None):
                     media_mtimes[(str(year), str(path))] = source.stat().st_mtime
         _validate_meta_changes(meta, media, new_catalogs,
                                allow_catalogs=translated_count > 0,
-                               media_mtimes=media_mtimes)
+                               media_mtimes=media_mtimes,
+                               allow_nfo=translated_count > 0)
         message = "data: backfill metadata gaps"
         changed_meta = {}
         changed_media = {}
@@ -379,7 +449,7 @@ def main(argv=None):
                       ",".join(sorted(res["skipped_conflicts"])), flush=True)
             if not res["published"] and not conflicts:
                 raise RuntimeError("outbox publish failed; refusing to advance state")
-            if conflicts:
+            if conflicts and not args.skip_sources:
                 _revert_years(work, args.state, args.report, prev_state, conflicts,
                               prev_provenance)
                 RMS.git(work, "add", "-A")

@@ -139,9 +139,10 @@ that does not appear to be Chinese. Without a key, source text is retained.
 When the translation endpoint is rate limited or unavailable, the run preserves the original text, records the skipped translation, and skips further translation calls for that run so metadata collection can still commit. Malformed translation responses still fail the run before any commit. Configure a trusted endpoint
 because source text is sent to it. No API key is written to the repository.
 
-Inside `Full source backfill`, translation failures are recorded in the batch
-artifact and do not block image or source publication; the local agy fallback
-can handle the remaining fields separately.
+Inside `Full source backfill`, HTTP 429/unavailable upstream responses switch
+the remaining fields to the local agy fallback when it is installed; otherwise
+they are recorded in the batch artifact with pending `untranslated` markers and
+do not block image or source publication.
 
 Use **Actions → Metadata collaboration → Run workflow** for a manual run.
 Dry-run is enabled by default. Disable it to write and push changes.
@@ -157,11 +158,56 @@ is uploaded as the `metadata-image-backfill-report` artifact. A successful
 image commit is verified against its annual media file by the matching
 `.anifin-stat` SHA-256 and byte size.
 
-If the Actions translation endpoint has no key or runs out of quota, images
-and source updates still publish. For a local fallback on a clean annual
-submodule, run `python3 tools/backfill_untranslated_agy.py --year YEAR
---limit-works 5 --apply`; this uses the local `gemini-4-carbon-low` agy model
-and refuses to mix changes into a dirty annual checkout.
+Image candidates are selected from the assembled work tree, where image bytes
+live in the separate media repositories and only `*.anifin-stat` sidecars are
+checked out. A work with either an image file or its stat sidecar is treated as
+present, so existing posters are not refetched. Works that have no resolvable
+Bangumi subject id (index mapping, NFO `bangumiid`/`uniqueid`, or the strict
+TMDB-id reverse index from NFO) are skipped before the `image-limit` slice and
+never get a failed/`retry_after` state entry; poster gaps with a Bangumi id are
+processed before stills-only gaps. A subject with no valid Bangumi cover is
+also skipped without counting against the batch limit or `failed`; its
+`skipped_no_cover` state is rechecked after seven days so the batch continues
+to real gap work instead of spending a whole round on coverless old subjects.
+`TMDB_API_KEY` is required for episode
+stills: without it posters still backfill from Bangumi, but stills are skipped.
+`TMDB_API_KEY` is a repository secret configured in GitHub Actions by the
+maintainer; it is never written into source code.
+
+If the Actions translation endpoint has no key or returns HTTP 429, the run
+keeps the original text and leaves the `untranslated` markers so nothing is
+lost; image and source updates still publish. When a local `agy` CLI is
+available, `tools/run_source_backfill.py` (and `tools/run_local_translation.py`)
+falls back to the local cheap `gemini-4-carbon-low` model after the upstream
+failure is detected and stops calling the rate-limited upstream for the rest
+of the run. A local CLI failure (missing binary, timeout, non-zero exit) also
+preserves the original text, keeps the pending marker, and disables further
+local calls for that run; an individual non-Chinese output is rejected for that
+field and the run continues with the next field. Pending fields are retried on
+the next run; successful translations clear the marker and are idempotent.
+
+The Actions runner does not have `agy`; to drain pending translations from a
+workstation on a schedule, run the local wrapper from a clean checkout with
+initialised submodules:
+
+```bash
+python3 tools/run_local_translation.py --limit-works 5 --report /tmp/translation-report.json --apply
+```
+
+Add it to cron (for example every 30 minutes) or a systemd timer:
+
+```cron
+*/30 * * * * cd /path/to/anifin-meta && python3 tools/run_local_translation.py --apply >> /tmp/anifin-local-translation.log 2>&1
+```
+
+It uses the same merged `sync-outbox` publishing path as Actions, refuses to
+mix changes into dirty annual checkouts, and is safe to run repeatedly because
+only entries still marked `untranslated` are processed. The model can be
+overridden with `--model` or `AGY_TRANSLATION_MODEL`. For a single annual
+submodule without the outbox flow, `python3 tools/backfill_untranslated_agy.py
+--year YEAR --limit-works 5 --no-episodes --apply` translates that checkout
+directly (it refuses dirty annual checkouts too).
+
 The workflow requires `contents: write` permission on the branch. A fork uses
 its own repository and token; enable Actions in the fork if needed. Protected
 branches may require a different publishing policy.

@@ -90,6 +90,20 @@ class SubjectMapTests(unittest.TestCase):
         self.write_index(index, tmdb_ids={"w1": {"tmdb": "2002", "source": "existing"}})
         self.assertEqual(DM.subject_ids(self.root, {"works": works}), {"w1": "500"})
 
+    def test_subject_id_for_tmdb_requires_unique_season_compatible_match(self):
+        index = {
+            "500": {"targets": [{"type": "tv", "id": 1001, "season": 1}]},
+            "501": {"targets": [{"type": "movie", "id": 2002}]},
+            "502": {"targets": [{"type": "tv", "id": 3003, "season": 1}]},
+            "503": {"targets": [{"type": "tv", "id": 3003, "season": 2}]},
+        }
+        self.write_index(index)
+        self.assertEqual(SM.subject_id_for_tmdb(self.root, "1001", 1), "500")
+        self.assertEqual(SM.subject_id_for_tmdb(self.root, "1001", 2), "")
+        self.assertEqual(SM.subject_id_for_tmdb(self.root, "2002"), "501")
+        self.assertEqual(SM.subject_id_for_tmdb(self.root, "3003", 1), "")
+        self.assertEqual(SM.subject_id_for_tmdb(self.root, "9999"), "")
+
     def test_plan_cast_uses_mapping_fallback(self):
         works = [_work("w1", tmdb="1001", path="动漫/w1")]
         self.write_catalog(works)
