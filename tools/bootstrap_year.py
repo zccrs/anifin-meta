@@ -73,7 +73,7 @@ def push_seed(name: str, files: dict[str, str | bytes],
     return True
 
 
-def seed_files(year: int) -> tuple[dict[str, str], dict[str, str]]:
+def seed_files(year: int) -> tuple[dict[str, str | bytes], dict[str, str | bytes]]:
     root = Path(__file__).resolve().parents[1]
     apply_outbox = (root / "tools" / "templates" / "yearly-apply-outbox.yml").read_text(encoding="utf-8")
     media = {
