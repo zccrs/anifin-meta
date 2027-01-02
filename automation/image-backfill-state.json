@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T13:57:12+00:00",
+  "updated_at": "2027-01-02T15:25:30+00:00",
   "works": {
     "0637f9955974": {
       "error": "Bangumi subject has no valid HTTPS cover",
@@ -16,6 +16,12 @@
       "status": "skipped_no_cover",
       "year": "2018"
     },
+    "08477f4a30bb": {
+      "path": "动漫/2022年-冬季番/平家物语 (2022)",
+      "status": "ok",
+      "updated_at": "2027-01-02T15:25:30+00:00",
+      "year": "2022"
+    },
     "0a9b74720e45": {
       "error": "Bangumi subject has no valid HTTPS cover",
       "path": "动漫/2015年-夏季番/猜猜我有多爱你：小棕兔历险记 第二季 (2015)",
@@ -29,6 +35,18 @@
       "retry_after": 1799467967,
       "status": "skipped_no_cover",
       "year": "2017"
+    },
+    "18f049527a8f": {
+      "path": "动漫/2022年-冬季番/双重发夹 (2022)",
+      "status": "ok",
+      "updated_at": "2027-01-02T15:25:30+00:00",
+      "year": "2022"
+    },
+    "1a185405b073": {
+      "path": "动漫/2022年-冬季番/宇宙碎片 (2022)",
+      "status": "ok",
+      "updated_at": "2027-01-02T15:25:30+00:00",
+      "year": "2022"
     },
     "1cc73abb0f52": {
       "error": "Bangumi subject has no valid HTTPS cover",
@@ -84,6 +102,12 @@
       "updated_at": "2027-01-02T11:59:16+00:00",
       "year": "2024"
     },
+    "49c7b6d00af4": {
+      "path": "动漫/2022年-冬季番/テイルズ オブ ルミナリア The Fateful Crossroad (2022)",
+      "status": "ok",
+      "updated_at": "2027-01-02T15:25:30+00:00",
+      "year": "2022"
+    },
     "4b87476191de": {
       "error": "no Bangumi subject id in NFO",
       "path": "动漫/2024年-秋季番/青之箱 (2024) {tmdb-207347}",
@@ -130,6 +154,12 @@
       "retry_after": 1799467967,
       "status": "skipped_no_cover",
       "year": "2011"
+    },
+    "712bdaace4f5": {
+      "path": "动漫/2022年-冬季番/小小世界 (2022)",
+      "status": "ok",
+      "updated_at": "2027-01-02T15:25:30+00:00",
+      "year": "2022"
     },
     "7514d5c3b423": {
       "error": "HTTP Error 404: Not Found",
