@@ -1,58 +1,12 @@
 {
-  "started_at": "2027-01-02T11:59:16+00:00",
-  "selected": 5,
-  "poster_written": 5,
-  "stills_written": 51,
+  "started_at": "2027-01-02T13:57:12+00:00",
+  "selected": 0,
+  "poster_written": 0,
+  "stills_written": 0,
   "failed": 0,
-  "skipped": 4,
+  "skipped": 0,
   "skipped_no_bangumi_id": 0,
-  "skipped_no_cover": 4,
+  "skipped_no_cover": 0,
   "tmdb_enabled": true,
-  "works": [
-    {
-      "id": "2eda120bf62a",
-      "bangumi_id": "144121",
-      "year": "2024",
-      "path": "动漫/2024年-冬季番/爆笑虫子之火星冒险 (2024)",
-      "poster": "written",
-      "stills": 0,
-      "errors": []
-    },
-    {
-      "id": "409e28acc6c8",
-      "bangumi_id": "345831",
-      "year": "2024",
-      "path": "动漫/2024年-冬季番/狂王 (2024)",
-      "poster": "written",
-      "stills": 9,
-      "errors": []
-    },
-    {
-      "id": "a436a5551dc0",
-      "bangumi_id": "358561",
-      "year": "2024",
-      "path": "动漫/2024年-冬季番/大宇宙时代 (2024)",
-      "poster": "written",
-      "stills": 12,
-      "errors": []
-    },
-    {
-      "id": "681bee731309",
-      "bangumi_id": "358667",
-      "year": "2024",
-      "path": "动漫/2024年-冬季番/捕星司·源起 (2024)",
-      "poster": "written",
-      "stills": 18,
-      "errors": []
-    },
-    {
-      "id": "7c21e99c61ba",
-      "bangumi_id": "391117",
-      "year": "2024",
-      "path": "动漫/2024年-冬季番/为了在异世界也能抚摸毛茸茸而努力 (2024)",
-      "poster": "written",
-      "stills": 12,
-      "errors": []
-    }
-  ]
+  "works": []
 }

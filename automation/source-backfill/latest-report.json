@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02T11:39:54Z",
+  "generated_at": "2027-01-02T13:57:04Z",
   "cycle": "2026-12",
   "catalog_digest": "sha256:70ef0c17f63ccb2b61c79f48c3927326ecf1e2cc061e219c8bd7231b16c0cfdb",
   "catalog": {
@@ -148,83 +148,83 @@
     "cycle_rolled": false
   },
   "run": {
-    "selected": 100,
-    "attempted": 100,
+    "selected": 0,
+    "attempted": 0,
     "ok": 0,
-    "partial": 100,
+    "partial": 0,
     "error": 0,
     "not_started": 0,
-    "added_candidates": 1293,
-    "files_created": 572,
+    "added_candidates": 0,
+    "files_created": 0,
     "files_updated": 0,
-    "works_with_new": 24,
-    "deferred_cooldown": 96
+    "works_with_new": 0,
+    "deferred_cooldown": 0
   },
   "sources": {
     "mikan_cn": {
-      "requests": 420,
-      "ok": 420,
-      "empty": 100,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "dmhy": {
-      "requests": 201,
-      "ok": 197,
-      "empty": 78,
-      "errors": 4,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "nyaa": {
-      "requests": 201,
-      "ok": 201,
-      "empty": 85,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "anime_garden": {
-      "requests": 99,
-      "ok": 99,
-      "empty": 97,
-      "errors": 0,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "anibt": {
-      "requests": 99,
-      "ok": 32,
-      "empty": 99,
-      "errors": 67,
-      "rate_limited": 0,
-      "disabled": false,
-      "skipped_cooldown": 0,
-      "skipped_dead": 0,
-      "cooldown_until": ""
-    },
-    "bilibili": {
-      "requests": 6,
-      "ok": 6,
+      "requests": 0,
+      "ok": 0,
       "empty": 0,
       "errors": 0,
       "rate_limited": 0,
-      "disabled": true,
-      "skipped_cooldown": 100,
+      "skipped_cooldown": 0,
       "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "dmhy": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "nyaa": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "anime_garden": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "anibt": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
+      "cooldown_until": ""
+    },
+    "bilibili": {
+      "requests": 0,
+      "ok": 0,
+      "empty": 0,
+      "errors": 0,
+      "rate_limited": 0,
+      "skipped_cooldown": 0,
+      "skipped_dead": 0,
+      "disabled": false,
       "cooldown_until": "2027-01-02T12:09:54Z"
     }
   },
@@ -6962,11 +6962,13 @@
     "2015",
     "2016",
     "2017",
+    "2018",
     "2019",
     "2020",
     "2021",
     "2022",
     "2023",
+    "2024",
     "2025",
     "2026",
     "2027"
