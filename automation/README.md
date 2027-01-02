@@ -139,6 +139,10 @@ that does not appear to be Chinese. Without a key, source text is retained.
 When the translation endpoint is rate limited or unavailable, the run preserves the original text, records the skipped translation, and skips further translation calls for that run so metadata collection can still commit. Malformed translation responses still fail the run before any commit. Configure a trusted endpoint
 because source text is sent to it. No API key is written to the repository.
 
+Inside `Full source backfill`, translation failures are recorded in the batch
+artifact and do not block image or source publication; the local agy fallback
+can handle the remaining fields separately.
+
 Use **Actions → Metadata collaboration → Run workflow** for a manual run.
 Dry-run is enabled by default. Disable it to write and push changes.
 Dry-runs still contact Bangumi, source sites and the configured AI endpoint,
