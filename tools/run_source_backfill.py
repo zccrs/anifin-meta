@@ -171,6 +171,8 @@ def main(argv=None):
     ap.add_argument("--translation-year", default="",
                     help="optional year filter for translation")
     ap.add_argument("--image-artifact-report", default="")
+    ap.add_argument("--skip-sources", action="store_true",
+                    help="skip source requests while trialing image/translation batches")
     ap.add_argument("--state", default=SB.STATE)
     ap.add_argument("--report", default=SB.REPORT)
     ap.add_argument("--bilibili-cookies", default=None)
@@ -181,6 +183,10 @@ def main(argv=None):
     ap.add_argument("--artifact-report", default="")
     ap.add_argument("--now", type=float, default=None)
     args = ap.parse_args(argv)
+    github_ref = os.environ.get("GITHUB_REF_NAME", "").strip()
+    if github_ref and github_ref not in ("master", "main"):
+        args.no_push_root = True
+        print(f"PR ref {github_ref}: will not push root state to default branch")
     root = args.root.resolve()
     work = Path(tempfile.mkdtemp(prefix="anifin-source-backfill-"))
     outbox_dir = Path(tempfile.mkdtemp(prefix="anifin-outbox-"))
@@ -207,13 +213,24 @@ def main(argv=None):
         except (OSError, ValueError):
             prev_provenance = {"entries": []}
         sources = [x.strip() for x in str(args.sources or "").split(",") if x.strip()]
-        report, state = SB.run(
-            work, limit=args.limit, max_minutes=args.max_minutes,
-            only_years=args.only_year, sources=sources or None,
-            workers=args.workers, apply=args.apply, now=args.now,
-            defer_years=pending_years, bili_cookies=args.bilibili_cookies,
-            state_rel=args.state, report_rel=args.report,
-            only_work_ids=args.only_work_id)
+        if args.skip_sources:
+            state = prev_state
+            report = {"cycle": "images-only-trial", "run": {
+                "selected": 0, "attempted": 0, "ok": 0, "partial": 0,
+                "error": 0, "added_candidates": 0, "files_created": 0,
+                "files_updated": 0}, "cycle_coverage": {"total": 0, "inspected": 0,
+                "covered": 0, "exempt": 0, "pending": 0, "blocked": 0,
+                "ratio": 0}, "backlog": {"pending_by_gap": {}, "top_gaps": []},
+                "retry_queue": [], "deferred_years": sorted(pending_years), "sources": {}}
+            print("source requests skipped for image/translation trial")
+        else:
+            report, state = SB.run(
+                work, limit=args.limit, max_minutes=args.max_minutes,
+                only_years=args.only_year, sources=sources or None,
+                workers=args.workers, apply=args.apply, now=args.now,
+                defer_years=pending_years, bili_cookies=args.bilibili_cookies,
+                state_rel=args.state, report_rel=args.report,
+                only_work_ids=args.only_work_id)
         image_report = None
         if args.apply and args.image_limit > 0:
             image_report = BI.run(

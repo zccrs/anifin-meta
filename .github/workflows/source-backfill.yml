@@ -37,6 +37,10 @@ on:
         description: '本次最多补译作品数'
         type: string
         default: '2'
+      skip_sources:
+        description: '只试跑图像/翻译批次，跳过下载来源请求'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -86,6 +90,7 @@ jobs:
           INPUT_VERIFY_COVERAGE: ${{ inputs.verify_coverage }}
           INPUT_IMAGE_LIMIT: ${{ inputs.image_limit }}
           INPUT_TRANSLATION_LIMIT: ${{ inputs.translation_limit }}
+          INPUT_SKIP_SOURCES: ${{ inputs.skip_sources }}
           INPUT_METADATA_BACKFILL_ENABLED: ${{ vars.METADATA_BACKFILL_ENABLED }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
@@ -120,6 +125,9 @@ jobs:
           fi
           if [[ -n "${INPUT_SOURCES:-}" ]]; then
             args+=(--sources "${INPUT_SOURCES}")
+          fi
+          if [[ "${INPUT_SKIP_SOURCES:-false}" == "true" ]]; then
+            args+=(--skip-sources)
           fi
           python3 tools/run_source_backfill.py "${args[@]}"
 
