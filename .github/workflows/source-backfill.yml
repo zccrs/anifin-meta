@@ -218,8 +218,9 @@ jobs:
                   lines.append(f"- translation note: {note}")
               if translation.get("error"):
                   lines.append(f"- translation error: {translation['error']}")
-              if translation.get("status") in ("unavailable", "skipped_no_api_key"):
-                  lines.append("- local fallback: run `python3 tools/run_local_translation.py --apply` "
+              if translation.get("status") in ("unavailable", "skipped_no_api_key",
+                                               "partial", "partial_with_fallback"):
+                  lines.append("- local fallback/pending: run `python3 tools/run_local_translation.py --apply` "
                                "on a machine with agy (pending markers stay in catalog)")
           except (OSError, ValueError):
               lines.append("- no image batch report (dry run, verification only, or no apply step)")

@@ -77,7 +77,9 @@ def _resolve_bangumi_id(root: Path, mapped_ids: dict, work: dict,
     if not nfo_tmdb:
         return ""
     seasons = [s for s in (work.get("seasons") or []) if isinstance(s, dict)]
-    season = seasons[0].get("season") if len(seasons) == 1 else None
+    if len(seasons) > 1:
+        return ""
+    season = seasons[0].get("season") if seasons else None
     return SM.subject_id_for_tmdb(root, nfo_tmdb, season)
 
 

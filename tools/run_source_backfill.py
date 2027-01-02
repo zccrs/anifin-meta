@@ -235,6 +235,8 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
         exclude_years=exclude_years, only_years=only_years)
     translated = sum(int(report.get(key) or 0) for key in
                      ("title_translated", "plot_translated", "ep_translated"))
+    remaining = sum(int(report.get(key) or 0) for key in
+                    ("title_remaining", "plot_remaining", "ep_remaining"))
     notes.extend(translator.notes)
     if translator.fallback_used:
         notes.append(f"local agy fallback ({agy_model}) translated "
@@ -248,7 +250,9 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
                           "model": agy_model if fallback is not None else "",
                           "used": bool(translator.fallback_used)}
     report["notes"] = list(dict.fromkeys(n for n in notes if n))
-    if translated:
+    if translated and remaining:
+        report["status"] = "partial_with_fallback" if translator.fallback_used else "partial"
+    elif translated:
         report["status"] = "completed_with_fallback" if translator.fallback_used else "completed"
     elif report["notes"]:
         report["status"] = "unavailable"
@@ -365,7 +369,7 @@ def main(argv=None):
                 only_years=image_years - pending_years)
             print("image backfill:", json.dumps(image_report, ensure_ascii=False), flush=True)
         translation_report = None
-        if args.translation_limit > 0:
+        if args.apply and args.translation_limit > 0:
             try:
                 translation_report = run_translation(
                     work, args.translation_limit,

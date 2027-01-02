@@ -180,10 +180,11 @@ lost; image and source updates still publish. When a local `agy` CLI is
 available, `tools/run_source_backfill.py` (and `tools/run_local_translation.py`)
 falls back to the local cheap `gemini-4-carbon-low` model after the upstream
 failure is detected and stops calling the rate-limited upstream for the rest
-of the run. A failed local call also preserves the original text, keeps the
-pending marker, and disables further local calls for that run. Pending fields
-are retried on the next run; successful translations clear the marker and are
-idempotent.
+of the run. A local CLI failure (missing binary, timeout, non-zero exit) also
+preserves the original text, keeps the pending marker, and disables further
+local calls for that run; an individual non-Chinese output is rejected for that
+field and the run continues with the next field. Pending fields are retried on
+the next run; successful translations clear the marker and are idempotent.
 
 The Actions runner does not have `agy`; to drain pending translations from a
 workstation on a schedule, run the local wrapper from a clean checkout with

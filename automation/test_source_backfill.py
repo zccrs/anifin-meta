@@ -1221,6 +1221,40 @@ class TranslationFallbackRunnerTests(unittest.TestCase):
             nfo = (root / "w1" / "tvshow.nfo").read_text(encoding="utf-8")
             self.assertIn("<title>English</title>", nfo)
 
+    def test_upstream_429_mid_batch_reports_partial(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            works = []
+            for wid in ("w1", "w2"):
+                works.append({"id": wid, "year": "2024", "path": wid,
+                              "title": f"English {wid}", "untranslated": ["title"],
+                              "seasons": []})
+                work_dir = root / wid
+                work_dir.mkdir()
+                (work_dir / "tvshow.nfo").write_text(
+                    f"<tvshow><title>English {wid}</title></tvshow>", encoding="utf-8")
+            (root / "catalog.json.gz").write_bytes(gzip.compress(
+                json.dumps({"works": works}, ensure_ascii=False).encode(), mtime=0))
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "model",
+                    "AI_API_BASE": "https://ai.example/v1"}):
+                api = RSB.BU.SB.API()
+                with mock.patch.object(api, "request", side_effect=[
+                        b'{"choices":[{"message":{"content":"\\u4e2d\\u6587"}}]}',
+                        RuntimeError("upstream HTTP 429")]) as request:
+                    report = RSB.run_translation(
+                        root, 2, backend="auto", api_factory=lambda: api,
+                        which=lambda _name: None)
+            self.assertEqual(request.call_count, 2)
+            self.assertEqual(report["status"], "partial")
+            self.assertEqual(report["title_translated"], 1)
+            self.assertEqual(report["title_remaining"], 1)
+            self.assertTrue(any("429" in note for note in report["notes"]))
+            updated = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+            self.assertEqual(updated["works"][0]["title"], "中文")
+            self.assertEqual(updated["works"][1]["title"], "English w2")
+            self.assertEqual(updated["works"][1]["untranslated"], ["title"])
+
     def test_agy_only_backend_translates_without_api_key(self):
         with tempfile.TemporaryDirectory() as temp:
             root = self._work_root(temp)

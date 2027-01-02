@@ -187,6 +187,28 @@ class ImageBackfillTests(unittest.TestCase):
             self.assertEqual(report["works"][0]["bangumi_id"], "401")
             self.assertTrue((work / "poster.jpg").is_file())
 
+    def test_nfo_tmdb_reverse_lookup_rejects_multi_season_work(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            rel = "动漫/2024年-秋季番/多季 (2024)"
+            work = root / rel
+            work.mkdir(parents=True)
+            (work / "tvshow.nfo").write_text(
+                '<tvshow><uniqueid type="tmdb">777</uniqueid></tvshow>', encoding="utf-8")
+            catalog = {"works": [{"id": "w1", "year": "2024", "path": rel,
+                                  "seasons": [{"season": 1, "episodes": []},
+                                              {"season": 2, "episodes": []}]}]}
+            (root / "catalog.json.gz").write_bytes(gzip.compress(json.dumps(catalog).encode(), mtime=0))
+            (root / "bangumi_tmdb.json").write_text(json.dumps({
+                "401": {"targets": [{"type": "tv", "id": "777", "season": 1}]},
+            }), encoding="utf-8")
+            with patch.object(BI, "_get", side_effect=AssertionError("must not fetch")):
+                report = BI.run(root, limit=1, tmdb_key="", request_delay=0, now=1000)
+            self.assertEqual(report["selected"], 0)
+            self.assertEqual(report["skipped"], 1)
+            state = json.loads((root / BI.STATE).read_text(encoding="utf-8"))
+            self.assertNotIn("w1", state["works"])
+
     def test_works_without_bangumi_cover_do_not_consume_limit(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
