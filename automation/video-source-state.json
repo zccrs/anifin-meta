@@ -13155,16 +13155,17 @@
       "retry_after": 1798534559
     },
     "3f1f83c81491": {
-      "attempts": 1,
+      "attempts": 0,
       "errors": [],
-      "last_attempt": 1798871532,
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [
         [
           3,
           16
         ]
       ],
-      "retry_after": 1799476332
+      "retry_after": 1798907416
     },
     "3f1f9cb6e69d": {
       "attempts": 3,
@@ -31316,11 +31317,12 @@
       "retry_after": 1798204512
     },
     "949ebcf899d2": {
-      "attempts": 1,
+      "attempts": 0,
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "last_attempt": 1798871532,
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [
         [
           1,
@@ -31347,7 +31349,7 @@
           30
         ]
       ],
-      "retry_after": 1798893132
+      "retry_after": 1798907416
     },
     "94bbc1980fc8": {
       "attempts": 3,
@@ -33125,6 +33127,16 @@
       ],
       "retry_after": 1798208112
     },
+    "9f4992d3544a": {
+      "attempts": 0,
+      "errors": [
+        "bilibili: B站接口 HTTP 412"
+      ],
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
+      "missing": [],
+      "retry_after": 1798907416
+    },
     "9fa0bbf73658": {
       "errors": [
         "acg_rip: URLError"
@@ -33635,11 +33647,13 @@
     },
     "9ff99b077400": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [],
-      "retry_after": 1799392243
+      "retry_after": 1798907416
     },
     "a0c50e6c8547": {
       "attempts": 2,
@@ -35573,12 +35587,21 @@
       "retry_after": 1798015512
     },
     "a7c2d6ee1e97": {
-      "attempts": 1,
+      "attempts": 0,
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "last_attempt": 1798871532,
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [
+        [
+          1,
+          19
+        ],
+        [
+          1,
+          20
+        ],
         [
           1,
           25
@@ -35588,7 +35611,7 @@
           26
         ]
       ],
-      "retry_after": 1798893132
+      "retry_after": 1798907416
     },
     "a7c7905bca4d": {
       "attempts": 3,
@@ -38826,9 +38849,12 @@
       "retry_after": 1798209912
     },
     "b5ebbf1f3f10": {
-      "attempts": 1,
-      "errors": [],
-      "last_attempt": 1798871532,
+      "attempts": 0,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [
         [
           1,
@@ -38863,7 +38889,7 @@
           20
         ]
       ],
-      "retry_after": 1799476332
+      "retry_after": 1798907416
     },
     "b5f96ae916a3": {
       "errors": [
@@ -50587,16 +50613,13 @@
       "retry_after": 1799427212
     },
     "e3aae26d111f": {
-      "attempts": 1,
+      "attempts": 0,
       "errors": [
         "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "last_attempt": 1798871532,
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [
-        [
-          1,
-          1
-        ],
         [
           1,
           2
@@ -50654,7 +50677,7 @@
           24
         ]
       ],
-      "retry_after": 1798893132
+      "retry_after": 1798907416
     },
     "e3c243aa2e5a": {
       "attempts": 3,
@@ -51181,9 +51204,12 @@
       "retry_after": 1797923771
     },
     "e5bbf4e96c27": {
-      "attempts": 1,
-      "errors": [],
-      "last_attempt": 1798871532,
+      "attempts": 0,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798885816,
+      "last_refresh": 1798885816,
       "missing": [
         [
           7,
@@ -51234,7 +51260,7 @@
           24
         ]
       ],
-      "retry_after": 1799476332
+      "retry_after": 1798907416
     },
     "e5e2c0313fc4": {
       "attempts": 3,

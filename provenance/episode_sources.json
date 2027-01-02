@@ -1,5 +1,5 @@
 {
-  "count": 7898,
+  "count": 7902,
   "entries": [
     {
       "episode": 1,
@@ -8989,10 +8989,11 @@
       "sites": [
         "anibt",
         "anime_garden",
+        "bilibili",
         "dmhy"
       ],
       "source": "public-rss",
-      "sources": 3,
+      "sources": 4,
       "work_id": "b5ebbf1f3f10"
     },
     {
@@ -9336,11 +9337,10 @@
       "path": "动漫/2026年-夏季番/择日飞升 (2026)/Season 01/择日飞升 - S01E21.sources.json",
       "season": 1,
       "sites": [
-        "bilibili",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "949ebcf899d2"
     },
     {
@@ -9349,11 +9349,10 @@
       "path": "动漫/2026年-夏季番/择日飞升 (2026)/Season 01/择日飞升 - S01E20.sources.json",
       "season": 1,
       "sites": [
-        "bilibili",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "949ebcf899d2"
     },
     {
@@ -9362,11 +9361,10 @@
       "path": "动漫/2026年-夏季番/择日飞升 (2026)/Season 01/择日飞升 - S01E19.sources.json",
       "season": 1,
       "sites": [
-        "bilibili",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "949ebcf899d2"
     },
     {
@@ -9400,11 +9398,10 @@
       "path": "动漫/2026年-夏季番/择日飞升 (2026)/Season 01/择日飞升 - S01E16.sources.json",
       "season": 1,
       "sites": [
-        "bilibili",
         "nyaa"
       ],
       "source": "public-rss",
-      "sources": 2,
+      "sources": 1,
       "work_id": "949ebcf899d2"
     },
     {
@@ -12595,11 +12592,10 @@
       "season": 1,
       "sites": [
         "anibt",
-        "anime_garden",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
-      "sources": 9,
+      "sources": 8,
       "work_id": "9ff99b077400"
     },
     {
@@ -12609,11 +12605,10 @@
       "season": 1,
       "sites": [
         "anibt",
-        "anime_garden",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
-      "sources": 7,
+      "sources": 6,
       "work_id": "9ff99b077400"
     },
     {
@@ -55135,10 +55130,12 @@
       "path": "动漫/2026年-夏季番/择日飞升 (2026)/Season 01/择日飞升 - S01E27.sources.json",
       "season": 1,
       "sites": [
-        "bilibili"
+        "bilibili",
+        "dmhy",
+        "nyaa"
       ],
       "source": "public-rss",
-      "sources": 1,
+      "sources": 3,
       "work_id": "949ebcf899d2"
     },
     {
@@ -56987,7 +56984,7 @@
       "season": 1,
       "sites": [
         "anibt",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
       "sources": 4,
@@ -57000,7 +56997,7 @@
       "season": 1,
       "sites": [
         "anibt",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
       "sources": 4,
@@ -57013,7 +57010,7 @@
       "season": 1,
       "sites": [
         "anibt",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
       "sources": 4,
@@ -57026,7 +57023,7 @@
       "season": 1,
       "sites": [
         "anibt",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
       "sources": 4,
@@ -57039,10 +57036,10 @@
       "season": 1,
       "sites": [
         "anibt",
-        "mikan_cn"
+        "anime_garden"
       ],
       "source": "public-rss",
-      "sources": 4,
+      "sources": 6,
       "work_id": "9ff99b077400"
     },
     {
@@ -57063,10 +57060,11 @@
       "path": "动漫/2026年-夏季番/灵境行者 (2026)/Season 01/灵境行者 - S01E19.sources.json",
       "season": 1,
       "sites": [
-        "bilibili"
+        "dmhy",
+        "nyaa"
       ],
       "source": "public-rss",
-      "sources": 1,
+      "sources": 2,
       "work_id": "e3aae26d111f"
     },
     {
@@ -105768,6 +105766,54 @@
       "source": "public-rss",
       "sources": 3,
       "work_id": "f95f4a76c6f1"
+    },
+    {
+      "episode": 1,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-夏季番/灵境行者 (2026)/Season 01/灵境行者 - S01E01.sources.json",
+      "season": 1,
+      "sites": [
+        "bilibili"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "e3aae26d111f"
+    },
+    {
+      "episode": 1,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-夏季番/乐乐饭店 (2026)/Season 01/乐乐饭店 - S01E01.sources.json",
+      "season": 1,
+      "sites": [
+        "bilibili"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "9f4992d3544a"
+    },
+    {
+      "episode": 2,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-夏季番/乐乐饭店 (2026)/Season 01/乐乐饭店 - S01E02.sources.json",
+      "season": 1,
+      "sites": [
+        "bilibili"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "9f4992d3544a"
+    },
+    {
+      "episode": 3,
+      "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+      "path": "动漫/2026年-夏季番/乐乐饭店 (2026)/Season 01/乐乐饭店 - S01E03.sources.json",
+      "season": 1,
+      "sites": [
+        "bilibili"
+      ],
+      "source": "public-rss",
+      "sources": 1,
+      "work_id": "9f4992d3544a"
     }
   ],
   "kind": "episode_sources",
