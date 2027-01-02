@@ -132,6 +132,7 @@ In the repository's **Settings → Secrets and variables → Actions**:
 | `AI_API_BASE` | Variable | API base URL, e.g. `https://api.openai.com/v1` (default) |
 | `AI_MODEL` | Variable | Model name, required when a key is set |
 | `BILIBILI_COOKIES` | Secret | Optional Bilibili login cookies for source collection (anonymous buvid works by default) |
+| `TMDB_API_KEY` | Secret | Optional TMDB key; without it the scheduled image batch still fills Bangumi posters and skips episode stills |
 
 When configured, the translator calls `POST /chat/completions` for new text
 that does not appear to be Chinese. Without a key, source text is retained.
@@ -142,6 +143,21 @@ Use **Actions → Metadata collaboration → Run workflow** for a manual run.
 Dry-run is enabled by default. Disable it to write and push changes.
 Dry-runs still contact Bangumi, source sites and the configured AI endpoint,
 which may incur API charges.
+
+The `Full source backfill` schedule also handles a small media and translation
+batch in the same outbox transaction: at most five works, at most twenty
+episode stills per work, and two translated works per run. Requests have a
+timeout and a minimum one-second gap. Failed image works are recorded in
+`automation/image-backfill-state.json` and retried after 24 hours. The report
+is uploaded as the `metadata-image-backfill-report` artifact. A successful
+image commit is verified against its annual media file by the matching
+`.anifin-stat` SHA-256 and byte size.
+
+If the Actions translation endpoint has no key or runs out of quota, images
+and source updates still publish. For a local fallback on a clean annual
+submodule, run `python3 tools/backfill_untranslated_agy.py --year YEAR
+--limit-works 5 --apply`; this uses the local `gemini-4-carbon-low` agy model
+and refuses to mix changes into a dirty annual checkout.
 The workflow requires `contents: write` permission on the branch. A fork uses
 its own repository and token; enable Actions in the fork if needed. Protected
 branches may require a different publishing policy.

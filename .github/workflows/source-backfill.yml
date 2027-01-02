@@ -29,12 +29,20 @@ on:
         description: '只读校验当前周期覆盖率'
         type: boolean
         default: false
+      image_limit:
+        description: '本次最多处理作品数（缺海报/分集图）'
+        type: string
+        default: '5'
+      translation_limit:
+        description: '本次最多补译作品数'
+        type: string
+        default: '2'
 
 permissions:
   contents: write
 
 concurrency:
-  group: source-backfill-${{ github.ref }}
+  group: metadata-collaboration-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -44,6 +52,10 @@ jobs:
     env:
       PYTHONDONTWRITEBYTECODE: '1'
       BILIBILI_COOKIES: ${{ secrets.BILIBILI_COOKIES }}
+      TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+      AI_API_BASE: ${{ vars.AI_API_BASE }}
+      AI_API_KEY: ${{ secrets.AI_API_KEY }}
+      AI_MODEL: ${{ vars.AI_MODEL }}
     steps:
       - name: Checkout (with year repositories)
         uses: actions/checkout@v4
@@ -72,17 +84,28 @@ jobs:
           INPUT_ONLY_YEAR: ${{ inputs.only_year }}
           INPUT_SOURCES: ${{ inputs.sources }}
           INPUT_VERIFY_COVERAGE: ${{ inputs.verify_coverage }}
+          INPUT_IMAGE_LIMIT: ${{ inputs.image_limit }}
+          INPUT_TRANSLATION_LIMIT: ${{ inputs.translation_limit }}
+          INPUT_METADATA_BACKFILL_ENABLED: ${{ vars.METADATA_BACKFILL_ENABLED }}
           EVENT_NAME: ${{ github.event_name }}
         run: |
           set -euo pipefail
-          args=(--artifact-report /tmp/source-backfill-report.json)
+          args=(--artifact-report /tmp/source-backfill-report.json \
+                --image-artifact-report /tmp/metadata-image-backfill-report.json)
           if [[ "$EVENT_NAME" == "schedule" ]]; then
             args+=(--apply --limit 100 --max-minutes 90)
+            if [[ "${INPUT_METADATA_BACKFILL_ENABLED:-false}" == "true" ]]; then
+              args+=(--image-limit 5 --translation-limit 2)
+            else
+              args+=(--image-limit 0 --translation-limit 0)
+              echo "metadata image/translation schedule remains paused until the small-batch trial is reviewed"
+            fi
           else
             if [[ "${INPUT_VERIFY_COVERAGE:-false}" == "true" ]]; then
               args+=(--verify-coverage)
             else
               args+=(--limit "${INPUT_LIMIT:-10}" --max-minutes "${INPUT_MAX_MINUTES:-30}")
+              args+=(--image-limit "${INPUT_IMAGE_LIMIT:-5}" --translation-limit "${INPUT_TRANSLATION_LIMIT:-2}")
               if [[ "${INPUT_DRY_RUN:-true}" == "false" ]]; then
                 args+=(--apply)
               fi
@@ -155,4 +178,45 @@ jobs:
         with:
           name: source-backfill-report
           path: /tmp/source-backfill-report.json
+          if-no-files-found: ignore
+
+      - name: Add media and translation results to summary
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os
+          path = "/tmp/metadata-image-backfill-report.json"
+          lines = ["", "### Metadata image backfill"]
+          try:
+              report = json.load(open(path, encoding="utf-8"))
+              lines += [f"- works selected: {report.get('selected', 0)}",
+                        f"- posters written: {report.get('poster_written', 0)}",
+                        f"- episode stills written: {report.get('stills_written', 0)}",
+                        f"- failed works: {report.get('failed', 0)}",
+                        f"- TMDB API key configured: {report.get('tmdb_enabled', False)}"]
+              for row in report.get("works", []):
+                  lines.append(f"- `{row.get('year')}/{row.get('path')}` poster={row.get('poster')} stills={row.get('stills', 0)} errors={'; '.join(row.get('errors') or []) or '-'}")
+              translation = report.get("translation") or {}
+              lines += [f"- translation: {translation.get('status', 'not requested')} "
+                        f"year={translation.get('year', '-')} "
+                        f"title={translation.get('title_translated', 0)} "
+                        f"plot={translation.get('plot_translated', 0)} "
+                        f"episodes={translation.get('ep_translated', 0)}"]
+              for note in translation.get("notes", []):
+                  lines.append(f"- translation note: {note}")
+              if translation.get("error"):
+                  lines.append(f"- translation error: {translation['error']}")
+          except (OSError, ValueError):
+              lines.append("- no image batch report (dry run, verification only, or no apply step)")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Upload image backfill report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: metadata-image-backfill-report
+          path: /tmp/metadata-image-backfill-report.json
           if-no-files-found: ignore

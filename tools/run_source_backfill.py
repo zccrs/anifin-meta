@@ -10,6 +10,7 @@ the annual repositories.  See docs/full-source-backfill.md.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import shutil
@@ -25,6 +26,8 @@ sys.path.insert(0, str(ROOT / "automation"))
 import outbox  # noqa: E402
 import run_metadata_sync as RMS  # noqa: E402
 import source_backfill as SB  # noqa: E402
+import backfill_images as BI  # noqa: E402
+import backfill_untranslated as BU  # noqa: E402
 
 
 def _revert_years(work: Path, state_rel: str, report_rel: str,
@@ -106,17 +109,40 @@ def _revert_years(work: Path, state_rel: str, report_rel: str,
                                               indent=2) + "\n", encoding="utf-8")
 
 
-def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict):
-    if media:
-        raise RuntimeError(f"unexpected media changes: {sorted(media)}")
-    if new_catalogs:
+def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
+                           allow_catalogs: bool = False):
+    if new_catalogs and not allow_catalogs:
         raise RuntimeError(f"unexpected catalog changes: {sorted(new_catalogs)}")
     for year, changes in meta.items():
         for path, data in changes.items():
             if data is None:
                 raise RuntimeError(f"refusing deletion in {year}: {path}")
-            if not str(path).endswith(".sources.json"):
+            if not (str(path).endswith(".sources.json") or
+                    str(path).endswith(".anifin-stat") or
+                    (allow_catalogs and str(path) == "catalog.json.gz") or
+                    Path(path).suffix.lower() in RMS.IMG_EXT):
                 raise RuntimeError(f"unexpected metadata change in {year}: {path}")
+    for year, changes in media.items():
+        if year == "common":
+            raise RuntimeError("unexpected common media changes")
+        for path, data in changes.items():
+            if data is None or Path(path).suffix.lower() not in RMS.IMG_EXT:
+                raise RuntimeError(f"unexpected media change in {year}: {path}")
+            sidecar = (meta.get(year) or {}).get(path + ".anifin-stat")
+            try:
+                doc = json.loads(sidecar.decode("utf-8")) if sidecar else None
+            except (UnicodeDecodeError, ValueError):
+                doc = None
+            expected = {
+                "app": "anifin", "kind": "stat", "schema": 1,
+                "path": f"anifin-media-{year}/{path}", "size": len(data),
+                "mode": 420,
+                "sha256": hashlib.sha256(data).hexdigest(),
+                "content_type": RMS.IMG_EXT[Path(path).suffix.lower()],
+            }
+            if not isinstance(doc, dict) or type(doc.get("mtime")) is not int or any(
+                    doc.get(k) != v for k, v in expected.items()):
+                raise RuntimeError(f"missing or mismatched image stat sidecar in {year}: {path}")
 
 
 def _write_artifact(path, text):
@@ -136,6 +162,15 @@ def main(argv=None):
     ap.add_argument("--only-work-id", action="append", default=[])
     ap.add_argument("--sources", default="")
     ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--image-limit", type=int, default=5,
+                    help="maximum works to backfill with missing poster/episode images")
+    ap.add_argument("--image-delay", type=float, default=1.0,
+                    help="minimum seconds between image API requests")
+    ap.add_argument("--translation-limit", type=int, default=2,
+                    help="maximum works to translate from the merged catalog")
+    ap.add_argument("--translation-year", default="",
+                    help="optional year filter for translation")
+    ap.add_argument("--image-artifact-report", default="")
     ap.add_argument("--state", default=SB.STATE)
     ap.add_argument("--report", default=SB.REPORT)
     ap.add_argument("--bilibili-cookies", default=None)
@@ -150,7 +185,7 @@ def main(argv=None):
     work = Path(tempfile.mkdtemp(prefix="anifin-source-backfill-"))
     outbox_dir = Path(tempfile.mkdtemp(prefix="anifin-outbox-"))
     try:
-        RMS.assemble_work(root, work)
+        years = RMS.assemble_work(root, work)
         if args.verify_coverage:
             ok, cov = SB.verify_coverage(work, args.state, now=args.now)
             text = json.dumps(cov, ensure_ascii=False, indent=2)
@@ -179,6 +214,37 @@ def main(argv=None):
             defer_years=pending_years, bili_cookies=args.bilibili_cookies,
             state_rel=args.state, report_rel=args.report,
             only_work_ids=args.only_work_id)
+        image_report = None
+        if args.apply and args.image_limit > 0:
+            image_report = BI.run(
+                work, limit=args.image_limit, tmdb_key=os.environ.get("TMDB_API_KEY", ""),
+                request_delay=max(0.5, args.image_delay), timeout=20,
+                only_years=set(str(y) for y in years) - pending_years)
+            print("image backfill:", json.dumps(image_report, ensure_ascii=False), flush=True)
+        translation_report = None
+        ai_key = os.environ.get("AI_API_KEY", "").strip()
+        if args.apply and args.translation_limit > 0 and ai_key:
+            try:
+                api = BU.SB.API()
+                translation_report = BU.backfill_year(
+                    work, api, apply=True, include_episodes=True,
+                    limit_works=max(0, args.translation_limit),
+                    only_year=args.translation_year, merged=True,
+                    exclude_years=pending_years)
+                translation_report["status"] = "unavailable" if api.notes else "completed"
+                if api.notes:
+                    translation_report["notes"] = list(api.notes)
+            except Exception as exc:  # Translation must not block source/media backfill.
+                translation_report = {"status": "unavailable",
+                                      "error": f"{type(exc).__name__}: {str(exc)[:180]}"}
+            print("translation backfill:", json.dumps(translation_report, ensure_ascii=False), flush=True)
+        elif args.apply and args.translation_limit > 0:
+            print("translation backfill skipped: AI_API_KEY is not configured")
+            translation_report = {"status": "skipped_no_api_key"}
+        if image_report is not None:
+            image_report["translation"] = translation_report or {"status": "not_requested"}
+            _write_artifact(args.image_artifact_report,
+                            json.dumps(image_report, ensure_ascii=False, indent=2))
         report_text = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
         _write_artifact(args.artifact_report, report_text)
         totals = report["cycle_coverage"]
@@ -194,16 +260,26 @@ def main(argv=None):
 
         RMS.git(work, "add", "-A")
         meta, media, root_changes, new_catalogs = RMS.classify_changes(root, work)
-        _validate_meta_changes(meta, media, new_catalogs)
-        message = "data: backfill download sources"
+        translated_count = sum(int((translation_report or {}).get(k) or 0) for k in
+                               ("title_translated", "plot_translated", "ep_translated"))
+        _validate_meta_changes(meta, media, new_catalogs, allow_catalogs=translated_count > 0)
+        message = "data: backfill metadata gaps"
         changed_meta = {}
-        for key in sorted(meta):
+        changed_media = {}
+        for key in sorted(set(meta) | set(media)):
             meta_changes = meta.get(key) or {}
-            if not meta_changes:
+            media_sha = None
+            media_changes = media.get(key) or {}
+            if media_changes:
+                media_repo = f"anifin-media-{key}"
+                media_sha = RMS.stage_media_repo(media_repo, media_changes, message, outbox_dir)
+                if media_sha:
+                    changed_media[key] = media_sha
+            if not meta_changes and not media_sha:
                 continue
             rel = f"meta/{key}"
             base, sha = RMS.update_meta_repo(root, rel, meta_changes, message,
-                                             outbox_dir, media_commit=None)
+                                             outbox_dir, media_commit=media_sha)
             if sha:
                 changed_meta[key] = sha
 
@@ -256,6 +332,8 @@ def main(argv=None):
             print("no root changes")
         if changed_meta:
             print("meta repos staged:", json.dumps(changed_meta, ensure_ascii=False))
+        if changed_media:
+            print("media repos staged:", json.dumps(changed_media, ensure_ascii=False))
         return 0
     finally:
         shutil.rmtree(work, ignore_errors=True)

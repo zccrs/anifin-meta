@@ -1151,7 +1151,21 @@ class RunnerConflictTests(unittest.TestCase):
             RSB._validate_meta_changes({"2024": {"a.nfo": b"x"}}, {}, {})
         with self.assertRaises(RuntimeError):
             RSB._validate_meta_changes({}, {"2024": {"poster.webp": b"x"}}, {})
+        import hashlib
+        image = b"webp test bytes"
+        stat_doc = {"app": "anifin", "kind": "stat", "schema": 1,
+                    "path": "anifin-media-2024/poster.webp", "size": len(image),
+                    "mtime": 123, "mode": 420,
+                    "sha256": hashlib.sha256(image).hexdigest(),
+                    "content_type": "image/webp"}
+        RSB._validate_meta_changes(
+            {"2024": {"poster.webp.anifin-stat": json.dumps(stat_doc).encode()}},
+            {"2024": {"poster.webp": image}}, {})
         RSB._validate_meta_changes({"2024": {"a.sources.json": b"{}"}}, {}, {})
+        with self.assertRaises(RuntimeError):
+            RSB._validate_meta_changes({"2024": {"catalog.json.gz": b"x"}}, {}, {})
+        RSB._validate_meta_changes({"2024": {"catalog.json.gz": b"x"}}, {},
+                                   {"2024": b"x"}, allow_catalogs=True)
 
     def test_revert_years_restores_previous_state_and_report(self):
         with tempfile.TemporaryDirectory() as temp:
