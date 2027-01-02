@@ -438,9 +438,12 @@
       "retry_after": 1798206312
     },
     "029ee148ad1f": {
-      "attempts": 1,
-      "errors": [],
-      "last_attempt": 1798871532,
+      "attempts": 2,
+      "errors": [
+        "bilibili: B站接口 HTTP 412"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -457,9 +460,17 @@
         [
           1,
           4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
         ]
       ],
-      "retry_after": 1799476332
+      "retry_after": 1798926133
     },
     "02cfdcd1bcaf": {
       "errors": [],
@@ -1662,8 +1673,8 @@
     "0aa6e3adeb1b": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -1814,7 +1825,7 @@
           38
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "0ac2c2990007": {
       "attempts": 3,
@@ -4769,10 +4780,10 @@
     "1b18073238ed": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "1b901a58c651": {
       "errors": [],
@@ -5023,10 +5034,12 @@
       "retry_after": 1798212612
     },
     "1d12676692e2": {
-      "attempts": 9,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "attempts": 10,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -5037,13 +5050,15 @@
           2
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1798926133
     },
     "1d3da978ebb3": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "errors": [
+        "bilibili: B站接口 HTTP 412"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           2,
@@ -5186,7 +5201,7 @@
           38
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1798926133
     },
     "1d57951a0d1b": {
       "errors": [],
@@ -7174,11 +7189,17 @@
       "retry_after": 1798209012
     },
     "23c5fcb254e0": {
-      "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "attempts": 1,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
+        [
+          1,
+          1
+        ],
         [
           1,
           2
@@ -7192,7 +7213,7 @@
           4
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1798926133
     },
     "23cbb95fb684": {
       "errors": [
@@ -7510,10 +7531,10 @@
     "24f847b523bb": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "2520553b1cc9": {
       "errors": [
@@ -11375,11 +11396,13 @@
     },
     "34dc14db29eb": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "3567b2539d23": {
       "attempts": 3,
@@ -13763,19 +13786,23 @@
     },
     "411901a41ead": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "411eae8b8a50": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799392243
+      "retry_after": 1798926133
     },
     "413d0aec586a": {
       "attempts": 3,
@@ -14400,8 +14427,8 @@
     "43f11051f327": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -14452,7 +14479,7 @@
           26
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "4415644cc0a1": {
       "attempts": 3,
@@ -16984,9 +17011,11 @@
     },
     "500f8b45666e": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -16997,7 +17026,7 @@
           27
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1798926133
     },
     "50723be1c15e": {
       "attempts": 8,
@@ -17602,8 +17631,8 @@
     "523bede378be": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -17643,10 +17672,6 @@
         ],
         [
           1,
-          16
-        ],
-        [
-          1,
           17
         ],
         [
@@ -17666,7 +17691,7 @@
           25
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "5244243761c8": {
       "errors": [],
@@ -18584,10 +18609,10 @@
       "retry_after": 1798053312
     },
     "55bbd082d895": {
-      "attempts": 9,
+      "attempts": 10,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -18598,7 +18623,7 @@
           2
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "56073e5d14e6": {
       "attempts": 0,
@@ -22974,11 +22999,13 @@
     },
     "6908971106a6": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: HTTP 502"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "694d2cc203a1": {
       "errors": [
@@ -23273,11 +23300,13 @@
     },
     "69f467c3d4a3": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "6a1784b3cb2b": {
       "attempts": 4,
@@ -23470,10 +23499,10 @@
       "retry_after": 1798021812
     },
     "6d9f3417b9f0": {
-      "attempts": 10,
+      "attempts": 11,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -23496,7 +23525,7 @@
           5
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "6dc6d66c875a": {
       "attempts": 0,
@@ -25927,9 +25956,11 @@
     },
     "79114c976956": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: HTTP 502"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -25968,7 +25999,7 @@
           12
         ]
       ],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "7923804f1600": {
       "attempts": 4,
@@ -29462,11 +29493,13 @@
     },
     "8a3a24d40ea8": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "8a8ab325ee27": {
       "errors": [
@@ -30550,10 +30583,10 @@
       "retry_after": 1798048812
     },
     "90efbc2ecc8f": {
-      "attempts": 1,
+      "attempts": 2,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -30712,7 +30745,7 @@
           39
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "911444249a9d": {
       "errors": [
@@ -31858,11 +31891,12 @@
       "retry_after": 1797920436
     },
     "97064ae81ba6": {
-      "attempts": 7,
+      "attempts": 8,
       "errors": [
-        "anibt: HTTP 404"
+        "nyaa: skipped_dead_host"
       ],
-      "last_attempt": 1798740355,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
@@ -31882,6 +31916,10 @@
         ],
         [
           1,
+          5
+        ],
+        [
+          1,
           6
         ],
         [
@@ -31893,7 +31931,7 @@
           8
         ]
       ],
-      "retry_after": 1798761955
+      "retry_after": 1798926133
     },
     "972cd40aafe0": {
       "attempts": 3,
@@ -32025,10 +32063,10 @@
     "97c7fd445ede": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "97ef4ebed726": {
       "errors": [
@@ -33130,12 +33168,12 @@
     "9f4992d3544a": {
       "attempts": 0,
       "errors": [
-        "bilibili: B站接口 HTTP 412"
+        "bilibili: B站接口 HTTP 412",
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
       ],
-      "last_attempt": 1798885816,
-      "last_refresh": 1798885816,
+      "last_attempt": 1798904533,
       "missing": [],
-      "retry_after": 1798907416
+      "retry_after": 1798926133
     },
     "9fa0bbf73658": {
       "errors": [
@@ -35410,11 +35448,13 @@
     },
     "a696a6a94652": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799392243
+      "retry_after": 1798926133
     },
     "a69ac4095136": {
       "errors": [
@@ -38100,11 +38140,13 @@
     },
     "b32e01cafb18": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "b333778d71f0": {
       "attempts": 3,
@@ -40000,15 +40042,15 @@
     "bb3de9b0acc4": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798787443,
-      "last_refresh": 1798787443,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           1,
           14
         ]
       ],
-      "retry_after": 1799392243
+      "retry_after": 1799509333
     },
     "bba71e05e5f5": {
       "errors": [
@@ -40373,11 +40415,12 @@
       "retry_after": 1798218013
     },
     "bd45b5d5f1d2": {
-      "attempts": 7,
+      "attempts": 8,
       "errors": [
-        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试"
+        "nyaa: HTTP 502"
       ],
-      "last_attempt": 1798740355,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [
         [
           3,
@@ -40397,6 +40440,10 @@
         ],
         [
           3,
+          5
+        ],
+        [
+          3,
           6
         ],
         [
@@ -40405,10 +40452,26 @@
         ],
         [
           3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
           12
         ]
       ],
-      "retry_after": 1798761955
+      "retry_after": 1798926133
     },
     "bd4b48fb6478": {
       "attempts": 3,
@@ -46514,11 +46577,13 @@
     },
     "d526a2bcea29": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "d56bc5a4d3e1": {
       "attempts": 0,
@@ -54902,10 +54967,10 @@
     "f85e5afed08e": {
       "attempts": 0,
       "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1799509333
     },
     "f8c590704f9d": {
       "attempts": 3,
@@ -56304,11 +56369,13 @@
     },
     "febd567d0474": {
       "attempts": 0,
-      "errors": [],
-      "last_attempt": 1798709552,
-      "last_refresh": 1798709552,
+      "errors": [
+        "nyaa: skipped_dead_host"
+      ],
+      "last_attempt": 1798904533,
+      "last_refresh": 1798904533,
       "missing": [],
-      "retry_after": 1799314352
+      "retry_after": 1798926133
     },
     "fef9ec951c24": {
       "attempts": 3,
