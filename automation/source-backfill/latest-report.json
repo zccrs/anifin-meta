@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02T02:46:47Z",
+  "generated_at": "2027-01-02T04:10:06Z",
   "cycle": "2026-12",
   "catalog_digest": "sha256:70ef0c17f63ccb2b61c79f48c3927326ecf1e2cc061e219c8bd7231b16c0cfdb",
   "catalog": {
@@ -148,35 +148,35 @@
     "cycle_rolled": false
   },
   "run": {
-    "selected": 100,
-    "attempted": 100,
+    "selected": 5,
+    "attempted": 5,
     "ok": 0,
-    "partial": 100,
+    "partial": 5,
     "error": 0,
     "not_started": 0,
-    "added_candidates": 854,
-    "files_created": 346,
+    "added_candidates": 272,
+    "files_created": 39,
     "files_updated": 0,
-    "works_with_new": 13,
-    "deferred_cooldown": 96
+    "works_with_new": 2,
+    "deferred_cooldown": 4
   },
   "sources": {
     "mikan_cn": {
-      "requests": 3,
-      "ok": 0,
-      "empty": 0,
-      "errors": 3,
+      "requests": 22,
+      "ok": 22,
+      "empty": 5,
+      "errors": 0,
       "rate_limited": 0,
       "disabled": false,
-      "skipped_cooldown": 99,
+      "skipped_cooldown": 0,
       "skipped_dead": 0,
       "cooldown_until": "2027-01-02T02:56:47Z"
     },
     "dmhy": {
-      "requests": 164,
-      "ok": 162,
-      "empty": 89,
-      "errors": 2,
+      "requests": 10,
+      "ok": 10,
+      "empty": 3,
+      "errors": 0,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -184,9 +184,9 @@
       "cooldown_until": ""
     },
     "nyaa": {
-      "requests": 164,
-      "ok": 164,
-      "empty": 90,
+      "requests": 10,
+      "ok": 10,
+      "empty": 4,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -195,9 +195,9 @@
       "cooldown_until": ""
     },
     "anime_garden": {
-      "requests": 90,
-      "ok": 90,
-      "empty": 86,
+      "requests": 5,
+      "ok": 5,
+      "empty": 5,
       "errors": 0,
       "rate_limited": 0,
       "disabled": false,
@@ -206,10 +206,10 @@
       "cooldown_until": ""
     },
     "anibt": {
-      "requests": 90,
-      "ok": 14,
-      "empty": 90,
-      "errors": 76,
+      "requests": 5,
+      "ok": 4,
+      "empty": 5,
+      "errors": 1,
       "rate_limited": 0,
       "disabled": false,
       "skipped_cooldown": 0,
@@ -223,9 +223,9 @@
       "errors": 0,
       "rate_limited": 0,
       "disabled": true,
-      "skipped_cooldown": 101,
+      "skipped_cooldown": 6,
       "skipped_dead": 0,
-      "cooldown_until": "2027-01-02T03:16:47Z"
+      "cooldown_until": "2027-01-02T04:40:06Z"
     }
   },
   "retry_queue": [
@@ -3860,6 +3860,46 @@
       ]
     },
     {
+      "work_id": "1eb406876d2d",
+      "title": "银魂°",
+      "path": "动漫/2015年-春季番/银魂° (2015)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-02T04:20:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "4695664aca78",
+      "title": "侠岚 凌霜篇",
+      "path": "动漫/2014年-春季番/侠岚 凌霜篇 (2014)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-02T04:20:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "7bf9b31d6cb0",
+      "title": "虫奉行",
+      "path": "动漫/2013年-春季番/虫奉行 (2013)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-02T04:20:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
+      "work_id": "9581eac399d0",
+      "title": "森田同学很沉默 2",
+      "path": "动漫/2011年-秋季番/森田同学很沉默 2 (2011)",
+      "attempts": 0,
+      "next_retry_at": "2027-01-02T04:20:06Z",
+      "errors": [
+        "bilibili: skipped_cooldown"
+      ]
+    },
+    {
       "work_id": "2eda120bf62a",
       "title": "爆笑虫子之火星冒险",
       "path": "动漫/2024年-冬季番/爆笑虫子之火星冒险 (2024)",
@@ -3905,23 +3945,20 @@
         "bilibili: skipped_cooldown",
         "mikan_cn: skipped_cooldown"
       ]
+    },
+    {
+      "work_id": "b58b0ea4345e",
+      "title": "巧虎 WAO！",
+      "path": "动漫/2012年-春季番/巧虎 WAO！ (2012)",
+      "attempts": 1,
+      "next_retry_at": "2027-01-02T06:10:06Z",
+      "errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
+        "bilibili: skipped_cooldown"
+      ]
     }
   ],
   "deferred_years": [
-    "2011",
-    "2012",
-    "2013",
-    "2014",
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2025",
     "2026"
   ],
   "missing_for_coverage": [

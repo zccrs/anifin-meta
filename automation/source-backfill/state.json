@@ -14,21 +14,20 @@
       "enabled": true
     },
     "bilibili": {
-      "cooldown_until": 1798859807.5183134,
+      "cooldown_until": 1798864806.8016262,
       "enabled": true
     },
     "dmhy": {
       "enabled": true
     },
     "mikan_cn": {
-      "cooldown_until": 1798858607.5183134,
       "enabled": true
     },
     "nyaa": {
       "enabled": true
     }
   },
-  "updated_at": "2027-01-02T02:46:47Z",
+  "updated_at": "2027-01-02T04:10:06Z",
   "works": {
     "0000f80b7887": {
       "added": 0,
@@ -6325,6 +6324,21 @@
       "status": "ok_empty",
       "title": "从很久以前就喜欢你了。～告白实行委员会～",
       "year": "2016"
+    },
+    "1eb406876d2d": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T04:10:06Z",
+      "next_retry_at": 1798863606,
+      "path": "动漫/2015年-春季番/银魂° (2015)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "银魂°",
+      "year": "2015"
     },
     "1ec8e5c522e7": {
       "added": 0,
@@ -14248,6 +14262,21 @@
       "status": "ok_empty",
       "title": "百变布鲁可",
       "year": "2017"
+    },
+    "4695664aca78": {
+      "added": 0,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T04:10:06Z",
+      "next_retry_at": 1798863606,
+      "path": "动漫/2014年-春季番/侠岚 凌霜篇 (2014)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "侠岚 凌霜篇",
+      "year": "2014"
     },
     "46a6c821ca7a": {
       "added": 0,
@@ -23764,6 +23793,21 @@
       "title": "新大头儿子和小头爸爸4：完美爸爸",
       "year": "2021"
     },
+    "7bf9b31d6cb0": {
+      "added": 259,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 26,
+      "last_checked_at": "2027-01-02T04:10:06Z",
+      "next_retry_at": 1798863606,
+      "path": "动漫/2013年-春季番/虫奉行 (2013)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "虫奉行",
+      "year": "2013"
+    },
     "7c1bdfcb4433": {
       "added": 0,
       "attempts": 0,
@@ -28664,6 +28708,21 @@
       "source_errors": [],
       "status": "ok_empty",
       "title": "壳中少女 燃烧",
+      "year": "2011"
+    },
+    "9581eac399d0": {
+      "added": 13,
+      "attempts": 0,
+      "cycle": "2026-12",
+      "files_written": 13,
+      "last_checked_at": "2027-01-02T04:10:06Z",
+      "next_retry_at": 1798863606,
+      "path": "动漫/2011年-秋季番/森田同学很沉默 2 (2011)",
+      "source_errors": [
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "森田同学很沉默 2",
       "year": "2011"
     },
     "959358cb1c62": {
@@ -34730,6 +34789,22 @@
       "status": "ok_empty",
       "title": "尼斯大冒险",
       "year": "2017"
+    },
+    "b58b0ea4345e": {
+      "added": 0,
+      "attempts": 1,
+      "cycle": "2026-12",
+      "files_written": 0,
+      "last_checked_at": "2027-01-02T04:10:06Z",
+      "next_retry_at": 1798870206,
+      "path": "动漫/2012年-春季番/巧虎 WAO！ (2012)",
+      "source_errors": [
+        "bilibili: B站搜索触发风控(v_voucher)，可配置 cookies 后重试",
+        "bilibili: skipped_cooldown"
+      ],
+      "status": "partial",
+      "title": "巧虎 WAO！",
+      "year": "2012"
     },
     "b595a45ab7f3": {
       "added": 0,

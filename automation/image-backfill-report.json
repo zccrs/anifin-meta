@@ -1,61 +1,58 @@
 {
-  "started_at": "2027-01-02T02:55:28+00:00",
+  "started_at": "2027-01-02T04:12:47+00:00",
   "selected": 5,
-  "poster_written": 0,
-  "stills_written": 0,
-  "failed": 5,
-  "skipped": 0,
-  "tmdb_enabled": false,
+  "poster_written": 5,
+  "stills_written": 51,
+  "failed": 0,
+  "skipped": 230,
+  "skipped_no_bangumi_id": 194,
+  "skipped_no_cover": 36,
+  "tmdb_enabled": true,
   "works": [
     {
-      "id": "a6b6ecb2af02",
-      "year": "2010",
-      "path": "动漫/2010年-夏季番/快要坏掉的八音盒 (2010)",
-      "poster": "skip",
-      "stills": 0,
-      "errors": [
-        "no Bangumi subject id in NFO"
-      ]
+      "id": "61a9a80ef769",
+      "bangumi_id": "320224",
+      "year": "2021",
+      "path": "动漫/2021年-春季番/时光代理人 第一季 (2021)",
+      "poster": "written",
+      "stills": 11,
+      "errors": []
     },
     {
-      "id": "ca8eb15b776a",
-      "year": "2024",
-      "path": "动漫/2024年-夏季番/天穗之咲稻姬 (2024)",
-      "poster": "skip",
-      "stills": 0,
-      "errors": [
-        "no Bangumi subject id in NFO"
-      ]
+      "id": "9fdd44af39ff",
+      "bangumi_id": "283803",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/锈色铠甲-黎明- (2022)",
+      "poster": "written",
+      "stills": 12,
+      "errors": []
     },
     {
-      "id": "faabd56dd8e9",
-      "year": "2024",
-      "path": "动漫/2024年-夏季番/叹气的亡灵想隐退 (2024)",
-      "poster": "skip",
-      "stills": 0,
-      "errors": [
-        "no Bangumi subject id in NFO"
-      ]
+      "id": "c62def2014b7",
+      "bangumi_id": "286211",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/幻想三国志 -天元灵心记- (2022)",
+      "poster": "written",
+      "stills": 12,
+      "errors": []
     },
     {
-      "id": "b0efd2976371",
-      "year": "2024",
-      "path": "动漫/2024年-夏季番/重来吧、魔王大人！ (2024)",
-      "poster": "skip",
+      "id": "e7aa2919eee9",
+      "bangumi_id": "345021",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/永远的831 (2022)",
+      "poster": "written",
       "stills": 0,
-      "errors": [
-        "no Bangumi subject id in NFO"
-      ]
+      "errors": []
     },
     {
-      "id": "4b87476191de",
-      "year": "2024",
-      "path": "动漫/2024年-秋季番/青之箱 (2024) {tmdb-207347}",
-      "poster": "skip",
-      "stills": 0,
-      "errors": [
-        "no Bangumi subject id in NFO"
-      ]
+      "id": "dd0b1dbc9f92",
+      "bangumi_id": "345808",
+      "year": "2022",
+      "path": "动漫/2022年-冬季番/星辰变 第四季 (2022)",
+      "poster": "written",
+      "stills": 16,
+      "errors": []
     }
   ]
 }
