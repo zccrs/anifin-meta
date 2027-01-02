@@ -1,57 +1,59 @@
 {
-  "started_at": "2027-01-02T04:12:47+00:00",
+  "started_at": "2027-01-02T07:06:16+00:00",
   "selected": 5,
-  "poster_written": 5,
-  "stills_written": 51,
-  "failed": 0,
-  "skipped": 230,
-  "skipped_no_bangumi_id": 194,
-  "skipped_no_cover": 36,
+  "poster_written": 0,
+  "stills_written": 49,
+  "failed": 1,
+  "skipped": 0,
+  "skipped_no_bangumi_id": 0,
+  "skipped_no_cover": 0,
   "tmdb_enabled": true,
   "works": [
     {
-      "id": "61a9a80ef769",
-      "bangumi_id": "320224",
-      "year": "2021",
-      "path": "动漫/2021年-春季番/时光代理人 第一季 (2021)",
-      "poster": "written",
-      "stills": 11,
-      "errors": []
-    },
-    {
-      "id": "9fdd44af39ff",
-      "bangumi_id": "283803",
-      "year": "2022",
-      "path": "动漫/2022年-冬季番/锈色铠甲-黎明- (2022)",
-      "poster": "written",
-      "stills": 12,
-      "errors": []
-    },
-    {
-      "id": "c62def2014b7",
-      "bangumi_id": "286211",
-      "year": "2022",
-      "path": "动漫/2022年-冬季番/幻想三国志 -天元灵心记- (2022)",
-      "poster": "written",
-      "stills": 12,
-      "errors": []
-    },
-    {
-      "id": "e7aa2919eee9",
-      "bangumi_id": "345021",
-      "year": "2022",
-      "path": "动漫/2022年-冬季番/永远的831 (2022)",
-      "poster": "written",
+      "id": "7514d5c3b423",
+      "bangumi_id": "",
+      "year": "2018",
+      "path": "动漫/2018年-夏季番/我想吃掉你的胰脏 (2018)",
+      "poster": "skip",
       "stills": 0,
+      "errors": [
+        "HTTP Error 404: Not Found"
+      ]
+    },
+    {
+      "id": "fde4e6a40479",
+      "bangumi_id": "",
+      "year": "2018",
+      "path": "动漫/2018年-冬季番/SWORD GAI 装刀凯 (2018)",
+      "poster": "skip",
+      "stills": 12,
       "errors": []
     },
     {
-      "id": "dd0b1dbc9f92",
-      "bangumi_id": "345808",
-      "year": "2022",
-      "path": "动漫/2022年-冬季番/星辰变 第四季 (2022)",
-      "poster": "written",
-      "stills": 16,
+      "id": "99f13208f863",
+      "bangumi_id": "",
+      "year": "2018",
+      "path": "动漫/2018年-冬季番/B：起点 第一季 (2018)",
+      "poster": "skip",
+      "stills": 12,
+      "errors": []
+    },
+    {
+      "id": "d9c54b4f9cd2",
+      "bangumi_id": "",
+      "year": "2018",
+      "path": "动漫/2018年-冬季番/Fate_EXTRA Last Encore (2018)",
+      "poster": "skip",
+      "stills": 13,
+      "errors": []
+    },
+    {
+      "id": "9fdf02c814fa",
+      "bangumi_id": "",
+      "year": "2018",
+      "path": "动漫/2018年-冬季番/迷域行者 (2018)",
+      "poster": "skip",
+      "stills": 12,
       "errors": []
     }
   ]

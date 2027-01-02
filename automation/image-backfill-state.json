@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T04:12:47+00:00",
+  "updated_at": "2027-01-02T07:06:16+00:00",
   "works": {
     "0817ed5c4612": {
       "error": "Bangumi subject has no valid HTTPS cover",
@@ -92,6 +92,13 @@
       "status": "skipped_no_cover",
       "year": "2011"
     },
+    "7514d5c3b423": {
+      "error": "HTTP Error 404: Not Found",
+      "path": "动漫/2018年-夏季番/我想吃掉你的胰脏 (2018)",
+      "retry_after": 1798959976,
+      "status": "failed",
+      "year": "2018"
+    },
     "7566e2fc2dfd": {
       "error": "Bangumi subject has no valid HTTPS cover",
       "path": "动漫/2011年-秋季番/产品用途拟人化剧场 pure skin jelly 滋润的众人 第二季 (2011)",
@@ -148,11 +155,23 @@
       "status": "skipped_no_cover",
       "year": "2015"
     },
+    "99f13208f863": {
+      "path": "动漫/2018年-冬季番/B：起点 第一季 (2018)",
+      "status": "ok",
+      "updated_at": "2027-01-02T07:06:16+00:00",
+      "year": "2018"
+    },
     "9fdd44af39ff": {
       "path": "动漫/2022年-冬季番/锈色铠甲-黎明- (2022)",
       "status": "ok",
       "updated_at": "2027-01-02T04:12:47+00:00",
       "year": "2022"
+    },
+    "9fdf02c814fa": {
+      "path": "动漫/2018年-冬季番/迷域行者 (2018)",
+      "status": "ok",
+      "updated_at": "2027-01-02T07:06:16+00:00",
+      "year": "2018"
     },
     "a5fb0a494fef": {
       "error": "Bangumi subject has no valid HTTPS cover",
@@ -279,6 +298,12 @@
       "status": "skipped_no_cover",
       "year": "2019"
     },
+    "d9c54b4f9cd2": {
+      "path": "动漫/2018年-冬季番/Fate_EXTRA Last Encore (2018)",
+      "status": "ok",
+      "updated_at": "2027-01-02T07:06:16+00:00",
+      "year": "2018"
+    },
     "dd0b1dbc9f92": {
       "path": "动漫/2022年-冬季番/星辰变 第四季 (2022)",
       "status": "ok",
@@ -318,6 +343,12 @@
       "retry_after": 1798944928,
       "status": "failed",
       "year": "2024"
+    },
+    "fde4e6a40479": {
+      "path": "动漫/2018年-冬季番/SWORD GAI 装刀凯 (2018)",
+      "status": "ok",
+      "updated_at": "2027-01-02T07:06:16+00:00",
+      "year": "2018"
     }
   }
 }
