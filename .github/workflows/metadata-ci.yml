@@ -59,7 +59,7 @@ jobs:
           python-version: '3.12'
       - name: Test CI checks
         shell: bash
-        run: python -m unittest tests/test_ci_checks.py tests/test_audit_metadata.py automation/test_workflows.py -q
+        run: python -m unittest tests/test_ci_checks.py tests/test_audit_metadata.py automation/test_workflows.py tests/test_apply_outbox.py tests/test_rollout_apply_outbox.py -q
       - name: Check metadata repositories
         shell: bash
         env:

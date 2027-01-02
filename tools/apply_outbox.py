@@ -26,6 +26,15 @@ def git(*args: str, check: bool = True) -> str:
     return run(["git", *args], check=check)
 
 
+def ensure_full_history(branch: str) -> None:
+    """Deepen a shallow Actions checkout so bundle prerequisites exist."""
+    if git("rev-parse", "--is-shallow-repository").strip() != "true":
+        return
+    print("shallow repository detected; fetching full history", flush=True)
+    run(["git", "fetch", "--unshallow", "--no-tags", "origin",
+         f"refs/heads/{branch}:refs/remotes/origin/{branch}"])
+
+
 def download_bundle(owner: str, repo: str, branch: str) -> Path | None:
     url = (f"https://raw.githubusercontent.com/{owner}/anifin-meta/{branch}"
            f"/outbox/{repo}.bundle")
@@ -58,11 +67,18 @@ def apply_bundle(bundle: Path, branch: str = "main") -> int:
     if remote_sha == target:
         print(f"{branch} already at {target}; nothing to apply")
         return 0
+    ensure_full_history(branch)
     run(["git", "fetch", "--no-tags", str(bundle), f"refs/heads/{branch}"])
     target = git("rev-parse", "FETCH_HEAD").strip()
     current = git("rev-parse", "HEAD").strip()
     if target == current:
         print(f"{branch} already at {target}; nothing to apply")
+        return 0
+    contained = subprocess.run(
+        ["git", "merge-base", "--is-ancestor", target, current],
+        text=True, capture_output=True)
+    if contained.returncode == 0:
+        print(f"{branch} already contains {target}; nothing to apply")
         return 0
     ancestor = subprocess.run(["git", "merge-base", "--is-ancestor", current, target],
                               text=True, capture_output=True)
@@ -97,7 +113,13 @@ def main(argv=None) -> int:
         if bundle is None or not bundle.is_file():
             print(f"no pending outbox bundle for {repo}")
             return 0
-        return apply_bundle(bundle, args.target_branch)
+        try:
+            return apply_bundle(bundle, args.target_branch)
+        except subprocess.CalledProcessError as exc:
+            detail = str(exc.output or "").strip()
+            command = " ".join(str(part) for part in exc.cmd)
+            print(f"::error::git {command} failed: {detail}", file=sys.stderr)
+            return 1
     finally:
         if temp_bundle and bundle is not None:
             bundle.unlink(missing_ok=True)

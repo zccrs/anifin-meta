@@ -43,7 +43,12 @@ to annual or media repositories. Cross-repository updates use an outbox:
    on each sync.
 3. Each target repository's `Apply metadata outbox` workflow polls the public
    raw file for its bundle, verifies the fast-forward, and pushes it to its own
-   `main` with its own `GITHUB_TOKEN` (`tools/apply_outbox.py`).
+   `main` with its own `GITHUB_TOKEN` (`tools/apply_outbox.py`).  The workflow
+   checks out with `fetch-depth: 0` because incremental bundles require their
+   prerequisite base commits to exist locally; `tools/apply_outbox.py` also
+   unshallows a shallow checkout if an older workflow still requests a shallow
+   fetch.  Bundles whose target is already contained in `main` are a no-op,
+   while a bundle that diverged from `main` fails instead of force-pushing.
 4. Root `Align metadata gitlinks` advances `meta/YYYY` gitlinks to the annual
    `main` tips once applied, keeping root `Metadata CI` green.
 
@@ -304,8 +309,9 @@ When run locally with `gh auth`, the script:
    the next UTC calendar year (`current year + 1`).
 2. Checks for `anifin-media-YYYY` and `anifin-meta-YYYY`; missing public
    repositories are created with `gh repo create`.
-3. Seeds the media repository with a README. Seeds the metadata repository with
-   an empty valid `catalog.json.gz`, `.gitignore`, README, the annual CI workflow
+3. Seeds the media repository with a README and the outbox consumer workflow.
+   Seeds the metadata repository with an empty valid `catalog.json.gz`,
+   `.gitignore`, README, the annual CI workflow
    (`tools/templates/yearly-metadata-ci.yml`), and the outbox consumer workflow
    (`tools/templates/yearly-apply-outbox.yml`). It adds `media` as a real git
    submodule and sets its update mode to `none`.
@@ -321,3 +327,22 @@ create public repositories and push to the root repository. Set
 The bootstrap pre-creates the next calendar year; it does not infer new years
 from catalog contents. This makes the repository available before that year's
 metadata sync begins.
+
+## Rolling out workflow template updates
+
+Existing `anifin-meta-YYYY` and `anifin-media-YYYY` repositories do not pick up
+changes to `tools/templates/yearly-apply-outbox.yml` automatically. After
+editing the template, roll it out locally with `gh` authentication (`repo` and
+`workflow` scopes):
+
+```bash
+python tools/rollout_apply_outbox.py --dry-run
+python tools/rollout_apply_outbox.py
+```
+
+The rollout script discovers years from the root `.gitmodules`, updates
+`.github/workflows/apply-outbox.yml` on each repository's `main` branch, and
+skips files that already match the template. It never merges the root pull
+request; it only deploys the approved workflow content to the annual and media
+repositories.
+

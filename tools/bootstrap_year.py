@@ -87,13 +87,17 @@ def main() -> int:
         year = datetime.now(timezone.utc).year + 1
     meta_name, media_name = f"anifin-meta-{year}", f"anifin-media-{year}"
     # Seed only newly created repos. Existing yearly worktrees remain untouched.
-    media_ready = push_seed(media_name, {"README.md": f"# anifin-media-{year}\n\nMedia assets for {year}.\n"})
+    apply_outbox = Path("tools/templates/yearly-apply-outbox.yml").read_text(encoding="utf-8")
+    media_ready = push_seed(media_name, {
+        "README.md": f"# anifin-media-{year}\n\nMedia assets for {year}.\n",
+        ".github/workflows/apply-outbox.yml": apply_outbox,
+    })
     meta_ready = push_seed(meta_name, {
         ".gitignore": ".DS_Store\n",
         "catalog.json.gz": gzip.compress(b'{"count":0,"works":[]}', mtime=0),
         "README.md": f"# anifin-meta-{year}\n\nAnnual metadata repository.\n",
         ".github/workflows/metadata-ci.yml": Path("tools/templates/yearly-metadata-ci.yml").read_text(encoding="utf-8"),
-        ".github/workflows/apply-outbox.yml": Path("tools/templates/yearly-apply-outbox.yml").read_text(encoding="utf-8"),
+        ".github/workflows/apply-outbox.yml": apply_outbox,
     }, submodules=((media_name, "media"),))
     if not (media_ready and meta_ready):
         print(f"Year {year} repositories require local bootstrap; skipped in Actions")
