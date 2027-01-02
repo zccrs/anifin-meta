@@ -200,35 +200,104 @@ def _validate_meta_changes(meta: dict, media: dict, new_catalogs: dict,
                 raise RuntimeError(f"image stat does not match existing media in {year}: {path}")
 
 
+TRANSLATION_STATE = "automation/translation-state.json"
+DEFAULT_TRANSLATION_COOLDOWN = 3600
+
+
+def _load_translation_state(work: Path) -> dict:
+    try:
+        data = json.loads((work / TRANSLATION_STATE).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def _save_translation_state(work: Path, state: dict):
+    path = work / TRANSLATION_STATE
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(state, ensure_ascii=False, sort_keys=True,
+                               indent=2) + "\n", encoding="utf-8")
+
+
+def _make_api(factory, **kwargs):
+    if not kwargs:
+        return factory()
+    try:
+        return factory(**kwargs)
+    except TypeError:
+        return None
+
+
 def run_translation(work: Path, limit_works: int, only_year: str = "",
                     exclude_years=None, only_years=None, backend: str = "auto",
                     agy_model: str = "gemini-4-carbon-low", agy_timeout: int = 180,
                     apply: bool = True, api_factory=None, agy_factory=None,
-                    which=None) -> dict:
-    """Translate pending catalog fields through the API, falling back to local agy."""
+                    which=None, now=None) -> dict:
+    """Translate pending fields via API backends and local agy.
+
+    The upstream free tier can return HTTP 429 with a long ``Retry-After``.
+    That failure is persisted in ``automation/translation-state.json`` so later
+    scheduled runs skip the exhausted endpoint until its cooldown expires;
+    alternate API backends and local agy are tried independently of that
+    upstream cooldown.
+    """
     api_factory = api_factory or BU.SB.API
     which = which or shutil.which
     agy_factory = agy_factory or (lambda model, timeout: BU.AgyTranslator(model, timeout))
+    now = time.time() if now is None else float(now)
+    state = _load_translation_state(work)
+    upstream_state = state.get("upstream") if isinstance(state.get("upstream"), dict) else {}
+    stored_cooldown = int(upstream_state.get("disabled_until") or 0)
+    cooldown_active = backend in ("auto", "api") and stored_cooldown > now
     notes = []
+    if cooldown_active:
+        notes.append(
+            f"upstream translation cooldown active until {SB._iso(stored_cooldown)} "
+            f"(retry_after={upstream_state.get('retry_after', 0)}s)")
     primary = None
+    alternates = []
+    if backend in ("auto", "api"):
+        if not cooldown_active and (os.environ.get("AI_API_KEY") or "").strip():
+            try:
+                primary = api_factory()
+            except Exception as exc:  # missing AI_MODEL or other configuration error
+                notes.append(f"upstream translator unavailable: {type(exc).__name__}: {str(exc)[:120]}")
+        primary_model = (os.environ.get("AI_MODEL") or "").strip()
+        if (os.environ.get("AI_API_KEY") or "").strip():
+            for model in [x.strip() for x in (os.environ.get("AI_FALLBACK_MODELS") or "").split(",")
+                          if x.strip()]:
+                if model == primary_model:
+                    continue
+                alternate = _make_api(api_factory, ai_model=model)
+                if alternate is not None:
+                    alternates.append(alternate)
+        fallback_base = (os.environ.get("AI_FALLBACK_API_BASE") or "").strip()
+        fallback_key = (os.environ.get("AI_FALLBACK_API_KEY") or "").strip()
+        fallback_model = (os.environ.get("AI_FALLBACK_MODEL") or "").strip()
+        if fallback_base and fallback_key and fallback_model:
+            alternate = _make_api(
+                api_factory, ai_base=fallback_base, ai_key=fallback_key,
+                ai_model=fallback_model)
+            if alternate is not None:
+                alternates.append(alternate)
     fallback = None
-    if backend in ("auto", "api") and (os.environ.get("AI_API_KEY") or "").strip():
-        try:
-            primary = api_factory()
-        except Exception as exc:  # missing AI_MODEL or other configuration error
-            notes.append(f"upstream translator unavailable: {type(exc).__name__}: {str(exc)[:120]}")
     if backend in ("auto", "agy"):
         if backend == "agy" or which("agy"):
             fallback = agy_factory(agy_model, agy_timeout)
-    if primary is None and fallback is None:
+    if primary is None and not alternates and fallback is None and not cooldown_active:
         status = "skipped_no_api_key" if not notes else "unavailable"
         return {"status": status,
                 "notes": notes or ["AI_API_KEY is not configured; local agy CLI unavailable"],
                 "title_translated": 0, "plot_translated": 0, "ep_translated": 0,
                 "title_remaining": 0, "plot_remaining": 0, "ep_remaining": 0,
-                "translated_by_primary": 0, "translated_by_fallback": 0,
-                "fallback": {"backend": backend, "model": "", "used": False}}
-    translator = BU.FallbackTranslator(primary=primary, fallback=fallback)
+                "translated_by_primary": 0, "translated_by_alternate": 0,
+                "translated_by_fallback": 0,
+                "retry_after": int(upstream_state.get("retry_after") or 0) if cooldown_active else 0,
+                "cooldown_until": stored_cooldown if cooldown_active else 0,
+                "fallback": {"backend": backend, "model": "", "used": False,
+                             "alternates": 0}}
+    translator = BU.FallbackTranslator(primary=primary, fallback=fallback,
+                                       alternates=alternates)
     report = BU.backfill_year(
         work, translator, apply=apply, include_episodes=True,
         limit_works=max(0, int(limit_works)), only_year=only_year, merged=True,
@@ -237,23 +306,63 @@ def run_translation(work: Path, limit_works: int, only_year: str = "",
                      ("title_translated", "plot_translated", "ep_translated"))
     remaining = sum(int(report.get(key) or 0) for key in
                     ("title_remaining", "plot_remaining", "ep_remaining"))
+    non_primary = translator.alternate_used + translator.fallback_used
+    retry_after = 0
+    cooldown_until = stored_cooldown if cooldown_active else 0
+    primary_error = str(getattr(primary, "last_translation_error", "") or "") if primary else ""
+    primary_retry = int(getattr(primary, "last_translation_retry_after", 0) or 0) if primary else 0
+    primary_status = int(getattr(primary, "last_translation_status", 0) or 0) if primary else 0
+    primary_error_type = str(getattr(primary, "last_translation_error_type", "") or "") if primary else ""
+    if primary is not None and (primary_error or getattr(primary, "translation_disabled", False)):
+        retry_after = primary_retry
+        if not retry_after and (primary_status in (429, 402) or "429" in primary_error):
+            retry_after = DEFAULT_TRANSLATION_COOLDOWN
+        if retry_after:
+            cooldown_until = int(now + retry_after)
+            state["upstream"] = {
+                "disabled_until": cooldown_until,
+                "retry_after": int(retry_after),
+                "status": primary_status,
+                "error": primary_error,
+                "error_type": primary_error_type,
+                "model": str(getattr(primary, "ai_model", "") or ""),
+                "updated_at": SB._iso(now),
+            }
+            if apply:
+                _save_translation_state(work, state)
+    elif primary is not None and translator.primary_used > 0 and stored_cooldown:
+        state["upstream"] = {"disabled_until": 0, "cleared_at": SB._iso(now)}
+        if apply:
+            _save_translation_state(work, state)
+        cooldown_until = 0
     notes.extend(translator.notes)
     if translator.fallback_used:
         notes.append(f"local agy fallback ({agy_model}) translated "
                      f"{translator.fallback_used} fields")
-    elif fallback is None and (translator.notes or report.get("selected_works")):
+    if translator.alternate_used:
+        notes.append(f"alternate translation backend translated "
+                     f"{translator.alternate_used} fields")
+    if fallback is None and (translator.notes or report.get("selected_works")):
         notes.append("local agy fallback is unavailable on this runner; "
                      "run tools/run_local_translation.py on a machine with agy")
     report["translated_by_primary"] = translator.primary_used
+    report["translated_by_alternate"] = translator.alternate_used
     report["translated_by_fallback"] = translator.fallback_used
+    report["retry_after"] = int(retry_after or (upstream_state.get("retry_after") if cooldown_active else 0) or 0)
+    report["cooldown_until"] = int(cooldown_until or 0)
     report["fallback"] = {"backend": backend,
                           "model": agy_model if fallback is not None else "",
-                          "used": bool(translator.fallback_used)}
+                          "used": bool(non_primary),
+                          "alternates": len(alternates)}
     report["notes"] = list(dict.fromkeys(n for n in notes if n))
     if translated and remaining:
-        report["status"] = "partial_with_fallback" if translator.fallback_used else "partial"
+        report["status"] = "partial_with_fallback" if non_primary else "partial"
     elif translated:
-        report["status"] = "completed_with_fallback" if translator.fallback_used else "completed"
+        report["status"] = "completed_with_fallback" if non_primary else "completed"
+    elif report.get("selected_works") and report["notes"]:
+        report["status"] = "unavailable"
+    elif report["notes"] and not report.get("selected_works"):
+        report["status"] = "completed"
     elif report["notes"]:
         report["status"] = "unavailable"
     else:

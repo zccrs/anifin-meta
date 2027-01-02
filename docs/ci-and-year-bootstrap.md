@@ -55,10 +55,15 @@ of pushing cross-repository directly.
 translation calls in `Metadata collaboration` (`automation/sync_bangumi.py`,
 `tools/backfill_untranslated.py`). It is an LLM API key, not a GitHub personal
 token; if it should also be removed from Actions, move translation to a local
-run and feed the results into the outbox. When Actions upstream returns HTTP
-429 or has no key, `Full source backfill` leaves pending `untranslated` markers
-for `tools/run_local_translation.py --apply` (local `agy` cheap model) to drain
-on a schedule; see `automation/README.md`.
+run and feed the results into the outbox. Optional `AI_FALLBACK_MODELS` (same
+endpoint) and `AI_FALLBACK_API_BASE`/`AI_FALLBACK_API_KEY`/`AI_FALLBACK_MODEL`
+(second endpoint) provide alternate translation channels. When the primary
+upstream returns HTTP 429 with a long `Retry-After`, `Full source backfill`
+records the cooldown in `automation/translation-state.json` and skips that
+endpoint on later runs until it expires; if no alternate backend or local `agy`
+is available, pending `untranslated` markers remain for
+`tools/run_local_translation.py --apply` (local `agy` cheap model) to drain on
+a schedule. See `automation/README.md`.
 
 ## CI failure detection (Alma poller)
 

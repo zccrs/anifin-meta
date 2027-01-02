@@ -1267,6 +1267,165 @@ class TranslationFallbackRunnerTests(unittest.TestCase):
             self.assertEqual(report["title_translated"], 1)
             self.assertEqual(report["translated_by_fallback"], 1)
 
+    def test_upstream_429_persists_cooldown_and_skips_later_runs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            err = RSB.BU.SB.UpstreamError(
+                "upstream HTTP 429", status=429, retry_after=3661,
+                error_type="FreeUsageLimitError")
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "hy4-flash-free",
+                    "AI_API_BASE": "https://ai.example/v1"}):
+                with mock.patch.object(RSB.BU.SB.API, "request",
+                                       side_effect=err) as request:
+                    first = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1000)
+                self.assertEqual(request.call_count, 1)
+                self.assertEqual(first["status"], "unavailable")
+                self.assertEqual(first["retry_after"], 3661)
+                self.assertEqual(first["cooldown_until"], 4661)
+                state = json.loads((root / RSB.TRANSLATION_STATE).read_text(encoding="utf-8"))
+                self.assertEqual(state["upstream"]["disabled_until"], 4661)
+                self.assertEqual(state["upstream"]["error_type"], "FreeUsageLimitError")
+                # A later run inside the cooldown must not call the exhausted
+                # upstream again, but still reports the pending count.
+                with mock.patch.object(RSB.BU.SB.API, "request",
+                                       side_effect=AssertionError("must not call")) as request2:
+                    second = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1001)
+                self.assertEqual(request2.call_count, 0)
+                self.assertEqual(second["status"], "unavailable")
+                self.assertEqual(second["title_remaining"], 1)
+                self.assertEqual(second["retry_after"], 3661)
+                self.assertTrue(any("cooldown" in note for note in second["notes"]))
+                # After the cooldown expires the same pending field is retried
+                # and the state is cleared.
+                with mock.patch.object(
+                        RSB.BU.SB.API, "request",
+                        return_value=b'{"choices":[{"message":{"content":"\\u4e2d\\u6587"}}]}') as request3:
+                    third = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=5000)
+                self.assertEqual(request3.call_count, 1)
+                self.assertEqual(third["status"], "completed")
+                self.assertEqual(third["title_translated"], 1)
+                self.assertEqual(third["cooldown_until"], 0)
+                state = json.loads((root / RSB.TRANSLATION_STATE).read_text(encoding="utf-8"))
+                self.assertEqual(state["upstream"]["disabled_until"], 0)
+
+    def test_alternate_model_fallback_after_primary_429(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            err = RSB.BU.SB.UpstreamError(
+                "upstream HTTP 429", status=429, retry_after=3600,
+                error_type="FreeUsageLimitError")
+            calls = []
+
+            def fake_request(self, url, data=None, headers=None, **kwargs):
+                calls.append((self.ai_model, self.ai_base))
+                if self.ai_model == "primary-model":
+                    raise err
+                return b'{"choices":[{"message":{"content":"\\u4e2d\\u6587"}}]}'
+
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "primary-model",
+                    "AI_API_BASE": "https://ai.example/v1",
+                    "AI_FALLBACK_MODELS": "backup-model"}):
+                with mock.patch.object(RSB.BU.SB.API, "request", fake_request):
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1000)
+            self.assertEqual(calls, [("primary-model", "https://ai.example/v1"),
+                                     ("backup-model", "https://ai.example/v1")])
+            self.assertEqual(report["status"], "completed_with_fallback")
+            self.assertEqual(report["translated_by_primary"], 0)
+            self.assertEqual(report["translated_by_alternate"], 1)
+            self.assertEqual(report["fallback"]["alternates"], 1)
+            self.assertEqual(report["title_translated"], 1)
+            self.assertTrue(any("alternate translation backend" in note
+                                for note in report["notes"]))
+            updated = json.loads(gzip.decompress((root / "catalog.json.gz").read_bytes()))
+            self.assertEqual(updated["works"][0]["title"], "中文")
+
+    def test_alternate_provider_fallback_after_primary_429(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            err = RSB.BU.SB.UpstreamError(
+                "upstream HTTP 429", status=429, retry_after=3600,
+                error_type="FreeUsageLimitError")
+            calls = []
+
+            def fake_request(self, url, data=None, headers=None, **kwargs):
+                calls.append((self.ai_base, self.ai_key, self.ai_model))
+                if self.ai_base == "https://ai.example/v1":
+                    raise err
+                return b'{"choices":[{"message":{"content":"\\u4e2d\\u6587"}}]}'
+
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "primary-model",
+                    "AI_API_BASE": "https://ai.example/v1",
+                    "AI_FALLBACK_API_BASE": "https://fallback.example/v1",
+                    "AI_FALLBACK_API_KEY": "fallback-key",
+                    "AI_FALLBACK_MODEL": "fallback-model"}):
+                with mock.patch.object(RSB.BU.SB.API, "request", fake_request):
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1000)
+            self.assertEqual(calls, [
+                ("https://ai.example/v1", "key", "primary-model"),
+                ("https://fallback.example/v1", "fallback-key", "fallback-model")])
+            self.assertEqual(report["status"], "completed_with_fallback")
+            self.assertEqual(report["translated_by_alternate"], 1)
+            self.assertEqual(report["title_translated"], 1)
+
+    def test_cooldown_still_uses_alternate_provider(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            state_path = root / RSB.TRANSLATION_STATE
+            state_path.parent.mkdir(parents=True, exist_ok=True)
+            state_path.write_text(json.dumps({"upstream": {
+                "disabled_until": 9000, "retry_after": 3600,
+                "error_type": "FreeUsageLimitError"}}), encoding="utf-8")
+            calls = []
+
+            def fake_request(self, url, data=None, headers=None, **kwargs):
+                calls.append((self.ai_base, self.ai_key, self.ai_model))
+                return b'{"choices":[{"message":{"content":"\\u4e2d\\u6587"}}]}'
+
+            with mock.patch.dict("os.environ", {
+                    "AI_API_KEY": "key", "AI_MODEL": "primary-model",
+                    "AI_API_BASE": "https://ai.example/v1",
+                    "AI_FALLBACK_API_BASE": "https://fallback.example/v1",
+                    "AI_FALLBACK_API_KEY": "fallback-key",
+                    "AI_FALLBACK_MODEL": "fallback-model"}):
+                with mock.patch.object(RSB.BU.SB.API, "request", fake_request):
+                    report = RSB.run_translation(
+                        root, 1, backend="auto", which=lambda _name: None, now=1000)
+            self.assertEqual(calls, [
+                ("https://fallback.example/v1", "fallback-key", "fallback-model")])
+            self.assertEqual(report["status"], "completed_with_fallback")
+            self.assertEqual(report["translated_by_primary"], 0)
+            self.assertEqual(report["translated_by_alternate"], 1)
+            self.assertEqual(report["title_translated"], 1)
+            self.assertTrue(any("cooldown" in note for note in report["notes"]))
+            # The primary endpoint cooldown stays persisted until it expires.
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            self.assertEqual(state["upstream"]["disabled_until"], 9000)
+
+    def test_agy_only_backend_ignores_upstream_cooldown(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = self._work_root(temp)
+            state_path = root / RSB.TRANSLATION_STATE
+            state_path.parent.mkdir(parents=True, exist_ok=True)
+            state_path.write_text(json.dumps({"upstream": {
+                "disabled_until": 9999999999, "retry_after": 3600}}), encoding="utf-8")
+            with mock.patch.dict("os.environ", {"AI_API_KEY": "key",
+                                                "AI_MODEL": "model"}):
+                report = RSB.run_translation(
+                    root, 1, backend="agy",
+                    agy_factory=lambda model, timeout: FakeAgyTranslator(model, timeout),
+                    which=lambda _name: None, now=1000)
+            self.assertEqual(report["status"], "completed_with_fallback")
+            self.assertEqual(report["title_translated"], 1)
+            self.assertEqual(report["translated_by_fallback"], 1)
+
 
 class RunnerConflictTests(unittest.TestCase):
     def test_validate_meta_changes_rejects_deletion_and_non_sidecar(self):

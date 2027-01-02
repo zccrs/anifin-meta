@@ -99,6 +99,10 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("allow_nfo", runner)
         self.assertIn("secrets.TMDB_API_KEY", text)
         self.assertIn("translated_by_fallback", text)
+        self.assertIn("AI_FALLBACK_MODELS", text)
+        self.assertIn("secrets.AI_FALLBACK_API_KEY", text)
+        self.assertIn("translation remaining", text)
+        self.assertIn("retry_after", text)
         self.assertIn("tools/run_local_translation.py", text)
         self.assertIn("tools/run_source_backfill.py", text)
         local_runner = WORKFLOWS.parent.parent / "tools" / "run_local_translation.py"
