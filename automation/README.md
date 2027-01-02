@@ -131,6 +131,10 @@ In the repository's **Settings → Secrets and variables → Actions**:
 | `AI_API_KEY` | Secret | Optional OpenAI-compatible API key |
 | `AI_API_BASE` | Variable | API base URL, e.g. `https://api.openai.com/v1` (default) |
 | `AI_MODEL` | Variable | Model name, required when a key is set |
+| `AI_FALLBACK_MODELS` | Variable | Optional comma-separated fallback models on the same API base/key |
+| `AI_FALLBACK_API_BASE` | Variable | Optional second OpenAI-compatible API base for translation fallback |
+| `AI_FALLBACK_API_KEY` | Secret | Optional API key for `AI_FALLBACK_API_BASE` |
+| `AI_FALLBACK_MODEL` | Variable | Model for `AI_FALLBACK_API_BASE` |
 | `BILIBILI_COOKIES` | Secret | Optional Bilibili login cookies for source collection (anonymous buvid works by default) |
 | `TMDB_API_KEY` | Secret | Optional TMDB key; without it the scheduled image batch still fills Bangumi posters and skips episode stills |
 
@@ -139,10 +143,20 @@ that does not appear to be Chinese. Without a key, source text is retained.
 When the translation endpoint is rate limited or unavailable, the run preserves the original text, records the skipped translation, and skips further translation calls for that run so metadata collection can still commit. Malformed translation responses still fail the run before any commit. Configure a trusted endpoint
 because source text is sent to it. No API key is written to the repository.
 
-Inside `Full source backfill`, HTTP 429/unavailable upstream responses switch
-the remaining fields to the local agy fallback when it is installed; otherwise
-they are recorded in the batch artifact with pending `untranslated` markers and
-do not block image or source publication.
+Inside `Full source backfill`, a translation HTTP 429 with a long `Retry-After`
+(for example OpenCode's one-hour free-tier `FreeUsageLimitError`) is not
+retried inside the batch. The run records the provider error and
+`retry_after`, persists `automation/translation-state.json` with a cooldown,
+and exits translation quickly; runs inside the cooldown window (for example
+manual dispatches or local runs) skip the exhausted endpoint, while the next
+scheduled run after expiry retries it. The run also tries `AI_FALLBACK_MODELS` and a
+separately configured `AI_FALLBACK_API_BASE`/`AI_FALLBACK_API_KEY`/
+`AI_FALLBACK_MODEL` before falling back to local `agy`. When neither an
+alternate backend nor local `agy` is available, pending fields keep their
+`untranslated` markers and do not block image or source publication. Free
+models on the same OpenCode account share the free usage limit; a paid model
+needs OpenCode balance or a Go subscription, and a different provider needs
+its own fallback variables.
 
 Use **Actions → Metadata collaboration → Run workflow** for a manual run.
 Dry-run is enabled by default. Disable it to write and push changes.
@@ -190,7 +204,9 @@ the next run; successful translations clear the marker and are idempotent.
 
 The Actions runner does not have `agy`; to drain pending translations from a
 workstation on a schedule, run the local wrapper from a clean checkout with
-initialised submodules:
+initialised submodules. It uses `--translation-backend agy`, so it ignores the
+upstream API cooldown and can drain the pending markers while the upstream
+endpoint is still rate limited:
 
 ```bash
 python3 tools/run_local_translation.py --limit-works 5 --report /tmp/translation-report.json --apply

@@ -1,5 +1,6 @@
 import datetime as dt
 import gzip
+import io
 import json
 from pathlib import Path
 import tempfile
@@ -549,6 +550,70 @@ class SyncTest(unittest.TestCase):
         self.assertEqual(str(ctx.exception), "upstream HTTP 429")
         self.assertEqual(urlopen.call_count, 4)
         self.assertEqual(sleeps, [10, 20, 30])
+
+    def test_request_fails_fast_on_long_retry_after(self):
+        api = S.API()
+        sleeps = []
+        body = io.BytesIO(json.dumps({"error": {
+            "type": "FreeUsageLimitError", "message": "Free usage limit reached"}}).encode())
+        err_429 = S.urllib.error.HTTPError(
+            "https://opencode.ai/inference/openai/v1/chat/completions",
+            429, "Too Many Requests", {"Retry-After": "3661"}, body)
+        with patch.object(S.urllib.request, "urlopen", side_effect=err_429) as urlopen, \
+             patch.object(S.time, "sleep", side_effect=sleeps.append):
+            with self.assertRaises(S.UpstreamError) as ctx:
+                api.request("https://opencode.ai/inference/openai/v1/chat/completions",
+                            attempts=4, min_retry_delay=10, max_retry_wait=30)
+        self.assertEqual(str(ctx.exception), "upstream HTTP 429")
+        self.assertEqual(ctx.exception.status, 429)
+        self.assertEqual(ctx.exception.retry_after, 3661)
+        self.assertEqual(ctx.exception.error_type, "FreeUsageLimitError")
+        self.assertEqual(urlopen.call_count, 1)
+        self.assertEqual(sleeps, [])
+
+    def test_request_retries_moderate_retry_after(self):
+        api = S.API()
+        sleeps = []
+        body = io.BytesIO(b'{"error":{"type":"RateLimitError"}}')
+        err_429 = S.urllib.error.HTTPError(
+            "https://ai.example/v1/chat/completions", 429, "Too Many Requests",
+            {"Retry-After": "60"}, body)
+        with patch.object(S.urllib.request, "urlopen",
+                          side_effect=[err_429, io.BytesIO(b'{"ok": true}')]) as urlopen, \
+             patch.object(S.time, "sleep", side_effect=sleeps.append):
+            result = api.request("https://ai.example/v1/chat/completions",
+                                 attempts=2, min_retry_delay=10)
+        self.assertEqual(result, b'{"ok": true}')
+        self.assertEqual(urlopen.call_count, 2)
+        self.assertEqual(sleeps, [60])
+
+    def test_translation_records_retry_after_and_provider_error(self):
+        with patch.dict("os.environ", {
+                "AI_API_KEY": "key", "AI_MODEL": "hy4-flash-free",
+                "AI_API_BASE": "https://ai.example/v1"}):
+            api = S.API()
+            err = S.UpstreamError("upstream HTTP 429", status=429, retry_after=3661,
+                                  error_type="FreeUsageLimitError")
+            with patch.object(api, "request", side_effect=err) as request:
+                self.assertEqual(api.translate("Hello"), "Hello")
+        self.assertEqual(request.call_count, 1)
+        self.assertEqual(api.last_translation_status, 429)
+        self.assertEqual(api.last_translation_retry_after, 3661)
+        self.assertEqual(api.last_translation_error_type, "FreeUsageLimitError")
+        note = api.notes[-1]
+        self.assertIn("upstream HTTP 429", note)
+        self.assertIn("FreeUsageLimitError", note)
+        self.assertIn("retry_after=3661s", note)
+
+    def test_constructor_accepts_endpoint_overrides(self):
+        with patch.dict("os.environ", {
+                "AI_API_KEY": "env-key", "AI_MODEL": "env-model",
+                "AI_API_BASE": "https://env.example/v1"}):
+            api = S.API(ai_base="https://alt.example/v1/", ai_key="alt-key",
+                        ai_model="alt-model")
+        self.assertEqual(api.ai_base, "https://alt.example/v1")
+        self.assertEqual(api.ai_key, "alt-key")
+        self.assertEqual(api.ai_model, "alt-model")
 
     def test_theatrical_movie_uses_movie_library_and_root_strm(self):
         class MovieAPI(FakeAPI):

@@ -99,19 +99,28 @@ class AgyTranslator:
 
 
 class FallbackTranslator:
-    """Use the upstream API first and fall back locally once it is unavailable.
+    """Use the upstream API first, then alternate APIs and local agy.
 
-    When the primary endpoint is rate limited (HTTP 429) it disables itself for
-    the rest of the run; every remaining field is then handled by the fallback
-    without sending more upstream requests.  Pending fields keep the original
-    text and stay marked ``untranslated`` for a later retry.
+    When a backend is rate limited or unavailable it is skipped for the rest of
+    the run; remaining fields are handled by the next backend without sending
+    more requests to the failed one.  Pending fields keep the original text and
+    stay marked ``untranslated`` for a later retry.
     """
 
-    def __init__(self, primary=None, fallback=None):
+    def __init__(self, primary=None, fallback=None, alternates=None):
         self.primary = primary
         self.fallback = fallback
+        self.alternates = [x for x in (alternates or []) if x is not None]
+        self.backends = []
+        if primary is not None:
+            self.backends.append(("primary", primary))
+        for alternate in self.alternates:
+            self.backends.append(("alternate", alternate))
+        if fallback is not None:
+            self.backends.append(("fallback", fallback))
         self.primary_disabled = primary is None
         self.primary_used = 0
+        self.alternate_used = 0
         self.fallback_used = 0
         self.notes: list[str] = []
 
@@ -126,25 +135,36 @@ class FallbackTranslator:
         stripped = raw.strip()
         if not stripped or SB.chinese(stripped):
             return raw, False
-        if self.primary is not None and not self.primary_disabled:
-            before = len(list(getattr(self.primary, "notes", []) or []))
-            value, pending = self.primary.translate_field(text)
-            self._merge_notes(self.primary, before)
-            if getattr(self.primary, "translation_disabled", False) or \
-                    len(list(getattr(self.primary, "notes", []) or [])) > before:
-                self.primary_disabled = True
+        for kind, backend in self.backends:
+            if kind == "primary" and self.primary_disabled:
+                continue
+            if kind == "fallback" and self.fallback is None:
+                continue
+            if getattr(backend, "translation_disabled", False) or \
+                    getattr(backend, "disabled", False):
+                if kind == "fallback":
+                    self.fallback = None
+                continue
+            before = len(list(getattr(backend, "notes", []) or []))
+            value, pending = backend.translate_field(text)
+            self._merge_notes(backend, before)
+            notes_added = len(list(getattr(backend, "notes", []) or [])) > before
+            failed = bool(getattr(backend, "translation_disabled", False)
+                          or getattr(backend, "disabled", False)
+                          or (kind == "primary" and notes_added))
             if not pending:
-                self.primary_used += 1
+                if kind == "primary":
+                    self.primary_used += 1
+                elif kind == "alternate":
+                    self.alternate_used += 1
+                else:
+                    self.fallback_used += 1
                 return value, False
-        if self.fallback is not None:
-            before = len(list(getattr(self.fallback, "notes", []) or []))
-            value, pending = self.fallback.translate_field(text)
-            self._merge_notes(self.fallback, before)
-            if getattr(self.fallback, "disabled", False):
-                self.fallback = None
-            if not pending:
-                self.fallback_used += 1
-                return value, False
+            if failed:
+                if kind == "primary":
+                    self.primary_disabled = True
+                elif kind == "fallback":
+                    self.fallback = None
         return raw, True
 
 

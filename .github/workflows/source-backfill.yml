@@ -60,6 +60,10 @@ jobs:
       AI_API_BASE: ${{ vars.AI_API_BASE }}
       AI_API_KEY: ${{ secrets.AI_API_KEY }}
       AI_MODEL: ${{ vars.AI_MODEL }}
+      AI_FALLBACK_MODELS: ${{ vars.AI_FALLBACK_MODELS }}
+      AI_FALLBACK_API_BASE: ${{ vars.AI_FALLBACK_API_BASE }}
+      AI_FALLBACK_API_KEY: ${{ secrets.AI_FALLBACK_API_KEY }}
+      AI_FALLBACK_MODEL: ${{ vars.AI_FALLBACK_MODEL }}
     steps:
       - name: Checkout (with year repositories)
         uses: actions/checkout@v4
@@ -213,7 +217,14 @@ jobs:
                         f"title={translation.get('title_translated', 0)} "
                         f"plot={translation.get('plot_translated', 0)} "
                         f"episodes={translation.get('ep_translated', 0)} "
-                        f"fallback={translation.get('translated_by_fallback', 0)}"]
+                        f"fallback={translation.get('translated_by_fallback', 0)} "
+                        f"alternate={translation.get('translated_by_alternate', 0)}",
+                        f"- translation remaining: "
+                        f"title={translation.get('title_remaining', 0)} "
+                        f"plot={translation.get('plot_remaining', 0)} "
+                        f"episodes={translation.get('ep_remaining', 0)} "
+                        f"retry_after={translation.get('retry_after', 0)}s "
+                        f"cooldown_until={translation.get('cooldown_until_iso') or translation.get('cooldown_until', 0)}"]
               for note in translation.get("notes", []):
                   lines.append(f"- translation note: {note}")
               if translation.get("error"):
